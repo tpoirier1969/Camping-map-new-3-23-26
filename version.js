@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.184";
-window.CAMPING_APP_BUILD = "mi-alger-pictured-rocks-guide-positions";
-window.CAMPING_DATA_VERSION = "v23.1.184";
-window.CAMPING_DATA_BUILD = "mi-alger-pictured-rocks-guide-positions";
-window.CAMPING_VERSION = "v23.1.184";
+window.CAMPING_APP_VERSION = "v23.1.185";
+window.CAMPING_APP_BUILD = "mi-alger-grand-sable-launch-guidance";
+window.CAMPING_DATA_VERSION = "v23.1.185";
+window.CAMPING_DATA_BUILD = "mi-alger-grand-sable-launch-guidance";
+window.CAMPING_VERSION = "v23.1.185";
 window.CAMPING_BUILD = {
-  version: "v23.1.184",
-  build: "mi-alger-pictured-rocks-guide-positions",
-  dataVersion: "v23.1.184",
-  dataBuild: "mi-alger-pictured-rocks-guide-positions",
+  version: "v23.1.185",
+  build: "mi-alger-grand-sable-launch-guidance",
+  dataVersion: "v23.1.185",
+  dataBuild: "mi-alger-grand-sable-launch-guidance",
   released: "2026-12-06",
-  label: "Correct five Pictured Rocks campground guide positions"
+  label: "Clarify Grand Sable Lake boat access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

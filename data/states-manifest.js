@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.185: Verified existing Grand Sable Lake boat-in campground; clarified official ramp access and 50 hp limit. Same pin, 807 active MI.",
       "v23.1.184: Corrected five Pictured Rocks individual campground guide points; no count or layer changes. 807 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.183: Corrected the established Cliffs individual campground and retired its obsolete schematic duplicate; separate Cliffs Group unchanged. 807 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.182: Lowney Creek individual guide corrected and separate group campsite added. 808 active MI, pending 5, leads 2041, rejects 821.",
