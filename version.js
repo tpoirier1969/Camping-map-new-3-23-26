@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.190";
-window.CAMPING_APP_BUILD = "mi-alger-baldy-lake-camping";
-window.CAMPING_DATA_VERSION = "v23.1.190";
-window.CAMPING_DATA_BUILD = "mi-alger-baldy-lake-camping";
-window.CAMPING_VERSION = "v23.1.190";
+window.CAMPING_APP_VERSION = "v23.1.191";
+window.CAMPING_APP_BUILD = "mi-alger-grand-island-two-coordinate-rescues";
+window.CAMPING_DATA_VERSION = "v23.1.191";
+window.CAMPING_DATA_BUILD = "mi-alger-grand-island-two-coordinate-rescues";
+window.CAMPING_VERSION = "v23.1.191";
 window.CAMPING_BUILD = {
-  version: "v23.1.190",
-  build: "mi-alger-baldy-lake-camping",
-  dataVersion: "v23.1.190",
-  dataBuild: "mi-alger-baldy-lake-camping",
+  version: "v23.1.191",
+  build: "mi-alger-grand-island-two-coordinate-rescues",
+  dataVersion: "v23.1.191",
+  dataBuild: "mi-alger-grand-island-two-coordinate-rescues",
   released: "2026-12-06",
-  label: "Add the no-fee Baldy Lake Camping Area"
+  label: "Map Grand Island Cobble Cove and Muskrat Point"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
