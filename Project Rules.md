@@ -346,7 +346,7 @@ When multiple workers or supervisors are being assigned, write a separate standa
 * duplicate-check requirement
 * coordinate honesty rules
 * layer rules
-* approved three-independent-report community proof rule
+* approved independent firsthand overnight-report standard
 * Needs Verification restrictions
 * area/rule marker or area-outline instructions when relevant
 * required output table
@@ -386,7 +386,7 @@ USFS/National Forest, BLM, state forest, county forest, refuge, WMA, and other p
 
 Do not mix public-land ownership outlines directly into campsite pins. If future UI supports toggleable overlays, label them as reference/public-land boundaries or area context, not as guaranteed camping areas.
 
-If official geometry does not exist or cannot be extracted yet, but official rules or 3+ independent community/social reports support a known boondocking/dispersed/primitive camping area, use an approximate Area-layer pin roughly near the center of the known/reported area.
+If official geometry does not exist or cannot be extracted yet, but official rules or qualifying independent firsthand overnight reports under the Community Reported standard support a defensibly bounded boondocking/dispersed/primitive camping area, use an approximate Area-layer pin roughly near the center of the known/reported area.
 
 The pin must be labeled as an approximate area marker, not an exact campsite or exact boundary. The popup/details must clearly say that exact borders are unknown and that the user must research legal access, ownership, postings, fire restrictions, road conditions, stay limits, and current rules before staying.
 
@@ -420,15 +420,15 @@ TinyFish-assisted source discovery rule (v23.1.127):
 
 Community/social proof rule — current controlling standard (2026-10-26):
 
-**Community Reported is an approved evidence/status pathway for active camping records**, not merely a source of leads. Three or more genuinely independent firsthand overnight-use reports, social listings or mapped observations that agree on the *same specific spot or bounded area* can support an active, clearly marked Community Reported record in the correct existing camping layer, including Boondocking / Dispersed. No invented new map layer or official verification claim.
+**Community Reported is an approved evidence/status pathway for active camping records**, not merely a source of leads. Two strong, genuinely independent firsthand reports of actual overnight camping at the *same specific spot or defensibly bounded area* can support an active, clearly marked Community Reported record in the correct existing camping layer, including Boondocking / Dispersed. Seek a third independent firsthand report if the first two are thin, old, or do not independently establish the same location. No invented new map layer or official verification claim.
 
-* Independence is essential: three different original people/source chains count; reposts, automated copied pins and duplicate directory listings from one original source count once.
+* Independence is essential: different original campers/source chains count; reposts, automated copied pins and duplicate directory listings from one original source count once.
 * Each independent report must describe actual overnight camping at the same named/mapped location, not simply recreation, parking, a lake, or land that looks campable. Keep the report URLs, source/date when available, cross-source comparison, and geolocation basis in the record.
 * Use honest, defensible spot/campground coordinates or a properly marked approximate rule-area position. Never pin a lake center, forest centroid, office, parking lot, boat ramp or irrelevant feature as an exact campsite.
-* Check accessible current agency/property/access/closure/posting evidence for contradictions. A clear no-camping/no-overnight order, no-public-access restriction, permanent closure or verified unsafe/illegal access controls over reports; mere land-ownership uncertainty is not proof of prohibition.
+* Independently establish applicable land ownership or public permission, lawful vehicle approach for a drive-in record, and legal camping boundaries. Check current closures, gates, postings, stay and fire restrictions, and applicable campground setbacks. Positive accounts establish use, not permission; unresolved legal access or boundary conditions keep a new candidate off the active map.
 * Label qualifying records clearly **Community Reported** in visible description/status, without implying a government-sanctioned site. Warn users to verify current permission, ownership, access, postings, fire restrictions, stay limits, season and road conditions.
-* One or two independent community reports are leads requiring further work, not grounds for automatic rejection. Without an honest usable location, retain the named case in `data/leads.js`; map-visible Needs Verification must still meet its existing coordinate standard.
-* Official/agency and legitimate campground-operator sources remain preferred and can establish their own records without three community reports. This three-independent-report pathway supersedes older instructions that confine social/review sources to leads only.
+* One firsthand account, two weak accounts, or reports that cannot be matched to the same place are leads requiring further work, not grounds for automatic rejection. Without an honest usable location, retain the named case in `data/leads.js`; map-visible Needs Verification must still meet its existing coordinate standard.
+* Official/agency and legitimate campground-operator sources can establish their own records without community reports. An official campsite designation is not required for the Community Reported pathway. For boondocking discovery, prioritize firsthand accounts of successful overnight stays over lists of designated campsites.
 
 Permitted reports can include independent listings/posts from The Dyrt, Campendium, iOverlander, Google, AllTrails, Gaia, Facebook, campground directories, and firsthand campers. Apply cross-source independence and official-disproof checks.
 
@@ -552,16 +552,16 @@ If the source supports a broad area but not an exact campsite, the record must c
 
 For **Boondocking / Dispersed** records, community/social evidence may be primary proof.
 
-Three or more genuinely independent same-location community/social overnight-use reports support publishing a Boondocking / Dispersed location as active **Community Reported**, subject to defensible location and the contradictory-evidence check. This remains community proof, not official proof.
+Two strong, independent firsthand overnight-use reports of the same spot or defensibly bounded area can support an active **Community Reported** Boondocking / Dispersed record, subject to the separate location and legal-access checks. For thin, old, or unclear same-location evidence, seek a third independent firsthand report. This remains community proof, not official proof.
 
 This applies especially where official agencies provide only broad dispersed-camping rule areas and do not publish exact usable dispersed locations.
 
 Use this standard:
 
-* **3+ independent community/social pins, reviews, listings, or firsthand overnight-use reports in close proximity:** valid proof for a Community-supported Boondocking / Dispersed candidate unless clearly disproven. Three independent original overnight reports at the same location qualify for a plainly labeled Community Reported record with warnings, not an official campsite claim.
-* **1–2 community/social pins or reports:** valid lead requiring more research. Do not reject solely because it is community-sourced.
+* **Qualifying firsthand reports:** actual overnight stays at the same site, as described by distinct original campers. A rating, map pin, broad corridor mention, description of a promising pull-off, copied listing, or day-use account does not count as an overnight report. Community Reported is not an official campsite claim.
+* **Insufficient firsthand evidence:** hold as a lead. Do not reject solely because evidence is community-sourced.
 * **Same pin/listing recycled across multiple sites from one party or source chain:** count as one source, not multiple independent confirmations.
-* **Land ownership uncertainty is not disproof.** Do not require land-ownership proof before accepting a 3+ report community-supported boondocking candidate. Private land can be open, tolerated, leased, permitted, or otherwise available to the public. Ownership uncertainty belongs in warning text unless clear evidence shows no public access or no camping.
+* **Land ownership uncertainty is not disproof, but it blocks an active pin.** Confirm public permission and lawful access separately from reports. On private land, tolerance or a past overnight stay does not establish permission.
 * **Clear disproof controls.** Official no-camping, closure, day-use-only, posted no-overnight/no-camping, unsafe/illegal access, or current verified restriction conflicts should cause reject or hold depending on severity.
 
 Community-supported boondocking records must be labeled honestly. Recommended wording:
@@ -1481,4 +1481,18 @@ Repository-persisted Michigan audit / conversation-efficiency rule (2026-10-14):
 * Context economy changes **output verbosity, never proof or preflight scope**. Retrieve and fully assess all files required by the current baseline rule; handle large files using bounded tool calls, blob reads, programmatic checks and compact SHAs/counts/relevant excerpts rather than repeatedly dumping raw 100-kB documents or full tool browse histories into chat. An inaccessible or connector-truncated required file remains a hard blocker; never substitute an older file or an unverified summary.
 * Preserve distinct TinyFish Search, Fetch and Agent provenance, IDs, official/operator URLs, zero results and known misses. Only official/operator/approved proof decides whether a campsite can become active; source dates alone (such as an official 2025 inventory being used in 2026) do not disqualify a discovery lead.
 * At a context reset or supervisor/worker handoff, read and follow **both** the latest ChatGPT project settings and live repo `PROJECT_RULES.md`, then the MMAT checkpoint, live version/commit, and required baseline. Do not claim that chats or agents will continue autonomously after a turn ends.
+
+Execution reliability / bounded-batch recovery protocol (2026-11-03):
+
+Purpose: reduce tool stalls and lost work by completing smaller, auditable units. This protocol changes execution and communication, never camping evidence standards, baseline preflight, user authorization, or county-completion criteria.
+
+* **One bounded unit per execution:** For a broad instruction such as "keep working" or "continue Alger," choose the next unfinished county subarea, forest/source system, municipality group, or water corridor from the live MMAT Fast resume checkpoint. Set a clear geographic/source lock, specific deliverable, acceptance gate and stopping condition. Finish that unit and report it instead of attempting to exhaust an entire county, all Michigan, or an unlimited series of tasks in one response. The next request starts at the next recorded unit. Do not demand a new permission question for an unambiguous authorized continuation.
+* **Preflight remains mandatory:** Before substantive research, retrieve and assess the live complete required repo baseline and current project settings under the existing hard-stop rules. Big files may be processed with full Git blobs, bounded reads or programmatic parsing; report compact counts, SHAs and relevant excerpts rather than dumping full files. A missing, truncated or otherwise unreadable required baseline is a hard stop; never proceed from cached summaries or partial contents. Complete active/supplement/pending/lead/rejected duplicate reconciliation is still required for every candidate before acceptance.
+* **Bounded operations and source ladder:** Separate research/discovery, proof and coordinate checks, reconciliation, and authorized integration/QA into manageable stages within the same bounded unit. Prefer fewer batch reads/searches over long serial chains; run independent read-only fetches concurrently when safe. Do not sacrifice place-anchor coverage, non-modern sweeps, TinyFish provenance, official evidence, community independence checks, correct layers or honest coordinates to reduce tool calls. Use TinyFish Search for broad leads, Fetch for accessible pages, and Agent only where meaningful interactivity requires it.
+* **Failure and retry limit:** If a web page, GIS service, TinyFish operation or non-baseline connector call fails or times out, try at most one reasonable alternate acquisition method before recording the specific failure, source URL/run ID where relevant, what is missing, and the exact next acquisition path. Do not loop blindly on the same blocked source. An external-source blocker may be a named lead or TOD ACTION REQUIRED only when the applicable pass rules permit that disposition; otherwise remain incomplete. **Required baseline file failures are governed by the stricter existing hard-stop rule, not by this retry policy.**
+* **No lost named work:** Every in-scope named site must receive an allowed, non-conditional disposition, or be identified as unresolved/blocked with an exact acquisition path and retained in the appropriate durable ledger when edits are authorized. Never declare a batch or county COMPLETE if acceptance QA fails or required decisions remain unresolved. Record a legitimate zero-add outcome when applicable.
+* **Commit/checkpoint at the batch boundary, when authorized:** If integration is authorized, update original owning data files, applicable existing ledgers, pending aliases and the MMAT Fast resume checkpoint; complete duplicate/layer/coordinate/source/runtime/version QA; then commit the finished bounded batch before beginning the next. Keep the unified app/data release contract for actual releases. For research-only or audit-only requests, do **not** edit, commit, bump version or create a package; return findings and the exact next lock instead.
+* **Progress and termination:** For long-running work, provide concise factual updates or verified partial results when the interface permits, rather than allowing a long silent interval; do not treat updates as completion. If a tool or execution interruption prevents the acceptance gate, report only the work actually completed, blockers, and an exact resume action. Do not claim background work, indefinite execution, autonomous retries or guaranteed recovery from platform hangs.
+* **Compact final report:** At completion, give geographic/source lock, new active records, corrections, rejected outcomes, unresolved leads, pending changes, integration/commit and QA status, county OPEN/COMPLETE and next lock. Keep evidence URLs and full dispositions in repository records where integration is authorized. Start a later chat/session from live main, current rules and the MMAT Fast resume checkpoint, not from remembered progress.
+* **Handoffs:** Every new worker/supervisor handoff must include this execution-reliability protocol along with the mandatory review of both current ChatGPT project settings and live PROJECT_RULES.md, distinct geographic lock, complete baseline preflight, execution intent, allowed outcomes and explicit completion gate. Workers do not independently assume supervisor authority.
 

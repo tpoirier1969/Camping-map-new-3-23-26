@@ -346,7 +346,7 @@ When multiple workers or supervisors are being assigned, write a separate standa
 * duplicate-check requirement
 * coordinate honesty rules
 * layer rules
-* approved three-independent-report community proof rule
+* approved independent firsthand overnight-report standard
 * Needs Verification restrictions
 * area/rule marker or area-outline instructions when relevant
 * required output table
@@ -386,7 +386,7 @@ USFS/National Forest, BLM, state forest, county forest, refuge, WMA, and other p
 
 Do not mix public-land ownership outlines directly into campsite pins. If future UI supports toggleable overlays, label them as reference/public-land boundaries or area context, not as guaranteed camping areas.
 
-If official geometry does not exist or cannot be extracted yet, but official rules or 3+ independent community/social reports support a known boondocking/dispersed/primitive camping area, use an approximate Area-layer pin roughly near the center of the known/reported area.
+If official geometry does not exist or cannot be extracted yet, but official rules or qualifying independent firsthand overnight reports under the Community Reported standard support a defensibly bounded boondocking/dispersed/primitive camping area, use an approximate Area-layer pin roughly near the center of the known/reported area.
 
 The pin must be labeled as an approximate area marker, not an exact campsite or exact boundary. The popup/details must clearly say that exact borders are unknown and that the user must research legal access, ownership, postings, fire restrictions, road conditions, stay limits, and current rules before staying.
 
@@ -420,15 +420,15 @@ TinyFish-assisted source discovery rule (v23.1.127):
 
 Community/social proof rule — current controlling standard (2026-10-26):
 
-**Community Reported is an approved evidence/status pathway for active camping records**, not merely a source of leads. Three or more genuinely independent firsthand overnight-use reports, social listings or mapped observations that agree on the *same specific spot or bounded area* can support an active, clearly marked Community Reported record in the correct existing camping layer, including Boondocking / Dispersed. No invented new map layer or official verification claim.
+**Community Reported is an approved evidence/status pathway for active camping records**, not merely a source of leads. Two strong, genuinely independent firsthand reports of actual overnight camping at the *same specific spot or defensibly bounded area* can support an active, clearly marked Community Reported record in the correct existing camping layer, including Boondocking / Dispersed. Seek a third independent firsthand report if the first two are thin, old, or do not independently establish the same location. No invented new map layer or official verification claim.
 
-* Independence is essential: three different original people/source chains count; reposts, automated copied pins and duplicate directory listings from one original source count once.
+* Independence is essential: different original campers/source chains count; reposts, automated copied pins and duplicate directory listings from one original source count once.
 * Each independent report must describe actual overnight camping at the same named/mapped location, not simply recreation, parking, a lake, or land that looks campable. Keep the report URLs, source/date when available, cross-source comparison, and geolocation basis in the record.
 * Use honest, defensible spot/campground coordinates or a properly marked approximate rule-area position. Never pin a lake center, forest centroid, office, parking lot, boat ramp or irrelevant feature as an exact campsite.
-* Check accessible current agency/property/access/closure/posting evidence for contradictions. A clear no-camping/no-overnight order, no-public-access restriction, permanent closure or verified unsafe/illegal access controls over reports; mere land-ownership uncertainty is not proof of prohibition.
+* Independently establish applicable land ownership or public permission, lawful vehicle approach for a drive-in record, and legal camping boundaries. Check current closures, gates, postings, stay and fire restrictions, and applicable campground setbacks. Positive accounts establish use, not permission; unresolved legal access or boundary conditions keep a new candidate off the active map.
 * Label qualifying records clearly **Community Reported** in visible description/status, without implying a government-sanctioned site. Warn users to verify current permission, ownership, access, postings, fire restrictions, stay limits, season and road conditions.
-* One or two independent community reports are leads requiring further work, not grounds for automatic rejection. Without an honest usable location, retain the named case in `data/leads.js`; map-visible Needs Verification must still meet its existing coordinate standard.
-* Official/agency and legitimate campground-operator sources remain preferred and can establish their own records without three community reports. This three-independent-report pathway supersedes older instructions that confine social/review sources to leads only.
+* One firsthand account, two weak accounts, or reports that cannot be matched to the same place are leads requiring further work, not grounds for automatic rejection. Without an honest usable location, retain the named case in `data/leads.js`; map-visible Needs Verification must still meet its existing coordinate standard.
+* Official/agency and legitimate campground-operator sources can establish their own records without community reports. An official campsite designation is not required for the Community Reported pathway. For boondocking discovery, prioritize firsthand accounts of successful overnight stays over lists of designated campsites.
 
 Permitted reports can include independent listings/posts from The Dyrt, Campendium, iOverlander, Google, AllTrails, Gaia, Facebook, campground directories, and firsthand campers. Apply cross-source independence and official-disproof checks.
 
@@ -552,16 +552,16 @@ If the source supports a broad area but not an exact campsite, the record must c
 
 For **Boondocking / Dispersed** records, community/social evidence may be primary proof.
 
-Three or more genuinely independent same-location community/social overnight-use reports support publishing a Boondocking / Dispersed location as active **Community Reported**, subject to defensible location and the contradictory-evidence check. This remains community proof, not official proof.
+Two strong, independent firsthand overnight-use reports of the same spot or defensibly bounded area can support an active **Community Reported** Boondocking / Dispersed record, subject to the separate location and legal-access checks. For thin, old, or unclear same-location evidence, seek a third independent firsthand report. This remains community proof, not official proof.
 
 This applies especially where official agencies provide only broad dispersed-camping rule areas and do not publish exact usable dispersed locations.
 
 Use this standard:
 
-* **3+ independent community/social pins, reviews, listings, or firsthand overnight-use reports in close proximity:** valid proof for a Community-supported Boondocking / Dispersed candidate unless clearly disproven. Three independent original overnight reports at the same location qualify for a plainly labeled Community Reported record with warnings, not an official campsite claim.
-* **1–2 community/social pins or reports:** valid lead requiring more research. Do not reject solely because it is community-sourced.
+* **Qualifying firsthand reports:** actual overnight stays at the same site, as described by distinct original campers. A rating, map pin, broad corridor mention, description of a promising pull-off, copied listing, or day-use account does not count as an overnight report. Community Reported is not an official campsite claim.
+* **Insufficient firsthand evidence:** hold as a lead. Do not reject solely because evidence is community-sourced.
 * **Same pin/listing recycled across multiple sites from one party or source chain:** count as one source, not multiple independent confirmations.
-* **Land ownership uncertainty is not disproof.** Do not require land-ownership proof before accepting a 3+ report community-supported boondocking candidate. Private land can be open, tolerated, leased, permitted, or otherwise available to the public. Ownership uncertainty belongs in warning text unless clear evidence shows no public access or no camping.
+* **Land ownership uncertainty is not disproof, but it blocks an active pin.** Confirm public permission and lawful access separately from reports. On private land, tolerance or a past overnight stay does not establish permission.
 * **Clear disproof controls.** Official no-camping, closure, day-use-only, posted no-overnight/no-camping, unsafe/illegal access, or current verified restriction conflicts should cause reject or hold depending on severity.
 
 Community-supported boondocking records must be labeled honestly. Recommended wording:
