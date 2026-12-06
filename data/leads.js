@@ -39582,5 +39582,30 @@ window.CAMPING_LEADS = [
     "relatedActiveOrPendingRecord": "No physical duplicate on active MI, pending, lead or rejection layers. Au Train Beach s31 is 3.7 km away; Tyoga s917 about 13.1 km away. Wilderness geometry lead is distinct.",
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.177"
+  },
+  {
+    "id": "mi-20261206-alger-sucker-river-41103-dispersed-use",
+    "state": "MI",
+    "name": "Sucker River dispersed camping, Shingleton compartment 41103",
+    "countyRegion": "Alger County / eastern Grand Marais inland forest / T49N R13W",
+    "leadType": "boondocking_exact_access_and_footprint_verification",
+    "likelyLayer": "Boondocking / Dispersed",
+    "status": "needs_verification",
+    "priority": "High",
+    "sourceType": "Michigan DNR official compartment recreation guidance and current ownership, road, and campground inventories",
+    "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Shingleton/2028/shi103_comp_info.pdf#page=2",
+    "relatedSourceUrls": [
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/5/644",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/0",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Official forest management area geometry is not an overnight footprint, entrance or route to a campsite. No position published.",
+    "blocker": "DNR report printed August 3, 2026 for entry year 2028 records use of several informal sites near this reach and sandy two-tracks, but no individual site, marked approach or rig suitability. Nearby management land includes private parcels; the nearest inventory state forest campground guide is about 8.0 km away from the compartment boundary, a preliminary distance check only. Posted status and exact parcel ownership/access remain unverified.",
+    "nextAction": "Find a current agency-identified camp footprint or qualifying independently attributed same-spot overnight reports; confirm that the precise off-road footprint is on eligible land and that the connecting public road is open, suitable and lawful. Check site postings, camper-size constraints and one-mile State Forest Campground setback. Never use the river, forest boundary, approach road, parking or nearby state land as a substitute pin.",
+    "relatedActiveOrPendingRecord": "No same-name record or exact overnight footprint in active, pending or rejected. Separate earlier coastal compartment 41101 and Blind Sucker developed campgrounds are not this location.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.188"
   }
 ];
