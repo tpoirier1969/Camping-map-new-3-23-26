@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.188";
-window.CAMPING_APP_BUILD = "mi-alger-hickey-road-ownership";
-window.CAMPING_DATA_VERSION = "v23.1.188";
-window.CAMPING_DATA_BUILD = "mi-alger-hickey-road-ownership";
-window.CAMPING_VERSION = "v23.1.188";
+window.CAMPING_APP_VERSION = "v23.1.189";
+window.CAMPING_APP_BUILD = "mi-alger-mccomb-lake-camping";
+window.CAMPING_DATA_VERSION = "v23.1.189";
+window.CAMPING_DATA_BUILD = "mi-alger-mccomb-lake-camping";
+window.CAMPING_VERSION = "v23.1.189";
 window.CAMPING_BUILD = {
-  version: "v23.1.188",
-  build: "mi-alger-hickey-road-ownership",
-  dataVersion: "v23.1.188",
-  dataBuild: "mi-alger-hickey-road-ownership",
+  version: "v23.1.189",
+  build: "mi-alger-mccomb-lake-camping",
+  dataVersion: "v23.1.189",
+  dataBuild: "mi-alger-mccomb-lake-camping",
   released: "2026-12-06",
-  label: "Clarify Hickey Marsh road access and land ownership"
+  label: "Add the no-fee McComb Lake Camping Area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
