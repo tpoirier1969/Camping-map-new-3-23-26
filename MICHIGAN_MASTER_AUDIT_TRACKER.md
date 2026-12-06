@@ -8,14 +8,14 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-06 Alger Grand Island Gull Creek route correction; base main `e712b88146b6dce5147b47b90bc4d2ff3f354756`; unified **v23.1.178**. **800 actual Michigan active**, 5 pending, 2,041 global leads, 821 rejected, 0/83 counties complete. Verify latest HEAD on resume.
-**Current geographic lock:** Alger Grand Island northwest Rim Trail and Gull Creek bridge closure. The trail/bridge alert is not a campground closure. Alger OPEN.
+**Last confirmed:** 2026-12-06 Alger Hovey Lake / Oakwood proof clarification; base main `f1c7089740b043027ceb541230490d84e5dab1ee`; unified **v23.1.179**. **800 actual Michigan active**, 5 pending, 2,041 global leads, 821 rejected, 0/83 counties complete. Verify latest HEAD on resume.
+**Current geographic lock:** Alger Munising Township Hovey Lake campground and Oakwood Horse Trail parking. Separate overnight authorities; Alger OPEN.
 **Binding NEXT geographic queue after these counties:** **Alger → Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Return to Lower Peninsula afterwards, beginning Lake → Oceana. Marquette County is explicitly the FINAL U.P. county in Tod's 2026-10-26 order and remains OPEN until its full county closeout.
-**Latest integration:** v23.1.178 corrects official route cautions for Gull Point and Preservation Point. Both existing camps and approximate facility coordinates retained. Western Rock River leads, Kingston correction and Tyoga overnight warning unchanged.
-**Latest TinyFish bounded finding:** Fetch confirmed the current USDA Gull Creek order and Recreation.gov site; the USDA exhibit was independently inspected visually. No Agent needed.
+**Latest integration:** v23.1.179 clarifies Hovey Lake s412 and narrows existing former-s252 evidence lead. No new or removed pins. Grand Island detour v23.1.178 persists.
+**Latest TinyFish bounded finding:** Fetch verified Hovey Lake and the Forest Service horse-camping rule. Direct Oakwood trail page gives riding and parking but not overnight authority. No Agent.
 **Accepted earlier changes:** Au Train Lake Campground v23.1.145 as seasonal Rustic (not former-camp boondocking); Sarns pending v23.1.146; Mecosta licensing leads v23.1.147; full prior additions preserved.
 **Previous Alger integration:** v23.1.153 separated Juniper Flats Group Campsite from Murray Bay; full prior source trail retained below.
-**Next safe action:** Complete Alger final disposition, place-anchor and duplicate QA. No repeat of Grand Island individual GPS or blocked Tyoga/Hipcamp materials absent fresh proof. Haymeadow Creek is a separate campground in Delta and must be evaluated only when Delta starts; Marquette remains last. Only the U.P. pass is assigned.
+**Next safe action:** Return to Alger countywide closure-matrix QA: consolidate unresolved names by physical opportunity; do not restart verified western, Hovey, Grand Island or blocked Tyoga sources without new evidence. Delta only after Alger; Marquette last. Only the U.P. pass is assigned.
 
 ### Low-context execution contract
 
@@ -962,3 +962,10 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 * **CORRECT two active records only:** Gull Point `mi-v231173-alger-grand-island-gull-point-historic-ridb` and Preservation Point `mi-v231173-alger-grand-island-preservation-point-historic-ridb`, directly adjacent to or served from the west via the detour. Append signed detour/no bridge crossing guidance and source links; keep campsite status, positions, layers, bookings and original ownership. No claims regarding current availability or other sites. No closure pin.
 * **Next-county note, no edits now:** [Haymeadow Creek Campsites](https://www.fs.usda.gov/r09/hiawatha/recreation/haymeadow-creek-campsites) s372 is reported open by USDA while its [trail and bridge](https://www.fs.usda.gov/r09/hiawatha/alerts/haymeadow-trail-and-bridge-closed) are closed. It is outside Alger scope and should be checked separately against the Delta boundary before updating. No change to it in this release.
 * **QA:** 800 unique MI active, no added/removed pin or coordinate/layer change, 5 pending, 2,041 leads, 821 rejects. Alger remains OPEN.
+
+
+## 2026-12-06 Alger Hovey Lake / Oakwood Horse Trail disposition clarification — v23.1.179
+
+* **Proof scope:** TinyFish Fetch read the first-party [Hovey Lake campground](https://www.fs.usda.gov/r09/hiawatha/recreation/hovey-lake-campsites) and [Hiawatha horse-camping policy](https://www.fs.usda.gov/r09/hiawatha/recreation/opportunities/horse-riding-and-camping); the [official Oakwood trail page](https://www.fs.usda.gov/r09/hiawatha/recreation/trails/oakwood-horse-trail) shows an 11-mile riding system and directions to trail parking via FR 2473-C. The category-level Horse Camping link leads back to the forestwide activity page, not to an Oakwood reservation or authorization. That policy identifies horse camps on Pine Marten Run and the Bay de Noc–Grand Island Trail and excludes horses at other developed or dispersed campsites. No Agent or contact.
+* **Keep active campground, clarify access:** s412 remains four no-fee rustic drive-in sites, existing coordinate, no horse-camp claim. The facility’s specific Water field says no potable water; existing bring-water guidance retained. The nearby old equine staging marker s252 remains retired. Its existing lead is narrowed to a possible independent non-equestrian overnight case only with new evidence; no statement that any otherwise eligible nearby public land is closed.
+* **QA:** exactly one active access note and one existing lead enriched; no change to coordinates, layers, names, campsite status, pending or rejections. 800 unique Michigan sites, 5 pending, 2,041 leads and 821 rejects; Alger remains OPEN. At next Alger lock classify remaining rows and package the final county coverage, not another repeating Hovey audit.

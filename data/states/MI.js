@@ -6133,7 +6133,7 @@ window.CAMPING_STATE_DATA['MI'] = [
     "layerLabel": "Rustic / Primitive",
     "cost": "No fee",
     "showers": "No",
-    "access": "Drive-in forest road access via M-94 and FR 2254 / FR 2473 / FR 2367; follow current USFS directions. This is a campground-area marker, not an individual campsite pad.",
+    "access": "Drive-in forest road access via M-94 and FR 2254 / FR 2473 / FR 2367; follow current USFS directions. This is a campground-area marker, not an individual campsite pad. The nearby Oakwood Horse Trail parking is separate. Hovey Lake is not one of the Forest Service’s designated horse-camping areas.",
     "amenities": "Four primitive campsites with tables and fire rings; toilets listed on the USFS page. Potable water NOT available according to the official Water section; bring drinking water.",
     "trailheads": "water access, fishing, paddling, and shoreline time nearby",
     "season": "USFS page marked Site Open when reviewed October 27, 2026; verify conditions and road access before departure.",
@@ -6145,15 +6145,20 @@ window.CAMPING_STATE_DATA['MI'] = [
     "costSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/hovey-lake-campsites",
     "costNeedsReview": false,
     "popupNote": "Officially listed as Site Open when checked October 27, 2026. Four no-fee rustic sites. No potable water. Check road status and fire restrictions.",
-    "verificationNotes": "2026-10-27 official USFS campsite-specific description, four sites, free fee, forest-road directions and published coordinates. Supersedes duplicate s411 Hovey Lake Campground (incorrect local/modern classification). Separate s252 equine trailhead remains a distinct unresolved community-reported case.",
+    "verificationNotes": "2026-10-27 official USFS campsite-specific description, four sites, free fee, forest-road directions and published coordinates. Supersedes duplicate s411 Hovey Lake Campground (incorrect local/modern classification). Separate s252 equine trailhead remains a distinct unresolved community-reported case. The current USFS riding policy limits horse camping to designated sites along Pine Marten Run and the Bay de Noc–Grand Island Trail. Oakwood’s facility page gives separate trailhead parking directions; that parking is not a campground record. Former s252 stays off the map; non-equestrian overnight use at the trailhead still unverified.",
     "exactCampsiteLocation": false,
     "dataCorrectionFile": "data/states/MI.js",
-    "dataCorrectionVersion": "v23.1.156",
-    "dataCorrectionDate": "2026-10-27",
+    "dataCorrectionVersion": "v23.1.179",
+    "dataCorrectionDate": "2026-12-06",
     "verificationStatus": "verified-official-usfs-v23.1.156",
     "sourceName": "USDA Forest Service — Hovey Lake Campsites",
     "sourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/hovey-lake-campsites",
-    "locationPrecision": "Official USFS campground-area latitude/longitude 46.2905, -86.7006; not an individual pad."
+    "locationPrecision": "Official USFS campground-area latitude/longitude 46.2905, -86.7006; not an individual pad.",
+    "sourceEvidenceUrls": [
+      "https://www.fs.usda.gov/r09/hiawatha/recreation/hovey-lake-campsites",
+      "https://www.fs.usda.gov/r09/hiawatha/recreation/opportunities/horse-riding-and-camping",
+      "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/oakwood-horse-trail"
+    ]
   },
   {
     "id": "s415",

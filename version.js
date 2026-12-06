@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.178";
-window.CAMPING_APP_BUILD = "mi-alger-gull-creek-bridge-detour";
-window.CAMPING_DATA_VERSION = "v23.1.178";
-window.CAMPING_DATA_BUILD = "mi-alger-gull-creek-bridge-detour";
-window.CAMPING_VERSION = "v23.1.178";
+window.CAMPING_APP_VERSION = "v23.1.179";
+window.CAMPING_APP_BUILD = "mi-alger-hovey-oakwood-access";
+window.CAMPING_DATA_VERSION = "v23.1.179";
+window.CAMPING_DATA_BUILD = "mi-alger-hovey-oakwood-access";
+window.CAMPING_VERSION = "v23.1.179";
 window.CAMPING_BUILD = {
-  version: "v23.1.178",
-  build: "mi-alger-gull-creek-bridge-detour",
-  dataVersion: "v23.1.178",
-  dataBuild: "mi-alger-gull-creek-bridge-detour",
+  version: "v23.1.179",
+  build: "mi-alger-hovey-oakwood-access",
+  dataVersion: "v23.1.179",
+  dataBuild: "mi-alger-hovey-oakwood-access",
   released: "2026-12-06",
-  label: "Grand Island Gull Creek bridge detour on two existing campsite records"
+  label: "Hovey Lake campground and Oakwood horse trail distinctions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
