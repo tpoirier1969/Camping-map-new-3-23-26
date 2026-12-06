@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.189";
-window.CAMPING_APP_BUILD = "mi-alger-mccomb-lake-camping";
-window.CAMPING_DATA_VERSION = "v23.1.189";
-window.CAMPING_DATA_BUILD = "mi-alger-mccomb-lake-camping";
-window.CAMPING_VERSION = "v23.1.189";
+window.CAMPING_APP_VERSION = "v23.1.190";
+window.CAMPING_APP_BUILD = "mi-alger-baldy-lake-camping";
+window.CAMPING_DATA_VERSION = "v23.1.190";
+window.CAMPING_DATA_BUILD = "mi-alger-baldy-lake-camping";
+window.CAMPING_VERSION = "v23.1.190";
 window.CAMPING_BUILD = {
-  version: "v23.1.189",
-  build: "mi-alger-mccomb-lake-camping",
-  dataVersion: "v23.1.189",
-  dataBuild: "mi-alger-mccomb-lake-camping",
+  version: "v23.1.190",
+  build: "mi-alger-baldy-lake-camping",
+  dataVersion: "v23.1.190",
+  dataBuild: "mi-alger-baldy-lake-camping",
   released: "2026-12-06",
-  label: "Add the no-fee McComb Lake Camping Area"
+  label: "Add the no-fee Baldy Lake Camping Area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
