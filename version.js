@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.180";
-window.CAMPING_APP_BUILD = "mi-alger-ausable-east-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.180";
-window.CAMPING_DATA_BUILD = "mi-alger-ausable-east-campgrounds";
-window.CAMPING_VERSION = "v23.1.180";
+window.CAMPING_APP_VERSION = "v23.1.181";
+window.CAMPING_APP_BUILD = "mi-alger-pictured-rocks-group-camps";
+window.CAMPING_DATA_VERSION = "v23.1.181";
+window.CAMPING_DATA_BUILD = "mi-alger-pictured-rocks-group-camps";
+window.CAMPING_VERSION = "v23.1.181";
 window.CAMPING_BUILD = {
-  version: "v23.1.180",
-  build: "mi-alger-ausable-east-campgrounds",
-  dataVersion: "v23.1.180",
-  dataBuild: "mi-alger-ausable-east-campgrounds",
+  version: "v23.1.181",
+  build: "mi-alger-pictured-rocks-group-camps",
+  dataVersion: "v23.1.181",
+  dataBuild: "mi-alger-pictured-rocks-group-camps",
   released: "2026-12-06",
-  label: "Au Sable East cluster position and separate group campsite"
+  label: "Six Pictured Rocks group camps and five corrected campground guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
