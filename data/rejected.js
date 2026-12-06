@@ -14600,5 +14600,33 @@ window.CAMPING_REJECTED = [
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.188",
     "notes": "Moved the original lead with its stable ID. The disposition applies to source record 119170 only, not to the actual separate forest road FR 2251. A distinct documented legal pad or current posting would be new evidence, not a reason to restore this alias as a campsite."
+  },
+  {
+    "id": "mi-20261206-alger-simons-bluff-293067-turnaround",
+    "state": "MI",
+    "name": "Simons Bluff — FreeCampsites 293067 turnaround",
+    "countyRegion": "Alger County / east of Shingleton / Hickey Marsh Spur A",
+    "rejectedAsLayer": "Boondocking / Dispersed or Overnight Parking",
+    "rejectionType": "reported_turnaround_not_identified_campsite",
+    "rejectionStrength": "original_report_rejects_its_own_camping_footprint",
+    "currentDecision": "Do not publish this turnaround as an overnight campsite. The submitter points to an unnamed, different spot across from it.",
+    "canReopen": false,
+    "sourceSummary": "Anonymous original entry updated October 7, 2026; zero reviews or independently attributed stays. Both federal ownership layers identify USFS surface parcel 94710. Guide point is about 2.3 m from seasonal FR 2509A object 20968123 (April 1–November 30; native surface, high clearance). The different year-round segment with the same road number is over 200 m away. Canopy obscures details in the aerial; no affirmative permission or exact separate overnight footprint.",
+    "sourceUrl": "https://freecampsites.net/?_escaped_fragment_=293067&query=sitedetails",
+    "relatedSourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/94710",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20968123",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20977406",
+      "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-86.526,46.367,-86.519,46.378&bboxSR=4326&imageSR=4326&size=800,1200&format=jpg&f=image",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": {
+      "lat": 46.37538,
+      "lng": -86.5236,
+      "role": "Original turnaround listing for audit history only; not a campsite or navigation point."
+    },
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.188",
+    "notes": "A separate across-road camp, if ever specifically documented, must be assessed independently; neither this turnout nor a guessed opposite-road point is supportable."
   }
 ];

@@ -39583,5 +39583,36 @@ window.CAMPING_LEADS = [
     "relatedActiveOrPendingRecord": "No same-name record or exact overnight footprint in active, pending or rejected. Separate earlier coastal compartment 41101 and Blind Sucker developed campgrounds are not this location.",
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.188"
+  },
+  {
+    "id": "mi-20261206-alger-evelyn-east-293070-roadside-camping-claim",
+    "state": "MI",
+    "name": "This is far enough — FreeCampsites 293070 roadside report",
+    "countyRegion": "Alger County / east of Shingleton / Evelyn East forest road corridor",
+    "leadType": "single_anonymous_directory_claim_at_forest_road_junction",
+    "likelyLayer": "Boondocking / Dispersed only for a separately corroborated and lawful camping footprint",
+    "status": "exact_source_coordinate_but_no_documented_overnight_footprint",
+    "priority": "Low — no independently reported stay or specific pad",
+    "sourceType": "Original anonymous directory listing and official USFS parcel/road geometry.",
+    "sourceUrl": "https://freecampsites.net/?_escaped_fragment_=293070&query=sitedetails",
+    "sourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/94710",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20967480",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20982065",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20978415",
+      "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-86.526,46.367,-86.519,46.378&bboxSR=4326&imageSR=4326&size=800,1200&format=jpg&f=image",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": {
+      "lat": 46.36901,
+      "lng": -86.52146,
+      "role": "Original report locator near a road junction, not a campsite pin."
+    },
+    "coordinateConfidence": "Exact published report coordinate, not confident as an overnight pad.",
+    "blocker": "Anonymous October 7, 2026 listing says it is a stop but supplies no specific overnight account, footprint or current signs. One rating is not a stay; zero reviews. Both federal ownership layers confirm USFS; USGS imagery shows a junction/road clearing but no verified separate pad. The locator is about 7.8 m from high-clearance seasonal FR 2513 Evelyn East object 20967480 (April 1–November 30); other nearby spurs are year-round but do not confer access through the seasonal segment. No official designation or legal off-road route verified.",
+    "nextAction": "Only reopen with a specifically identified overnight pull-in distinct from the junction, credible original same-spot evidence, and current legal vehicle approach/postings. Do not publish this coordinate as a camping pin or count the other October 7 anonymous listing as independent evidence.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.188",
+    "notes": "No exact coordinate or name match in six Michigan runtime sources, current pending, leads or rejected. Nearby M-28 source is a different roadside listing; s385 is a separate community corridor guide. No rig fit or season beyond the named road segment inferred."
   }
 ];
