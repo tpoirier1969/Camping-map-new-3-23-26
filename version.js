@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.192";
-window.CAMPING_APP_BUILD = "mi-alger-little-beaver-vehicle-access";
-window.CAMPING_DATA_VERSION = "v23.1.192";
-window.CAMPING_DATA_BUILD = "mi-alger-little-beaver-vehicle-access";
-window.CAMPING_VERSION = "v23.1.192";
+window.CAMPING_APP_VERSION = "v23.1.193";
+window.CAMPING_APP_BUILD = "mi-alger-paddlers-village-license-check";
+window.CAMPING_DATA_VERSION = "v23.1.193";
+window.CAMPING_DATA_BUILD = "mi-alger-paddlers-village-license-check";
+window.CAMPING_VERSION = "v23.1.193";
 window.CAMPING_BUILD = {
-  version: "v23.1.192",
-  build: "mi-alger-little-beaver-vehicle-access",
-  dataVersion: "v23.1.192",
-  dataBuild: "mi-alger-little-beaver-vehicle-access",
+  version: "v23.1.193",
+  build: "mi-alger-paddlers-village-license-check",
+  dataVersion: "v23.1.193",
+  dataBuild: "mi-alger-paddlers-village-license-check",
   released: "2026-12-06",
-  label: "Clarify Little Beaver Lake drive-in and winter access"
+  label: "Add Paddler’s Village in Alger campground license cross-check"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
