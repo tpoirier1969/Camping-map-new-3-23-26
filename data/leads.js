@@ -39734,5 +39734,30 @@ window.CAMPING_LEADS = [
     "nextAction": "Reopen for a labeled official camp map or site-specific marked approach/landing, including proof of a separate overnight footprint. Do not use as highway-access or unrestricted dispersed camping.",
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.191"
+  },
+  {
+    "id": "mi-20261206-alger-whitefish-falls-former-state-forest-campground",
+    "state": "MI",
+    "name": "Whitefish Falls near Trenary — former state forest campground",
+    "countyRegion": "Alger County / West Branch Whitefish River / US-41 northwest of Trenary",
+    "leadType": "historical_campground_current_overnight_permission_and_footprint_unverified",
+    "likelyLayer": "Boondocking / Dispersed only if lawful current overnight use and access are confirmed",
+    "status": "historical_camp_corroborated_current_use_and_permission_unverified",
+    "priority": "Medium; one bounded fresh proof pass only if new evidence surfaces",
+    "sourceType": "Michigan DNR 1975 technical report and current road/LOT inventories; two independent first-person day visitors, not overnight reports",
+    "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/DNRFishLibrary/TechnicalReports/TR75-6.pdf#page=7",
+    "sourceUrls": [
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0/41093",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/0/127656",
+      "https://travelthemitten.com/waterfalls/whitefish-falls-an-incredible-waterfall-near-trenary-in-alger-county/",
+      "https://www.miroadtrip.com/locations/whitefish-falls",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "46.2177516, -87.0501341 is a falls-area visitor guide on DNR Parks/Recreation acreage 127656; it is not an overnight pin. Separate Kiva boat access 46.27671399, -87.09832846 on PRD 131759 is about 7.5 km away and not the former-campground lead.",
+    "blocker": "The 1975 DNR report records a campground near the falls; the current road inventory retains its name but does not establish a current campsite. The current DNR campground table does not list it. One 2015 visitor observed remnants, another saw vacant clearings, not overnight stays. The managed parcel and exact legal camping footprint have not been established.",
+    "nextAction": "Reopen only with recent independently attributable overnight stays at the same footprint, or site-specific current managing-agency permission or designation. Verify location, active management, signed vehicle approach and relevant setbacks before mapping. Never use the falls, roadway, or Kiva boat ramp as the site.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.192"
   }
 ];
