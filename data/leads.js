@@ -39759,5 +39759,32 @@ window.CAMPING_LEADS = [
     "nextAction": "Reopen only with recent independently attributable overnight stays at the same footprint, or site-specific current managing-agency permission or designation. Verify location, active management, signed vehicle approach and relevant setbacks before mapping. Never use the falls, roadway, or Kiva boat ramp as the site.",
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.192"
+  },
+  {
+    "id": "mi-20261206-alger-horseshoe-lake-m28-vehicle-access",
+    "state": "MI",
+    "name": "Horseshoe Lake Dispersed Campsite — M-28 / Au Train",
+    "countyRegion": "Alger County / M-28 west of Au Train",
+    "leadType": "community_overnight_reports_with_unverified_vehicle_approach",
+    "likelyLayer": "Community Reported Boondocking / Dispersed only if qualifying pad and legal approach are established",
+    "status": "two_firsthand_stays_area_located_legal_spur_unconfirmed",
+    "priority": "High — two actual stays and visible ground access; legality and setbacks unresolved",
+    "sourceUrl": "https://maps.campendium.com/us/au-train-mi/camping-rv/horseshoe-lake-dispersed-campsite",
+    "sourceUrls": [
+      "https://rvpath.com/parks/michigan/horseshoe-lake-dispersed-campsite",
+      "https://www.campgroundviews.com/campground/horseshoe-lake-dispersed-campsite",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/114312",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20979358",
+      "https://services3.arcgis.com/dxRQUfTDNtfqZ301/arcgis/rest/services/County/FeatureServer/0/343",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.9330,46.4606,-86.9261,46.4642&bboxSR=4326&imageSR=4326&size=1050,800&format=png&f=image",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Reported area locator 46.462402,-86.929677 is on the visible M-28 spur/clearing system within Alger, not an accepted camping or navigation pin.",
+    "blocker": "Two separate one-night no-fee reports on the same listing, one September 2025 in a 21-foot Class B and another in a towed 24-foot trailer that struggled with soft sand and encroaching brush. Neither identifies a verified legal pad. Aerial shows a dirt spur south from M-28 and several clearings. USFS surface polygon 114312 covers the listing point; no state acreage match, no mapped federal recreation facility in the search envelope. The only MVUM road in that envelope, FR 2599, is about 461 m away and does not account for the photographed approach. DNR road inventory did not show it. Neither presence in imagery nor proximity to M-28 establishes a legal motorized approach, gate/posting status or highway right-of-way. Forest order requires a 50-foot water setback unless posted otherwise.",
+    "nextAction": "Identify the visible M-28 spur’s legal road authority and continuous vehicle route; verify current signs/gates and a defensibly located actual overnight pad outside the water setback and highway right-of-way. A third stay is useful if same-footprint dates or matching remain unclear. Keep off active and pending map until proof. No pickup/trailer or winter promise.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.193",
+    "notes": "TinyFish Search located the named listing, Fetch read the two original accounts; secondary directory repeats the coordinate but supplies no independent firsthand evidence. No matching name or position in six Michigan inputs or investigation layers; closest active camping point with parsed coordinates was Au Train Beach, roughly 5.9 km away."
   }
 ];
