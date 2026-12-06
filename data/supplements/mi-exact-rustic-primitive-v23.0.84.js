@@ -44,35 +44,6 @@
     }
   }
 
-  patchByName(/bay\s+furnace\s+campground/, {
-    lat: 46.441368,
-    lng: -86.7078021,
-    layer: 'federal',
-    subtype: 'rustic',
-    markerType: 'exact',
-    exactCampsiteLocation: true,
-    rawCategory: 'official USDA developed rustic campground',
-    categoryLabel: 'Rustic Campgrounds',
-    layerLabel: 'Rustic Campgrounds',
-    owner: 'USDA Forest Service — Hiawatha National Forest',
-    ownerLevel: 'Federal',
-    description: 'Developed USDA Forest Service campground near Lake Superior and the Bay Furnace historic/day-use area. This is a campground marker, not boondocking or dispersed camping.',
-    website: 'https://www.fs.usda.gov/r09/hiawatha/recreation/bay-furnace-campground',
-    sourceName: 'USDA Forest Service — Bay Furnace Campground',
-    sourceUrl: 'https://www.fs.usda.gov/r09/hiawatha/recreation/bay-furnace-campground',
-    cost: '$22/night single site; dump station $5/use per USFS page.',
-    costDisplay: '$22/night single site; dump station $5/use per USFS page. Active paving/closure alerts may affect availability.',
-    water: 'Potable water is not available at this site per USFS facility block.',
-    toilets: 'Restroom status should be checked on-site; accessible USFS facility block says restrooms are not available.',
-    electric: 'No electric hookups documented.',
-    showers: 'No',
-    amenities: 'Developed campground/day-use setting with Lake Superior scenery and Bay Furnace historic area nearby; verify current paving/closure alerts before travel.',
-    access: 'Drive-in campground north of M-28 near Christmas, across from Kewadin Casino.',
-    season: 'May 9 - October 8 per USFS page; verify active Bay Furnace repaving alert before travel.',
-    locationPrecision: 'Official USFS latitude/longitude: 46.441368, -86.7078021.',
-    sourceNotes: 'v23.0.84 refresh: treat as developed USDA campground/rustic layer, not boondocking.'
-  });
-
   patchByName(/camp\s+cook\s+campsites/, {
     layer: 'federal',
     subtype: 'rustic',

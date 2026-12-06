@@ -206,6 +206,7 @@ window.CAMPING_STATES_MANIFEST = {
     ],
     "notes": [
       "v23.1.185: Verified existing Grand Sable Lake boat-in campground; clarified official ramp access and 50 hp limit. Same pin, 807 active MI.",
+      "v23.1.186: Correct Bay Furnace toilets and shore access; conflicting fees flagged. Same MI pin and count.",
       "v23.1.184: Corrected five Pictured Rocks individual campground guide points; no count or layer changes. 807 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.183: Corrected the established Cliffs individual campground and retired its obsolete schematic duplicate; separate Cliffs Group unchanged. 807 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.182: Lowney Creek individual guide corrected and separate group campsite added. 808 active MI, pending 5, leads 2041, rejects 821.",

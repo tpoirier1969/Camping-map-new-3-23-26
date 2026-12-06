@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.185";
-window.CAMPING_APP_BUILD = "mi-alger-grand-sable-launch-guidance";
-window.CAMPING_DATA_VERSION = "v23.1.185";
-window.CAMPING_DATA_BUILD = "mi-alger-grand-sable-launch-guidance";
-window.CAMPING_VERSION = "v23.1.185";
+window.CAMPING_APP_VERSION = "v23.1.186";
+window.CAMPING_APP_BUILD = "mi-alger-bay-furnace-water-trail";
+window.CAMPING_DATA_VERSION = "v23.1.186";
+window.CAMPING_DATA_BUILD = "mi-alger-bay-furnace-water-trail";
+window.CAMPING_VERSION = "v23.1.186";
 window.CAMPING_BUILD = {
-  version: "v23.1.185",
-  build: "mi-alger-grand-sable-launch-guidance",
-  dataVersion: "v23.1.185",
-  dataBuild: "mi-alger-grand-sable-launch-guidance",
+  version: "v23.1.186",
+  build: "mi-alger-bay-furnace-water-trail",
+  dataVersion: "v23.1.186",
+  dataBuild: "mi-alger-bay-furnace-water-trail",
   released: "2026-12-06",
-  label: "Clarify Grand Sable Lake boat access"
+  label: "Correct Bay Furnace facilities and water access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
