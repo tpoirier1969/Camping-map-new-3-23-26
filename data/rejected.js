@@ -14469,7 +14469,7 @@ window.CAMPING_REJECTED = [
     "relatedActiveOrPendingRecord": "No campground pin, as checked against MI original, MI2, four loaded supplements and five pending; this is a prevent-false-pin guardrail.",
     "lastCheckedDate": "2026-11-04",
     "lastCheckedVersion": "v23.1.169",
-    "notes": "Township lists the preserve as a nature-hiking destination, not an overnight campground. No lake-center/trailhead pin. Do not confuse with nearby Tyoga's legal four-site campground."
+    "notes": "Township lists the preserve as a nature-hiking destination, not an overnight campground. No lake-center/trailhead pin. Do not confuse with the nearby township-listed Tyoga four-site campground (s917; confirm current overnight scope separately)."
   },
   {
     "id": "mi-v231169-alger-onota-torys-woods-daylight-only-preserve",
@@ -14506,7 +14506,7 @@ window.CAMPING_REJECTED = [
     ],
     "sourceSummary": "Onota Township inventories Deer Lake roadside swimming/picnic park, Deer Lake boat launch, Lake Superior boat launch, and John H. Hammer Laughing Whitefish River launch as water recreation facilities, while separately identifying Tyoga as the township's only established publicly available campground. No camping area, permission or independent overnight-use report at these access sites was identified.",
     "sourceUrl": "https://www.onotatownship.org/recreation",
-    "relatedActiveOrPendingRecord": "Existing s917 Tyoga four-site Rustic is the distinct approved public campground. No campground pin should be assigned to the listed ramps, shore turnouts or picnic lot.",
+    "relatedActiveOrPendingRecord": "Existing s917 marks the separately listed Tyoga four-site facility; confirm its distinct current overnight authority separately. No campground pin should be assigned to the listed ramps, shore turnouts or picnic lot.",
     "lastCheckedDate": "2026-11-04",
     "lastCheckedVersion": "v23.1.169",
     "notes": "Not a blanket camping prohibition on surrounding legal state or national forest land. Refuses campsite proxy coordinates only; revisit a specifically proven named legal overnight camping zone."

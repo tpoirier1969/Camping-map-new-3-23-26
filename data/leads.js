@@ -39553,4 +39553,30 @@ window.CAMPING_LEADS = [
     "lastCheckedVersion": "v23.1.171",
     "notes": "NEW discovery via TinyFish targeted Search exact query 'Shingleton M-28 campsites' and original detail via TinyFish Fetch 2026-11-05 (no Agent, no run ID surfaced). Search results using 2025 BoondockingLocations are copies, not 3 reports. No additional pin. Geographic lock northern Munising Township / Shingleton–Van Meer / Prairie Creek–Cusino."
   }
+,
+  {
+    "id": "mi-v231176-alger-onota-tyoga-laughing-whitefish-order43-scope",
+    "state": "MI",
+    "name": "Tyoga four-site campground / former Laughing Whitefish campground closure scope",
+    "countyRegion": "Alger County / Onota Township / T48N R22W Section 35",
+    "leadType": "existing_rustic_record_current_legal_scope_reconciliation",
+    "likelyLayer": "Existing Rustic / Primitive record s917, with Needs Verification notice; no duplicate marker",
+    "status": "Unresolved source conflict. Do not rely on overnight use until exact four-site footprint and permission are confirmed.",
+    "priority": "High — potential conflict affecting camping legality",
+    "sourceType": "Current Michigan DNR director order and GIS versus current township page and adopted master plan",
+    "sourceUrl": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf?hash=3D0346827CA0DD4236B1FAC29289B050&rev=f074a32156cb481fa510c1e78324cd77#page=5",
+    "sourceUrls": [
+      "https://www.onotatownship.org/recreation",
+      "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf?hash=3D0346827CA0DD4236B1FAC29289B050&rev=f074a32156cb481fa510c1e78324cd77#page=5",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRPublicLandSurveySystemOPENDATA/FeatureServer/1/query?where=1%3D1&geometry=-87.0265277%2C46.51352&geometryType=esriGeometryPoint&inSR=4326&outFields=GeoID&returnGeometry=false&f=pjson",
+      "https://www.onotatownship.org/_files/ugd/bbc2e7_bf03170e6d44429b96c3f4f02aa761f5.pdf"
+    ],
+    "coordinate": null,
+    "blocker": "Both sources locate facilities on the Laughing Whitefish River in the same section. DNR Order 4.3 names the closed former state forest campground but does not supply the footprint; township confirms a cooperative four-site facility, but no signed management agreement, exemption or delineation was found. DNR LOTS at the existing point identifies Alger forestry parcel 12070.",
+    "nextAction": "Get the DNR and township approved map/management authority and current posted rules for the four sites, preserving the historic closed campground distinction if it exists. Do not use a campsite pin to infer permission and do not duplicate s917.",
+    "relatedActiveOrPendingRecord": "s917, same existing marker; no additional pin",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.176",
+    "notes": "TinyFish discovery of DNR Chapter IV and Fetch of township recreation; direct current order and GIS confirmed. No Agent, no agency contact."
+  }
 ];
