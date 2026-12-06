@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.181";
-window.CAMPING_APP_BUILD = "mi-alger-pictured-rocks-group-camps";
-window.CAMPING_DATA_VERSION = "v23.1.181";
-window.CAMPING_DATA_BUILD = "mi-alger-pictured-rocks-group-camps";
-window.CAMPING_VERSION = "v23.1.181";
+window.CAMPING_APP_VERSION = "v23.1.182";
+window.CAMPING_APP_BUILD = "mi-alger-lowney-creek-south-shore";
+window.CAMPING_DATA_VERSION = "v23.1.182";
+window.CAMPING_DATA_BUILD = "mi-alger-lowney-creek-south-shore";
+window.CAMPING_VERSION = "v23.1.182";
 window.CAMPING_BUILD = {
-  version: "v23.1.181",
-  build: "mi-alger-pictured-rocks-group-camps",
-  dataVersion: "v23.1.181",
-  dataBuild: "mi-alger-pictured-rocks-group-camps",
+  version: "v23.1.182",
+  build: "mi-alger-lowney-creek-south-shore",
+  dataVersion: "v23.1.182",
+  dataBuild: "mi-alger-lowney-creek-south-shore",
   released: "2026-12-06",
-  label: "Six Pictured Rocks group camps and five corrected campground guides"
+  label: "Separate Lowney Creek individual and group campground guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

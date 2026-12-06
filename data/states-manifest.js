@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 807,
+    "count": 808,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.182: Lowney Creek individual guide corrected and separate group campsite added. 808 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.181: Six verified Pictured Rocks group camps added and five individual campground guide points corrected. 807 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.180: Pictured Rocks Au Sable East individual cluster moved from offshore to official camp location; distinct separately bookable Hike In Group site added. 801 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.179: Alger Hovey Lake s412 access notes distinguish the Oakwood riding trailhead from designated horse camping. Existing retired s252 research lead narrowed; no pin, position, layer or ledger count changes. MI 800, pending 5, leads 2041, rejects 821.",
