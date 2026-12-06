@@ -39587,5 +39587,80 @@ window.CAMPING_LEADS = [
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.188",
     "notes": "No exact coordinate or name match in six Michigan runtime sources, current pending, leads or rejected. Nearby M-28 source is a different roadside listing; s385 is a separate community corridor guide. No rig fit or season beyond the named road segment inferred."
+  },
+  {
+    "id": "mi-20261206-alger-usfs-camp-area-73736",
+    "state": "MI",
+    "name": "McNeil Lake Camping Area",
+    "countyRegion": "Alger County / Hiawatha National Forest",
+    "leadType": "official_inventory_camp_area_access_and_footprint",
+    "likelyLayer": "Rustic / Primitive or Boat / Backpack, depending on verified access",
+    "status": "official_overnight_inventory_access_not_confirmed",
+    "priority": "High",
+    "sourceType": "USFS Recreation Infrastructure, current MVUM, ownership, USGS orthophoto, Census TIGER",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/4822331",
+    "sourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/114335",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20967124",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20973821",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "USFS lookup locator 46.28926, -86.624976; not an accepted camping pin.",
+    "blocker": "Current agency guide overlays the access spur near a road junction; an unreviewed directory suggests a different location about 260 m toward the lake, not independent confirmation of a usable campsite.",
+    "nextAction": "Get a current Munising Ranger District site sketch or posted site/entrance location that ties the overnight area to FR 2472/2472B. Verify the off-road camping footprint and that vehicle approach exists before mapping.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.190",
+    "notes": "Official existing open/enumerated no-fee camping area; this does not establish legal road access or that the reported point is the usable pad. Not a rejected or pending-runtime record. Six Michigan files, pending, leads and rejected examined for this exact opportunity."
+  },
+  {
+    "id": "mi-20261206-alger-usfs-camp-area-73739",
+    "state": "MI",
+    "name": "Thornton Lake Camping Area",
+    "countyRegion": "Alger County / Hiawatha National Forest",
+    "leadType": "official_inventory_camp_area_access_and_footprint",
+    "likelyLayer": "Rustic / Primitive or Boat / Backpack, depending on verified access",
+    "status": "official_overnight_inventory_access_not_confirmed",
+    "priority": "High",
+    "sourceType": "USFS Recreation Infrastructure, current MVUM, ownership, USGS orthophoto, Census TIGER",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/4826254",
+    "sourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/109711",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20970352",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20975566",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "USFS lookup locator 46.244548, -86.619222; not an accepted camping pin.",
+    "blocker": "The Forest Service point is about 1.3 m from the very short mapped 2173B spur. Aerial and MVUM do not prove a lawful continuous approach or standalone overnight footprint. Generic directory entries repeat inventory; not independent proof.",
+    "nextAction": "Get a current Munising Ranger District site sketch or posted access directions showing the route to FR 2173B and separate overnight area. Do not use nearby FR 2261 as a substitute connector.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.190",
+    "notes": "Official existing open/enumerated no-fee camping area; this does not establish legal road access or that the reported point is the usable pad. Not a rejected or pending-runtime record. Six Michigan files, pending, leads and rejected examined for this exact opportunity."
+  },
+  {
+    "id": "mi-20261206-alger-usfs-camp-area-19325",
+    "state": "MI",
+    "name": "Indian River Bar Lake Camping Area",
+    "countyRegion": "Alger County / Hiawatha National Forest",
+    "leadType": "official_inventory_camp_area_access_and_footprint",
+    "likelyLayer": "Rustic / Primitive or Boat / Backpack, depending on verified access",
+    "status": "official_overnight_inventory_access_not_confirmed",
+    "priority": "Low",
+    "sourceType": "USFS Recreation Infrastructure, current MVUM, ownership, USGS orthophoto, Census TIGER",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/4805535",
+    "sourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/94812",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20973085",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20974996",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "USFS lookup locator 46.233099, -86.653669; not an accepted camping pin.",
+    "blocker": "Agency locator is at the wooded shore/river edge roughly 75 m from nearest posted road 2329. Recreation.gov independently documents a Council Lake–Bar Lake portage, not that the Indian River campsite has motor-vehicle or canoe-only access.",
+    "nextAction": "Get the official Indian River campsite map or a labeled site-specific hand-launch/shore landing or posted vehicle connector. Verify the correct campsite footprint and approach type before mapping.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.190",
+    "notes": "Official existing open/enumerated no-fee camping area; this does not establish legal road access or that the reported point is the usable pad. Not a rejected or pending-runtime record. Six Michigan files, pending, leads and rejected examined for this exact opportunity."
   }
 ];
