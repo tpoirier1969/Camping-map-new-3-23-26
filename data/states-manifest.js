@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.188: Clarified existing Hickey Marsh guide ownership and nearby mapped motor routes; Community Reported, not a designated pad. 806 active MI.",
       "v23.1.187: Retired the exact Adams Trail DNR parking-lot overnight pin after matching statewide parking rule and official site inventory. 806 active MI.",
       "v23.1.185: Verified existing Grand Sable Lake boat-in campground; clarified official ramp access and 50 hp limit. Same pin, 807 active MI.",
       "v23.1.186: Correct Bay Furnace toilets and shore access; conflicting fees flagged. Same MI pin and count.",
