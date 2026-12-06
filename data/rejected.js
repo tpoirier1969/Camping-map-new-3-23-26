@@ -14570,5 +14570,35 @@ window.CAMPING_REJECTED = [
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.187",
     "notes": "Preserve the two original reports and parcel 11849 in this same disposition; generic directory text is not a third independent report or affirmative posting. Historic source record remains in Git; restore s6 rather than duplicating it if exact permission is later verified."
+  },
+  {
+    "id": "mi-v231171-alger-shingleton-hanley-chamberlain-fr2251-roadside-listing-location-rescue",
+    "state": "MI",
+    "name": "National Forest Road 2251 / Hanley–Chamberlain Road free campsite listing",
+    "countyRegion": "Alger County / Munising Township / M-28–M-94 east of Wetmore / Hickey Marsh–Runway corridor",
+    "rejectedAsLayer": "Separate Boondocking / Dispersed campsite",
+    "rejectionType": "duplicate_active_corridor_guide_and_mislabeled_road",
+    "rejectionStrength": "exact_source_guide_match",
+    "currentDecision": "DO NOT IMPORT AS A SEPARATE FR 2251 CAMPSITE. Source listing is a duplicate guide for active Hickey Marsh s385; it does not certify an individual camp pad.",
+    "canReopen": false,
+    "sourceSummary": "Original FreeCampsites.net listing 119170 provides GPS 46.354616, -86.503669, under 1 cm from s385. The title and initial directions say Chamberlain / 13, but dated reports describe an M-28/M-94 approach, alternate forks and distinct pull-ins. Independent firsthand RV/tent reports from 2022, 2023, 2025 and 2026 support actual dispersed stays somewhere along this same corridor, not one site or permissions. Official GIS puts the guide on USFS parcel 114312 about 3 m from FR 2506 Runway; FR 2509 Hickey Marsh is approximately 160 m away. The directory's National Park Service owner is wrong for the guide coordinate. Rough/narrow road and reported rig fit vary; do not navigate by the filing title or infer a largest usable rig.",
+    "sourceUrl": "https://freecampsites.net/?_escaped_fragment_=119170&query=sitedetails",
+    "relatedSourceUrls": [
+      "https://freecampsites.net/national-forest-rd-2251-chamberlain-road/",
+      "https://thedyrt.com/camping/michigan/hickey-marsh-dispersed-camping",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/114312",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20973707",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20968124",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": {
+      "lat": 46.354616,
+      "lng": -86.503669,
+      "role": "Original directory guide; duplicate history only, not a camp pad or navigation pin."
+    },
+    "relatedActiveOrPendingRecord": "Active s385 retained with its existing guide coordinate and Community Reported caveats; no pending or extra active marker.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.188",
+    "notes": "Moved the original lead with its stable ID. The disposition applies to source record 119170 only, not to the actual separate forest road FR 2251. A distinct documented legal pad or current posting would be new evidence, not a reason to restore this alias as a campsite."
   }
 ];

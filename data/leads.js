@@ -39479,30 +39479,6 @@ window.CAMPING_LEADS = [
     "notes": "Do not call this disproven or closed: one real firsthand visitor report is a lead, not automatic reject. Generic Dyrt roundup articles, mirrored listings and cell signal checks are not independent overnight accounts. No camping pin at unvalidated precise site. Record-only until exact overnight legality or 3 independent original same-spot campers plus no conflicting order."
   },
   {
-    "id": "mi-v231171-alger-shingleton-hanley-chamberlain-fr2251-roadside-listing-location-rescue",
-    "state": "MI",
-    "name": "National Forest Road 2251 / Hanley–Chamberlain Road free campsite listing",
-    "countyRegion": "Shingleton / Munising Township Alger–Schoolcraft county boundary corridor / FR 2251–M-94, exact segment and county assignment unproven",
-    "leadType": "community_map_listing_one_source_exact_site_url_GIS_road_legality_rescue",
-    "likelyLayer": "Boondocking / Dispersed only for a defensible lawfully campable specific pull-in or bounded rule-area marker",
-    "status": "one_directory_map_listing_named_road_only_site_spot_unretrieved",
-    "priority": "Medium — specific named lead but no exact campsite pin",
-    "sourceType": "FreeCampsites.net indexed original map listing: 'National Forest Rd 2251 - Chamberlain Road - Shingleton, Michigan'; onX independently corroborates road name FS 2251 Hanley/Chamberlain Road, NOT proof of camping.",
-    "sourceUrl": "https://freecampsites.net/#!Michigan",
-    "sourceUrls": [
-      "https://freecampsites.net/#!hiawatha+national+forest",
-      "https://www.onxmaps.com/offroad/beginner-offroad-trails-near-me/munising-mi",
-      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
-    ],
-    "coordinate": null,
-    "coordinateConfidence": "NO CAMPSITE COORDINATES: map category search only, not record-specific permalink. Road is ~8.7 miles long and is not a valid proxy site pin; county segment may cross into Schoolcraft.",
-    "blocker": "Search retrieved name only as an indexed FreeCampsites.net region-map result; no unique original location detail, source date, actual review text, camper photo, exact camping turn-out, ownership or road-side permissions surfaced. USFS road route existence by onX is NOT permission to stop overnight anywhere along its length. Exact map page uses JavaScript fragment and did not expose a static site detail via two targeted Search paths; no costly map Agent run. No three independent original overnight reports.",
-    "nextAction": "Open the FreeCampsites.net interactive map and select original 'National Forest Rd 2251 - Chamberlain Road' result; obtain specific original source detail URL, reporter date, visitor text, map pin, photos and genuine camp spot. Cross-check 2025 Munising MVUM, Alger/Schoolcraft parcel boundary, Hiawatha Occupancy and Use Order R910-16-10, water distance, posted restrictions, actual pull-in not road center. Treat as 1 report/lead until verified, never use road centroid or segment-average pin.",
-    "lastCheckedDate": "2026-11-04",
-    "lastCheckedVersion": "v23.1.171",
-    "notes": "Original discovery = targeted TinyFish Search (freecampsites.net regional listings); independent onX secondary confirms road, not camping. No TinyFish run ID surfaced. Keep named lead durable, no false point."
-  },
-  {
     "id": "mi-20261105-alger-shingleton-m28-pullout-original-report-access-review",
     "state": "MI",
     "name": "Pull out off of M28 — Shingleton roadside overnight report",
