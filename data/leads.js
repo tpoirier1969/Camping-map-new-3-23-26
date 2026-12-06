@@ -39423,31 +39423,35 @@ window.CAMPING_LEADS = [
     "state": "MI",
     "name": "Hovey Lake Equine Trailhead / Oakwood Trails by Hovey Lake — specific overnight legality and location",
     "countyRegion": "Alger County / Munising Township / Hovey Lake Road / Oakwood Horse Trail",
-    "leadType": "retired_unsupported_existing_active_record_s252 / exact_overight_permission_and_site_geometry",
-    "likelyLayer": "No horse campground established; potential non-equestrian overnight use only after exact authority and site evidence",
-    "status": "official_riding_and_parking_proven_horse_camping_not_established_non_equine_overnight_unverified",
-    "priority": "High — external USFS campground/staging-lot permission needed",
-    "sourceType": "The Dyrt two named place listings, zero original reviews for both; township official recreation plan describes Oakwood Horse Trail as equestrian TRAIL rather than campground",
+    "leadType": "historic_agency_authorization_and_independent_overnights_current_scope_pending",
+    "likelyLayer": "Rustic / Primitive horse trailhead only if current authorization is confirmed; any non-equestrian overnight use must be confirmed separately.",
+    "status": "original_2025_archived_trailhead_horse_camping_and_multiple_community_stays_current_use_unverified",
+    "priority": "High — substantial site evidence; exact current permission and road-access scope remain.",
+    "sourceType": "Archived managing-agency site-specific announcement from April 2025; current managing-agency trailhead and forestwide activity pages; six separately attributed original FreeCampsites field comments, including tent, truck camper and RV overnight accounts.",
     "coordinate": {
       "lat": 46.287288525247135,
       "lng": -86.70274273218466
     },
-    "coordinateConfidence": "Legacy s252 exact directory trailhead point, NOT a verified legal campsite; Oakwood Trails directory pin 46.287188,-86.7030855 is roughly 30m away.",
-    "blocker": "Former s252 expressly warned that exact camping legality and access were not proved. The Dyrt named equine trailhead and Oakwood Trails listings each have ZERO first-person camper reviews; their summaries are directory/automated assertions, not 3 independent original firsthand stays or controlling official site proof. Official township inventory calls Oakwood an 11-mile horse trail. Valid nearby Hovey Lake Campsites s412 is a distinct four-site no-fee campground ~400m northeast; its permission cannot be projected onto horse-trailer parking. Forest Service Oakwood page (February 6, 2026) gives FR 2473-C trailhead parking and riding access, not overnight authorization. Its generic horse-camping topic points to the forestwide activity page, which lists permitted horse camping elsewhere. Do not infer equestrian overnight camping from that topic.",
-    "nextAction": "Reopen only with specific current Munising Ranger District permission, management order or marked facility boundary for the Oakwood parking footprint (906-387-2512). Independent same-spot non-equestrian reports can be considered under the existing community standard with agency restrictions checked; do not promote horse camping against the forestwide rule. No outreach made.",
-    "sourceUrl": "https://thedyrt.com/camping/michigan/dispersed-camping-hovey-lake-equine-trailhead",
+    "coordinateConfidence": "Former s252 is a historical directory guide only. Original FreeCampsites point 46.28718, -86.70310 is about 30 m from former s252, and the signed Oakwood area is distinct from Hovey Lake s412. Neither point certifies one campsite, lawful drive-in access to its precise spot or the current rules.",
+    "blocker": "The agency’s archived April 2025 trail page specifically allowed rustic camping at the trailhead under Horse Camping; current February 2026 site page retains the trailhead directions and a generic horse camping tag but omits that allowance. Forestwide equestrian guidance expressly identifies designated horse camps on other routes, so the current precise Oakwood use is not established either way. Six original 2020–2025 reviews describe prior overnight use here; 2019 photos show signed Oakwood, field and vehicle. Reports differ on fire rings and access and the newest reports branches tight for a pickup. Both guide points are on USFS parcel 114335. FR 2473C is shown year-round, native surface, high-clearance maintenance; the guide is about 64 m beyond/away from mapped road geometry, not proof of an off-route exception. Do not repeat directory's unlimited RV length.",
+    "nextAction": "Keep the lead unpinned until current site-specific Forest Service posting, exact authorized footprint or equivalent authoritative clarification resolves whether the field permits horse camping, non-equestrian camper camping, both, or neither, and confirms the final lawful turn-in. Do not repin old s252 or count Hovey Lake s412 as evidence for Oakwood. No outreach.",
+    "sourceUrl": "https://freecampsites.net/?_escaped_fragment_=223153&query=sitedetails",
     "sourceUrls": [
       "https://thedyrt.com/camping/michigan/dispersed-camping-hovey-lake-equine-trailhead",
       "https://thedyrt.com/camping/michigan/oakwood-trails-by-hovey-lake",
       "https://www.fs.usda.gov/r09/hiawatha/recreation/hovey-lake-campsites",
       "https://www.munisingtownship.org/wp-content/uploads/2023/10/Draft-Recreation-Plan.pdf",
       "https://www.fs.usda.gov/r09/hiawatha/recreation/opportunities/horse-riding-and-camping",
-      "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/oakwood-horse-trail"
+      "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/oakwood-horse-trail",
+      "https://freecampsites.net/?_escaped_fragment_=223153&query=sitedetails",
+      "https://web.archive.org/web/20250418100046id_/https://www.fs.usda.gov/recarea/hiawatha/recreation/horseriding-camping/recarea/?recid=13352&actid=30",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/114335",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20979389"
     ],
     "relatedActiveOrPendingRecord": "Retired previous active s252 in v23.1.170; distinct valid s412 Hovey Lake Campsites retained; no Needs Verification pin.",
     "lastCheckedDate": "2026-12-06",
-    "lastCheckedVersion": "v23.1.179",
-    "notes": "Do not invent camping at trailhead; no legal ban is asserted on surrounding eligible national-forest dispersed camping. The two listings from one site with zero reviews are not separate original camper reports. USFS contact is next acquisition route."
+    "lastCheckedVersion": "v23.1.188",
+    "notes": "Firsthand stays substantially strengthen site identity and historic use, not legal or current conditions. Forest Service capture dates 2019-09-19, 2022-12-08 and 2025-04-18 share materially same site-specific horse-camping wording, not three independent agency permissions. Current page omission is not proof of a closure. Keep this single existing lead."
   },
   {
     "id": "mi-v231171-alger-coalwood-trail-s1092-exact-overnight-proof-rescue",
