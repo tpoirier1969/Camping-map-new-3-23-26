@@ -14628,5 +14628,33 @@ window.CAMPING_REJECTED = [
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.188",
     "notes": "A separate across-road camp, if ever specifically documented, must be assessed independently; neither this turnout nor a guessed opposite-road point is supportable."
+  },
+  {
+    "id": "mi-20261105-alger-shingleton-m28-pullout-original-report-access-review",
+    "state": "MI",
+    "name": "Pull out off of M28 — Shingleton roadside overnight report",
+    "countyRegion": "Alger County / M-28 westbound southwest of Shingleton",
+    "rejectedAsLayer": "Boondocking / Dispersed or Overnight Parking",
+    "rejectionType": "reported_coordinate_lies_on_highway_pavement_edge_not_separate_campsite",
+    "rejectionStrength": "official_aerial_and_original_site_evidence",
+    "currentDecision": "Reject this exact highway guide point as a campsite or overnight parking destination; no independently mapped off-highway turnout or overnight authorization.",
+    "canReopen": false,
+    "sourceSummary": "Original county-corridor record 127169 supplies GPS 46.365838, -86.531822. One original tent/vehicle overnight in 2021 describes unspecified pull-offs. A separate 2019 firsthand visit describes only the side of the main road; the 2026 comment is generic and not a stay. USGS orthophoto independently places the pin at the north outer pavement edge of the westbound M-28 carriageway, without an identifiable separate turnout pad or mapped connector. Nearest designated Forest Service road in local screen is Haywire Grade Spur E about 251 m away. USFS inventory polygon 114312 contains the point but does not establish control of the highway right-of-way, off-highway legal access, or parking permission. MCL 257.672 regulates stopping on traveled pavement; no exact road right-of-way width, limited-access classification, or blanket shoulder camping law inferred.",
+    "sourceUrl": "https://freecampsites.net/?_escaped_fragment_=127169&query=sitedetails",
+    "relatedSourceUrls": [
+      "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-86.5346,46.3645,-86.5293,46.3673&bboxSR=4326&imageSR=4326&size=950,700&format=jpg&f=image",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/114312",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20982014",
+      "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-672",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": {
+      "lat": 46.365838,
+      "lng": -86.531822,
+      "role": "Rejected directory pavement-edge reference, not a navigation or campsite coordinate."
+    },
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.188",
+    "notes": "Moved original lead with stable ID. A separately evidenced lawful off-highway pull-in is a new opportunity, not a reason to use this unsafe pavement-edge coordinate. No disposition of other named camping areas."
   }
 ];
