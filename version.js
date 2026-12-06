@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.191";
-window.CAMPING_APP_BUILD = "mi-alger-grand-island-two-coordinate-rescues";
-window.CAMPING_DATA_VERSION = "v23.1.191";
-window.CAMPING_DATA_BUILD = "mi-alger-grand-island-two-coordinate-rescues";
-window.CAMPING_VERSION = "v23.1.191";
+window.CAMPING_APP_VERSION = "v23.1.192";
+window.CAMPING_APP_BUILD = "mi-alger-little-beaver-vehicle-access";
+window.CAMPING_DATA_VERSION = "v23.1.192";
+window.CAMPING_DATA_BUILD = "mi-alger-little-beaver-vehicle-access";
+window.CAMPING_VERSION = "v23.1.192";
 window.CAMPING_BUILD = {
-  version: "v23.1.191",
-  build: "mi-alger-grand-island-two-coordinate-rescues",
-  dataVersion: "v23.1.191",
-  dataBuild: "mi-alger-grand-island-two-coordinate-rescues",
+  version: "v23.1.192",
+  build: "mi-alger-little-beaver-vehicle-access",
+  dataVersion: "v23.1.192",
+  dataBuild: "mi-alger-little-beaver-vehicle-access",
   released: "2026-12-06",
-  label: "Map Grand Island Cobble Cove and Muskrat Point"
+  label: "Clarify Little Beaver Lake drive-in and winter access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
