@@ -14535,5 +14535,40 @@ window.CAMPING_REJECTED = [
     "lastCheckedDate": "2026-11-04",
     "lastCheckedVersion": "v23.1.170",
     "notes": "No general no-camping prohibition claimed for surrounding national forest; guardrail concerns unsupported EXACT camping facility pins at named recreation access facilities."
+  },
+  {
+    "id": "mi-v231167-alger-adams-trail-dirt-lot-exact-overnight-policy-review",
+    "state": "MI",
+    "name": "Adams Trail Dirt Lot — DNR snowmobile parking area",
+    "countyRegion": "Alger / southern Burt Township / Adams Trail near Kingston Plains",
+    "rejectedAsLayer": "Boondocking / Dispersed or Overnight Parking",
+    "rejectionType": "official_designated_parking_rule_conflict",
+    "rejectionStrength": "reopenable_controlling_rule",
+    "currentDecision": "REJECT AS OVERNIGHT CAMPING PIN; preserve the historical reports and stable prior site ID",
+    "canReopen": true,
+    "reopenIf": [
+      "Current DNR posting expressly allows camping at the exact UP 8/UP 88 Adams Trail staging lot, with verified scope and permitted access.",
+      "A separately located lawful overnight footprint is a distinct record to evaluate, not a reason to reuse this parking-lot pin."
+    ],
+    "sourceSummary": "DNR managed parking feature UP 8-2, object 325, identifies the north-side Adams Trail snowmobile parking area for UP 8/UP 88; USGS imagery places the old camper coordinate and official parking point within the same surfaced lot, about 66 m apart. Michigan R 299.922(ff) bars camping in a designated parking area absent an affirmative posted allowance; R 299.921(a) covers overnight sleeping. No official posting allowing camping at this exact lot was located. Two firsthand older The Dyrt overnight reports do not override the rule.",
+    "sourceUrl": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R+299.921+to+R+299.933.pdf&ReturnHTML=True",
+    "relatedSourceUrls": [
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRReferenceAssetsOPENDATA/FeatureServer/6/325",
+      "https://www.michigandnr.com/publications/pdfs/forestslandwater/SnowmobileTrailMaps/countymaps/snowmobile_alger.pdf",
+      "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-86.224,46.5247,-86.219,46.5292&bboxSR=4326&imageSR=4326&size=850,765&format=jpg&f=image",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/0/query?geometry=-86.22152352%2C46.52726419&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=County%2CParcelType%2CParcelStatus%2CDivisionDepartment%2CParID&returnGeometry=false&f=pjson",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+      "https://www.michigan.gov/dnr/about/contact/forestry",
+      "https://thedyrt.com/camping/michigan/adams-trail-dirt-lot"
+    ],
+    "coordinate": {
+      "lat": 46.52726419,
+      "lng": -86.22152352,
+      "role": "location of former s6 for verification history only; NOT a camping or navigation pin"
+    },
+    "relatedActiveOrPendingRecord": "Former active s6 retired from camping layers, no pending replacement. This disposition covers only the identified DNR lot, not the surrounding forest.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.187",
+    "notes": "Preserve the two original reports and parcel 11849 in this same disposition; generic directory text is not a third independent report or affirmative posting. Historic source record remains in Git; restore s6 rather than duplicating it if exact permission is later verified."
   }
 ];
