@@ -39270,23 +39270,27 @@ window.CAMPING_LEADS = [
     "countyRegion": "Alger / Onota and Rock River Townships / Eben Ice Caves / Rock River Falls",
     "leadType": "wilderness_area_rule_and_polygon_coordinate_rescue",
     "likelyLayer": "Boat / Backpack or Boondocking / Dispersed area/rule if permitted and bounded",
-    "status": "official_camping_rules_and_gis_geometry_required",
+    "status": "official_boundary_recovered_operator_specific_rules_and_access_review_open",
     "priority": "Medium",
     "sourceType": "US Forest Service Hiawatha official wilderness and Onota Township planning",
     "coordinate": null,
-    "coordinateConfidence": "no defensible designated legal campsite GPS or clear rule-area camping boundary acquired",
-    "blocker": "Wilderness is proven public recreation unit, but official Rock River material does not publish a campsite or prove precise permitted overnight area. Access over some private parcels and unsafe/sensitive Eben Ice Caves route. No campground/shore/lake/cave/trailhead proxy may become camping pin.",
-    "nextAction": "Obtain current USFS/EDW Rock River Canyon Wilderness polygon and parcel/inholding boundary, specific Forest Order camping/cave/setback restrictions, and written Munising Ranger District confirmation of where backpack dispersed overnight camping is allowed (906-387-2512). Use official polygon/clearly approximate rule area marker only after legal proof; else retain this named lead.",
+    "coordinateConfidence": "Final USDA FS statutory-area polygon available; no campground, pad or eligible campsite point confirmed",
+    "blocker": "NCTA’s maintaining chapter documents dispersed camping on the wilderness side of Cole Creek Road and cautions that land north of it may be private. USDA EDW legal boundary recovered (object 379; WID 499; area 367). Boundary alone is not a verified hike-in route, posted-condition check, landowner parcel cross-check, or legal campsite point. Some access crosses private parcels and the Eben Ice Caves approach has separate safety and seasonal concerns. Do not use road, ford or parking proxies.",
+    "nextAction": "Review the recovered official boundary against actual ownership, public trail access, current local closure/posting sources and Forest Order R910-16-10. Capture an honest wilderness reference outline if eligible through the existing overlay system, not a campsite dot or a claim that every acre is campable. Exact named campsites require separate evidence and safe coordinates. The Munising Ranger District is the final authority for any unresolved local access question (906-387-2512); no outreach made.",
     "sourceUrl": "https://www.fs.usda.gov/r09/hiawatha/wilderness",
     "relatedSourceUrls": [
       "https://www.fs.usda.gov/r09/hiawatha/wilderness/sustainable-recreation-strategy-rock-river-canyon-wilderness-eben-ice-caves",
       "https://www.onotatownship.org/recreation",
       "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest",
-      "https://wilderness.net/visit-wilderness/?ID=499"
+      "https://wilderness.net/visit-wilderness/?ID=499",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_Wilderness_02/MapServer/0",
+      "https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=5",
+      "https://northcountrytrail.org/maps/nct_mi_up_gpx.zip"
     ],
     "relatedActiveOrPendingRecord": "No designated Rock River Canyon campsite confirmed in loaded Michigan active files or pending records",
-    "lastCheckedVersion": "v23.1.162",
-    "notes": "Wilderness area is not itself proof of legal campground or exact pad; no new active pin; Hiawatha 50ft water setback and no-camping postings control where applicable."
+    "lastCheckedVersion": "v23.1.177",
+    "notes": "GIS: EDW_Wilderness_02/MapServer/0, final Rock River Canyon Wilderness polygon object 379, wilderness ID 10794010343, WID 499, area ID 367, 5,262.548 GIS acres; exportable in WGS84. The historical H0I monitoring point is outside this polygon; do not merge the leads. The April 2026 NCTA waypoint export treats the local Falls access as Parking, not Camping.",
+    "lastCheckedDate": "2026-12-06"
   },
   {
     "id": "mi-v231167-alger-adams-trail-dirt-lot-exact-overnight-policy-review",
@@ -39578,5 +39582,30 @@ window.CAMPING_LEADS = [
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.176",
     "notes": "TinyFish discovery of DNR Chapter IV and Fetch of township recreation; direct current order and GIS confirmed. No Agent, no agency contact."
+  },
+  {
+    "id": "mi-v231177-alger-rock-river-h01-historic-campsite-water-station",
+    "state": "MI",
+    "name": "Rock River H-01 two-track historical campsite reference",
+    "countyRegion": "Alger County / Onota Township / T47N R21W Section 34",
+    "leadType": "historic_dispersed_reference_no_verified_site",
+    "likelyLayer": "Boondocking / Dispersed or Boat / Backpack only after current access and use are verified",
+    "status": "Historic name only; exact camp location, lawful approach and current overnight use not verified",
+    "priority": "Medium",
+    "sourceType": "Michigan DEQ water monitoring (2000), USDA Forest Service ownership/MVUM and current order, NCTA waypoint control",
+    "sourceUrl": "https://waterqualitydata.epa.gov/provider/STORET/21MICH_WQX/21MICH_WQX-020102/",
+    "relatedSourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest",
+      "https://northcountrytrail.org/maps/nct_mi_up_gpx.zip"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "The published 46.42641, -86.91206 (NAD83) locates a river monitoring station, not a tent pad or pull-in. No active or pending pin.",
+    "blocker": "The monitoring point falls on Hiawatha NF surface ownership object 870 and outside Rock River Canyon Wilderness. Nearest mapped MVUM road segment in the tested envelope is FR 2863 about 756 m away; no connected lawful route to a camp was identified. The order generally prohibits camping within 50 ft of water unless posted otherwise. Operator, waypoint, exact-name and road-alias checks found no current campsite proof.",
+    "nextAction": "Obtain a current Forest Service identified campsite or a defensible mapped above-setback footprint with legal public approach and current no-closure/no-posting evidence; or independent same-footprint reports plus current rules under the approved community standard. Do not use the sampling station, nearest road, or adjacent forest polygon as a campsite. No outreach made.",
+    "relatedActiveOrPendingRecord": "No physical duplicate on active MI, pending, lead or rejection layers. Au Train Beach s31 is 3.7 km away; Tyoga s917 about 13.1 km away. Wilderness geometry lead is distinct.",
+    "lastCheckedDate": "2026-12-06",
+    "lastCheckedVersion": "v23.1.177"
   }
 ];

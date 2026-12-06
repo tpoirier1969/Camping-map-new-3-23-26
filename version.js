@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.176";
-window.CAMPING_APP_BUILD = "mi-alger-tyoga-overnight-caution";
-window.CAMPING_DATA_VERSION = "v23.1.176";
-window.CAMPING_DATA_BUILD = "mi-alger-tyoga-overnight-caution";
-window.CAMPING_VERSION = "v23.1.176";
+window.CAMPING_APP_VERSION = "v23.1.177";
+window.CAMPING_APP_BUILD = "mi-alger-rock-river-evidence";
+window.CAMPING_DATA_VERSION = "v23.1.177";
+window.CAMPING_DATA_BUILD = "mi-alger-rock-river-evidence";
+window.CAMPING_VERSION = "v23.1.177";
 window.CAMPING_BUILD = {
-  version: "v23.1.176",
-  build: "mi-alger-tyoga-overnight-caution",
-  dataVersion: "v23.1.176",
-  dataBuild: "mi-alger-tyoga-overnight-caution",
+  version: "v23.1.177",
+  build: "mi-alger-rock-river-evidence",
+  dataVersion: "v23.1.177",
+  dataBuild: "mi-alger-rock-river-evidence",
   released: "2026-12-06",
-  label: "Alger Tyoga state campground closure conflict and overnight warning"
+  label: "Alger Rock River wilderness boundary and historical site evidence"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
