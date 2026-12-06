@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.178: Fixed access notes on existing Grand Island Gull Point and Preservation Point campsites: southwest approach must use the signed Gull Creek bridge detour. The campsites are not covered by the bridge closure. MI 800, pending 5, leads 2041, rejects 821.",
       "v23.1.177: Alger western Rock River source and route audit: existing wilderness lead upgraded with official boundary ID; one historical non-mappable lead logged. No active, pending or rejected map changes. MI 800, pending 5, leads 2041, rejects 821.",
       "v23.1.176: Alger Tyoga s917 now flags unresolved overlap of township-listed four sites and DNR Order 4.3. Existing historic guide point and layer retained; one documented legal-scope lead, no new pin. MI stays 800, pending 5, leads 2040, rejects 821.",
       "v23.1.175: Alger Kingston Lake s466 updated from Michigan DNR with 16 rustic sites, year-round operation and unplowed roads, and adjacent Trail 8 access. Position, layer and fees unchanged. State forest parcel and road audit adds no dispersed pins. MI count remains 800; Alger OPEN.",

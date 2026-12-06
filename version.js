@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.177";
-window.CAMPING_APP_BUILD = "mi-alger-rock-river-evidence";
-window.CAMPING_DATA_VERSION = "v23.1.177";
-window.CAMPING_DATA_BUILD = "mi-alger-rock-river-evidence";
-window.CAMPING_VERSION = "v23.1.177";
+window.CAMPING_APP_VERSION = "v23.1.178";
+window.CAMPING_APP_BUILD = "mi-alger-gull-creek-bridge-detour";
+window.CAMPING_DATA_VERSION = "v23.1.178";
+window.CAMPING_DATA_BUILD = "mi-alger-gull-creek-bridge-detour";
+window.CAMPING_VERSION = "v23.1.178";
 window.CAMPING_BUILD = {
-  version: "v23.1.177",
-  build: "mi-alger-rock-river-evidence",
-  dataVersion: "v23.1.177",
-  dataBuild: "mi-alger-rock-river-evidence",
+  version: "v23.1.178",
+  build: "mi-alger-gull-creek-bridge-detour",
+  dataVersion: "v23.1.178",
+  dataBuild: "mi-alger-gull-creek-bridge-detour",
   released: "2026-12-06",
-  label: "Alger Rock River wilderness boundary and historical site evidence"
+  label: "Grand Island Gull Creek bridge detour on two existing campsite records"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

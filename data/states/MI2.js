@@ -12452,25 +12452,27 @@
     "sourceEvidenceUrls": [
       "https://www.recreation.gov/camping/campsites/99705",
       "https://www.grandislandup.com/images/GrandIsland-Map-2026.pdf",
-      "https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0"
+      "https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/gull-creek-iron-bridge-and-trail-closed",
+      "https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/image/alerts/SignedGullCreekBridgeClosureOrder_CidMorgan_06_23_2020_Page_2_0.png"
     ],
     "bookingUrl": "https://www.recreation.gov/camping/campsites/99705",
     "coordinateSourceUrl": "https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0",
     "coordinateConfidence": "MEDIUM: federal RIDB historic site facility 251965; 2026 USDA schematic map matches northshore sector, but not exact tent pad",
     "exactCampsiteLocation": false,
     "locationPrecision": "Approximate historic federal named-site facility point, NOT surveyed tent pad, shore approach or navigable waypoint.",
-    "access": "After ferry/private boat to Grand Island, hike/bike on designated trails. No public cars, RVs, or direct boat landing at north cliff campsite.",
+    "access": "After ferry/private boat to Grand Island, hike/bike on designated trails. No public cars, RVs, or direct boat landing at north cliff campsite. The northwest Rim Trail crossing at Gull Creek Iron Bridge is closed. From the west use the Forest Service’s signed interior reroute; see the closure map.",
     "season": "Check current USFS reservation season, ferry and fire regulations.",
     "amenities": "Primitive tent campsite; fire ring, bear storage and toilet availability should be confirmed. Bring/purify water.",
     "showers": "None at campsite.",
     "cost": "Check current per-night fee and reservation at Recreation.gov.",
-    "userFacingCaution": "Approximate agency facility location, not exact pad. Do not navigate boat to this point; consult trails, ferry/weather, site bookings, bears and fire rules.",
-    "verificationNotes": "Historical federal Recreation Information Database ID 251965 coordinates republished in 2017: https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0. Current first-party USFS 2026 map https://www.grandislandup.com/images/GrandIsland-Map-2026.pdf and Recreation.gov unit https://www.recreation.gov/camping/campsites/99705 confirm named overnight site. The map is schematic and the historic GPS is not exact tent pad proof; shared RIDB-origin data is ONE coordinate source chain.",
+    "userFacingCaution": "Approximate agency facility location, not exact pad. Do not navigate boat to this point; consult trails, ferry/weather, site bookings, bears and fire rules. Do not cross the closed Gull Creek bridge or enter the barricaded trail segment. The alert covers the bridge and trail, not the campsite.",
+    "verificationNotes": "Historical federal Recreation Information Database ID 251965 coordinates republished in 2017: https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0. Current first-party USFS 2026 map https://www.grandislandup.com/images/GrandIsland-Map-2026.pdf and Recreation.gov unit https://www.recreation.gov/camping/campsites/99705 confirm named overnight site. The map is schematic and the historic GPS is not exact tent pad proof; shared RIDB-origin data is ONE coordinate source chain. The USDA closure page (updated December 1, 2026) and Exhibit A show the closed bridge and recommended bypass separately from the two campsites. Recreation.gov continues to list the named sites. The map is not a surveyed campsite guide.",
     "verificationStatus": "official-overnight-historical-agency-approximate-coordinate-v23.1.173",
     "verificationDate": "2026-11-10",
     "dataCorrectionFile": "data/states/MI2.js",
-    "dataCorrectionVersion": "v23.1.173",
-    "dataCorrectionDate": "2026-11-10"
+    "dataCorrectionVersion": "v23.1.178",
+    "dataCorrectionDate": "2026-12-06"
   },
   {
     "id": "mi-v231173-alger-grand-island-shelter-ridge-historic-ridb",
@@ -12536,25 +12538,27 @@
     "sourceEvidenceUrls": [
       "https://www.recreation.gov/camping/campsites/100825",
       "https://www.grandislandup.com/images/GrandIsland-Map-2026.pdf",
-      "https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0"
+      "https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/gull-creek-iron-bridge-and-trail-closed",
+      "https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/image/alerts/SignedGullCreekBridgeClosureOrder_CidMorgan_06_23_2020_Page_2_0.png"
     ],
     "bookingUrl": "https://www.recreation.gov/camping/campsites/100825",
     "coordinateSourceUrl": "https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0",
     "coordinateConfidence": "MEDIUM: federal RIDB historic site facility 251973; 2026 USDA schematic map matches northshore sector, but not exact tent pad",
     "exactCampsiteLocation": false,
     "locationPrecision": "Approximate historic federal named-site facility point, NOT surveyed tent pad, shore approach or navigable waypoint.",
-    "access": "After ferry/private boat to Grand Island, hike/bike on designated trails. No public cars, RVs, or direct boat landing at north cliff campsite.",
+    "access": "After ferry/private boat to Grand Island, hike/bike on designated trails. No public cars, RVs, or direct boat landing at north cliff campsite. The northwest Rim Trail crossing at Gull Creek Iron Bridge is closed. From the west use the Forest Service’s signed interior reroute; see the closure map.",
     "season": "Check current USFS reservation season, ferry and fire regulations.",
     "amenities": "Primitive tent campsite; fire ring, bear storage and toilet availability should be confirmed. Bring/purify water.",
     "showers": "None at campsite.",
     "cost": "Check current per-night fee and reservation at Recreation.gov.",
-    "userFacingCaution": "Approximate agency facility location, not exact pad. Do not navigate boat to this point; consult trails, ferry/weather, site bookings, bears and fire rules.",
-    "verificationNotes": "Historical federal Recreation Information Database ID 251973 coordinates republished in 2017: https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0. Current first-party USFS 2026 map https://www.grandislandup.com/images/GrandIsland-Map-2026.pdf and Recreation.gov unit https://www.recreation.gov/camping/campsites/100825 confirm named overnight site. The map is schematic and the historic GPS is not exact tent pad proof; shared RIDB-origin data is ONE coordinate source chain.",
+    "userFacingCaution": "Approximate agency facility location, not exact pad. Do not navigate boat to this point; consult trails, ferry/weather, site bookings, bears and fire rules. Do not cross the closed Gull Creek bridge or enter the barricaded trail segment. The alert covers the bridge and trail, not the campsite.",
+    "verificationNotes": "Historical federal Recreation Information Database ID 251973 coordinates republished in 2017: https://gist.github.com/cypranowska/b17359016fd22b81914fd2031cb301f0. Current first-party USFS 2026 map https://www.grandislandup.com/images/GrandIsland-Map-2026.pdf and Recreation.gov unit https://www.recreation.gov/camping/campsites/100825 confirm named overnight site. The map is schematic and the historic GPS is not exact tent pad proof; shared RIDB-origin data is ONE coordinate source chain. The USDA closure page (updated December 1, 2026) and Exhibit A show the closed bridge and recommended bypass separately from the two campsites. Recreation.gov continues to list the named sites. The map is not a surveyed campsite guide.",
     "verificationStatus": "official-overnight-historical-agency-approximate-coordinate-v23.1.173",
     "verificationDate": "2026-11-10",
     "dataCorrectionFile": "data/states/MI2.js",
-    "dataCorrectionVersion": "v23.1.173",
-    "dataCorrectionDate": "2026-11-10"
+    "dataCorrectionVersion": "v23.1.178",
+    "dataCorrectionDate": "2026-12-06"
   }
 ];
   const ids=new Set(list.map(site=>site&&site.id));
