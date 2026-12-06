@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.182";
-window.CAMPING_APP_BUILD = "mi-alger-lowney-creek-south-shore";
-window.CAMPING_DATA_VERSION = "v23.1.182";
-window.CAMPING_DATA_BUILD = "mi-alger-lowney-creek-south-shore";
-window.CAMPING_VERSION = "v23.1.182";
+window.CAMPING_APP_VERSION = "v23.1.183";
+window.CAMPING_APP_BUILD = "mi-alger-cliffs-individual-reconciliation";
+window.CAMPING_DATA_VERSION = "v23.1.183";
+window.CAMPING_DATA_BUILD = "mi-alger-cliffs-individual-reconciliation";
+window.CAMPING_VERSION = "v23.1.183";
 window.CAMPING_BUILD = {
-  version: "v23.1.182",
-  build: "mi-alger-lowney-creek-south-shore",
-  dataVersion: "v23.1.182",
-  dataBuild: "mi-alger-lowney-creek-south-shore",
+  version: "v23.1.183",
+  build: "mi-alger-cliffs-individual-reconciliation",
+  dataVersion: "v23.1.183",
+  dataBuild: "mi-alger-cliffs-individual-reconciliation",
   released: "2026-12-06",
-  label: "Separate Lowney Creek individual and group campground guides"
+  label: "Correct Cliffs access and remove duplicate schematic pin"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
