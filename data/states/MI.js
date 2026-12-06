@@ -6889,7 +6889,7 @@ window.CAMPING_STATE_DATA['MI'] = [
     "stateName": "Michigan",
     "layer": "rustic",
     "subtype": "rustic",
-    "description": "Kingston Lake State Forest Campground is a Michigan DNR state forest campground offering rustic, first-come / first-served camping and straightforward access to surrounding state forest recreation near Kingston Lake.",
+    "description": "Michigan DNR lists 16 first-come, first-served rustic sites for tents and small trailers on Kingston Lake. No reservations or electrical hookups. The campground is open all year; its roads and the seasonal approach roads are not plowed.",
     "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/kingstonlake",
     "rawCategory": "public",
     "categoryLabel": "Rustic / Primitive",
@@ -6898,10 +6898,10 @@ window.CAMPING_STATE_DATA['MI'] = [
     "layerLabel": "Rustic / Primitive",
     "cost": "DNR state forest campground fee; $20 for most sites",
     "showers": "No",
-    "access": "Drive-up rustic/state-forest campground access. Sites are first come, first served; verify road conditions, storm impacts, and operating dates before arrival.",
-    "amenities": "Vault toilets, hand-pump potable water, picnic tables, and fire rings are typical; no electrical hookups; simple rustic layout.",
+    "access": "Drive in via H-58, 18.8 miles southwest of Grand Marais. The campground and its seasonal approach roads are not plowed. DNR allows ORVs and snowmobiles between the campground and adjacent Trail 8; do not treat that access as permission to camp outside the campground.",
+    "amenities": "Vault toilets and potable hand-pump water; no electrical hookups. Kingston Lake has a boat launch with a no-wake rule, and carry-in paddling access from some sites and near the parking area.",
     "trailheads": "Fox River Pathway leads about 4 miles to Lake Superior; close state forest access to Pictured Rocks National Lakeshore country.",
-    "season": "Operating dates and service levels vary by campground; a handful of DNR state forest campgrounds stay open year-round. Check DNR operating dates, amenity tables, and closure notices before arrival.",
+    "season": "DNR lists this campground open all year. Campground and seasonal approach roads are not plowed; winter access can be limited.",
     "reviewSummary": "Best for simple tent or small-trailer trips where lake/river access matters more than hookups, showers, or paved-campground convenience.",
     "costCheckedYear": 2026,
     "extraLinks": "DNR state forest campground info | https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds\nDNR camping rules and dispersed camping | https://www.michigan.gov/dnr/places/state-parks/rules",
@@ -6909,7 +6909,9 @@ window.CAMPING_STATE_DATA['MI'] = [
     "costSourceName": "Michigan DNR state forest campground info",
     "costSourceUrl": "https://www.michigan.gov/stateforestcampgrounds",
     "costCheckedDate": "2026-04",
-    "costNeedsReview": false
+    "costNeedsReview": false,
+    "dataCorrectionVersion": "v23.1.175",
+    "dataCorrectionDate": "2026-12-06"
   },
   {
     "id": "s469",

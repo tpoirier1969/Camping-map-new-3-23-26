@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.174";
-window.CAMPING_APP_BUILD = "mi-alger-grand-island-usfs-ownership";
-window.CAMPING_DATA_VERSION = "v23.1.174";
-window.CAMPING_DATA_BUILD = "mi-alger-grand-island-usfs-ownership";
-window.CAMPING_VERSION = "v23.1.174";
+window.CAMPING_APP_VERSION = "v23.1.175";
+window.CAMPING_APP_BUILD = "mi-alger-kingston-dnr-access";
+window.CAMPING_DATA_VERSION = "v23.1.175";
+window.CAMPING_DATA_BUILD = "mi-alger-kingston-dnr-access";
+window.CAMPING_VERSION = "v23.1.175";
 window.CAMPING_BUILD = {
-  version: "v23.1.174",
-  build: "mi-alger-grand-island-usfs-ownership",
-  dataVersion: "v23.1.174",
-  dataBuild: "mi-alger-grand-island-usfs-ownership",
-  released: "2026-11-10",
-  label: "Alger Grand Island federal campsite owner attribution corrections"
+  version: "v23.1.175",
+  build: "mi-alger-kingston-dnr-access",
+  dataVersion: "v23.1.175",
+  dataBuild: "mi-alger-kingston-dnr-access",
+  released: "2026-12-06",
+  label: "Alger Kingston Lake DNR access and winter camping details"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
