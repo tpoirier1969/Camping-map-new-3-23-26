@@ -209,6 +209,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.197: Hovey s412 route warning and corrected vault toilet/no potable water; Michigan site count unchanged.",
       "v23.1.201: Added off-map Hanley Spur G source lead; no new active campsite or change in active count.",
       "v23.1.202: Added Fred’s Pond as an unlocated historic lead and recorded the separate lower Sucker River stand evidence; no map pins or active count change.",
+      "v23.1.203: Added two owner-supplied Sucker River boondocking candidates to Needs Verification; no active count change.",
       "v23.1.200: Coalwood trail lead site, approach, and review evidence; no new active camp or change in site count.",
       "v23.1.199: Pictured Rocks backcountry and Grand Sable boat-in winter permit and access cautions; no Michigan count change.",
       "v23.1.198: Council Lake s1077 correct FR 2261 and verify site-specific equipment, access and booking; no Michigan count change.",

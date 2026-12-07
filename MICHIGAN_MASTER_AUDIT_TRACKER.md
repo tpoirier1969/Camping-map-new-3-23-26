@@ -8,10 +8,10 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-07 Alger historic dispersed leads integrated; runtime v23.1.202, base main `5786fb97245d2f8a52cf8b8a00dd96fda9ccf67b`. **811 actual MI active**, 5 pending, 2,054 leads, 827 rejected, 0/83 counties complete.
+**Last confirmed:** 2026-12-07 Alger Sucker River candidates mapped; runtime v23.1.203, base main `f41d5a9919a1417b94ed76371d66fbed32bd856a`. **811 actual MI active**, 7 pending, 2,054 leads, 827 rejected, 0/83 counties complete.
 **Current geographic lock:** Alger OPEN.
 **Binding NEXT geographic queue:** **Alger → Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Lower Peninsula follows, beginning Lake → Oceana.
-**Latest integration:** One unmapped historical Fred’s Pond lead; added lower-reach cross-reference to the existing Sucker River lead. No new or moved pin. Both are parked until current exact evidence.
+**Latest integration:** Two owner-supplied Sucker River candidate pins in Needs Verification, not active campsites. West is one group locator, east a separate crossing-free approach.
 **Next safe action:** Rotate to a distinct Alger source or substantive closure check. Do not repeat searches for Fred’s Pond or the lower Sucker River turnaround without new exact location or access evidence. December 9 EGLE remains a concrete Au Train follow-up only.
 
 ### Low-context execution contract
@@ -1408,3 +1408,8 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 ## v23.1.202 — Alger historical boondocking lead reconciliation
 
 * Added `mi-20261207-alger-freds-pond-historical-41142` to the original lead ledger without coordinates. Cross-referenced the distinct lower Sucker River Stand 411 in the existing 41103 lead, without changing its own location or treating the two reaches as one campsite. Sources, land/road checks, and unresolved blockers are recorded in the prior two entries. No active, pending, rejected, or campsite coordinate changes. Counts: 811 active / 5 pending / 2,054 leads / 827 rejected. Alger stays OPEN.
+
+## v23.1.203 — Sucker River owner-supplied boondocking candidates
+
+* At the map owner’s explicit direction, added the two supplied coordinates as distinct **Needs Verification** boondocking candidates. West 46.64741728085523, -85.87756420711459 is a single approximate reference for several possible clearings (not three proven or independently positioned pads), inside [DNR parcel 5723](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/0/5723). East 46.64547649229205, -85.8727740095331 falls inside [DNR parcel 5721](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/0/5721) about 5.3 m from [spur 37663](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0/37663). A connected state-road approach runs from [County Road 416](https://services2.arcgis.com/67lKNkQ2TO1I3lhR/arcgis/rest/services/MDOT_RH_2026/FeatureServer/0/475540) via 26484, 2352, 49082, 5401, 9994 and 37663. The state inventory shows the last spur open, native dirt, poor condition. Current gate, posting, legal overnight conditions and an actually usable east pad are unverified. The west marker is not road 8225’s mapped endpoint. No location inferred from a roadside or parcel centroid.
+* QA: 811 Michigan active / 7 pending / 2,054 leads / 827 rejected. The existing broad Sucker River lead remains off-map and geographically distinct from the lower reach; no active or rejected records changed. Alger OPEN.

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.202";
-window.CAMPING_APP_BUILD = "mi-alger-historic-dispersed-leads";
-window.CAMPING_DATA_VERSION = "v23.1.202";
-window.CAMPING_DATA_BUILD = "mi-alger-historic-dispersed-leads";
-window.CAMPING_VERSION = "v23.1.202";
+window.CAMPING_APP_VERSION = "v23.1.203";
+window.CAMPING_APP_BUILD = "mi-alger-sucker-river-candidates";
+window.CAMPING_DATA_VERSION = "v23.1.203";
+window.CAMPING_DATA_BUILD = "mi-alger-sucker-river-candidates";
+window.CAMPING_VERSION = "v23.1.203";
 window.CAMPING_BUILD = {
-  version: "v23.1.202",
-  build: "mi-alger-historic-dispersed-leads",
-  dataVersion: "v23.1.202",
-  dataBuild: "mi-alger-historic-dispersed-leads",
+  version: "v23.1.203",
+  build: "mi-alger-sucker-river-candidates",
+  dataVersion: "v23.1.203",
+  dataBuild: "mi-alger-sucker-river-candidates",
   released: "2026-12-07",
-  label: "Preserve historical Alger camping leads without adding map pins"
+  label: "Map two Sucker River boondocking candidates for verification"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
