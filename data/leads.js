@@ -39840,5 +39840,25 @@ window.CAMPING_LEADS = [
     "nextAction": "Require two independent stays at one defensibly located pad, check actual shoreline/setback and any posted exception or restriction, and confirm a continuous authorized approach beyond route-map proximity. Do not publish a shoreside proxy.",
     "lastCheckedDate": "2026-12-07",
     "lastCheckedVersion": "v23.1.193"
+  },
+  {
+    "id": "mi-20261207-seney-high-swamp-private-host-location-withheld",
+    "state": "MI",
+    "name": "High Swamp Camp (Camping/Retreats) — Seney listing",
+    "countyRegion": "Seney postal area; host listing labels Alger; county not established without authorized public location",
+    "leadType": "private_operator_coordinates_withheld",
+    "likelyLayer": "Private bookable campsites, not public boondocking",
+    "status": "unmapped_host_location_withheld",
+    "priority": "Low — outside verified boondocking",
+    "sourceUrl": "https://www.hipcamp.com/en-US/land/michigan-high-swamp-camp-camping-retreats-2ejhqpd8",
+    "sourceUrls": [
+      "https://www.hipcamp.com/en-US/d/united-states/michigan/upper-peninsula/camping/all"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "No publishable coordinate; respect host's withheld location and do not use the Seney centroid.",
+    "blocker": "Original operator listing search extract withholds the address until booking and contains a guest reference to two reserved sites. The platform's live regional directory offers two tent/RV sites and a reserve link. Direct property content and availability not verified. This listing is distinct from deactivated Deerton Swamp camp and the Schoolcraft Andy's Wolf Traxx. Not evidence of free or unreserved overnight use.",
+    "nextAction": "Leave off-map unless the operator publishes an authoritative camping entrance and actual active access, then confirm exact county in queue order. Do not infer or obtain the host's hidden location.",
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.198"
   }
 ];

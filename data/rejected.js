@@ -11954,14 +11954,15 @@ window.CAMPING_REJECTED = [
     "id": "mi-v231116-retired-mi-lead-manistique-haywire-grade-hiawatha-atv-route-camping-review",
     "state": "MI",
     "name": "mi-lead-manistique-haywire-grade-hiawatha-atv-route-camping-review",
-    "countyRegion": "",
+    "countyRegion": "Alger / Schoolcraft; Shingleton northern terminus review",
     "rejectedAsLayer": "Lead ledger candidate",
     "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "Route review names no actual overnight spot; trailheads/kiosks/route centroids prohibited",
+    "sourceSummary": "No actual overnight spot in the route review. Current Michigan DNR separates the signed northern Haywire Grade trailhead, which lacks parking, from suggested commercial-area M-28 parking near Shingleton. Neither is an overnight designation, and no current owner permission or campground was proved.",
     "relatedActiveOrPendingRecord": "Named Hiawatha official sites only",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. ",
-    "sourceUrl": ""
+    "lastCheckedVersion": "v23.1.198",
+    "lastCheckedDate": "2026-12-07",
+    "notes": "Retired from the lead ledger; strong camping evidence has not emerged. Do not extend state-forest dispersed permissions to a neighboring wildlife research area, commercial lot, rail trail or road shoulder. Reopen only for a defensibly separate actual overnight footprint and verified lawful approach and land use.",
+    "sourceUrl": "https://www.michigan.gov/recsearch/trails/haywire-grade-trail"
   },
   {
     "id": "mi-v231116-retired-mi-v231115-w1-d-bond-falls-east-west",
