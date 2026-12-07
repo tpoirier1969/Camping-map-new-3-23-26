@@ -125,30 +125,7 @@
     locationPrecision: 'Official USFS latitude/longitude: 46.1952825, -86.5615597.'
   });
 
-  patchByName(/council\s+lake\s+campsites/, {
-    layer: 'federal',
-    subtype: 'rustic',
-    markerType: 'exact',
-    exactCampsiteLocation: true,
-    rawCategory: 'official USDA primitive campsites',
-    categoryLabel: 'Rustic Campgrounds',
-    layerLabel: 'Rustic Campgrounds',
-    owner: 'USDA Forest Service — Hiawatha National Forest',
-    ownerLevel: 'Federal',
-    website: 'https://www.fs.usda.gov/r09/hiawatha/recreation/council-lake-campsites',
-    sourceName: 'USDA Forest Service — Council Lake Campsites',
-    sourceUrl: 'https://www.fs.usda.gov/r09/hiawatha/recreation/council-lake-campsites',
-    cost: '$8/night per site.',
-    costDisplay: '$8/night per site per USFS page; Interagency passes accepted.',
-    water: 'Potable water is not available at this site; bring water or filter/boil lake water.',
-    toilets: 'Toilet near site #1; bring toilet paper.',
-    electric: 'No',
-    showers: 'No',
-    amenities: 'Four primitive campsites on the south shore of Council Lake; fire pits; carry-in boat access; toilet near site #1; no drinking water.',
-    access: 'Forest-road access from FH-13 to FR 2661; road ends at Council Lake.',
-    season: 'May 15 - Columbus Day per USFS page.',
-    locationPrecision: 'Official USFS latitude/longitude: 46.2419622, -86.646949.'
-  });
+  // Council Lake s1077 is maintained in MI.js; do not overwrite its access and booking fields.
 
   patchByName(/island\s+lake\s+campground/, {
     lat: 46.270452,

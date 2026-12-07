@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.197";
-window.CAMPING_APP_BUILD = "mi-alger-hovey-navigation";
-window.CAMPING_DATA_VERSION = "v23.1.197";
-window.CAMPING_DATA_BUILD = "mi-alger-hovey-navigation";
-window.CAMPING_VERSION = "v23.1.197";
+window.CAMPING_APP_VERSION = "v23.1.198";
+window.CAMPING_APP_BUILD = "mi-alger-council-lake-road";
+window.CAMPING_DATA_VERSION = "v23.1.198";
+window.CAMPING_DATA_BUILD = "mi-alger-council-lake-road";
+window.CAMPING_VERSION = "v23.1.198";
 window.CAMPING_BUILD = {
-  version: "v23.1.197",
-  build: "mi-alger-hovey-navigation",
-  dataVersion: "v23.1.197",
-  dataBuild: "mi-alger-hovey-navigation",
+  version: "v23.1.198",
+  build: "mi-alger-council-lake-road",
+  dataVersion: "v23.1.198",
+  dataBuild: "mi-alger-council-lake-road",
   released: "2026-12-07",
-  label: "Clarify Hovey Lake directions, wrong turn, vault toilet, and drinking water"
+  label: "Correct Council Lake forest road and campsite equipment limits"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
