@@ -40,13 +40,13 @@
     owner: 'National Park Service / Pictured Rocks National Lakeshore',
     layerLabel: 'Rustic / Primitive',
     categoryLabel: 'Rustic / Primitive',
-    website: 'https://www.nps.gov/piro/planyourvisit/campgrounds.htm',
+    website: 'https://www.nps.gov/piro/planyourvisit/camping.htm',
     showers: 'No',
     locationPrecision: 'Corrected land-side campground/trailhead-area pin near the Hurricane River mouth access; not offshore.',
-    verificationStatus: 'verified-coordinate-layer-correction',
-    verificationNotes: 'Corrects previously reported offshore/Lake Superior placement and normalizes the designated drive-in campground to Rustic / Primitive based on NPS no-hookup, vault-toilet/well-water service.',
-    dataCorrectionVersion: 'v23.1.112',
-    dataCorrectionDate: '2026-07-14'
+    verificationStatus: 'verified-campground-access',
+    verificationNotes: 'Retains corrected land-side guide; NPS and Recreation.gov distinguish this designated two-loop campground from backcountry or dispersed camping.',
+    dataCorrectionVersion: 'v23.1.195',
+    dataCorrectionDate: '2026-12-07'
   });
 
   // Fix: Misery Bay is not a modern campground layer item in this project. Keep it with rougher low-service camping.

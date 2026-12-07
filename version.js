@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.194";
-window.CAMPING_APP_BUILD = "mi-alger-hovey-access-conditions";
-window.CAMPING_DATA_VERSION = "v23.1.194";
-window.CAMPING_DATA_BUILD = "mi-alger-hovey-access-conditions";
-window.CAMPING_VERSION = "v23.1.194";
+window.CAMPING_APP_VERSION = "v23.1.195";
+window.CAMPING_APP_BUILD = "mi-alger-nps-drive-in-details";
+window.CAMPING_DATA_VERSION = "v23.1.195";
+window.CAMPING_DATA_BUILD = "mi-alger-nps-drive-in-details";
+window.CAMPING_VERSION = "v23.1.195";
 window.CAMPING_BUILD = {
-  version: "v23.1.194",
-  build: "mi-alger-hovey-access-conditions",
-  dataVersion: "v23.1.194",
-  dataBuild: "mi-alger-hovey-access-conditions",
+  version: "v23.1.195",
+  build: "mi-alger-nps-drive-in-details",
+  dataVersion: "v23.1.195",
+  dataBuild: "mi-alger-nps-drive-in-details",
   released: "2026-12-07",
-  label: "Clarify Hovey Lake seasonal approach and missing services"
+  label: "Clarify Hurricane River and Twelvemile Beach campground reservations and access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
