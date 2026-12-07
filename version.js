@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.193";
-window.CAMPING_APP_BUILD = "mi-alger-paddlers-village-license-check";
-window.CAMPING_DATA_VERSION = "v23.1.193";
-window.CAMPING_DATA_BUILD = "mi-alger-paddlers-village-license-check";
-window.CAMPING_VERSION = "v23.1.193";
+window.CAMPING_APP_VERSION = "v23.1.194";
+window.CAMPING_APP_BUILD = "mi-alger-hovey-access-conditions";
+window.CAMPING_DATA_VERSION = "v23.1.194";
+window.CAMPING_DATA_BUILD = "mi-alger-hovey-access-conditions";
+window.CAMPING_VERSION = "v23.1.194";
 window.CAMPING_BUILD = {
-  version: "v23.1.193",
-  build: "mi-alger-paddlers-village-license-check",
-  dataVersion: "v23.1.193",
-  dataBuild: "mi-alger-paddlers-village-license-check",
-  released: "2026-12-06",
-  label: "Add Paddler’s Village in Alger campground license cross-check"
+  version: "v23.1.194",
+  build: "mi-alger-hovey-access-conditions",
+  dataVersion: "v23.1.194",
+  dataBuild: "mi-alger-hovey-access-conditions",
+  released: "2026-12-07",
+  label: "Clarify Hovey Lake seasonal approach and missing services"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.194: Clarified Hovey Lake's seasonal approach, maintenance and conflicting service information; 811 Michigan active.",
       "v23.1.193: Added separate licensed, bookable Paddler’s Village private campground in Christmas; 811 Michigan active.",
       "v23.1.192: Clarified Little Beaver Lake seasonal vehicle closure and site 9 walk-in distinction; Michigan remains at 810 active.",
       "v23.1.191: Recovered two federal Grand Island first-come nonmotor campsite guides; 810 active MI. No additional drive-in camping.",
