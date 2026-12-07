@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.198";
-window.CAMPING_APP_BUILD = "mi-alger-council-lake-road";
-window.CAMPING_DATA_VERSION = "v23.1.198";
-window.CAMPING_DATA_BUILD = "mi-alger-council-lake-road";
-window.CAMPING_VERSION = "v23.1.198";
+window.CAMPING_APP_VERSION = "v23.1.199";
+window.CAMPING_APP_BUILD = "mi-alger-piro-winter-access";
+window.CAMPING_DATA_VERSION = "v23.1.199";
+window.CAMPING_DATA_BUILD = "mi-alger-piro-winter-access";
+window.CAMPING_VERSION = "v23.1.199";
 window.CAMPING_BUILD = {
-  version: "v23.1.198",
-  build: "mi-alger-council-lake-road",
-  dataVersion: "v23.1.198",
-  dataBuild: "mi-alger-council-lake-road",
+  version: "v23.1.199",
+  build: "mi-alger-piro-winter-access",
+  dataVersion: "v23.1.199",
+  dataBuild: "mi-alger-piro-winter-access",
   released: "2026-12-07",
-  label: "Correct Council Lake forest road and campsite equipment limits"
+  label: "Clarify Pictured Rocks winter backcountry and Grand Sable boat access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
