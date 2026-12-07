@@ -14402,15 +14402,14 @@ window.CAMPING_REJECTED = [
     "name": "Rhody Trail Pull Off — Grand Marais (DNR-enforcement no-camping warning)",
     "countyRegion": "Alger / Burt Township / Grand Marais / Rhody Trail",
     "rejectedAsLayer": "Boondocking / Dispersed or Overnight Parking",
-    "rejectionType": "reported_DNR_field_enforcement / non_designated_site / unsuitable_unverified_public_access",
-    "rejectionStrength": "reopenable_enforcement_conflict",
+    "rejectionType": "private_NPS_tract / reported_DNR_field_enforcement",
+    "rejectionStrength": "official_private_tract_and_reported_enforcement",
     "currentDecision": "REJECT / DO NOT IMPORT AS ACTIVE AS SUBMITTED",
     "canReopen": true,
     "reopenIf": [
-      "Written current controlling DNR/operator/property permission establishes this exact location permits public overnight camping",
-      "Official parcel ownership and posted route/overnight rules supersede the first-person DNR no-camp enforcement account"
+      "Current controlling permission for public overnight camping at this exact tract/location and lawful vehicle access, with reported enforcement resolved"
     ],
-    "sourceSummary": "The only identifiable firsthand campsite review at the exact map pin (Kathleen B., 2025-05-31) reports camping there and receiving a DNR note at the tent on day two; she states a DNR officer explicitly explained the point is not a campsite and not the state land they believed it was, and Rhody is a winter trail rather than summer through road. No later authoritative permission or independent positive reports found. This is a reported field-officer warning via a camper, not a separately obtained official DNR prohibition order; avoid absolute legal claims without official confirmation.",
+    "sourceSummary": "Two old articles use 46.6279,-86.09573, approximately 5.5 m from the rejected Dyrt point. Thriving in Tie Dye describes a firsthand July 2018 overnight; Take The Truck lists the identical coordinate without an explicit independent overnight for this entry. The May 31, 2025 visitor report describes a DNR warning. NPS tract GIS intersects at both published points with PIRO-05-107, object 236126, status and interest Private, within PIRO administrative boundary object 1274. Michigan DNR LOTS returns no state-holding intersection at the Dyrt pin. The boundary is not public title. No current public overnight permission found.",
     "coordinate": {
       "lat": 46.62786468,
       "lng": -86.09568057
@@ -14419,11 +14418,44 @@ window.CAMPING_REJECTED = [
     "sourceUrls": [
       "https://thedyrt.com/camping/michigan/rhody-trail-pull-off",
       "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
-      "https://www.michigan.gov/dnr/about/contact/forestry"
+      "https://www.michigan.gov/dnr/about/contact/forestry",
+      "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer/1/236126",
+      "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer/2/1274",
+      "https://www.takethetruck.com/blog/free-camping-michigan-up",
+      "https://thrivingintiedye.com/blogs/rv-living/the-ultimate-michigan-road-trip-guide",
+      "https://burttownshipacmi.gov/wp-content/uploads/2022/08/Packet.pdf#page=7"
     ],
     "relatedActiveOrPendingRecord": "No matching active/pending/rule-area campground at exact named location in live MI/MI2 and supplements",
-    "lastCheckedVersion": "v23.1.167",
-    "notes": "Reject trap: directory labels it dispersed but the only original visitor report is negative and cites a DNR officer note. Do not turn snowmobile/winter trail access or nearby lands into a legal exact camping point. DNR Shingleton Forestry 906-452-6227 for any formal reopening."
+    "lastCheckedVersion": "v23.1.193",
+    "notes": "Burt Township’s 2022 report explains that the H-58 sign says Hurricane Truck Trail while 911 maps say Rhody Creek Truck Trail. Treat both aliases consistently; no conclusion about every parcel along the road."
+  },
+  {
+    "id": "mi-20261207-alger-brownstone-boat-ramp-no-overnight",
+    "state": "MI",
+    "name": "Brownstone Boat Launch — reported no overnight parking",
+    "countyRegion": "Alger / Au Train / M-28",
+    "rejectedAsLayer": "Boondocking / Dispersed or Overnight Parking",
+    "rejectionType": "boat_launch_parking / later_reported_no_overnight_parking",
+    "rejectionStrength": "official_boat_access_and_reported_posting",
+    "currentDecision": "REJECT / DO NOT IMPORT AS ACTIVE AS SUBMITTED",
+    "canReopen": true,
+    "reopenIf": [
+      "Current written Forest Service approval expressly allowing vehicle overnight stays at this exact lot and superseding reported posting"
+    ],
+    "sourceSummary": "Official Forest Service identifies this as its boat ramp; the April 29, 2026 DNR fishing report confirms boating access only. Two dated Campendium reviews report one and two nights in July–August 2020, but a June 25, 2021 reviewer subsequently observed No Overnight Parking signage. The locator is the boat-launch lot, not a campsite. Current sign condition was not independently observed.",
+    "coordinate": {
+      "lat": 46.446708,
+      "lng": -86.887345
+    },
+    "coordinateSource": "Campendium boat launch parking POI, retained for exclusion only",
+    "sourceUrls": [
+      "https://maps.campendium.com/us/au-train-mi/nature/brownstone-boat-launch",
+      "https://www.fs.usda.gov/detail/hiawatha/news-events/?cid=FSEPRD544554",
+      "https://content.govdelivery.com/accounts/MIDNR/bulletins/4150e89"
+    ],
+    "relatedActiveOrPendingRecord": "No corresponding Michigan active or pending campsite",
+    "lastCheckedVersion": "v23.1.193",
+    "notes": "Do not confuse this with Horseshoe Lake or any verified campground. No current formal prohibition order claimed."
   },
   {
     "id": "mi-v231168-alger-chatham-fairgrounds-2026-exhibitor-only-camping",
