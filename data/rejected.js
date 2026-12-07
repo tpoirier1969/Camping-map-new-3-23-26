@@ -14274,7 +14274,7 @@ window.CAMPING_REJECTED = [
     "sourceUrl": "https://content.govdelivery.com/accounts/MIDNR/bulletins/3e1d035",
     "relatedActiveOrPendingRecord": "Removed s305 in v23.1.127",
     "lastCheckedVersion": "v23.1.127",
-    "notes": "Avoid restoring without explicit current campground public overnight proof and a verified campsite coordinate."
+    "notes": "Avoid restoring without explicit current campground public overnight proof and a verified campsite coordinate. Verified 2026-12-07: DNR March 12 minutes state the former campground and launch remain out of use due to property sale and lack of an agreement. https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Boards/EUPCAC/Minutes/EUPCAC-2026-March-12-Meeting-Minutes-FINAL.pdf#page=4 EGLE December 3 notice describes a dam risk-reduction permit application and December 9 information session, not a reopening. https://www.michigan.gov/egle/newsroom/press-releases/2026/12/03/au-train-dam-info-session"
   },
   {
     "id": "mi-v231128-reject-davis-bridge-dayuse",
