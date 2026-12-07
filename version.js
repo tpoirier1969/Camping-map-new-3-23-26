@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.199";
-window.CAMPING_APP_BUILD = "mi-alger-piro-winter-access";
-window.CAMPING_DATA_VERSION = "v23.1.199";
-window.CAMPING_DATA_BUILD = "mi-alger-piro-winter-access";
-window.CAMPING_VERSION = "v23.1.199";
+window.CAMPING_APP_VERSION = "v23.1.200";
+window.CAMPING_APP_BUILD = "mi-alger-coalwood-location-proof";
+window.CAMPING_DATA_VERSION = "v23.1.200";
+window.CAMPING_DATA_BUILD = "mi-alger-coalwood-location-proof";
+window.CAMPING_VERSION = "v23.1.200";
 window.CAMPING_BUILD = {
-  version: "v23.1.199",
-  build: "mi-alger-piro-winter-access",
-  dataVersion: "v23.1.199",
-  dataBuild: "mi-alger-piro-winter-access",
+  version: "v23.1.200",
+  build: "mi-alger-coalwood-location-proof",
+  dataVersion: "v23.1.200",
+  dataBuild: "mi-alger-coalwood-location-proof",
   released: "2026-12-07",
-  label: "Clarify Pictured Rocks winter backcountry and Grand Sable boat access"
+  label: "Record Coalwood Trail access and camping lead evidence"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

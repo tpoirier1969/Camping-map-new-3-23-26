@@ -39408,28 +39408,33 @@ window.CAMPING_LEADS = [
     "name": "Coalwood Trail Dispersed Campsite (former s1092) — named claimed pond pull-in near Coalwood Trail",
     "countyRegion": "Alger County / Munising Township / east Coalwood Recreational ORV Trail / Wetmore southwest of Shingleton",
     "leadType": "retired_existing_active_exact_campsite_community_reports_and_USFS_legal_site_geometry_review",
-    "likelyLayer": "Boondocking / Dispersed only after 3 independent same-specific-site original reports OR controlling USFS site/area permission, actual nonproxy camp spot position, fire and forest orders checked",
-    "status": "one_original_first_person_visit_report_only_no_overnight_confirmation",
-    "priority": "High — preserve legitimate site lead and rescue exact legal camp position",
+    "likelyLayer": "Community Reported Boondocking / Dispersed only if two independent firsthand stays identify the same lawful pad (third if needed), or proven official site designation and access.",
+    "status": "federal_land_and_nearest_route_resolved_exact_pad_and_overnight_unverified",
+    "priority": "Hold until separate footprint, direct approach, and usage are independently documented; not a map pin.",
     "coordinate": {
       "lat": 46.36429086,
       "lng": -86.5648994
     },
-    "coordinateConfidence": "Historic map s1092 point copied from The Dyrt; independently not verified as a permitted overnight space, tent pad or existing fire ring. Near a small pond; proximity to water triggers USFS 50-ft restriction unless specifically excepted.",
-    "sourceType": "The Dyrt original independent reviewer Brad W, visited August 2024 (one original observation, mosquitoes beside a small pond); Dyrt syndicated pages and TheOutdoorsApp/campinginusa repeats are copies, NOT independent original reports.",
+    "coordinateConfidence": "Historical directory guide only. The exact coordinate is in a wooded area near a visible spur in 2022 aerials, not a verified tent pad or legal vehicle approach.",
+    "sourceType": "The Dyrt firsthand visit (August 2024), current USFS land tenure and designated-road/trail geometry, Michigan NAIP 2022, and USGS mapped waters.",
     "sourceDate": "2024-08-10",
     "sourceUrl": "https://thedyrt.com/camping/michigan/dispersed-camping-off-coalwood-trail",
     "sourceUrls": [
       "https://thedyrt.com/camping/michigan/dispersed-camping-off-coalwood-trail",
       "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest",
-      "https://www.anyplaceamerica.com/directory/mi/alger-county-26003/trails/coalwood-recreational-trail-2098029/"
+      "https://www.anyplaceamerica.com/directory/mi/alger-county-26003/trails/coalwood-recreational-trail-2098029/",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/110029",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20973049",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/2/7010631",
+      "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12/6929384",
+      "https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer"
     ],
-    "blocker": "One Dyrt eyewitness describes mosquitoes near a small pond, but does not expressly attest sleeping overnight at the pin. No other genuinely independent SAME SITE original overnight camper account or officially designated campground, site-specific exception or legal dispersed spot established. 2016 USFS Order R910-16-10 currently listed with no end date forbids dispersed camping within 50 ft of water except as otherwise posted; named Coalwood is an ORV trail, not itself a federally designated campsite. The site point's position relative to forest ownership, road right-of-way, water and posted closure is unknown.",
-    "nextAction": "Contact USFS Munising Ranger District 906-387-2512 about the reported 46.36429086,-86.5648994 camp pull-in; obtain official current MVUM/land/road, posted orders, minimum 50-ft water setback and off-trail exact camp point; separately obtain at least 3 independent genuine same-location camper original reports. A separate general Hiawatha dispersed-use rule does not license a pondside campsite or ORV trail right-of-way.",
+    "blocker": "The directory locator is on Forest Service parcel 110029, about 45 m from mapped FR 2496 Norbranch and 277 m from designated seasonal trail 3177. FR 2496 is mapped year-round, native surface/high clearance; the short visible turn-in was not separately present in the motor use layers. Closest mapped wetland polygon is about 147 m away, not proof of the distance to the small pond described in the review. Original reviewer describes a visit, not sleeping here; no independent exact-pad overnight reports.",
+    "nextAction": "Hold off-map until a separately identifiable lawful pad and its authorized turn-in are supported by current site-specific proof, and two independent firsthand overnight accounts corroborate the same pad (or verified official designation). Check the actual water edge and any posted conditions. Do not equate the ORV trail, FR 2496, or the roadside opening with a campsite.",
     "relatedActiveOrPendingRecord": "Previously active MI.js s1092 retired v23.1.171, no Needs Verification/active proxy; no effect on designated campgrounds",
-    "lastCheckedDate": "2026-11-04",
-    "lastCheckedVersion": "v23.1.171",
-    "notes": "Do not call this disproven or closed: one real firsthand visitor report is a lead, not automatic reject. Generic Dyrt roundup articles, mirrored listings and cell signal checks are not independent overnight accounts. No camping pin at unvalidated precise site. Record-only until exact overnight legality or 3 independent original same-spot campers plus no conflicting order."
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.200",
+    "notes": "Do not call this closed or disproven: a firsthand visit and federal land make this a lead. Do not transfer nearby Hickey or Mosquito Pond reviews. Aerial imagery and generalized water geometry cannot establish the overnight footprint, water setback, or authority to drive a spur."
   },
   {
     "id": "mi-v231176-alger-onota-tyoga-laughing-whitefish-order43-scope",
