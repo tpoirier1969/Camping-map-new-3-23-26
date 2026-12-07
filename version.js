@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.196";
-window.CAMPING_APP_BUILD = "mi-alger-kingston-lake-access";
-window.CAMPING_DATA_VERSION = "v23.1.196";
-window.CAMPING_DATA_BUILD = "mi-alger-kingston-lake-access";
-window.CAMPING_VERSION = "v23.1.196";
+window.CAMPING_APP_VERSION = "v23.1.197";
+window.CAMPING_APP_BUILD = "mi-alger-hovey-navigation";
+window.CAMPING_DATA_VERSION = "v23.1.197";
+window.CAMPING_DATA_BUILD = "mi-alger-hovey-navigation";
+window.CAMPING_VERSION = "v23.1.197";
 window.CAMPING_BUILD = {
-  version: "v23.1.196",
-  build: "mi-alger-kingston-lake-access",
-  dataVersion: "v23.1.196",
-  dataBuild: "mi-alger-kingston-lake-access",
+  version: "v23.1.197",
+  build: "mi-alger-hovey-navigation",
+  dataVersion: "v23.1.197",
+  dataBuild: "mi-alger-hovey-navigation",
   released: "2026-12-07",
-  label: "Clarify Kingston Lake fee, site limits, and conflicting ORV access guidance"
+  label: "Clarify Hovey Lake directions, wrong turn, vault toilet, and drinking water"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

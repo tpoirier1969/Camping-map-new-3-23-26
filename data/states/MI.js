@@ -6116,8 +6116,8 @@ window.CAMPING_STATE_DATA['MI'] = [
     "layerLabel": "Rustic / Primitive",
     "cost": "No fee",
     "showers": "No",
-    "access": "Follow the USFS-recommended M-94 → Buckhorn/FR 2254 → FR 2473 → FR 2367 route in season. Forest Service mapping shows the short final dirt spur FR 2367 and middle segment of gravel FR 2473 open year-round, but adjoining FR 2473 sections are mapped April 1–November 30. The Buckhorn turn is near the north seasonal boundary; check with the ranger district or posted signs before attempting the route December–March. Oakwood Horse Trail parking is separate and is not an overnight campground.",
-    "amenities": "Four primitive sites with tables and fire rings. The Forest Service’s dedicated facility fields list no restrooms and no potable water, although its overview says otherwise. Bring drinking water and plan to be self-contained.",
+    "access": "From M-28, follow M-94 southwest 6.4 mi to Buckhorn/FR 2254; go 4 mi to FR 2473 (Hovey Lake Road), turn south for 0.5 mi, then turn west onto FR 2367. Do not take the Blueberry Lane/Trail shortcut suggested by some navigation apps. The final FR 2367 spur and a middle segment of FR 2473 are mapped year-round, but adjoining FR 2473 sections are mapped April 1–November 30. The Buckhorn turn is near the seasonal boundary; check signs and the ranger district before winter travel. Oakwood Horse Trail parking is separate, not the campground.",
+    "amenities": "Four primitive sites with tables and fire rings. The Forest Service lists a vault toilet; its dedicated water field says no potable water, despite the overview. Bring drinking water; facilities are not maintained in the off-season.",
     "trailheads": "water access, fishing, paddling, and shoreline time nearby",
     "season": "USFS lists the site open but not maintained Columbus Day through May 15. Final spur’s year-round designation does not guarantee the whole driving approach, plowing, or passability; check seasonal road restrictions before travel.",
     "reviewSummary": "No-fee rustic four-site Forest Service campground, not modern hookups or the neighboring equine trailhead. Confirm access and plan to be self-contained.",
@@ -6127,16 +6127,16 @@ window.CAMPING_STATE_DATA['MI'] = [
     "costSourceName": "U.S. Forest Service",
     "costSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/hovey-lake-campsites",
     "costNeedsReview": false,
-    "popupNote": "Four no-fee sites. Do not count on winter drive-in access, drinking water, or toilets.",
-    "verificationNotes": "2026-10-27 official USFS campsite-specific description, four sites, free fee, forest-road directions and published coordinates. Supersedes duplicate s411 Hovey Lake Campground (incorrect local/modern classification). Separate s252 equine trailhead remains a distinct unresolved community-reported case. The current USFS riding policy limits horse camping to designated sites along Pine Marten Run and the Bay de Noc–Grand Island Trail. Oakwood’s facility page gives separate trailhead parking directions; that parking is not a campground record. Former s252 stays off the map; non-equestrian overnight use at the trailhead still unverified. 2026-12-07: MVUM objects 20966524 and 20981179 seasonal on either side of short year-round FR 2473 object 20973744; campground spur FR 2367 object 20975503 also year-round. TIGER Buckhorn junction approximately 41 m north of the MVUM break, close enough to flag winter driving without asserting a field-verified gate. USFS General Information is not maintained Columbus Day–May 15; its structured facility fields and overview conflict on toilets/water.",
+    "popupNote": "Four no-fee sites. Route via FR 2473 and FR 2367, not Blueberry Lane/Trail. Bring drinking water and check winter access.",
+    "verificationNotes": "2026-10-27 official USFS campsite-specific description, four sites, free fee, forest-road directions and published coordinates. Supersedes duplicate s411 Hovey Lake Campground (incorrect local/modern classification). Separate s252 equine trailhead remains a distinct unresolved community-reported case. The current USFS riding policy limits horse camping to designated sites along Pine Marten Run and the Bay de Noc–Grand Island Trail. Oakwood’s facility page gives separate trailhead parking directions; that parking is not a campground record. Former s252 stays off the map; non-equestrian overnight use at the trailhead still unverified. 2026-12-07: MVUM objects 20966524 and 20981179 seasonal on either side of short year-round FR 2473 object 20973744; campground spur FR 2367 object 20975503 also year-round. TIGER Buckhorn junction approximately 41 m north of the MVUM break, close enough to flag winter driving without asserting a field-verified gate. USFS General Information is not maintained Columbus Day–May 15; its dedicated Water field contradicts the overview, while both currently affirm toilets (vault). Two separate traveler accounts warn the Blueberry Lane/Trail shortcut does not lead to the campground; the Forest Service lists the numbered road approach. No general status asserted for Blueberry Lane/Trail.",
     "exactCampsiteLocation": false,
     "dataCorrectionFile": "data/states/MI.js",
-    "dataCorrectionVersion": "v23.1.194",
+    "dataCorrectionVersion": "v23.1.197",
     "dataCorrectionDate": "2026-12-07",
     "verificationStatus": "verified-official-usfs-v23.1.156",
     "sourceName": "USDA Forest Service — Hovey Lake Campsites",
     "sourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/hovey-lake-campsites",
-    "locationPrecision": "Official USFS campground-area latitude/longitude 46.2905, -86.7006; not an individual pad.",
+    "locationPrecision": "Existing campground-area locator; current Forest Service page lists a different area point (46.288664, -86.698777). Not an individual campsite or a navigation waypoint.",
     "sourceEvidenceUrls": [
       "https://www.fs.usda.gov/r09/hiawatha/recreation/hovey-lake-campsites",
       "https://www.fs.usda.gov/r09/hiawatha/recreation/opportunities/horse-riding-and-camping",
@@ -6145,7 +6145,9 @@ window.CAMPING_STATE_DATA['MI'] = [
       "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20973744",
       "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20975503",
       "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20981179",
-      "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/8/2988721"
+      "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/8/2988721",
+      "https://maps.campendium.com/us/munising-mi/camping-rv/hovey-lake-campground",
+      "https://www.takethetruck.com/blog/free-camping-michigan-up"
     ]
   },
   {

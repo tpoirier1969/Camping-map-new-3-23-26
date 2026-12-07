@@ -206,6 +206,7 @@ window.CAMPING_STATES_MANIFEST = {
     ],
     "notes": [
       "v23.1.196: Corrected Kingston Lake specific fee and conflicting ORV access guidance; 811 Michigan active.",
+      "v23.1.197: Hovey s412 route warning and corrected vault toilet/no potable water; Michigan site count unchanged.",
       "v23.1.195: Clarified Hurricane River and Twelvemile Beach reservations, access, season and fees; 811 Michigan active.",
       "v23.1.194: Clarified Hovey Lake's seasonal approach, maintenance and conflicting service information; 811 Michigan active.",
       "v23.1.193: Added separate licensed, bookable Paddler’s Village private campground in Christmas; 811 Michigan active.",
