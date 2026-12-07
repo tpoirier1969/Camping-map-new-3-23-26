@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.200";
-window.CAMPING_APP_BUILD = "mi-alger-coalwood-location-proof";
-window.CAMPING_DATA_VERSION = "v23.1.200";
-window.CAMPING_DATA_BUILD = "mi-alger-coalwood-location-proof";
-window.CAMPING_VERSION = "v23.1.200";
+window.CAMPING_APP_VERSION = "v23.1.201";
+window.CAMPING_APP_BUILD = "mi-alger-chamberlain-spur-g-guide";
+window.CAMPING_DATA_VERSION = "v23.1.201";
+window.CAMPING_DATA_BUILD = "mi-alger-chamberlain-spur-g-guide";
+window.CAMPING_VERSION = "v23.1.201";
 window.CAMPING_BUILD = {
-  version: "v23.1.200",
-  build: "mi-alger-coalwood-location-proof",
-  dataVersion: "v23.1.200",
-  dataBuild: "mi-alger-coalwood-location-proof",
+  version: "v23.1.201",
+  build: "mi-alger-chamberlain-spur-g-guide",
+  dataVersion: "v23.1.201",
+  dataBuild: "mi-alger-chamberlain-spur-g-guide",
   released: "2026-12-07",
-  label: "Record Coalwood Trail access and camping lead evidence"
+  label: "Record distinct Chamberlain Road guide without adding a campsite pin"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

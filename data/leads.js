@@ -39877,5 +39877,29 @@ window.CAMPING_LEADS = [
     "nextAction": "Leave off-map unless the operator publishes an authoritative camping entrance and actual active access, then confirm exact county in queue order. Do not infer or obtain the host's hidden location.",
     "lastCheckedDate": "2026-12-07",
     "lastCheckedVersion": "v23.1.198"
+  },
+  {
+    "id": "mi-20261207-alger-hanley-spur-g-chamberlain-directory-guide",
+    "state": "MI",
+    "name": "Chamberlain Road Dispersed — FR 2251G directory guide",
+    "countyRegion": "Alger County / south of Wetmore / Hiawatha National Forest",
+    "leadType": "exact_directory_guide_without_independent_overnight_reports",
+    "likelyLayer": "Community Reported Boondocking / Dispersed only if a legal pad is verified",
+    "status": "source_locator_at_mapped_spur_no_overnight_or_pad_proof",
+    "priority": "Low — no exact firsthand stay verified",
+    "sourceUrl": "https://thedyrt.com/camping/michigan/chamberlain-road-dispersed-hiawatha-nf",
+    "sourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/109379",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20973276",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20973972",
+      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.6044,46.3467,-86.6012,46.3486&bboxSR=4326&imageSR=4326&size=820,640&format=png&f=image",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Directory locator 46.34768375564928,-86.60281208131694 is a spur approach, not a campsite or navigation point.",
+    "blocker": "The Dyrt has zero camper reviews, and a Facebook search snippet about staying somewhere on Chamberlain Road is inaccessible for original context and cannot place one pad. The point is on Forest Service surface polygon 109379, about 0.45 m from mapped FR 2251G and 8.3 m from FR 2251. Aerial imagery shows a northbound spur leaving the main road, not an identified campsite. Year-round mapped motor use of the roads is not a campsite designation, plowing assurance, or evidence the native spur is suitable for large rigs.",
+    "nextAction": "Keep off-map until an identifiable legal camping footprint and approach, onsite/setback restrictions, and independent same-pad overnight stays are documented. Do not restore or associate the distant FreeCampsites 119170 alias and Hickey Marsh guide s385.",
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.201"
   }
 ];
