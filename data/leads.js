@@ -39501,15 +39501,20 @@ window.CAMPING_LEADS = [
       "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/5/644",
       "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/0",
       "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0",
-      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+      "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Shingleton/2020/Shi102_comp_info.pdf#page=29",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/3/29326",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/0/5723",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0/8225"
     ],
     "coordinate": null,
     "coordinateConfidence": "Official forest management area geometry is not an overnight footprint, entrance or route to a campsite. No position published.",
     "blocker": "DNR report printed August 3, 2026 for entry year 2028 records use of several informal sites near this reach and sandy two-tracks, but no individual site, marked approach or rig suitability. Nearby management land includes private parcels; the nearest inventory state forest campground guide is about 8.0 km away from the compartment boundary, a preliminary distance check only. Posted status and exact parcel ownership/access remain unverified.",
     "nextAction": "Find a current agency-identified camp footprint or qualifying independently attributed same-spot overnight reports; confirm that the precise off-road footprint is on eligible land and that the connecting public road is open, suitable and lawful. Check site postings, camper-size constraints and one-mile State Forest Campground setback. Never use the river, forest boundary, approach road, parking or nearby state land as a substitute pin.",
     "relatedActiveOrPendingRecord": "No same-name record or exact overnight footprint in active, pending or rejected. Separate earlier coastal compartment 41101 and Blind Sucker developed campgrounds are not this location.",
-    "lastCheckedDate": "2026-12-06",
-    "lastCheckedVersion": "v23.1.188"
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.202",
+    "relatedLowerReachFinding": "Distinct lower reach in compartment 41102: the 2018 inventory describes past camping at Stand 411, mapped inside an active state forestry parcel at the end of a poor native-surface forest access route. Current imagery does not separate a usable camping bay from the turnaround. Do not transfer this source or any coordinates to compartment 41103 or equate it with the unlocated reports south of H-58."
   },
   {
     "id": "mi-20261206-alger-evelyn-east-293070-roadside-camping-claim",
@@ -39901,5 +39906,30 @@ window.CAMPING_LEADS = [
     "nextAction": "Keep off-map until an identifiable legal camping footprint and approach, onsite/setback restrictions, and independent same-pad overnight stays are documented. Do not restore or associate the distant FreeCampsites 119170 alias and Hickey Marsh guide s385.",
     "lastCheckedDate": "2026-12-07",
     "lastCheckedVersion": "v23.1.201"
+  },
+  {
+    "id": "mi-20261207-alger-freds-pond-historical-41142",
+    "state": "MI",
+    "name": "Fred’s Pond — historical dispersed camping report",
+    "countyRegion": "Alger County / Shingleton Forest Management Unit, compartment 41142 / T48N R15W",
+    "leadType": "historical_use_exact_location_unverified",
+    "likelyLayer": "Boondocking / Dispersed if current public access is verified",
+    "status": "needs_verification",
+    "priority": "Low — named historical use, exact site unlocated",
+    "sourceType": "Michigan DNR original forest compartment field inventory and current U.S. Geological Survey hydrography",
+    "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Shingleton/2022/shi142_comp_info.pdf#page=2",
+    "relatedSourceUrls": [
+      "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Shingleton/2022/shi142_comp_info.pdf#page=3",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/5/683",
+      "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12",
+      "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "The exact pond and camp footprint are unlocated. No pond center, compartment centroid or road point is a campsite coordinate.",
+    "blocker": "The 2022-entry packet printed in 2020 documents past dispersed camping at Fred’s Pond. It does not identify the pond on the accompanying map. No waterbody carries that name in the current USGS query, and 17 local lakes or ponds in the query envelope are unnamed. Current access, parcel, postings and exact setback have not been established.",
+    "nextAction": "Reopen only with a labeled local map or a firsthand record identifying the same pond and the actual overnight site. Then verify legal public land, continuous vehicle access, the state forest campground setback, conditions and postings.",
+    "relatedActiveOrPendingRecord": "Not the rejected Adams Trail snowmobile parking lot, a proposed Kingston Lake site, or the separate Sucker River leads.",
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.202"
   }
 ];

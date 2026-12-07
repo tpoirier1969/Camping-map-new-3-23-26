@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.201";
-window.CAMPING_APP_BUILD = "mi-alger-chamberlain-spur-g-guide";
-window.CAMPING_DATA_VERSION = "v23.1.201";
-window.CAMPING_DATA_BUILD = "mi-alger-chamberlain-spur-g-guide";
-window.CAMPING_VERSION = "v23.1.201";
+window.CAMPING_APP_VERSION = "v23.1.202";
+window.CAMPING_APP_BUILD = "mi-alger-historic-dispersed-leads";
+window.CAMPING_DATA_VERSION = "v23.1.202";
+window.CAMPING_DATA_BUILD = "mi-alger-historic-dispersed-leads";
+window.CAMPING_VERSION = "v23.1.202";
 window.CAMPING_BUILD = {
-  version: "v23.1.201",
-  build: "mi-alger-chamberlain-spur-g-guide",
-  dataVersion: "v23.1.201",
-  dataBuild: "mi-alger-chamberlain-spur-g-guide",
+  version: "v23.1.202",
+  build: "mi-alger-historic-dispersed-leads",
+  dataVersion: "v23.1.202",
+  dataBuild: "mi-alger-historic-dispersed-leads",
   released: "2026-12-07",
-  label: "Record distinct Chamberlain Road guide without adding a campsite pin"
+  label: "Preserve historical Alger camping leads without adding map pins"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

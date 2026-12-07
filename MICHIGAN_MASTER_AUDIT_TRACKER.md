@@ -8,11 +8,11 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-07 Alger firsthand trip reports reconciled against current terms; runtime v23.1.201, base main `8a11e85735b6e638adeb3a9c373eb910b57d79fb`. **811 actual MI active**, 5 pending, 2,053 leads, 827 rejected, 0/83 counties complete.
+**Last confirmed:** 2026-12-07 Alger historic dispersed leads integrated; runtime v23.1.202, base main `5786fb97245d2f8a52cf8b8a00dd96fda9ccf67b`. **811 actual MI active**, 5 pending, 2,054 leads, 827 rejected, 0/83 counties complete.
 **Current geographic lock:** Alger OPEN.
 **Binding NEXT geographic queue:** **Alger → Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Lower Peninsula follows, beginning Lake → Oceana.
-**Latest integration:** Tracker only. Matched the historic lower Sucker River campsite note to a state-owned stand and current rough access road; a separate usable pad and current permission remain unconfirmed.
-**Next safe action:** Distinguish the Sucker River lower-turnaround lead from any separately documented H-58 camps and verify the full approach and a usable off-road pad before mapping. Fred’s Pond remains unlocated. December 9 EGLE remains a concrete Au Train follow-up only.
+**Latest integration:** One unmapped historical Fred’s Pond lead; added lower-reach cross-reference to the existing Sucker River lead. No new or moved pin. Both are parked until current exact evidence.
+**Next safe action:** Rotate to a distinct Alger source or substantive closure check. Do not repeat searches for Fred’s Pond or the lower Sucker River turnaround without new exact location or access evidence. December 9 EGLE remains a concrete Au Train follow-up only.
 
 ### Low-context execution contract
 
@@ -1404,3 +1404,7 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 * [DNR road 8225](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0/8225) crosses the stand and ends at the river edge. Agency codes mean state-owned Forest Access Route, native dirt, poor condition, open in the inventory with no recorded seasonal dates. Georeferenced imagery confirms a narrow track and some open ground; it does not establish a separate usable camping bay, quality or clearance, current signs, or continuous lawful drive-in access from a public approach. Do not recommend the road end for camping or use its centroid as a pin.
 * TinyFish Search yielded an [ADV Rider thread](https://advrider.com/f/threads/upat-this-summer-any-suggestions-or-advice.1793655) mentioning three purported locations south of H-58. TinyFish Fetch timed out and the alternate direct web view could not access the original post, so no independent firsthand overnight use, same-spot claim, or coordinate accepted. TinyFish retrieved the [DNR trout access sheet](https://michigandnr.com/publications/pdfs/ArcGISOnline/StoryMaps/fish_troutTrails/PDFs/TT2016020.pdf), which describes shoulder parking for fishing at Old Seney Road Bridge, not overnight access or evidence that the bridge is this stand. No Agent run or outreach.
 * All six Michigan runtime files and current pending/lead/rejected data checked. No new site/coordinate or change to the broad 41103 lead; 811 MI active / 5 pending / 2,053 leads / 827 rejects, runtime v23.1.201; Alger OPEN. Next evidence: current posted access or named road continuity and clearly separate usable off-road overnight footprint; distinguish from the reported H-58 sites and the fishing shoulder. Historic use and exact public-land geometry do not alone make a current drivable campsite.
+
+## v23.1.202 — Alger historical boondocking lead reconciliation
+
+* Added `mi-20261207-alger-freds-pond-historical-41142` to the original lead ledger without coordinates. Cross-referenced the distinct lower Sucker River Stand 411 in the existing 41103 lead, without changing its own location or treating the two reaches as one campsite. Sources, land/road checks, and unresolved blockers are recorded in the prior two entries. No active, pending, rejected, or campsite coordinate changes. Counts: 811 active / 5 pending / 2,054 leads / 827 rejected. Alger stays OPEN.
