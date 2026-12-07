@@ -39790,5 +39790,55 @@ window.CAMPING_LEADS = [
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.193",
     "notes": "TinyFish Search located the named listing, Fetch read the two original accounts; secondary directory repeats the coordinate but supplies no independent firsthand evidence. No matching name or position in six Michigan inputs or investigation layers; closest active camping point with parsed coordinates was Au Train Beach, roughly 5.9 km away."
+  },
+  {
+    "id": "mi-20261207-alger-hickey-creek-fork-2509a",
+    "state": "MI",
+    "name": "Hickey Creek Dispersed — FR 2509/2509A fork candidate",
+    "countyRegion": "Alger County / Shingleton–Wetmore / Hiawatha National Forest",
+    "leadType": "exact_directory_guide_without_independent_overnight_reports",
+    "likelyLayer": "Community Reported Boondocking / Dispersed only if an eligible pad is verified",
+    "status": "source_locator_xref_complete_exact_pad_and_stays_unverified",
+    "priority": "Low — no source-attributed overnight stay at this locator",
+    "sourceUrl": "https://thedyrt.com/camping/michigan/hickey-creek-dispersed-hiawatha-nf",
+    "sourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/114312",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20977406",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20968124",
+      "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/8/8071536",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.51725,46.37045,-86.51442,46.37217&bboxSR=4326&imageSR=4326&size=900,800&format=jpg&f=image",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Published audit locator 46.37130006,-86.51585841 is near a mapped fork, not a campsite or navigation point.",
+    "blocker": "TinyFish Fetch returned directory description but no attributable overnight account. USFS parcel 114312; Mapped year-round FR 2509A and FR 2509 are 10.9 m and 12.2 m away, each high clearance/native. Census local road geometry is about 1.6 m away and imagery shows multiple connecting tracks, not a separate verified camp pad. Existing Hickey Marsh s385 is a corridor guide 2.08 km away; its reviews do not transfer. Simons Bluff rejected turnaround is about 747 m away and This is far enough is about 500 m away.",
+    "nextAction": "Require independent same-pad overnight evidence and proof of a separate lawful camping footprint, water setback and designated vehicle route. Current gates or posted conditions not verified; no rig-fit recommendation.",
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.193"
+  },
+  {
+    "id": "mi-20261207-alger-mosquito-pond-m38c",
+    "state": "MI",
+    "name": "Mosquito Pond Dispersed — M38C shore candidate",
+    "countyRegion": "Alger County / Shingleton–Wetmore / Hiawatha National Forest",
+    "leadType": "exact_directory_guide_without_independent_overnight_reports",
+    "likelyLayer": "Community Reported Boondocking / Dispersed only if an eligible pad is verified",
+    "status": "source_locator_xref_complete_exact_pad_and_stays_unverified",
+    "priority": "Low — no source-attributed overnight stay at this locator",
+    "sourceUrl": "https://thedyrt.com/camping/michigan/mosquito-pond-dispersed-hiawatha-nf",
+    "sourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/115487",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20976781",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20968124",
+      "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12/488773",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.5113,46.3731,-86.509407,46.3743674&bboxSR=4326&imageSR=4326&size=820,790&format=jpg&f=image",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Published audit locator 46.3737337,-86.5103535 is not a surveyed campsite or navigation point.",
+    "blocker": "TinyFish Fetch returned a directory shore description without an attributable overnight stay. Locator is on USFS parcel 115487, about 6.4 m from distinct year-round high-clearance/native Spur M38C and 40.1 m from FR 2509. Imagery shows nearby openings and a variable vegetated/wet shoreline. USGS mapped pond polygon 488773 is about 32 m from the guide point, not from an identified camp pad; flags neither compliance nor a closure. Approximately 502 m from the separately named Hickey fork; not independently corroborated by that listing.",
+    "nextAction": "Require two independent stays at one defensibly located pad, check actual shoreline/setback and any posted exception or restriction, and confirm a continuous authorized approach beyond route-map proximity. Do not publish a shoreside proxy.",
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.193"
   }
 ];
