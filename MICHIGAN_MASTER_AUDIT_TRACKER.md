@@ -8,11 +8,11 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-07 Alger Pictured Rocks winter permit and Grand Sable Lake boat-access check, v23.1.199; base main `080e43b1b93c9e97a38fa4491563ceffb93d414b`. **811 actual MI active**, 5 pending, 2,052 leads, 827 rejected, 0/83 counties complete.
+**Last confirmed:** 2026-12-07 Alger Indian River Bar Lake named source check, v23.1.199, audited main `1a36b0cfb939d9ca036dd1dc37b6c6ebeffa392f`. **811 actual MI active**, 5 pending, 2,052 leads, 827 rejected, 0/83 counties complete.
 **Current geographic lock:** Alger OPEN.
 **Binding NEXT geographic queue:** **Alger → Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Lower Peninsula follows, beginning Lake → Oceana.
-**Latest integration:** Updated two existing Pictured Rocks records; no added campsite, altered coordinate, or ledger change.
-**Next safe action:** Pursue independent legal-overnight and route proof for a different named Alger lead. Keep Horseshoe and Tyoga blocked pending their exact existing conditions. Use the December 9 EGLE follow-up only for concrete Au Train access implications.
+**Latest integration:** Two earlier Pictured Rocks access edits remain live. A named Forest Service canoe-trail map was located for Bar Lake, but the original attachment could not be read. No pin or ledger change this pass.
+**Next safe action:** Keep Bar Lake and Fish Lake Island off the map until the actual Forest Service trail map symbols and site geometry can be verified. Seek proof for a different named Alger lead rather than repeat the same attachment checks. Horseshoe and Tyoga remain blocked; December 9 EGLE is for concrete Au Train access implications only.
 
 ### Low-context execution contract
 
@@ -1351,3 +1351,10 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 
 * **Verified:** [NPS winter camping](https://www.nps.gov/places/winter-camping-piro.htm) allows designated backcountry sites only, with a reservation and permit, and prohibits overnight camping in parking lots and dispersed winter camping. [NPS winter road rules](https://www.nps.gov/piro/planyourvisit/winter-road-closures.htm) limit unplowed park roads to snowmobiles December 1–March 31 and distinguish the short Grand Marais ski-trailhead approach. [Exact Recreation.gov unit 654389](https://www.recreation.gov/camping/campsites/654389) requires a boat. Reservation availability is not proof of the ramp or ice conditions.
 * **Method and disposition:** TinyFish Search/Fetch and direct first-party source cross-check; no Agent or outreach. Updated the existing backcountry system reference and Grand Sable Lake Boat-In site. No new legal drive-in spot, no coordinate/layer changes, 811 active / 5 pending / 2,052 leads / 827 rejected; Alger stays OPEN.
+
+
+## 2026-12-07 UTC — Alger Indian River Bar Lake: exact canoe trail map located, attachment unavailable
+
+* **Named primary-record locator:** [Forest Service RFQ 12444526Q0039](https://sam.gov/opp/2e220eb6852f48429e4049742b86d9fc/view), public June 2026 procurement for Indian River Canoe Trail Clearing; document title **C04_Attachment 3 - Maps.pdf**, 69 KB, verified in [the public archival index](https://govtribe.com/file/government-file/c04-attachment-3-maps-dot-pdf). The solicitation is not an access authorization. TinyFish Search/Fetch located the corridor, direct notice and attachment index; SAM's attachment console remained loading and a second public mirror returned 403. The original map symbols were not inspected. Do not cite machine summaries as proof of any camping mode. No site outreach or agent.
+* **Independence check:** Original [Michigan DNR Technical Report 81-4](https://michigandnr.com/publications/pdfs/DNRFishLibrary/TechnicalReports/TR81-4.pdf) verifies historical canoe traffic downstream of Widewaters and includes watershed mapping, not the exact Bar Lake camping approach. Generic directory routes and [the Council Lake portage](https://www.recreation.gov/camping/campgrounds/233210) do not identify the exact Bar Lake site as a drive-in or canoe-only site. No same-site firsthand overnight evidence found.
+* **Disposition and QA:** Retain existing Bar Lake lead `mi-20261206-alger-usfs-camp-area-19325` and separate Fish Lake Island lead. Reopen only with the actual legible attachment or independently posted site-and-mode proof, and validate footprint/route before promoting. Keep 811 active / 5 pending / 2,052 leads / 827 rejected, same runtime v23.1.199, Alger OPEN; tracker only.
