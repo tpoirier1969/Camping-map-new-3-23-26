@@ -8,11 +8,11 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-07 Kingston Lake fee and ORV access conflict, v23.1.196, base 153791691df3881c056ae01756ac53f3bd33f806. **811 actual MI active**, 5 pending, 2,051 leads, 826 rejected, 0/83 counties complete.
+**Last confirmed:** 2026-12-07 Alger boundary and near-neighbor QA, v23.1.198, audited main 66621f35ac4e3435c4dcd731b0475b996b01d00c. **811 actual MI active**, 5 pending, 2,052 leads, 827 rejected, 0/83 counties complete.
 **Current geographic lock:** Alger OPEN.
 **Binding NEXT geographic queue:** **Alger → Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Lower Peninsula follows, beginning Lake → Oceana.
-**Latest integration:** No pins. Corrected Kingston Lake s466’s exact fee and warned that two DNR publications disagree on campground-to-trail ORV access. Sand River cabin is not a campground.
-**Next safe action:** Advance a distinct mainland/non-license proof gap or the county coverage matrix. Check the EGLE follow-up after December 9 only for concrete new Au Train access implications.
+**Latest integration:** Nawakwa Lake public boat launch has no verified campground designation; one reject, no pins. Alger boundary recheck confirmed 70 campsite records and two regional reference/rule rows, no duplicate campsite pairs within 200 m.
+**Next safe action:** Resolve or explicitly park the remaining named Alger authority/access gaps before closeout. Check the EGLE follow-up after December 9 only for concrete Au Train access implications.
 
 ### Low-context execution contract
 
@@ -52,7 +52,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | County | Peninsula | TinyFish discovery | Official-source matrix | Active + ledgers duplicate review | Resolutions integrated | Final QA | County | Notes / evidence |
 |---|---|---|---|---|---|---|---|---|
 | Alcona | LP | — | — | — | — | — | OPEN |  |
-| Alger | UP | P | P | P | P | P | OPEN | Current v23.1.193 boundary QA: 72 in-boundary rows (70 site records and two regional rule/info rows), zero pending pins and no exact site-level duplicates. All 12 EGLE Alger licenses reconcile. Named non-license and access-limited opportunities still prevent a full county closeout. |
+| Alger | UP | P | P | P | P | P | OPEN | v23.1.198 refresh: 70 campsite records plus two regional markers, zero pending; eight near pairs checked as distinct. All 12 EGLE license rows reconcile. Named access and authority gates remain. |
 | Allegan | LP | — | — | — | — | — | OPEN |  |
 | Alpena | LP | — | — | — | — | — | OPEN |  |
 | Antrim | LP | — | — | — | — | — | OPEN |  |
@@ -1309,3 +1309,10 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 
 * [Directory claim](https://shorelinescout.com/michigan/alger/nawakwa-lake/) names no distinct campground, footprint, or firsthand overnight stay. [Michigan DNR facility A-02-009](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/11) is a state-owned boating access site with rules posted, one ramp lane and ten trailer stalls. [The state fisheries report](https://www.michigandnr.com/PUBLICATIONS/PDFS/ifr/ifrlibra/status/waterbody/2007-29.pdf#page=1) identifies the Sucker Lake Road approach from CR 703 and distinguishes historical club holdings. That report is not current parcel evidence. [Michigan R 299.923(d)](https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R+299.921+to+R+299.933.pdf&ReturnHTML=True) only permits camping at a designated campsite in a state-owned public access site. No designation found for the launch; open boating hours are not overnight permission. No finding about camping on the entire surrounding lake or forest.
 * TinyFish Search surfaced the conflicting claim and site-specific DNR source. Independent community searches found no actual stays for the same footprint; direct directory and agency records resolved the launch type. No Agent, outreach, coordinates in active maps or nearby-lot proxy. Add one reject to prevent a false pin: 811 active MI / 5 pending / 2,052 leads / 827 rejects. v23.1.198 unchanged; Alger OPEN.
+
+
+## 2026-12-07 UTC — Alger boundary and near-neighbor recheck
+
+* Recomputed the six Michigan inputs, unified version, pending and both ledgers against main `66621f35ac4e3435c4dcd731b0475b996b01d00c`. [Census county GEOID 26003](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1) and [county subdivisions](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1), including ring holes: 72 Alger active rows (70 campsite records and two regional information/rule markers), zero pending pins. By subdivision: Grand Island 23, Burt 21, Munising Township 16, Au Train 9, Rock River 2, Onota 1. The only co-location is the documented pair of regional markers, not campsites.
+* Tested pair distances through 200 m: eight campsite pairs, none duplicate. [Grand Island booking roster](https://www.recreation.gov/camping/campgrounds/10288329) lists Bermuda, Loon Call and Murray Bay Group as distinct; Gamefence, Hemlock and Hardwood as distinct; Little Dune 1 and 2 as distinct. [Pictured Rocks 2026 planner](https://www.nps.gov/piro/planyourvisit/upload/Backcountry_Travel_Planner_2026_508-2.pdf) distinguishes the Trappers Lake and Sevenmile individual/group areas. Measured close guide positions are not claims of tent-pad precision. Discovery not rerun: direct authoritative roster validation only, no TinyFish or outreach in this QA batch.
+* Non-active screen: 28 MI rows with Alger tag, with three mapped reference points actually in county; one row is expressly deferred to Delta and the Seney High Swamp private host footprint is withheld and unassigned to a county. Eighteen reject rows tag Alger (seven defined points inside boundary); these are audit rows, not all separate places. Forest Lake’s two historical rows retain one controlling decision. The counts are not a spatial total of undocumented opportunities. No changes to map, ledgers or version: 811 active MI / 5 pending / 2,052 leads / 827 rejects. Alger stays OPEN, 0/83 complete. Do not repeat duplicate QA without a changed baseline; the next geographic task is to resolve or explicitly park remaining evidence gates, not promote a suspect guide point.
