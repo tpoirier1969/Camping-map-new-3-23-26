@@ -14689,5 +14689,31 @@ window.CAMPING_REJECTED = [
     "lastCheckedDate": "2026-12-06",
     "lastCheckedVersion": "v23.1.188",
     "notes": "Moved original lead with stable ID. A separately evidenced lawful off-highway pull-in is a new opportunity, not a reason to use this unsafe pavement-edge coordinate. No disposition of other named camping areas."
+  },
+  {
+    "id": "mi-20261207-alger-nawakwa-launch-camping-claim",
+    "state": "MI",
+    "name": "Nawakwa Lake (Sucker Lake) campground claim",
+    "countyRegion": "Alger County / Burt Township / Nawakwa Lake",
+    "rejectedAsLayer": "Boondocking / Dispersed or Rustic / Primitive",
+    "rejectionType": "unsupported_campground_claim_at_state_boating_access",
+    "rejectionStrength": "official_facility_and_land_use_rule",
+    "currentDecision": "Do not add a campground or overnight pin at the state launch. No separately identified overnight footprint was substantiated.",
+    "canReopen": true,
+    "sourceSummary": "ShorelineScout claims a lakeside campground, but provides no name, map point or firsthand stay for it. Michigan DNR identifies the mapped facility as its public boating access site, A-02-009 (GIS object 11), with posted site rules. The fisheries report identifies Sucker Lake Road off CR 703 as the launch approach. Rule 299.923(d) restricts camping at such access sites to designated campsites; no such designation was found for this launch. Open boating hours do not establish overnight camping permission.",
+    "sourceUrl": "https://shorelinescout.com/michigan/alger/nawakwa-lake/",
+    "relatedSourceUrls": [
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/11",
+      "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R+299.921+to+R+299.933.pdf&ReturnHTML=True",
+      "https://www.michigandnr.com/PUBLICATIONS/PDFS/ifr/ifrlibra/status/waterbody/2007-29.pdf#page=1"
+    ],
+    "coordinate": {
+      "lat": 46.54247588,
+      "lng": -85.97962934,
+      "role": "Official boat launch for audit matching only; not a campsite or overnight navigation pin."
+    },
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.198",
+    "notes": "Reopen only with current documented campsite designation at this launch or a separately identifiable, lawful overnight footprint. Do not infer ownership, closure or access for the entire shoreline."
   }
 ];
