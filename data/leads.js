@@ -39713,14 +39713,17 @@ window.CAMPING_LEADS = [
     "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/4803368",
     "sourceUrls": [
       "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/108139",
-      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20979678"
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/20979678",
+      "https://coopster.org/indian-river-mi-august-2012.html",
+      "https://marierust.blogspot.com/2016/07/widewaters-hiawatha-national-forest.html",
+      "https://sam.gov/workspace/contract/opp/2e220eb6852f48429e4049742b86d9fc/view"
     ],
     "coordinate": null,
     "coordinateConfidence": "Agency lookup guide 46.224566, -86.638558; not an accepted camping pin.",
-    "blocker": "Nearest current mapped motor approach is about 513.5 m, not a connector to the guide. Aerial confirms the named island beside the guide, not a precise dry overnight pad or authorized landing; the guide is at or near the eastern shore.",
-    "nextAction": "Reopen for a labeled official camp map or site-specific marked approach/landing, including proof of a separate overnight footprint. Do not use as highway-access or unrestricted dispersed camping.",
-    "lastCheckedDate": "2026-12-06",
-    "lastCheckedVersion": "v23.1.191"
+    "blocker": "Two independent paddlers photographed or observed the actual camp on the largest Fish Lake island in 2012 and 2016. Neither reports staying there; 2016 notes morning occupancy and a later on-foot visit. Historic island use, not proof of current pad, landing, posted permission or services. The nearest mapped motor approach is about 514 m away across or around water; this is not drive-up.",
+    "nextAction": "Obtain the readable current USFS canoe-trail map legend or current marked canoe landing and legal overnight footprint before publishing a nonmotor guide. SAM 12444526Q0039 Attachment 3 is a new locator, not an inspected or current camping authorization. Do not pin the boat launch or road.",
+    "lastCheckedDate": "2026-12-07",
+    "lastCheckedVersion": "v23.1.198"
   },
   {
     "id": "mi-20261206-alger-usfs-camp-area-71011",
