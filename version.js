@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.211";
-window.CAMPING_APP_BUILD = "mi-delta-jackpine-route-and-dedup";
-window.CAMPING_DATA_VERSION = "v23.1.211";
-window.CAMPING_DATA_BUILD = "mi-delta-jackpine-route-and-dedup";
-window.CAMPING_VERSION = "v23.1.211";
+window.CAMPING_APP_VERSION = "v23.1.212";
+window.CAMPING_APP_BUILD = "mi-delta-carr-and-lyman-access";
+window.CAMPING_DATA_VERSION = "v23.1.212";
+window.CAMPING_DATA_BUILD = "mi-delta-carr-and-lyman-access";
+window.CAMPING_VERSION = "v23.1.212";
 window.CAMPING_BUILD = {
-  version: "v23.1.211",
-  build: "mi-delta-jackpine-route-and-dedup",
-  dataVersion: "v23.1.211",
-  dataBuild: "mi-delta-jackpine-route-and-dedup",
+  version: "v23.1.212",
+  build: "mi-delta-carr-and-lyman-access",
+  dataVersion: "v23.1.212",
+  dataBuild: "mi-delta-carr-and-lyman-access",
   released: "2026-12-08",
-  label: "Correct Jackpine access and retire duplicate free listing"
+  label: "Correct Carr and Lyman Lake camping access and reservations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

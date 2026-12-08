@@ -8,11 +8,11 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-08 Jackpine Delta correction, v23.1.211 based on main `1bf1b5691785b284a93ec09186f8f72f1687bcd2`. **810 actual MI active**, 7 pending, 2,055 leads, 828 rejected, 0/83 counties complete.
+**Last confirmed:** 2026-12-08 Delta Carr and Lyman Lake corrections, v23.1.212 based on main `d6ffdbca98aa1a7471abb027871b282993425c88`. **810 actual MI active**, 7 pending, 2,055 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** Delta OPEN and active by Tod's Dec 8 approval; Alger remains OPEN.
 **Binding NEXT geographic queue after the approved Delta start:** **Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Return to Alger for its scheduled follow-up and concrete new evidence; this is not county closure or permission to skip later gates.
-**Latest integration:** Jackpine Site 2 route corrected and one false free duplicate retired. Camp Cook and Camp Seven Lake corrections retained.
-**Next safe action:** Check Carr Lake and Lyman Lake against access and independent Delta discovery sources, then rotate to a distinct source. Au Train EGLE remains due December 9.
+**Latest integration:** Carr and Lyman Lake paid rustic information corrected in place. No new boondocking pins.
+**Next safe action:** Use a distinct Delta ownership/local source system away from the existing paid forest cluster. Au Train EGLE remains due December 9.
 
 
 ### Low-context execution contract
@@ -1568,3 +1568,9 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 * [Recreation.gov 273347](https://www.recreation.gov/camping/campgrounds/273347) supersedes the older Site 2 approach in the [Forest Service facility page](https://www.fs.usda.gov/r09/hiawatha/recreation/jackpine-lake-campsites): access via FR 2715, FR 2841 and FR 2841A, not FR 8137. Site 1 lists 24 ft, Site 2 16 ft and turning constraints; both Dec 1–Apr 30 closed, $8, advance reservations. Launch day use only.
 * Keep v23.1.210 location of `s1071` as guide marker, not a pad. USFS facility point 46.108188,-86.531237; booking JSON #103965 reports 46.0802778,-86.5230556 well away from the described south shore, and #103967 46.115556,-86.524444. No additional coordinate promoted.
 * Reverse by restoring the original two `data/states/MI.js` objects, removing only the `s438` reject, restoring the prior manifest count and checking later dependencies. Delta and Alger remain open.
+
+## 2026-12-08 Delta paid primitive corrections: Carr and Lyman Lake
+
+* Carr `s1080`: [Forest Service](https://www.fs.usda.gov/r09/hiawatha/recreation/carr-lake-campsites) provides the $8 fee, vault toilet, no potable water and FR 2422 approach; carry-in is for lake/boat access. [Site 001](https://www.recreation.gov/camping/campsites/103974) confirms a drive-in gravel pull-through, 32 ft RV/trailer limit and up to 16 people.
+* Lyman `mi-v231127-usfs-lyman-lake-campsites`: [Forest Service](https://www.fs.usda.gov/r09/hiawatha/recreation/lyman-lake-campsites) provides $8 per site, no drinking water, FR 2218 for site 1 and FR 2880 for sites 2–10, vault toilets at 3/4/5/8/9 only. [Reservation roster](https://www.recreation.gov/camping/campgrounds/273358) and all ten current reservation records give the Dec 1–Apr 30 closure and booking at least one day in advance, no walk-ins. Site 005 lists 40 ft, not a facility-wide limit.
+* Both existing guide-point coordinates resolve to Delta County and were unchanged with their IDs/layers. Paid primitive sites, not new free dispersed options. Revert only the two original records to reverse, along with this batch’s release references. Both counties remain open.
