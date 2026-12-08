@@ -35740,25 +35740,6 @@ window.CAMPING_LEADS = [
     "notes": "Worker action: NEEDS VERIFICATION. Coordinate action: VERIFY COORDINATE. Duplicate relationship: No duplicate found."
   },
   {
-    "id": "mi-v231115-w2-c-o-b-fuller-county-park-s650-and-fuller-park-picnic-area-s324",
-    "state": "MI",
-    "name": "O.B. Fuller County Park / s650 and Fuller Park Picnic Area / s324",
-    "countyRegion": "Existing Michigan active-record review",
-    "leadType": "active_record_follow_up",
-    "likelyLayer": "Keep campground layer only for O.B. Fuller; reject picnic-only if no camping",
-    "status": "active_record_follow_up",
-    "priority": "Medium",
-    "sourceType": "No official county source recovered here",
-    "coordinate": null,
-    "coordinateConfidence": "NO NEW ACTIVE COORDINATE — retain as lead until the stated acquisition path is complete.",
-    "blocker": "Possible duplicate/trap: picnic-area point may not be campground, campground row likely valid",
-    "nextAction": "Delta County official park/camping proof",
-    "relatedActiveOrPendingRecord": "O.B. Fuller County Park / s650 and Fuller Park Picnic Area / s324",
-    "lastCheckedVersion": "v23.1.115",
-    "leadRejectedFileResult": "Retained from Worker 2 section C; not promoted without sufficient proof.",
-    "notes": "Worker action: MOVE / CORRECTION CANDIDATE. Coordinate action: VERIFY COORDINATE. Duplicate relationship: Potential duplicate/trap."
-  },
-  {
     "id": "mi-v231115-w2-c-u-p-state-fairgrounds-camping-mi-v23192-up-state-fairgrounds-camping",
     "state": "MI",
     "name": "U.P. State Fairgrounds Camping / mi-v23192-up-state-fairgrounds-camping",

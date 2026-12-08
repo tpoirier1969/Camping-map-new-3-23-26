@@ -10003,21 +10003,26 @@ window.CAMPING_REJECTED = [
   {
     "id": "mi-v231115-reject-w2-fuller-park-picnic-area-if-separate-from-o-b-fuller-campground",
     "state": "MI",
-    "name": "Fuller Park Picnic Area if separate from O.B. Fuller campground",
-    "countyRegion": "Michigan regional Bulldog reject control",
-    "rejectedAsLayer": "picnic-area trap",
-    "rejectionType": "Possible duplicate/trap against O.B. Fuller County Park",
-    "rejectionStrength": "reopenable_conflict",
-    "currentDecision": "KEEP REJECTED / DO NOT IMPORT ACTIVE AS SUBMITTED",
+    "name": "Fuller Park Picnic Area / former s324 (day use only)",
+    "countyRegion": "Michigan / Delta / Ford River Township",
+    "rejectedAsLayer": "Local Campgrounds",
+    "rejectionType": "Day-use picnic area is not the established campground",
+    "rejectionStrength": "confirmed_or_high_risk_reject",
+    "currentDecision": "KEEP REJECTED / DO NOT IMPORT AS ACTIVE",
     "canReopen": true,
     "reopenIf": [
       "Current official/operator proof establishes a public overnight opportunity at the same named feature and honest coordinate.",
       "For duplicates, reopen only if a genuinely separate official component is proved without duplicating the survivor."
     ],
-    "sourceSummary": "Accessible package had both picnic-area and county-park campground rows; picnic-only point should not remain campground if no overnight proof",
-    "relatedActiveOrPendingRecord": "Possible duplicate/trap against O.B. Fuller County Park",
-    "lastCheckedVersion": "v23.1.115",
-    "notes": "Source: Accessible package review; official proof not recovered. Worker final action: REJECT / DO NOT IMPORT if live proof absent."
+    "sourceSummary": "Township recreation plan describes the west-of-M-35 gravel picnic area separately. County policy restricts camping to designated sites at the separate campground and the county map shows its site layout.",
+    "relatedActiveOrPendingRecord": "Retired s324 (45.578092, -87.246643); keep established campground s650 active.",
+    "lastCheckedVersion": "v23.1.214",
+    "notes": "No campsite, overnight parking or separate duplicate pin at the old s324 coordinate. Reopen only on explicit current site-specific authorization; do not restore a generic picnic listing.",
+    "sourceUrls": [
+      "https://www.fordriver.org/download/11462/ford-river-rec-plan-2021-2026.pdf#page=28",
+      "https://deltacountymi.gov/wp-content/uploads/2026/11/Delta-County-Parks-Policies-and-Regulations-Manual.pdf#page=8",
+      "https://deltacountymi.gov/wp-content/uploads/2026/04/parks-OB-Fuller-Park-Map-2026.pdf"
+    ]
   },
   {
     "id": "mi-v231115-reject-w2-broad-lake-river-centers-for-canoe-corridors",
