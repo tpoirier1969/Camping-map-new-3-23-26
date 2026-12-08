@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 811,
+    "count": 810,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -209,6 +209,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.197: Hovey s412 route warning and corrected vault toilet/no potable water; Michigan site count unchanged.",
       "v23.1.201: Added off-map Hanley Spur G source lead; no new active campsite or change in active count.",
       "v23.1.202: Added Fred’s Pond as an unlocated historic lead and recorded the separate lower Sucker River stand evidence; no map pins or active count change.",
+      "v23.1.211: Corrected Jackpine Site 2 access and retired one false free duplicate; 810 active MI.",
       "v23.1.210: Corrected paid rustic Camp Cook and Camp Seven Lake listings and retained their exact facility points.",
       "v23.1.209: Corrected the existing Delta County Forestland rule marker for adopted permit-only designated camping; no pin change.",
       "v23.1.208: Clarified Mowe Lake winter closure, reservations, 32 ft site fit and amenities; no pin change.",

@@ -14715,5 +14715,31 @@ window.CAMPING_REJECTED = [
     "lastCheckedDate": "2026-12-07",
     "lastCheckedVersion": "v23.1.198",
     "notes": "Reopen only with current documented campsite designation at this launch or a separately identifiable, lawful overnight footprint. Do not infer ownership, closure or access for the entire shoreline."
+  },
+  {
+    "id": "s438",
+    "state": "MI",
+    "name": "Jackpine Lake Dispersed Campsite",
+    "countyRegion": "Delta County / Hiawatha National Forest / Jackpine Lake",
+    "rejectedAsLayer": "Boondocking / Dispersed",
+    "rejectionType": "duplicate_paid_campground",
+    "rejectionStrength": "same_reservation_facility",
+    "currentDecision": "Retire the unsupported free duplicate; use active Jackpine Lake Campsites s1071.",
+    "canReopen": false,
+    "sourceSummary": "The legacy point’s own source describes two sites, 16 and 24 ft limits, reservations and $8; it directly links Recreation.gov facility 273347, the same Jackpine Lake Campsites. The two legacy points are only about 29 m apart, corroborative but not the basis of the match.",
+    "sourceUrl": "https://www.perfectcamp.com/explore/us/hiawatha-national-forest/michigan/schoolcraft-county/manistique/jackpine-lake-dispersed-campsite-campground",
+    "relatedSourceUrls": [
+      "https://www.recreation.gov/camping/campgrounds/273347",
+      "https://www.fs.usda.gov/r09/hiawatha/recreation/jackpine-lake-campsites"
+    ],
+    "relatedActiveOrPendingRecord": "s1071",
+    "coordinate": {
+      "lat": 46.114111111111114,
+      "lng": -86.52186111111111,
+      "role": "Retired directory reference, not a separate campsite or navigation point."
+    },
+    "lastCheckedDate": "2026-12-08",
+    "lastCheckedVersion": "v23.1.211",
+    "notes": "A separately evidenced legal free site would be a new opportunity; do not reuse this duplicate. Official facility and individual booking coordinates differ, so preserve s1071 as a guide marker."
   }
 ];

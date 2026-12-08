@@ -8,11 +8,11 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-08 Delta Cooks and Ensign, v23.1.210 based on main `14431b0b8955a91ecad343ff8b220590eb406ac1`. **811 actual MI active**, 7 pending, 2,055 leads, 827 rejected, 0/83 counties complete.
+**Last confirmed:** 2026-12-08 Jackpine Delta correction, v23.1.211 based on main `1bf1b5691785b284a93ec09186f8f72f1687bcd2`. **810 actual MI active**, 7 pending, 2,055 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** Delta OPEN and active by Tod's Dec 8 approval; Alger remains OPEN.
 **Binding NEXT geographic queue after the approved Delta start:** **Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Return to Alger for its scheduled follow-up and concrete new evidence; this is not county closure or permission to skip later gates.
-**Latest integration:** Camp Cook and Camp Seven Lake listings corrected in place. Both are paid rustic facilities, not new boondocking.
-**Next safe action:** Use the next distinct Delta source system (state forest ownership/FR or township inventory) rather than retrying Cooks, Ensign, or parked corridors without exact new evidence. Au Train EGLE remains due December 9.
+**Latest integration:** Jackpine Site 2 route corrected and one false free duplicate retired. Camp Cook and Camp Seven Lake corrections retained.
+**Next safe action:** Check Carr Lake and Lyman Lake against access and independent Delta discovery sources, then rotate to a distinct source. Au Train EGLE remains due December 9.
 
 
 ### Low-context execution contract
@@ -1561,3 +1561,10 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 * Camp Cook `s154`: [active reservation inventory](https://www.recreation.gov/camping/campgrounds/273350) has one non-electric reservable site, for up to 24. [Site 001](https://www.recreation.gov/camping/campsites/103961) specifies 40 ft RV/trailer, gravel pull-through, booking at least one day ahead, no walk-ins, and Dec 1–Apr 30 closed. [Forest Service](https://www.fs.usda.gov/r09/hiawatha/recreation/camp-cook-campsites) fee/water fields say $8 and no potable water, despite older four-site/water/shoulder-season text. Use site-specific current restrictions, not the old no-fee inference. Moved legacy override to its original record, correcting to `rustic` while retaining ID and official coordinates.
 * Camp Seven Lake `mi-v23155-camp-7-lake-campground` is in Delta County at the existing point (Census 26041; also confirmed Camp Cook). The [Forest Service](https://www.fs.usda.gov/r09/hiawatha/recreation/camp-7-lake-campground) structured fee/water fields and seasonal closure notice override older conflicting price boilerplate; [Recreation.gov](https://www.recreation.gov/camping/campgrounds/232318) confirms potable water, accessible vaults, some electric sites and a few first-come places. Retain current layer, ID and facility coordinate; no guaranteed site length across the facility.
 * Reverse by reverting only the two source blocks and prior Camp Cook override, preserving all other edits. No new active or pending pins. Alger and Delta remain open; the Au Train check and both Sucker leads are unchanged.
+
+## 2026-12-08 Delta Jackpine Lake: route correction and one misleading free duplicate retired
+
+* `s438` source [PerfectCamp](https://www.perfectcamp.com/explore/us/hiawatha-national-forest/michigan/schoolcraft-county/manistique/jackpine-lake-dispersed-campsite-campground) names the same two sites (16/24 ft), paid booking and direct [Recreation.gov 273347](https://www.recreation.gov/camping/campgrounds/273347); it is not another overnight facility. Preserve its ID and old point only in Rejected, with corroborating proximity (~29 m) to retained `s1071`. Both points resolve to Delta County 26041, despite the old provider path claiming Schoolcraft.
+* [Recreation.gov 273347](https://www.recreation.gov/camping/campgrounds/273347) supersedes the older Site 2 approach in the [Forest Service facility page](https://www.fs.usda.gov/r09/hiawatha/recreation/jackpine-lake-campsites): access via FR 2715, FR 2841 and FR 2841A, not FR 8137. Site 1 lists 24 ft, Site 2 16 ft and turning constraints; both Dec 1–Apr 30 closed, $8, advance reservations. Launch day use only.
+* Keep v23.1.210 location of `s1071` as guide marker, not a pad. USFS facility point 46.108188,-86.531237; booking JSON #103965 reports 46.0802778,-86.5230556 well away from the described south shore, and #103967 46.115556,-86.524444. No additional coordinate promoted.
+* Reverse by restoring the original two `data/states/MI.js` objects, removing only the `s438` reject, restoring the prior manifest count and checking later dependencies. Delta and Alger remain open.

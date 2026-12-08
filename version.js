@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.210";
-window.CAMPING_APP_BUILD = "mi-delta-camp-cook-and-camp-seven";
-window.CAMPING_DATA_VERSION = "v23.1.210";
-window.CAMPING_DATA_BUILD = "mi-delta-camp-cook-and-camp-seven";
-window.CAMPING_VERSION = "v23.1.210";
+window.CAMPING_APP_VERSION = "v23.1.211";
+window.CAMPING_APP_BUILD = "mi-delta-jackpine-route-and-dedup";
+window.CAMPING_DATA_VERSION = "v23.1.211";
+window.CAMPING_DATA_BUILD = "mi-delta-jackpine-route-and-dedup";
+window.CAMPING_VERSION = "v23.1.211";
 window.CAMPING_BUILD = {
-  version: "v23.1.210",
-  build: "mi-delta-camp-cook-and-camp-seven",
-  dataVersion: "v23.1.210",
-  dataBuild: "mi-delta-camp-cook-and-camp-seven",
+  version: "v23.1.211",
+  build: "mi-delta-jackpine-route-and-dedup",
+  dataVersion: "v23.1.211",
+  dataBuild: "mi-delta-jackpine-route-and-dedup",
   released: "2026-12-08",
-  label: "Correct Camp Cook and Camp Seven Lake camping details"
+  label: "Correct Jackpine access and retire duplicate free listing"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
