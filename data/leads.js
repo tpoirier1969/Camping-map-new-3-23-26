@@ -39939,5 +39939,32 @@ window.CAMPING_LEADS = [
     "relatedActiveOrPendingRecord": "Not the rejected Adams Trail snowmobile parking lot, a proposed Kingston Lake site, or the separate Sucker River leads.",
     "lastCheckedDate": "2026-12-07",
     "lastCheckedVersion": "v23.1.202"
+  },
+  {
+    "id": "mi-20261208-delta-waco-lake-dispersed-campsite",
+    "state": "MI",
+    "name": "Waco Lake Dispersed Campsite",
+    "countyRegion": "Delta / Nahma Township / Hiawatha National Forest",
+    "leadType": "official_named_site_coordinate_rescue",
+    "likelyLayer": "Boondocking / Dispersed",
+    "status": "coordinate_and_current_access_unverified",
+    "priority": "Medium",
+    "sourceType": "Nahma Township named campsite; Forest Service roads and surface ownership; official topographic maps and aerial imagery",
+    "sourceUrl": "https://www.nahmatownship.us/about/",
+    "relatedSourceUrls": [
+      "https://cuppad.org/wp-content/uploads/2020/11/Nahma-Township-Rec-Plan-2011-2015-Final.pdf#page=27",
+      "https://data.fs.usda.gov/geodata/rastergateway/data3/46086/fstopo/Waco_Lake_460008637_FSTopo.pdf",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/USTopo/PDF/MI/MI_Waco_Lake_20140724_TM_geo.pdf",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/21124284",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/21129951"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "The township names the camp but does not identify a sleeping area. Lake center and forest-road ends are not campsite coordinates.",
+    "blocker": "Current Forest Service facility inventory returned no named Waco entry or facility in the lake envelope. The two topo editions and aerial show the lake and approaches but do not identify a camp or legal pull-in. Roads 2352 and 2352C allow vehicles yearlong on the MVUM; both are maintained for high clearance, not proof of winter passability, a trailer approach, or overnight use.",
+    "nextAction": "Reopen with a dated marked camp map, a campsite-specific Forest Service record, or independent geolocatable firsthand overnight reports. Identify the actual pad and continuous vehicle route, then verify land ownership at the pad, signed camping rules and shoreline clearance, postings and gate condition.",
+    "relatedActiveOrPendingRecord": null,
+    "notes": "Distinct from Ramsey Lake and from the two unlocated Nahma-area user reports. No active or Needs Verification marker.",
+    "lastCheckedDate": "2026-12-08",
+    "lastCheckedVersion": "v23.1.206"
   }
 ];
