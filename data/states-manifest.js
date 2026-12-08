@@ -209,6 +209,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.197: Hovey s412 route warning and corrected vault toilet/no potable water; Michigan site count unchanged.",
       "v23.1.201: Added off-map Hanley Spur G source lead; no new active campsite or change in active count.",
       "v23.1.202: Added Fred’s Pond as an unlocated historic lead and recorded the separate lower Sucker River stand evidence; no map pins or active count change.",
+      "v23.1.205: Clarified vehicle access, services, booking conflict and separate trail closure at Haymeadow Creek; no pin change.",
       "v23.1.204: Verified Woodland Park 2027 booking windows and Pictured Rocks RV Park site-specific fit; Michigan active count unchanged.",
       "v23.1.203: Added two owner-supplied Sucker River boondocking candidates to Needs Verification; no active count change.",
       "v23.1.200: Coalwood trail lead site, approach, and review evidence; no new active camp or change in site count.",

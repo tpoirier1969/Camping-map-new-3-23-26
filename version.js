@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.204";
-window.CAMPING_APP_BUILD = "mi-alger-campground-booking-fit";
-window.CAMPING_DATA_VERSION = "v23.1.204";
-window.CAMPING_DATA_BUILD = "mi-alger-campground-booking-fit";
-window.CAMPING_VERSION = "v23.1.204";
+window.CAMPING_APP_VERSION = "v23.1.205";
+window.CAMPING_APP_BUILD = "mi-delta-haymeadow-trail-access";
+window.CAMPING_DATA_VERSION = "v23.1.205";
+window.CAMPING_DATA_BUILD = "mi-delta-haymeadow-trail-access";
+window.CAMPING_VERSION = "v23.1.205";
 window.CAMPING_BUILD = {
-  version: "v23.1.204",
-  build: "mi-alger-campground-booking-fit",
-  dataVersion: "v23.1.204",
-  dataBuild: "mi-alger-campground-booking-fit",
-  released: "2026-12-07",
-  label: "Clarify Woodland Park reservations and Christmas RV site fit"
+  version: "v23.1.205",
+  build: "mi-delta-haymeadow-trail-access",
+  dataVersion: "v23.1.205",
+  dataBuild: "mi-delta-haymeadow-trail-access",
+  released: "2026-12-08",
+  label: "Clarify Haymeadow Creek camping and separate trail closure"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
