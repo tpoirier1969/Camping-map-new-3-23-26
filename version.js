@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.205";
-window.CAMPING_APP_BUILD = "mi-delta-haymeadow-trail-access";
-window.CAMPING_DATA_VERSION = "v23.1.205";
-window.CAMPING_DATA_BUILD = "mi-delta-haymeadow-trail-access";
-window.CAMPING_VERSION = "v23.1.205";
+window.CAMPING_APP_VERSION = "v23.1.206";
+window.CAMPING_APP_BUILD = "mi-delta-little-bay-de-noc-booking";
+window.CAMPING_DATA_VERSION = "v23.1.206";
+window.CAMPING_DATA_BUILD = "mi-delta-little-bay-de-noc-booking";
+window.CAMPING_VERSION = "v23.1.206";
 window.CAMPING_BUILD = {
-  version: "v23.1.205",
-  build: "mi-delta-haymeadow-trail-access",
-  dataVersion: "v23.1.205",
-  dataBuild: "mi-delta-haymeadow-trail-access",
+  version: "v23.1.206",
+  build: "mi-delta-little-bay-de-noc-booking",
+  dataVersion: "v23.1.206",
+  dataBuild: "mi-delta-little-bay-de-noc-booking",
   released: "2026-12-08",
-  label: "Clarify Haymeadow Creek camping and separate trail closure"
+  label: "Clarify Little Bay de Noc campground fees and booking"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
