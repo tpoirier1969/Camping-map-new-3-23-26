@@ -44,30 +44,7 @@
     }
   }
 
-  patchByName(/camp\s+cook\s+campsites/, {
-    layer: 'federal',
-    subtype: 'rustic',
-    markerType: 'exact',
-    exactCampsiteLocation: true,
-    rawCategory: 'official USDA primitive campsites',
-    categoryLabel: 'Rustic Campgrounds',
-    layerLabel: 'Rustic Campgrounds',
-    owner: 'USDA Forest Service — Hiawatha National Forest',
-    ownerLevel: 'Federal',
-    website: 'https://www.fs.usda.gov/r09/hiawatha/recreation/camp-cook-campsites',
-    sourceName: 'USDA Forest Service — Camp Cook Campsites',
-    sourceUrl: 'https://www.fs.usda.gov/r09/hiawatha/recreation/camp-cook-campsites',
-    cost: '$8/night single site during reservation season.',
-    costDisplay: '$8/night single site during reservation season; no services/no reservations/no fees after Columbus Day through May 15 per USFS page.',
-    water: 'Potable water is not available at this site per USFS facility block.',
-    toilets: 'Vault toilet.',
-    electric: 'No',
-    showers: 'No',
-    amenities: 'Four primitive/reservable campsites near the Fishdam River; vault toilet; no potable water.',
-    access: 'Drive-in small forest campsite area via CR 442 and FR 2052B.',
-    season: 'May 15 - Columbus Day reservation season; no services/no reservations/no fees after that through May 15.',
-    locationPrecision: 'Official USFS latitude/longitude: 46.0391177, -86.581667.'
-  });
+  // Camp Cook s154 is maintained directly in data/states/MI.js.
 
   patchByName(/chicago\s+lake\s+dispersed\s+campsite|chicago\s+lake\s+campsites/, {
     name: 'Chicago Lake Campsites',
