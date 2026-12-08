@@ -35063,23 +35063,31 @@ window.CAMPING_LEADS = [
     "id": "mi-v23192-lead-peninsula-point-lighthouse-access-road-dispersed-proof-rescue",
     "state": "MI",
     "name": "Peninsula Point Lighthouse Access Road dispersed proof rescue",
-    "countyRegion": "Delta / Garden Peninsula / Hiawatha NF",
+    "countyRegion": "Delta County / Stonington Peninsula / Hiawatha NF",
     "leadType": "up_public_discovery_coordinate_or_correction_rescue_v23192",
     "likelyLayer": "Boondocking / Dispersed",
-    "status": "user_coordinate_approximate_proof_rescue",
+    "status": "community_overnight_supported_exact_pad_and_access_unverified",
     "priority": "High",
-    "sourceType": "UP public-discovery worker return",
+    "sourceType": "Distinct firsthand camper reports; USFS roads, land ownership, recreation inventory and signed forest order",
     "coordinate": {
       "lat": 45.66972446128993,
       "lng": -86.96570109115932
     },
-    "coordinateConfidence": "USER-PROVIDED APPROXIMATE COORDINATE — Tod says the site is near here and may be about 1/4 mile before the lighthouse; verify exact pullout/site location before active import.",
-    "blocker": "Active row removed; 3+ independent same-spot report standard not met.",
-    "nextAction": "Verify the reported spot about 1/4 mile before Peninsula Point Lighthouse using live map/aerial/OSM/community reports, official Hiawatha NF/MVUM/forest-order checks, posted-rule review, and same-spot overnight evidence. Do not use the lighthouse, boat launch, beach, or road center as the campsite coordinate.",
+    "coordinateConfidence": "Tod’s approximate point is on Forest Service ownership object 114132 and about 14 m from FR 2204; it is not verified as either campsite or a lawful overnight driveway.",
+    "blocker": "Independent dated stays support the second/southern left-side spot; one overnight report identifies the first/northern spot. Neither exact pad or authorized vehicle approach is verified. The right-side fire-ring spot is contradicted by ranger/posting accounts; the RV parking, trailhead and picnic lot are not campsites.",
+    "nextAction": "Verify the two left-side sleeping areas separately using a dated approved site sketch, geolocated field evidence or a current sign and continuous lawful vehicle approach. Confirm pad distance from water or a posted exception and any site-specific restrictions. Keep rejected s681 off map; do not use Tod’s approximate point or the lighthouse, trailhead, picnic area or parking as a substitute.",
     "relatedActiveOrPendingRecord": null,
-    "lastCheckedVersion": "v23.1.97",
-    "leadRejectedFileResult": "Added/retained as durable lead from U.P. public-discovery workers because the active import gate would not accept missing/weak/ambiguous coordinates or unresolved proof.",
-    "notes": "Tod supplied approximate coordinate on 2026-07-09: 45.66972446128993, -86.96570109115932; he says coordinates might be off a little and the site is about 1/4 mile before the lighthouse."
+    "lastCheckedVersion": "v23.1.205",
+    "leadRejectedFileResult": "Existing lead refined in place. No active or Needs Verification marker; stale s681 remains rejected. General dispersed stay rule is not site-specific approval.",
+    "notes": "Tod’s July 9, 2026 approximate coordinate is preserved. The Dyrt reports identify the left-side first/north spot (April 2025) and separately the second/south spot (September 2023 and September 2025; April 2026 additionally locates a second-site visit). Parking-lot impressions, the right-side stay, and derivative directory repetitions are not independent authorized same-pad proof. FR 2204 is mapped year-round for highway-legal vehicles, but USFS advises against RVs/trailers on the last 0.8 mile. Do not assume winter passability or resolve the conflicting 14/16-day claims without site-specific confirmation.",
+    "lastCheckedDate": "2026-12-08",
+    "sourceUrls": [
+      "https://thedyrt.com/camping/michigan/peninsula-point-lighthouse-access-road-hiawatha-forest",
+      "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/peninsula-point-interpretive-trail",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/21128194",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/114132"
+    ]
   },
   {
     "id": "mi-v23192-lead-mead-creek-state-forest-campground",
