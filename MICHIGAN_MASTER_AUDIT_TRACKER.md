@@ -8,10 +8,10 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-08 Delta Carr and Lyman Lake corrections, v23.1.212 based on main `d6ffdbca98aa1a7471abb027871b282993425c88`. **810 actual MI active**, 7 pending, 2,055 leads, 828 rejected, 0/83 counties complete.
+**Last confirmed:** 2026-12-08 Delta Portage Bay launch and operating details, v23.1.213 based on main `ccddd7e7631c583f4df04ed8756d1895e421d2d3`. **810 actual MI active**, 7 pending, 2,055 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** Delta OPEN and active by Tod's Dec 8 approval; Alger remains OPEN.
 **Binding NEXT geographic queue after the approved Delta start:** **Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Return to Alger for its scheduled follow-up and concrete new evidence; this is not county closure or permission to skip later gates.
-**Latest integration:** Carr and Lyman Lake paid rustic information corrected in place. No new boondocking pins.
+**Latest integration:** Portage Bay paid rustic campground and small-craft launch information corrected in place. No new boondocking pins.
 **Next safe action:** Use a distinct Delta ownership/local source system away from the existing paid forest cluster. Au Train EGLE remains due December 9.
 
 
@@ -1574,3 +1574,9 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 * Carr `s1080`: [Forest Service](https://www.fs.usda.gov/r09/hiawatha/recreation/carr-lake-campsites) provides the $8 fee, vault toilet, no potable water and FR 2422 approach; carry-in is for lake/boat access. [Site 001](https://www.recreation.gov/camping/campsites/103974) confirms a drive-in gravel pull-through, 32 ft RV/trailer limit and up to 16 people.
 * Lyman `mi-v231127-usfs-lyman-lake-campsites`: [Forest Service](https://www.fs.usda.gov/r09/hiawatha/recreation/lyman-lake-campsites) provides $8 per site, no drinking water, FR 2218 for site 1 and FR 2880 for sites 2–10, vault toilets at 3/4/5/8/9 only. [Reservation roster](https://www.recreation.gov/camping/campgrounds/273358) and all ten current reservation records give the Dec 1–Apr 30 closure and booking at least one day in advance, no walk-ins. Site 005 lists 40 ft, not a facility-wide limit.
 * Both existing guide-point coordinates resolve to Delta County and were unchanged with their IDs/layers. Paid primitive sites, not new free dispersed options. Revert only the two original records to reverse, along with this batch’s release references. Both counties remain open.
+
+## 2026-12-08 Delta Portage Bay: distinguish a small-craft launch from a trailer ramp
+
+* Existing rustic `s740` stays at the same location. The [DNR facility page](https://www.michigan.gov/recsearch/sfcampgroundsn-z/PortageBay) describes access from County Road 483 and Portage Bay Road, tents and small trailers, no reservations, vault toilets and hand-pump water. Its south-of-campground Lake Michigan launch is listed as carry-in in the [DNR amenity table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table), which says the unimproved ramp is only for very small craft and lists the campground at $20 and open year-round. No winter plowing or actual road access inferred.
+* The facility page gives 23 campsites, while DNR’s table says 22. Omit the unconfirmed total from the map card, retain the discrepancy above, and reopen with a current facility map or inventory that explains the difference. No overnight pin for the boat launch or for the unlocated dispersed sighting.
+* One site amended, no pin, layer or count changes. To reverse, restore only the prior `s740` fields and associated release references. Delta and Alger remain open.

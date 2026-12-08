@@ -209,6 +209,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.197: Hovey s412 route warning and corrected vault toilet/no potable water; Michigan site count unchanged.",
       "v23.1.201: Added off-map Hanley Spur G source lead; no new active campsite or change in active count.",
       "v23.1.202: Added Fred’s Pond as an unlocated historic lead and recorded the separate lower Sucker River stand evidence; no map pins or active count change.",
+      "v23.1.213: Clarified Portage Bay small-craft launch and year-round campground listing; location and counts unchanged.",
       "v23.1.212: Corrected paid Carr and Lyman Lake camping access, fees and reservation rules; no pin change.",
       "v23.1.211: Corrected Jackpine Site 2 access and retired one false free duplicate; 810 active MI.",
       "v23.1.210: Corrected paid rustic Camp Cook and Camp Seven Lake listings and retained their exact facility points.",

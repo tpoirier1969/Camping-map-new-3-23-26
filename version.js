@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.212";
-window.CAMPING_APP_BUILD = "mi-delta-carr-and-lyman-access";
-window.CAMPING_DATA_VERSION = "v23.1.212";
-window.CAMPING_DATA_BUILD = "mi-delta-carr-and-lyman-access";
-window.CAMPING_VERSION = "v23.1.212";
+window.CAMPING_APP_VERSION = "v23.1.213";
+window.CAMPING_APP_BUILD = "mi-delta-portage-bay-small-craft";
+window.CAMPING_DATA_VERSION = "v23.1.213";
+window.CAMPING_DATA_BUILD = "mi-delta-portage-bay-small-craft";
+window.CAMPING_VERSION = "v23.1.213";
 window.CAMPING_BUILD = {
-  version: "v23.1.212",
-  build: "mi-delta-carr-and-lyman-access",
-  dataVersion: "v23.1.212",
-  dataBuild: "mi-delta-carr-and-lyman-access",
+  version: "v23.1.213",
+  build: "mi-delta-portage-bay-small-craft",
+  dataVersion: "v23.1.213",
+  dataBuild: "mi-delta-portage-bay-small-craft",
   released: "2026-12-08",
-  label: "Correct Carr and Lyman Lake camping access and reservations"
+  label: "Clarify Portage Bay campground and carry-in launch"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
