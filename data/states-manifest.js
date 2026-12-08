@@ -209,6 +209,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.197: Hovey s412 route warning and corrected vault toilet/no potable water; Michigan site count unchanged.",
       "v23.1.201: Added off-map Hanley Spur G source lead; no new active campsite or change in active count.",
       "v23.1.202: Added Fred’s Pond as an unlocated historic lead and recorded the separate lower Sucker River stand evidence; no map pins or active count change.",
+      "v23.1.208: Clarified Mowe Lake winter closure, reservations, 32 ft site fit and amenities; no pin change.",
       "v23.1.207: Clarified Flowing Well campground fees, closure and water notice, booking and site fit; no pin change.",
       "v23.1.206: Verified fees, booking link and pad-specific access for Little Bay de Noc Campground; no pin change.",
       "v23.1.205: Clarified vehicle access, services, booking conflict and separate trail closure at Haymeadow Creek; no pin change.",
