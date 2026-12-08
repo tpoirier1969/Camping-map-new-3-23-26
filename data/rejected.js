@@ -9533,15 +9533,21 @@ window.CAMPING_REJECTED = [
     "name": "Peninsula Point Lighthouse Access Road dispersed active pin",
     "countyRegion": "Delta / Hiawatha NF / Garden Peninsula",
     "rejectedAsLayer": "Boondocking / Dispersed",
-    "rejectionType": "v23.1.92_worker_guardrail",
+    "rejectionType": "Unverified legacy campsite coordinate",
     "rejectionStrength": "confirmed_or_high_risk_reject",
     "currentDecision": "KEEP REJECTED / DO NOT IMPORT AS ACTIVE",
     "canReopen": true,
     "reopenIf": "Current official/operator source or qualifying community evidence proves overnight camping at the exact feature and provides an honest coordinate.",
-    "sourceSummary": "Worker 3 public-discovery return.",
+    "sourceSummary": "The former s681 point was not matched to either reported campsite or to an authorized vehicle approach. The Forest Service lighthouse and RV-lot guidance is not a campsite designation.",
     "relatedActiveOrPendingRecord": "s681",
-    "lastCheckedVersion": "v23.1.92",
-    "notes": "Worker 3 found community reports did not establish active Community Reported standard; removed from active pins and preserved as lead. "
+    "lastCheckedVersion": "v23.1.215",
+    "notes": "Removed from canonical active Michigan data after finding the entry still loaded despite the earlier rejection. Former s681: 45.68067414, -86.96643218, about 214 m from the designated route and outside the previously queried federal surface polygons. This is not a private-tenure finding; the location is simply not verified for overnight use. Existing Peninsula Point lead preserves both separate left-side reports. Do not use the parking lot, trailhead, lighthouse or a proxy coordinate.",
+    "sourceUrls": [
+      "https://thedyrt.com/camping/michigan/peninsula-point-lighthouse-access-road-hiawatha-forest",
+      "https://www.fs.usda.gov/r09/hiawatha/recreation/peninsula-point-lighthouse",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/21128194"
+    ]
   },
   {
     "id": "mi-v23192-reject-point-abbaye-boondocking",

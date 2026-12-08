@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.214";
-window.CAMPING_APP_BUILD = "mi-delta-fuller-campground-day-use";
-window.CAMPING_DATA_VERSION = "v23.1.214";
-window.CAMPING_DATA_BUILD = "mi-delta-fuller-campground-day-use";
-window.CAMPING_VERSION = "v23.1.214";
+window.CAMPING_APP_VERSION = "v23.1.215";
+window.CAMPING_APP_BUILD = "mi-delta-peninsula-point-retire-proxy";
+window.CAMPING_DATA_VERSION = "v23.1.215";
+window.CAMPING_DATA_BUILD = "mi-delta-peninsula-point-retire-proxy";
+window.CAMPING_VERSION = "v23.1.215";
 window.CAMPING_BUILD = {
-  version: "v23.1.214",
-  build: "mi-delta-fuller-campground-day-use",
-  dataVersion: "v23.1.214",
-  dataBuild: "mi-delta-fuller-campground-day-use",
+  version: "v23.1.215",
+  build: "mi-delta-peninsula-point-retire-proxy",
+  dataVersion: "v23.1.215",
+  dataBuild: "mi-delta-peninsula-point-retire-proxy",
   released: "2026-12-08",
-  label: "Correct O.B. Fuller camping and remove the picnic-area campsite pin"
+  label: "Retire the unverified legacy Peninsula Point pin"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
