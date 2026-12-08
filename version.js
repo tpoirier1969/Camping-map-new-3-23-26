@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.208";
-window.CAMPING_APP_BUILD = "mi-delta-mowe-lake-winter-closure";
-window.CAMPING_DATA_VERSION = "v23.1.208";
-window.CAMPING_DATA_BUILD = "mi-delta-mowe-lake-winter-closure";
-window.CAMPING_VERSION = "v23.1.208";
+window.CAMPING_APP_VERSION = "v23.1.209";
+window.CAMPING_APP_BUILD = "mi-delta-county-forest-permit-rules";
+window.CAMPING_DATA_VERSION = "v23.1.209";
+window.CAMPING_DATA_BUILD = "mi-delta-county-forest-permit-rules";
+window.CAMPING_VERSION = "v23.1.209";
 window.CAMPING_BUILD = {
-  version: "v23.1.208",
-  build: "mi-delta-mowe-lake-winter-closure",
-  dataVersion: "v23.1.208",
-  dataBuild: "mi-delta-mowe-lake-winter-closure",
+  version: "v23.1.209",
+  build: "mi-delta-county-forest-permit-rules",
+  dataVersion: "v23.1.209",
+  dataBuild: "mi-delta-county-forest-permit-rules",
   released: "2026-12-08",
-  label: "Clarify Mowe Lake winter closure, reservations and site fit"
+  label: "Clarify Delta County Forestland designated camping and permits"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
