@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.216";
-window.CAMPING_APP_BUILD = "mi-delta-point-detour-retire-proxy";
-window.CAMPING_DATA_VERSION = "v23.1.216";
-window.CAMPING_DATA_BUILD = "mi-delta-point-detour-retire-proxy";
-window.CAMPING_VERSION = "v23.1.216";
+window.CAMPING_APP_VERSION = "v23.1.217";
+window.CAMPING_APP_BUILD = "mi-delta-bayridge-rv-verified";
+window.CAMPING_DATA_VERSION = "v23.1.217";
+window.CAMPING_DATA_BUILD = "mi-delta-bayridge-rv-verified";
+window.CAMPING_VERSION = "v23.1.217";
 window.CAMPING_BUILD = {
-  version: "v23.1.216",
-  build: "mi-delta-point-detour-retire-proxy",
-  dataVersion: "v23.1.216",
-  dataBuild: "mi-delta-point-detour-retire-proxy",
-  released: "2026-12-08",
-  label: "Retire the rejected Point Detour legacy pin"
+  version: "v23.1.217",
+  build: "mi-delta-bayridge-rv-verified",
+  dataVersion: "v23.1.217",
+  dataBuild: "mi-delta-bayridge-rv-verified",
+  released: "2026-12-09",
+  label: "Add verified BayRidge RV Park in Delta County"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

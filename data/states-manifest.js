@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 807,
+    "count": 808,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -209,6 +209,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.197: Hovey s412 route warning and corrected vault toilet/no potable water; Michigan site count unchanged.",
       "v23.1.201: Added off-map Hanley Spur G source lead; no new active campsite or change in active count.",
       "v23.1.202: Added Fred’s Pond as an unlocated historic lead and recorded the separate lower Sucker River stand evidence; no map pins or active count change.",
+      "v23.1.217: Added the verified paid BayRidge RV Park, retiring its existing coordinate-rescue lead. 808 active MI.",
       "v23.1.216: Retired the already-rejected Point Detour legacy pin in Delta County, without deleting its proof-rescue lead. 807 active MI.",
       "v23.1.215: Retired the unverified legacy Peninsula Point pin; both reported sites remain a research lead. 808 active MI.",
       "v23.1.214: Corrected O.B. Fuller campground rates and 2027 season; retired separate day-use picnic lot s324. 809 active MI.",
