@@ -8,7 +8,7 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** 2026-12-08 Delta Peninsula Point legacy pin correction, v23.1.215 based on `ad5c3e757369460a455d25e0f72af40e70fad9ab`. **808 actual MI active**, 7 pending, 2,054 leads, 828 rejected, 0/83 counties complete.
+**Last confirmed:** 2026-12-08 Delta Point Detour legacy pin correction, v23.1.216 based on `1eba262b6212b08f106bce75a8091b324893b43b`. **807 actual MI active**, 7 pending, 2,054 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** Delta OPEN and active by Tod's Dec 8 approval; Alger remains OPEN.
 **Binding NEXT geographic queue after the approved Delta start:** **Delta → Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Return to Alger for its scheduled follow-up and concrete new evidence; this is not county closure or permission to skip later gates.
 **Latest integration:** Retired an unverified legacy Peninsula Point marker that still appeared in the active dataset; neither reported spot is promoted.
@@ -1611,3 +1611,9 @@ Source-backed research documented in previous 2026-10-28 research note. Base `bc
 * The six manifest-loaded Michigan layers at v23.1.214 still included `s681` at 45.68067414, -86.96643218 despite its old reject and tracker disposition. The ordinary public map visibility read had no hidden flag for it. Corrected the contradiction in the canonical data; the earlier camper proof and exact-access blockers remain unchanged.
 * Retired only `s681`; preserved its old ID and position in the existing reject entry and left the existing Peninsula Point proof-rescue lead untouched. [Forest Service access guidance](https://www.fs.usda.gov/r09/hiawatha/recreation/peninsula-point-lighthouse) describes the RV lot and travel caveats, not overnight permission at that point. No parking, lighthouse, trailhead or proxy pin was added. See the earlier Stonington proof for the two candidate left-side spots, the right-side contradiction and reopening evidence.
 * v23.1.215: 808 actual Michigan active (−1 unverified legacy pin), 7 pending, 2,054 leads, 828 rejected. No new campsite, no county closure, no changes to Alger or either Sucker River candidate. December 9 Au Train EGLE remains due. Reverse only this exact diff if a verified exact location and lawful approach supersede the current evidence.
+
+## 2026-12-08 Delta Point Detour: enforce the existing rejection
+
+* `s730`, 45.601745537461625, -86.6147502928866, was still in the manifest-loaded boondocking layer and served live despite the existing exact-ID rejection. Census TIGERweb places the point in GEOID 26041 (Delta County). [USGS GNIS](https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1625139) and local scenic-drive material identify the Michigan setting, not a lawful overnight footprint. A targeted TinyFish community screen found no qualifying firsthand overnight evidence for this point.
+* Removed only that active record and retained the old ID and coordinates in the existing reject, with the proof-rescue lead untouched. The Wisconsin campground is distinct and untouched. No proxy, no change to either Sucker River candidate, and no county closure. The Garth Point wetland and the unverifiable North Bay Hideaway search listing did not establish an eligible overnight pin.
+* v23.1.216: 807 Michigan active (−1), 7 pending, 2,054 leads, 828 rejected. Reverse only this change if exact new evidence establishes the site and lawful approach. December 9 Au Train check remains due.

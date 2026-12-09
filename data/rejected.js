@@ -9522,10 +9522,10 @@ window.CAMPING_REJECTED = [
     "currentDecision": "KEEP REJECTED / DO NOT IMPORT AS ACTIVE",
     "canReopen": true,
     "reopenIf": "Current official/operator source or qualifying community evidence proves overnight camping at the exact feature and provides an honest coordinate.",
-    "sourceSummary": "Worker 3 public-discovery return.",
+    "sourceSummary": "Worker 3 public-discovery disposition; the exact legacy marker still appeared in the active data. USGS GNIS and Census county geography identify the Delta County area, not an overnight facility.",
     "relatedActiveOrPendingRecord": "s730",
-    "lastCheckedVersion": "v23.1.92",
-    "notes": "Worker 3 found no official exact-site camping proof or qualifying same-spot overnight evidence; active record removed to lead-only/reject guardrail. "
+    "lastCheckedVersion": "v23.1.216",
+    "notes": "Retired the active legacy s730 marker at 45.601745537461625, -86.6147502928866. The official place name and nearby scenic drives do not establish overnight permission, lawful vehicle access or the exact pad. Keep the existing proof-rescue lead, with no new public pin. This does not describe the distinct Wisconsin campground."
   },
   {
     "id": "mi-v23192-reject-peninsula-point-active-boondocking",
