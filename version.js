@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.221";
-window.CAMPING_APP_BUILD = "mi-delta-gooseneck-winter-closure";
-window.CAMPING_DATA_VERSION = "v23.1.221";
-window.CAMPING_DATA_BUILD = "mi-delta-gooseneck-winter-closure";
-window.CAMPING_VERSION = "v23.1.221";
+window.CAMPING_APP_VERSION = "v23.1.222";
+window.CAMPING_APP_BUILD = "mi-delta-up-state-fair-campground";
+window.CAMPING_DATA_VERSION = "v23.1.222";
+window.CAMPING_DATA_BUILD = "mi-delta-up-state-fair-campground";
+window.CAMPING_VERSION = "v23.1.222";
 window.CAMPING_BUILD = {
-  version: "v23.1.221",
-  build: "mi-delta-gooseneck-winter-closure",
-  dataVersion: "v23.1.221",
-  dataBuild: "mi-delta-gooseneck-winter-closure",
+  version: "v23.1.222",
+  build: "mi-delta-up-state-fair-campground",
+  dataVersion: "v23.1.222",
+  dataBuild: "mi-delta-up-state-fair-campground",
   released: "2026-12-10",
-  label: "Clarify Gooseneck Lake winter closure and drive-in access"
+  label: "Add verified Escanaba fairgrounds paid camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

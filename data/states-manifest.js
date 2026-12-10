@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 809,
+    "count": 810,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.222: Added the verified paid U.P. State Fair Campground in Escanaba; 810 active MI. No boondocking pin.",
       "v23.1.196: Corrected Kingston Lake specific fee and conflicting ORV access guidance; 811 Michigan active.",
       "v23.1.197: Hovey s412 route warning and corrected vault toilet/no potable water; Michigan site count unchanged.",
       "v23.1.201: Added off-map Hanley Spur G source lead; no new active campsite or change in active count.",
