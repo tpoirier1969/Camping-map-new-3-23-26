@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.219";
-window.CAMPING_APP_BUILD = "mi-delta-chicago-lake-federal-correction";
-window.CAMPING_DATA_VERSION = "v23.1.219";
-window.CAMPING_DATA_BUILD = "mi-delta-chicago-lake-federal-correction";
-window.CAMPING_VERSION = "v23.1.219";
+window.CAMPING_APP_VERSION = "v23.1.220";
+window.CAMPING_APP_BUILD = "mi-delta-pioneer-trail-park-verification";
+window.CAMPING_DATA_VERSION = "v23.1.220";
+window.CAMPING_DATA_BUILD = "mi-delta-pioneer-trail-park-verification";
+window.CAMPING_VERSION = "v23.1.220";
 window.CAMPING_BUILD = {
-  version: "v23.1.219",
-  build: "mi-delta-chicago-lake-federal-correction",
-  dataVersion: "v23.1.219",
-  dataBuild: "mi-delta-chicago-lake-federal-correction",
+  version: "v23.1.220",
+  build: "mi-delta-pioneer-trail-park-verification",
+  dataVersion: "v23.1.220",
+  dataBuild: "mi-delta-pioneer-trail-park-verification",
   released: "2026-12-10",
-  label: "Correct Chicago Lake federal campsites in Delta County"
+  label: "Verify Pioneer Trail Park campground in Delta County"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

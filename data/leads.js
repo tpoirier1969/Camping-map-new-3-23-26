@@ -35683,25 +35683,6 @@ window.CAMPING_LEADS = [
     "notes": "Worker action: NEEDS VERIFICATION. Coordinate action: VERIFY COORDINATE. Duplicate relationship: Component/system row."
   },
   {
-    "id": "mi-v231115-w2-c-pioneer-trail-park-s716",
-    "state": "MI",
-    "name": "Pioneer Trail Park / s716",
-    "countyRegion": "Existing Michigan active-record review",
-    "leadType": "active_record_follow_up",
-    "likelyLayer": "Needs service/layer confirmation",
-    "status": "active_record_follow_up",
-    "priority": "Medium",
-    "sourceType": "Current package only; public search did not surface official county page",
-    "coordinate": null,
-    "coordinateConfidence": "NO NEW ACTIVE COORDINATE — retain as lead until the stated acquisition path is complete.",
-    "blocker": "Real public campground likely; official source not recovered in this pass",
-    "nextAction": "Delta County official page/reservation/parks map",
-    "relatedActiveOrPendingRecord": "Pioneer Trail Park / s716",
-    "lastCheckedVersion": "v23.1.115",
-    "leadRejectedFileResult": "Retained from Worker 2 section C; not promoted without sufficient proof.",
-    "notes": "Worker action: NEEDS VERIFICATION. Coordinate action: VERIFY COORDINATE. Duplicate relationship: No duplicate found."
-  },
-  {
     "id": "mi-v231115-w2-c-u-p-state-fairgrounds-camping-mi-v23192-up-state-fairgrounds-camping",
     "state": "MI",
     "name": "U.P. State Fairgrounds Camping / mi-v23192-up-state-fairgrounds-camping",
