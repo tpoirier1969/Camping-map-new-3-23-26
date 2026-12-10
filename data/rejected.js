@@ -14752,5 +14752,34 @@ window.CAMPING_REJECTED = [
     "lastCheckedDate": "2026-12-08",
     "lastCheckedVersion": "v23.1.211",
     "notes": "A separately evidenced legal free site would be a new opportunity; do not reuse this duplicate. Official facility and individual booking coordinates differ, so preserve s1071 as a guide marker."
+  },
+  {
+    "id": "mi-delta-reject-ramsey-lake-closed",
+    "state": "MI",
+    "name": "Ramsey Lake Camping Area",
+    "countyRegion": "Delta County / Nahma Township / Hiawatha National Forest",
+    "rejectedAsLayer": "Boondocking / Dispersed",
+    "rejectionType": "official_operational_status_closed",
+    "rejectionStrength": "reopenable_conflict",
+    "currentDecision": "Do not display or navigate to this campsite as available: the Forest Service inventory lists it CLOSED. No reopening date is supplied.",
+    "canReopen": true,
+    "reopenIf": [
+      "A newer Forest Service notice or inventory record establishes reopening of this exact site",
+      "Confirm the lawful public motor-vehicle approach and site restrictions before reactivating"
+    ],
+    "sourceSummary": "USFS RecInfra object 4955656, site 70674, matches both the name and the third-party coordinates. It describes an existing camping area and no fee but reports CLOSED, with no reason or end date. No fee is not proof of current access. Township tourism identifies the same historic campsite, not a current reopening.",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/4955656?f=pjson",
+    "relatedSourceUrls": [
+      "https://www.nahmatownship.us/about/",
+      "https://davelalande.com/camps/found/ramsey-lake-camping-area-mi-45987n86760w.html"
+    ],
+    "coordinate": {
+      "lat": 45.986856672055005,
+      "lng": -86.76039715086708,
+      "role": "Official closure reference only; not an active navigation or overnight pin."
+    },
+    "lastCheckedDate": "2026-12-10",
+    "lastCheckedVersion": "v23.1.223",
+    "notes": "Do not infer a permanent closure or a closure of FR 2233K or of the whole lake. Keep any separate claimed campsites unverified unless independently located and supported."
   }
 ];
