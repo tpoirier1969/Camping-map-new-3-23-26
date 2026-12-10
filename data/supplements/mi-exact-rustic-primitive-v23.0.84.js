@@ -46,36 +46,7 @@
 
   // Camp Cook s154 is maintained directly in data/states/MI.js.
 
-  patchByName(/chicago\s+lake\s+dispersed\s+campsite|chicago\s+lake\s+campsites/, {
-    name: 'Chicago Lake Campsites',
-    lat: 46.03991694,
-    lng: -86.61096417,
-    layer: 'federal',
-    subtype: 'rustic',
-    markerType: 'exact',
-    exactCampsiteLocation: true,
-    rawCategory: 'official USDA primitive campsites',
-    categoryLabel: 'Rustic Campgrounds',
-    sourceFolder: 'Federal Campgrounds',
-    layerLabel: 'Rustic Campgrounds',
-    owner: 'USDA Forest Service — Hiawatha National Forest',
-    ownerLevel: 'Federal',
-    description: 'Official Hiawatha National Forest primitive campsites on Chicago Lake. Four sites are listed by USFS/Recreation.gov, with site #1 decommissioned in the Recreation.gov text and three active reservable sites shown there. This v23.0.84 correction replaces the older DNR/dispersed-style label for this same backlog item.',
-    website: 'https://www.fs.usda.gov/r09/hiawatha/recreation/chicago-lake-campsites',
-    sourceName: 'USDA Forest Service — Chicago Lake Campsites',
-    sourceUrl: 'https://www.fs.usda.gov/r09/hiawatha/recreation/chicago-lake-campsites',
-    cost: '$8/night single site during reservation season.',
-    costDisplay: '$8/night single site during reservation season; no services/no reservations/no fees after Columbus Day through May 15 per USFS page.',
-    water: 'Potable water is not available at this site.',
-    toilets: 'Pit / primitive toilets available.',
-    electric: 'No',
-    showers: 'No',
-    amenities: 'Primitive campsites clustered at the north end of Chicago Lake; pit/primitive toilets; boat launch; no potable water.',
-    access: 'Forest-road access from FH-13, CR 442 and FR 2422. Site #1 access road is poor; USFS recommends 4WD/tents for that site.',
-    season: 'May 15 - Columbus Day reservation season; no services/no reservations/no fees after that through May 15.',
-    locationPrecision: 'Official USFS latitude/longitude: 46.03991694, -86.61096417.',
-    sourceNotes: 'v23.0.84 official-source correction from older Chicago Lake Dispersed/DNR-style record to official Hiawatha National Forest Chicago Lake Campsites.'
-  });
+  // Chicago Lake s188 is maintained directly in data/states/MI.js.
 
   patchByName(/cookson\s+lake\s+campsites/, {
     layer: 'federal',

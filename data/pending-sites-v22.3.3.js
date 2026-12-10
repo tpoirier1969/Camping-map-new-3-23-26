@@ -33,32 +33,6 @@ window.CAMPING_PENDING_DATA = [
     "reviewNotes": "2026 county official recreation plan p31 lists Sarn's Resort among private campgrounds, with historic size 200 and visitors outside Mecosta. Chamber tourist directory confirms tent/rustic and full hookups. September 2026 owner's business-sale MLS #26047198 states roughly 100 sites all rented for the full season (not proof of a public nightly stay). TinyFish Google Maps named venue POI (Agent run 757c0bc6-5dc7-4b79-bfaf-713881076dd7) at 43.5331479,-85.5575566 is a property guide and close to separately listed resort Lot 84, NOT the exact visitor gate or campsite. Resort operator (231) 598-0422 must verify public short-stay access, booking and current entrance. If short stays not publicly permitted, close as non-public transient; do not promote without proof."
   },
   {
-    "id": "pending-mi-005",
-    "legacyId": "pending-mi-005",
-    "name": "Chicago Lake Campsites",
-    "lat": 46.03991694,
-    "lng": -86.61096417,
-    "stateCode": "MI",
-    "stateName": "Michigan",
-    "layer": "federal",
-    "subtype": "rustic",
-    "siteForm": "campsite",
-    "description": "Missing from current MI file; primitive reservable Hiawatha campsites.",
-    "website": "https://www.fs.usda.gov/r09/hiawatha/recreation/chicago-lake-campsites",
-    "owner": "US Forest Service",
-    "layerLabel": "Needs verification",
-    "cost": "",
-    "showers": "",
-    "verificationStatus": "pending",
-    "confidence": 75,
-    "sourceCount": 1,
-    "pending": true,
-    "reviewFlags": [
-      "missing_from_verified"
-    ],
-    "reviewNotes": "Seeded from official forest-service source comparison. Verify placement and promote when satisfied."
-  },
-  {
     "id": "pending-mi-006",
     "legacyId": "pending-mi-006",
     "name": "Clear Lake Campsite",
