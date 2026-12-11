@@ -34946,25 +34946,6 @@ window.CAMPING_LEADS = [
     "notes": ""
   },
   {
-    "id": "mi-v23192-lead-gladstone-bay-campground",
-    "state": "MI",
-    "name": "Gladstone Bay Campground",
-    "countyRegion": "Delta / Gladstone",
-    "leadType": "up_public_discovery_coordinate_or_correction_rescue_v23192",
-    "likelyLayer": "Modern Campgrounds",
-    "status": "coordinate_rescue",
-    "priority": "High",
-    "sourceType": "UP public-discovery worker return",
-    "coordinate": null,
-    "coordinateConfidence": "NO HONEST ACTIVE-MAP COORDINATE ACCEPTED",
-    "blocker": "City/operator proof strong, but exact campground coordinate not accepted.",
-    "nextAction": "Acquire official/operator map, reservation map, Google/Apple/Bing map POI, OSM/Overpass point, DNR/USFS GIS, aerial-confirmed campground loop, or direct agency/operator confirmation. Do not use lake centers, park centroids, offices, boat launches, ferry docks, beaches, trailheads, or broad property centers.",
-    "relatedActiveOrPendingRecord": null,
-    "lastCheckedVersion": "v23.1.92",
-    "leadRejectedFileResult": "Added/retained as durable lead from U.P. public-discovery workers because the active import gate would not accept missing/weak/ambiguous coordinates or unresolved proof.",
-    "notes": ""
-  },
-  {
     "id": "mi-v23192-lead-vagabond-resort-and-campground",
     "state": "MI",
     "name": "Vagabond Resort and Campground",

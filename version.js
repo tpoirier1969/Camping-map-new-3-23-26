@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.224";
-window.CAMPING_APP_BUILD = "mi-delta-haymeadow-no-fee";
-window.CAMPING_DATA_VERSION = "v23.1.224";
-window.CAMPING_DATA_BUILD = "mi-delta-haymeadow-no-fee";
-window.CAMPING_VERSION = "v23.1.224";
+window.CAMPING_APP_VERSION = "v23.1.225";
+window.CAMPING_APP_BUILD = "mi-delta-gladstone-bay-campground";
+window.CAMPING_DATA_VERSION = "v23.1.225";
+window.CAMPING_DATA_BUILD = "mi-delta-gladstone-bay-campground";
+window.CAMPING_VERSION = "v23.1.225";
 window.CAMPING_BUILD = {
-  version: "v23.1.224",
-  build: "mi-delta-haymeadow-no-fee",
-  dataVersion: "v23.1.224",
-  dataBuild: "mi-delta-haymeadow-no-fee",
+  version: "v23.1.225",
+  build: "mi-delta-gladstone-bay-campground",
+  dataVersion: "v23.1.225",
+  dataBuild: "mi-delta-gladstone-bay-campground",
   released: "2026-12-11",
-  label: "Verify no fee at Haymeadow Creek Campsites"
+  label: "Add Gladstone Bay Campground with city rates"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
