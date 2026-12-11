@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.224: Confirmed no fee at existing Haymeadow Creek s372. Separate trail closure and campground position unchanged; 811 active MI.",
       "v23.1.223: Added verified paid Whispering Valley RV Park and kept the officially closed Ramsey Lake site off the map. 811 active MI.",
       "v23.1.222: Added the verified paid U.P. State Fair Campground in Escanaba; 810 active MI. No boondocking pin.",
       "v23.1.196: Corrected Kingston Lake specific fee and conflicting ORV access guidance; 811 Michigan active.",

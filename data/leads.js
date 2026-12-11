@@ -35664,25 +35664,6 @@ window.CAMPING_LEADS = [
     "notes": "Worker action: MOVE / CORRECTION CANDIDATE. Coordinate action: VERIFY COORDINATE. Duplicate relationship: Not duplicate; legitimate components."
   },
   {
-    "id": "mi-v231115-w2-c-haymeadow-creek-campsite-s372",
-    "state": "MI",
-    "name": "Haymeadow Creek Campsite / s372",
-    "countyRegion": "Existing Michigan active-record review",
-    "leadType": "active_record_follow_up",
-    "likelyLayer": "Likely Rustic / Primitive or Boat / Backpack depending site access",
-    "status": "active_record_follow_up",
-    "priority": "Medium",
-    "sourceType": "USFS trail page says backpackers can camp at trailheads or Haymeadow Creek and horse assembly areas are suitable for camping. US Forest Service",
-    "coordinate": null,
-    "coordinateConfidence": "NO NEW ACTIVE COORDINATE — retain as lead until the stated acquisition path is complete.",
-    "blocker": "Trail/horse assembly/backpack context; exact relationship to Bay de Noc–Grand Island Trail should be clarified",
-    "nextAction": "Official map/GIS extraction",
-    "relatedActiveOrPendingRecord": "Haymeadow Creek Campsite / s372",
-    "lastCheckedVersion": "v23.1.115",
-    "leadRejectedFileResult": "Retained from Worker 2 section C; not promoted without sufficient proof.",
-    "notes": "Worker action: NEEDS VERIFICATION. Coordinate action: VERIFY COORDINATE. Duplicate relationship: Component/system row."
-  },
-  {
     "id": "mi-v231115-w2-c-u-p-state-fairgrounds-camping-mi-v23192-up-state-fairgrounds-camping",
     "state": "MI",
     "name": "U.P. State Fairgrounds Camping / mi-v23192-up-state-fairgrounds-camping",
