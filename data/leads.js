@@ -39852,5 +39852,30 @@ window.CAMPING_LEADS = [
     "notes": "Distinct from Ramsey Lake and from the two unlocated Nahma-area user reports. No active or Needs Verification marker.",
     "lastCheckedDate": "2026-12-08",
     "lastCheckedVersion": "v23.1.206"
+  },
+  {
+    "id": "mi-20261212-delta-gg-road-riverside-camping",
+    "state": "MI",
+    "name": "GG Road Riverside Camping (community lead)",
+    "countyRegion": "Delta / Nahma Township / Hiawatha National Forest",
+    "leadType": "located_firsthand_overnight_reports_pending_access",
+    "likelyLayer": "Boondocking / Dispersed",
+    "status": "exact_pad_and_current_vehicle_access_unverified",
+    "priority": "High",
+    "sourceType": "Two dated camper reviews on RV Parky; Forest Service ownership and MVUM; aerial screening",
+    "sourceUrl": "https://www.rvparky.com/location/dispersed-riverside-camping",
+    "relatedSourceUrls": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/110028",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/21725170",
+      "https://www.openstreetmap.org/way/17780507"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "RV Parky reports 45.88292, -86.69980 near GG Road; the precise loop and continuous authorized drive to it are not established. This is a research coordinate, not an overnight map pin.",
+    "blocker": "The public-land polygon covers the reported coordinates. Nearby Tick Lane FR 8219 ends roughly 70 m away and does not establish authority to drive to or camp at the riverbank footprint. The two stays are from 2022 and 2024. Exact loop, posting or gate position, applicable shore setback and legally usable last approach are unverified.",
+    "nextAction": "Seek a third current firsthand overnight report or photo locating the same loop and use the Delta County Road Commission road map and current Hiawatha orders/MVUM to confirm the lawful driveway, parcel crossing, shoreline distance and any on-site posting before promotion. Do not treat the nearby Tick Lane endpoint as the campsite.",
+    "relatedActiveOrPendingRecord": null,
+    "notes": "Two separately dated reported stays: May 17–19, 2022 (small loop and Class B) and Oct 24–25, 2024 (wide turn-around, narrow approach). Not the Flowing Well developed campground, the Bay de Noc trailhead, or the FR 2412 road-directory point.",
+    "lastCheckedDate": "2026-12-12",
+    "lastCheckedVersion": "v23.1.225"
   }
 ];
