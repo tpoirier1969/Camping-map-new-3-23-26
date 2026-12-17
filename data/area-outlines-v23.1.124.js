@@ -56,6 +56,48 @@
   }
 };
   const ADDITIONS = [
+{
+  "id": "mi-cedar-river-pathway-backpack-area",
+  "name": "Cedar River Pathway — Backpack Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Backpack camping",
+  "campingLayer": "boat-backpack",
+  "opportunityKind": "official-backpack-camping-rule-area",
+  "status": "available",
+  "sourceName": "Pure Michigan pathway listing and Michigan DNR recreation GIS",
+  "sourceUrl": "https://www.michigan.org/property/cedar-river-pathway",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+  "boundaryRepresents": "Approximate area reference using Michigan DNR’s Cedar River Pathway locator (recreation GIS point 4201). This dot is not an overnight site, access point, or legal boundary.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Backpack camping is permitted in eligible state forest land along the pathway, more than one mile from any state forest campground, where not posted closed or No Camping.",
+  "caution": "Hike in. Do not camp at the marker or use it for directions. The nearby paid Cedar River North State Forest Campground is a separate facility. Verify state ownership, legal access, postings, seasonal closures, fire restrictions, and current DNR rules before staying.",
+  "rulesSummary": "Free dispersed camping on foot where state forest rules allow it; post a DNR camping registration card at the campsite.",
+  "rulesDetails": [
+    "Use eligible state forest land more than one mile from any state forest campground.",
+    "Do not use private land, posted exclusions, or the reference dot as a campsite.",
+    "No drive-in overnight location is implied. Consult the official trail map for your approach.",
+    "Post the required Michigan DNR camping registration card at the campsite."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Approximate area reference only"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -87.385942,
+            45.500169
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
   {
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",
