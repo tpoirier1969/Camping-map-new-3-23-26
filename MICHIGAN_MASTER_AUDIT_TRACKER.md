@@ -8,13 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.231 adds Fox Park, Shakey Lakes and Kleinke. Parent `7037b681e519ae0b568afe8dd2d4d2099fe0e56c`, v23.1.230. **817 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.232 adds Powers Veterans Memorial Park Campground. Parent `5b2f8a7651d2b0a4f59cb5fb580f0657c8be7e24`, v23.1.231. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Three paid Menominee campgrounds restored: Fox (Rustic / Primitive), Shakey Lakes and Kleinke (Modern). No new boondocking pin.
+**Latest integration:** Powers Veterans Memorial Park is a paid township Rustic / Primitive campground, distinct from the Benzie County state forest namesake. No new boondocking pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
 **Next safe action:** Continue the Menominee Cedar River corridor for firsthand drive-in overnights. Reconcile documented camping systems against active records and both area layers, including the parked ledgers highlighted below. Avoid repeating stale Delta searches.
 
+
+### December 17 — Powers / Spalding Veterans Memorial Park
+
+- [Spalding Township confirms camping](https://www.powers-spalding.org/sports-and-recreation), with [fees](https://www.powers-spalding.org/downloads/pdfs/park-fees-updated.pdf) and [stay limits](https://www.powers-spalding.org/downloads/pdfs/park-rules.pdf#page=2). Used the [campground-specific location](https://maps.campendium.com/us/powers-mi/nature/veterans-memorial-park-campground), checked against the township park and aerial, rather than the park/road point. One new Rustic / Primitive record for the facility, not 14 map pins, not boondocking. No duplicate or previous lead found; Benzie's state forest campground remains unchanged. No county gate changes.
+- Koss Bridge is an old camping reference only. The modern launch listing does not verify legal overnight access. Continue Menominee boondocking checks without treating informal parking or ordinary campgrounds as dispersed sites.
 
 ### December 17 — Three Menominee campground coordinate rescues
 
