@@ -8,13 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.235 adds one Z-1 Road State / Local Areas outline. Parent `bf60e1f23a94b60ac8ec3f4279c7ed7359bc3a8f`, v23.1.234. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.236 adds one Ross Creek / Klatt Road State / Local Areas outline. Parent `86d032dafced1a071f6d707ff9a303b9f98d8a4b`, v23.1.235. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Z-1 Road State Forest: about 279 mapped acres of inland dispersed camping area, no exact pin. Shakey Lakes Natural Area and the launch are excluded.
+**Latest integration:** About 110 acres of Ross Creek uplands off Klatt Road. One dispersed camping guide outline, no campsite pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
-**Next safe action:** Continue with a distinct Menominee corridor. Do not repeat the Z-1, Oak Hill or Pemene outlines or treat adjacent launch/day-use areas as overnight.
+**Next safe action:** Continue a distinct Menominee corridor. Do not repeat Ross Creek, Z-1, Oak Hill, Pemene, or the wet Hayward Lake tract.
 
+
+### December 17 — Ross Creek uplands off Klatt Road
+
+- [DNR Compartment 33015, pp. 1–4](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Escanaba/2026/esc015_comp_info.pdf#page=4) identifies state-maintained Klatt Road access and shows its junction with county Zemba Lane. Current [DNR road inventory](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0) lists the connected Klatt segments 26329, 2502, 7513, 5217, 16519, 49039 and 6858 as open in the closure field. MDOT certified route 1325705 is Zemba; recent available aerial aligns with the junction shown by DNR. No parking, winter maintenance or trailer clearance is claimed.
+- Clipped [MiFI stand 19622](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/3/19622) to active [100% state surface acreage parcels](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4), removed mapped [National Wetlands Inventory](https://www.fws.gov/program/national-wetlands-inventory/web-mapping-services) polygons plus 10 m separation, then inset another 5 m and simplified in EPSG:3078. About 110 acres, entirely within verified state surface and outside mapped wetlands. The eastern Klatt parcel is distinct from the western landlocked 80 acres; no mapped HCVA, State Park or State Forest campground setback affects the retained tract under the checked inventory. [State forest camping rules](https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest) and posted restrictions still govern.
+- One State / Local Areas outline, no exact pin, no new campsite count or county closure. The Hayward Lake candidate remains unlisted: about 25 of the 27 acres were mapped wetland. To undo, revert the outline, tracker entry and unified version as one change.
 
 ### December 17 — Z-1 Road State Forest dispersed camping area
 
