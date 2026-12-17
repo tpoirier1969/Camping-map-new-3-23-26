@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 813,
+    "count": 814,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.230: Added Menominee County’s four-site Wallace River Park campground; retired two coordinate-rescue aliases. 814 active Michigan records.",
       "v23.1.229: Added Faithorn Township’s Sturgeon Bend campground. 813 active Michigan records; not a boondocking pin.",
       "v23.1.225: Added the source-backed paid Gladstone Bay city campground, 812 active MI; no new dispersed pin.",
       "v23.1.224: Confirmed no fee at existing Haymeadow Creek s372. Separate trail closure and campground position unchanged; 811 active MI.",

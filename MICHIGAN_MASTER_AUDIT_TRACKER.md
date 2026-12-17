@@ -8,13 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.229 adds Faithorn Township Sturgeon Bend Campground. Parent `429c1b417b8b6b863115990c62ccdfc9aef916d9`, v23.1.228. **813 actual MI campsite records**, 6 pending, 2,050 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.230 adds Wallace River County Park Campground. Parent `63b74a20ca14a67c9b117e66f8de571a06ca44e9`, v23.1.229. **814 actual MI campsite records**, 6 pending, 2,048 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Sturgeon Bend is a named Michigan municipal campground, distinct from the four Wisconsin paddle-in sites and the existing river-system marker. No new boondocking pin.
+**Latest integration:** Wallace River County Park is a four-site paid county campground. Retired two coordinate-rescue aliases, with no new boondocking pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
 **Next safe action:** Continue the Menominee Cedar River corridor for firsthand drive-in overnights. Reconcile documented camping systems against active records and both area layers, including the parked ledgers highlighted below. Avoid repeating stale Delta searches.
 
+
+### December 17 — Wallace River County Park coordinate rescue
+
+- [Menominee County reservations](https://www.menomineecountyparks.com/parks/camping/river_park/) and the [named campground locator](https://outdoormichigan.org/feature/11446) identify a single four-site, non-electric drive-in campground at N4007 River Drive, distinct from City of Menominee River Park and Grayling's River Ranch. Added approximate campground-area marker 45.25951, -87.70636, not a campsite pad or boondocking location. The county lists camping May 1–October 31 and $20 nightly plus fees.
+- Retired coordinate-rescue aliases `mi-v23192-lead-river-park-menominee-county-river-park` and `mi-v231131-menominee-county-wallace-primitive-river-park` after matching the same facility. Original cases remain in Git history. No other leads or county gates changed. For Big Cedar River, DNR describes private inholdings and gates; neither the forest inventory outline nor the county ORV road map establishes a drive-in overnight location.
 
 ### December 17 — Faithorn Township Campground
 

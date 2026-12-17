@@ -13308,6 +13308,46 @@
     "dataCorrectionFile": "data/states/MI2.js",
     "dataCorrectionVersion": "v23.1.229",
     "dataCorrectionDate": "2026-12-17"
+  },
+  {
+    "id": "mi-menominee-wallace-river-county-park",
+    "name": "River County Park Campground (Wallace)",
+    "lat": 45.25951,
+    "lng": -87.70636,
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "countyRegion": "Menominee County / Wallace",
+    "layer": "rustic",
+    "subtype": "county rustic campground",
+    "siteForm": "designated county campground",
+    "rawCategory": "Rustic / Primitive",
+    "categoryLabel": "Rustic / Primitive",
+    "layerLabel": "Rustic / Primitive",
+    "owner": "Menominee County",
+    "description": "Four reservable non-electric campsites, two on the Menominee River. This is the county park near Wallace, not the City of Menominee River Park or Grayling River Ranch. Paid designated campground, not dispersed camping.",
+    "website": "https://www.menomineecountyparks.com/parks/camping/river_park/",
+    "sourceName": "Menominee County Parks official campground listing; Outdoor Michigan named campground locator",
+    "sourceUrl": "https://www.menomineecountyparks.com/parks/camping/river_park/",
+    "sourceCheckedDate": "2026-12-17",
+    "sourceEvidenceUrls": [
+      "https://www.menomineecountyparks.com/parks/camping/river_park/",
+      "https://outdoormichigan.org/feature/11446"
+    ],
+    "coordinateSourceUrl": "https://outdoormichigan.org/feature/11446",
+    "coordinateConfidence": "Named park locator matches the four primitive sites, county ownership, riverside location and official River Drive access; not a campsite pad.",
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Campground-area guide only",
+    "address": "N4007 River Drive, Wallace, MI 49893",
+    "cost": "$20 per night, plus $10 per-site reservation fee and applicable vehicle entrance fee; county lists $5 daily or $20 annual.",
+    "costNeedsReview": false,
+    "amenities": "Four non-electric sites; two on the river; fishing and a pavilion.",
+    "access": "Drive in from Number 9 Road and River Drive; use the county's directions. Entrance is on the river side.",
+    "season": "Camping May 1–October 31; park recreation open year-round.",
+    "verificationStatus": "verified-county-reservations-and-named-campground-location",
+    "verificationDate": "2026-12-17",
+    "dataCorrectionFile": "data/states/MI2.js",
+    "dataCorrectionVersion": "v23.1.230",
+    "dataCorrectionDate": "2026-12-17"
   }
 ];
   const ids=new Set(list.map(site=>site&&site.id));
