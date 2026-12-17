@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.237";
-window.CAMPING_APP_BUILD = "mi-detemple-road-uplands-dispersed-area";
-window.CAMPING_DATA_VERSION = "v23.1.237";
-window.CAMPING_DATA_BUILD = "mi-detemple-road-uplands-dispersed-area";
-window.CAMPING_VERSION = "v23.1.237";
+window.CAMPING_APP_VERSION = "v23.1.238";
+window.CAMPING_APP_BUILD = "mi-broberg-lane-oak-uplands-dispersed-area";
+window.CAMPING_DATA_VERSION = "v23.1.238";
+window.CAMPING_DATA_BUILD = "mi-broberg-lane-oak-uplands-dispersed-area";
+window.CAMPING_VERSION = "v23.1.238";
 window.CAMPING_BUILD = {
-  version: "v23.1.237",
-  build: "mi-detemple-road-uplands-dispersed-area",
-  dataVersion: "v23.1.237",
-  dataBuild: "mi-detemple-road-uplands-dispersed-area",
+  version: "v23.1.238",
+  build: "mi-broberg-lane-oak-uplands-dispersed-area",
+  dataVersion: "v23.1.238",
+  dataBuild: "mi-broberg-lane-oak-uplands-dispersed-area",
   released: "2026-12-17",
-  label: "Map DeTemple Road uplands dispersed camping area"
+  label: "Map Broberg Lane oak uplands dispersed camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

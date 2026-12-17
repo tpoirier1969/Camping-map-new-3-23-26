@@ -8,12 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.237 adds one DeTemple Road State / Local Areas outline. Parent `06fa035eb0b7d68b116321e59b9a532b5bfe203e`, v23.1.236. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.238 adds one Broberg Lane State / Local Areas outline. Parent `2eb02cc40e6fa7b05bac92fc7e13c716aad62883`, v23.1.237. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** About 45 acres of DeTemple Road uplands, one dispersed camping guide outline and no campsite pin.
+**Latest integration:** About 34 acres of Broberg Lane oak uplands, one dispersed camping guide outline and no campsite pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
-**Next safe action:** Continue a distinct Menominee corridor. Do not repeat DeTemple Road, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
+**Next safe action:** Check the distinct South Fox Road corridor in Compartment 33043 for continuous public access. Do not repeat Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
+
+
+### December 17 — Broberg Lane oak uplands
+
+- [DNR Compartment 33022, pp. 1–2](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2028/esc022_comp_info.pdf#page=2) documents dispersed camping and access from County Road 356 via Broberg Lane. MDOT marks the eastern approach as county 23 Lane (PR1330512, legal-system feature 778619), contiguous with CR 356 (PR1331004). DNR Broberg segments 3098, 35841, 33235 and 48893 connect to that approach, all open in the closure field; the 12.9 m drawn outside mapped state acreage by the junction lies within 6 m of the certified 23 Lane centerline. No rig, winter maintenance, or parking assurance.
+- MiFI stand 42 (OBJECTID 146817), clipped to active acreage with 100% state surface rights. Excluded mapped wetlands, oak-pine barrens ERA and Shakey Lakes Natural Area with 12 m margin, then inset another 5 m, simplified 2 m and kept the largest piece. 33.53 acres, interior reference 45.4480740, -87.7798773, not a site or entrance. No state campgrounds or park units inside the checked one-mile-plus envelope. The Lake Mary launch and nearby older treatment/study stands are not included; obey postings.
+- One outline, no campsite, count or county closure changes. Reverse the outline, tracker block and unified version together.
 
 
 ### December 17 — DeTemple Road uplands

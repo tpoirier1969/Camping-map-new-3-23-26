@@ -2941,6 +2941,331 @@
   },
   "lastChecked": "2026-12-17"
 },
+{
+  "id": "mi-broberg-lane-oak-uplands-dispersed-area",
+  "name": "Broberg Lane Oak Uplands — Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-boondocking-rule-area-outline",
+  "status": "available",
+  "sourceName": "Michigan DNR Compartment 33022 and mapped state surface rights",
+  "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2028/esc022_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest",
+  "boundaryRepresents": "About 34 acres of mapped state forest oak uplands. Excludes surrounding wetlands, adjacent mapped conservation areas and the Lake Mary launch. A guide outline, not a campsite or legal survey.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "The DNR reports dispersed camping in this forest compartment and no designated or maintained sites. Camp only on eligible state forest land under current rules and postings.",
+  "caution": "Approach from County Road 356 onto county 23 Lane and continue via the mapped Broberg forest road. The forest road is unpaved. Check signs, gates, surface and clearance in person. No overnight pull-off, trailer access or winter maintenance is confirmed.",
+  "rulesSummary": "Free dispersed camping on eligible state forest land; post a DNR camp registration card. No developed facilities.",
+  "rulesDetails": [
+    "Camp more than one mile from a state forest campground and obey closures and current postings.",
+    "Stay off the road and shoulder, adjacent private land, wet ground, protected areas and the Lake Mary launch.",
+    "Scout inside the outline. The road junction is not a campsite."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Dispersed camping guide area, not a campsite"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -87.7784501,
+                45.444551
+              ],
+              [
+                -87.7784505,
+                45.4448215
+              ],
+              [
+                -87.778608,
+                45.4454363
+              ],
+              [
+                -87.7789127,
+                45.4458242
+              ],
+              [
+                -87.7792286,
+                45.4458924
+              ],
+              [
+                -87.7796846,
+                45.4458081
+              ],
+              [
+                -87.7800572,
+                45.4456063
+              ],
+              [
+                -87.7810398,
+                45.4461341
+              ],
+              [
+                -87.7814535,
+                45.4462272
+              ],
+              [
+                -87.7819115,
+                45.4461387
+              ],
+              [
+                -87.7822966,
+                45.4462062
+              ],
+              [
+                -87.7825097,
+                45.4464858
+              ],
+              [
+                -87.7816851,
+                45.4471857
+              ],
+              [
+                -87.7812436,
+                45.4472264
+              ],
+              [
+                -87.7810845,
+                45.4475879
+              ],
+              [
+                -87.7807557,
+                45.4477106
+              ],
+              [
+                -87.7808278,
+                45.4479769
+              ],
+              [
+                -87.7811804,
+                45.4481358
+              ],
+              [
+                -87.7813971,
+                45.4483293
+              ],
+              [
+                -87.7814144,
+                45.448536
+              ],
+              [
+                -87.7811093,
+                45.4486035
+              ],
+              [
+                -87.7806526,
+                45.4487866
+              ],
+              [
+                -87.780305,
+                45.4490645
+              ],
+              [
+                -87.7795877,
+                45.4490111
+              ],
+              [
+                -87.7788921,
+                45.4490871
+              ],
+              [
+                -87.778846,
+                45.4491121
+              ],
+              [
+                -87.7787762,
+                45.4493298
+              ],
+              [
+                -87.7788252,
+                45.4494939
+              ],
+              [
+                -87.7790123,
+                45.4496596
+              ],
+              [
+                -87.7790213,
+                45.4498499
+              ],
+              [
+                -87.77864,
+                45.4501165
+              ],
+              [
+                -87.7786254,
+                45.4503335
+              ],
+              [
+                -87.7787169,
+                45.450535
+              ],
+              [
+                -87.7788775,
+                45.4507193
+              ],
+              [
+                -87.7791522,
+                45.4508187
+              ],
+              [
+                -87.779413,
+                45.4508397
+              ],
+              [
+                -87.77978,
+                45.450714
+              ],
+              [
+                -87.7800917,
+                45.4504687
+              ],
+              [
+                -87.7801746,
+                45.4502219
+              ],
+              [
+                -87.7801479,
+                45.4498486
+              ],
+              [
+                -87.7803162,
+                45.4497175
+              ],
+              [
+                -87.7804519,
+                45.4496714
+              ],
+              [
+                -87.7807328,
+                45.4499547
+              ],
+              [
+                -87.7807937,
+                45.4503393
+              ],
+              [
+                -87.7802783,
+                45.4513647
+              ],
+              [
+                -87.7789628,
+                45.4516295
+              ],
+              [
+                -87.7784634,
+                45.4514053
+              ],
+              [
+                -87.778021,
+                45.4509156
+              ],
+              [
+                -87.7777859,
+                45.4505409
+              ],
+              [
+                -87.7775619,
+                45.4502671
+              ],
+              [
+                -87.7775371,
+                45.4501168
+              ],
+              [
+                -87.7773593,
+                45.4499301
+              ],
+              [
+                -87.7771311,
+                45.4497801
+              ],
+              [
+                -87.777727,
+                45.4497817
+              ],
+              [
+                -87.7778804,
+                45.4497493
+              ],
+              [
+                -87.7780859,
+                45.4496353
+              ],
+              [
+                -87.7783189,
+                45.4493706
+              ],
+              [
+                -87.7784158,
+                45.4486576
+              ],
+              [
+                -87.7788899,
+                45.4478556
+              ],
+              [
+                -87.7791707,
+                45.4476802
+              ],
+              [
+                -87.7791872,
+                45.4476364
+              ],
+              [
+                -87.7788037,
+                45.447225
+              ],
+              [
+                -87.7769643,
+                45.4458166
+              ],
+              [
+                -87.7762182,
+                45.4451366
+              ],
+              [
+                -87.776752,
+                45.4449988
+              ],
+              [
+                -87.7769338,
+                45.4449854
+              ],
+              [
+                -87.7772858,
+                45.4450494
+              ],
+              [
+                -87.7774842,
+                45.4449833
+              ],
+              [
+                -87.7779207,
+                45.4445209
+              ],
+              [
+                -87.7782348,
+                45.4446081
+              ],
+              [
+                -87.7784501,
+                45.444551
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
   {
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",
