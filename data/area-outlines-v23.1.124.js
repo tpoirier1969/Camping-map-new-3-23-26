@@ -57,6 +57,86 @@
 };
   const ADDITIONS = [
 {
+  "id": "mi-bay-de-noc-grand-island-south-assembly-camping-area",
+  "name": "Bay de Noc–Grand Island Trail — South Assembly Camping Area",
+  "stateCode": "MI",
+  "category": "Federal Areas · Equestrian and backpack camping",
+  "campingLayer": "boat-backpack",
+  "opportunityKind": "official-assembly-camping-area",
+  "status": "available",
+  "sourceName": "USDA Forest Service and Upper Peninsula Trail Horse Association",
+  "sourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/bay-de-noc-grand-island-national-recreation-trail",
+  "rulesSourceUrl": "https://www.uptrailhorseassociation.org/copy-of-cedar-river-north-state-forest",
+  "boundaryRepresents": "Area reference anchored at US Forest Service INFRA trailhead locator 5063589; no surveyed camping boundary, exact campsite, or precise vehicle entrance is represented.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "The Forest Service identifies the south horse and hiker assembly area as suitable for camping. Local trail stewards describe established camping here.",
+  "caution": "Use the established camping area, not the road or an arbitrary parking space. This does not verify vehicle overnight use, rig suitability, snow-season access, fees, potable water, or current conditions.",
+  "rulesDetails": [
+    "US-2 to County Road 509/Rapid River Truck Trail and the signed south assembly area.",
+    "The main trail is nonmotorized. Check posted access, road and weather conditions, closures, and applicable forest rules before travel.",
+    "No current potable-water claim; bring drinking water."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Approximate assembly-area reference only"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -86.917766,
+            45.931341
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
+{
+  "id": "mi-bay-de-noc-grand-island-middle-assembly-camping-area",
+  "name": "Bay de Noc–Grand Island Trail — Middle Assembly Camping Area",
+  "stateCode": "MI",
+  "category": "Federal Areas · Equestrian and backpack camping",
+  "campingLayer": "boat-backpack",
+  "opportunityKind": "official-assembly-camping-area",
+  "status": "available",
+  "sourceName": "USDA Forest Service and Upper Peninsula Trail Horse Association",
+  "sourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/bay-de-noc-grand-island-national-recreation-trail",
+  "rulesSourceUrl": "https://www.uptrailhorseassociation.org/copy-of-cedar-river-north-state-forest",
+  "boundaryRepresents": "Area reference anchored at US Forest Service INFRA trailhead locator 5067370; no surveyed camping boundary, exact campsite, or precise vehicle entrance is represented.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "The Forest Service identifies the middle horse and hiker assembly area as suitable for camping. Local trail stewards describe established camping here.",
+  "caution": "Use the established camping area, not the road or an arbitrary parking space. This does not verify vehicle overnight use, rig suitability, snow-season access, fees, potable water, or current conditions.",
+  "rulesDetails": [
+    "County Road 509 just north of County Road 440, as identified by the trail stewards.",
+    "The main trail is nonmotorized. Check posted access, road and weather conditions, closures, and applicable forest rules before travel.",
+    "No current potable-water claim; bring drinking water."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Approximate assembly-area reference only"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -86.836966,
+            46.158326
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
+{
   "id": "mi-cedar-river-pathway-backpack-area",
   "name": "Cedar River Pathway — Backpack Camping Area",
   "stateCode": "MI",

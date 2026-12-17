@@ -8,13 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.226 adds one State / Local Areas backpack camping reference for Cedar River Pathway. Parent: `34cee476d56bed6f604dfb206213c0f239cacd5c` (v23.1.225). **812 actual MI campsite records**, 6 pending, 2,050 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.227 adds two Federal Areas references for Bay de Noc–Grand Island Trail assembly camping. Parent `7375f483056afb9f05772f0832d81db25cdba1ba`, v23.1.226. **812 actual MI campsite records**, 6 pending, 2,050 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Added the Cedar River Pathway area reference; no drive-in, individual campsite or campground count change.
+**Latest integration:** Added South and Middle Bay de Noc–Grand Island Trail assembly camping references (no change to drive-in or campsite counts). North remains an open access/rules lead.
 **Latest research check:** First omission screen flagged existing Bay de Noc–Grand Island Trail, Rock River Canyon Wilderness and Big Island Lake Wilderness leads for reconciliation as areas/systems, not exact-site candidates.
 **Next safe action:** Continue the Menominee Cedar River corridor for firsthand drive-in overnights. Reconcile documented camping systems against active records and both area layers, including the parked ledgers highlighted below. Avoid repeating stale Delta searches.
 
+
+### December 17 — Two Bay de Noc–Grand Island assembly camping areas
+
+- [USFS trail page](https://www.fs.usda.gov/r09/hiawatha/recreation/trails/bay-de-noc-grand-island-national-recreation-trail) identifies camping at the assembly areas. [UP Trail Horse Association](https://www.uptrailhorseassociation.org/copy-of-cedar-river-north-state-forest) corroborates South and Middle camping but lists North as day staging. Do not map North as an overnight area while those sources conflict. The distinct [South INFRA locator](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/5063589) and [Middle INFRA locator](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InfraRecreationSites_01/MapServer/0/5067370) anchor the approved approximate references. Both display guidance for the horse/hiker assembly area, not directions to individual sites or vehicle overnight recommendations. No additional exact campsite or new drive-in boondocking claim.
+- Rollback: remove just the two new area records and restore the prior version/checkpoint and North lead wording.
 
 ### December 17 — Menominee started; Cedar River Pathway camping area
 
