@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.233";
-window.CAMPING_APP_BUILD = "mi-pemene-creek-dispersed-area";
-window.CAMPING_DATA_VERSION = "v23.1.233";
-window.CAMPING_DATA_BUILD = "mi-pemene-creek-dispersed-area";
-window.CAMPING_VERSION = "v23.1.233";
+window.CAMPING_APP_VERSION = "v23.1.234";
+window.CAMPING_APP_BUILD = "mi-oak-hill-road-dispersed-area";
+window.CAMPING_DATA_VERSION = "v23.1.234";
+window.CAMPING_DATA_BUILD = "mi-oak-hill-road-dispersed-area";
+window.CAMPING_VERSION = "v23.1.234";
 window.CAMPING_BUILD = {
-  version: "v23.1.233",
-  build: "mi-pemene-creek-dispersed-area",
-  dataVersion: "v23.1.233",
-  dataBuild: "mi-pemene-creek-dispersed-area",
+  version: "v23.1.234",
+  build: "mi-oak-hill-road-dispersed-area",
+  dataVersion: "v23.1.234",
+  dataBuild: "mi-oak-hill-road-dispersed-area",
   released: "2026-12-17",
-  label: "Map Pemene Creek dispersed camping area"
+  label: "Map Oak Hill Road dispersed camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -8,13 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.233 adds one Pemene Creek State / Local Areas outline. Parent `7dc1c0358dbd124f55a1a8a3ab0b53ef6d65d383`, v23.1.232. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.234 adds one Oak Hill Road State / Local Areas outline. Parent `5ed1ec5ae9e0aa406d702335dfe6706fe07ad357`, v23.1.233. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Pemene Creek State Forest dispersed camping is shown as an area, not an exact overnight pin. The nearby township campground and cross-border river camps remain separate.
+**Latest integration:** Oak Hill Road State Forest: about 323 mapped acres of inland dispersed camping area, no exact pin. Former riverside campground and launch excluded.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
-**Next safe action:** Continue the Menominee Cedar River corridor for firsthand drive-in overnights. Reconcile documented camping systems against active records and both area layers, including the parked ledgers highlighted below. Avoid repeating stale Delta searches.
+**Next safe action:** Continue Menominee with a distinct new candidate. Keep the launch and old campground off overnight layers and do not repeat Oak Hill or Pemene under alternate names.
 
+
+### December 17 — Oak Hill Road State Forest dispersed camping area
+
+- [DNR Compartment 33027 review pp. 1–3](https://www.michigandnr.com/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2027/esc027_comp_info.pdf#page=2) confirms dispersed camping context and ordinary forest-road access. The report says the old riverside campground is abandoned; the launch is day-access evidence, not a campsite. [DNR road inventory](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNR_ROADS/FeatureServer/0) identifies four inland Oak Hill segments (7327, 20105, 35822, 49938) as open state-managed secondary dirt roads. Use 19 Road to Oak Hill, not the riverside launch or unverified approaches. No winter passability or rig clearance claimed.
+- Intersected [MiFI 5/460](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/5/460) with 25 verified [DNR surface parcels](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4). Excluded the entire western riverside tract shown as stands 1, 2 and 24. No overlap on the retained land with [DNR Ecological Reference Areas](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/HCVA_Data_Public/FeatureServer/0) or the Parks Unit Boundary; no official state forest campground within an expanded bounding box covering the one-mile setback. Conservatively inset 2 m and simplified 1 m in EPSG:3078, verified inside the retained source land. Display is about 323 acres under State / Local Areas, not a surveyed boundary, launch, or overnight pin.
+- No duplicate in both area overlays, active Michigan sources and ledgers. The Shakey Lakes county campground and Pemene Creek area remain distinct. No campsite-count or county-gate changes. Rollback: revert just this outline, tracker entry and unified revision together.
 
 ### December 17 — Pemene Creek State Forest dispersed camping area
 

@@ -1593,6 +1593,41 @@
   },
   "lastChecked": "2026-12-17"
 },
+{
+  "id": "mi-oak-hill-road-state-forest-dispersed-area",
+  "name": "Oak Hill Road State Forest — Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-boondocking-rule-area-outline",
+  "status": "available",
+  "sourceName": "Michigan DNR Compartment 33027 review and public land and road GIS",
+  "sourceUrl": "https://www.michigandnr.com/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2027/esc027_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest",
+  "boundaryRepresents": "Guide outline of about 323 acres of mapped state forest inland around Oak Hill Road. The riverside launch and former campground tract, private inholdings, and unmapped surface ownership are excluded. Not a legal survey or an exact campsite.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Michigan DNR identifies camping as an existing use of the compartment. Dispersed camping is permitted only where state forest rules and current postings allow.",
+  "caution": "Use Oak Hill Road from 19 Road. Oak Hill is a dirt forest road listed open in the DNR inventory. Check signs, gates, weather and road conditions; winter maintenance, trailer clearance and a usable pull-off are not verified. The river launch and abandoned campground are not camping destinations.",
+  "rulesSummary": "Free dispersed camping on eligible state forest land, with a DNR registration card posted at the campsite. No developed facilities.",
+  "rulesDetails": [
+    "Camp more than one mile from any state forest campground, only on eligible public land where not posted closed or No Camping.",
+    "Do not use private land, the river launch, the former campground, or a road shoulder. No exact site or vehicle pad is shown.",
+    "Verify access, fire restrictions and seasonal conditions before traveling. Do not block roads or gates."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Dispersed camping guide area, not a campsite"
+        },
+        "geometry": {"type":"MultiPolygon","coordinates":[[[[-87.8429685,45.3774963],[-87.8429409,45.3811032],[-87.8361903,45.3811398],[-87.8361688,45.3811494],[-87.8361682,45.3811707],[-87.8362257,45.3812807],[-87.8357456,45.3814431],[-87.8354582,45.3812418],[-87.8354845,45.3811751],[-87.8354308,45.3811421],[-87.8353885,45.3811351],[-87.8327268,45.3811534],[-87.832731,45.3781768],[-87.83276,45.3775545],[-87.8327569,45.3774396],[-87.832733,45.3774238],[-87.8327405,45.3766133],[-87.8330842,45.3764282],[-87.8337891,45.3763336],[-87.8340887,45.3763569],[-87.8340592,45.3763716],[-87.8339119,45.3763797],[-87.8339502,45.3764886],[-87.8338206,45.3765305],[-87.8337537,45.3766131],[-87.8336578,45.3768417],[-87.8335757,45.3769426],[-87.8334458,45.3770121],[-87.8333945,45.3771027],[-87.8334236,45.3772161],[-87.8333234,45.3773583],[-87.8333497,45.3774648],[-87.8333447,45.3775602],[-87.8332961,45.3776257],[-87.8333466,45.3776753],[-87.8333794,45.377764],[-87.8333102,45.3778201],[-87.8332532,45.3779261],[-87.8334943,45.3780556],[-87.8335587,45.3781525],[-87.8337309,45.3782151],[-87.8339048,45.3782462],[-87.8341661,45.378218],[-87.8342622,45.3781404],[-87.8344568,45.3780756],[-87.8348552,45.378075],[-87.8353957,45.3779155],[-87.8354607,45.3778642],[-87.8357342,45.377849],[-87.8358263,45.3777876],[-87.8361698,45.3777218],[-87.8365545,45.3777367],[-87.8367289,45.377699],[-87.8369339,45.3776987],[-87.8372176,45.3776373],[-87.8374318,45.3775473],[-87.8376352,45.377517],[-87.8379527,45.3774056],[-87.8384186,45.3774427],[-87.8386694,45.3774352],[-87.8392024,45.3772982],[-87.8393724,45.3772033],[-87.8394769,45.3770793],[-87.8401144,45.3769968],[-87.8404646,45.3768053],[-87.8405581,45.376699],[-87.8405792,45.3765333],[-87.8409464,45.3764366],[-87.8410064,45.3763268],[-87.8411903,45.3761977],[-87.8414737,45.3761493],[-87.8414922,45.3760646],[-87.8415722,45.375903],[-87.8417277,45.3758799],[-87.8420555,45.3756868],[-87.8422899,45.375686],[-87.8424449,45.3756469],[-87.8425731,45.375578],[-87.8427132,45.3756453],[-87.8427608,45.3759458],[-87.8425791,45.3763368],[-87.8425897,45.3768315],[-87.8428964,45.3771051],[-87.8430333,45.3771868],[-87.8431044,45.3773241],[-87.8430246,45.3774924],[-87.8429685,45.3774963]]],[[[-87.8585079,45.3810965],[-87.8584547,45.3811033],[-87.8584509,45.3811469],[-87.8533119,45.3811374],[-87.8532868,45.3811155],[-87.853256,45.3811243],[-87.8531962,45.3883787],[-87.8429666,45.388322],[-87.8429915,45.3811674],[-87.8481397,45.3812074],[-87.8481457,45.3811534],[-87.8481825,45.3811354],[-87.8481823,45.3776101],[-87.8483474,45.3776846],[-87.848741,45.377659],[-87.8490008,45.3777191],[-87.8491434,45.3776863],[-87.8492291,45.3776421],[-87.8492568,45.3776101],[-87.8524343,45.3776101],[-87.8549139,45.3776319],[-87.8549351,45.3776796],[-87.8550781,45.3778183],[-87.855224,45.3778461],[-87.855357,45.3778337],[-87.8555551,45.377759],[-87.8556758,45.3777501],[-87.855796,45.3776972],[-87.8558155,45.3776462],[-87.8584692,45.3776882],[-87.8584858,45.380342],[-87.8585079,45.3810965]]]]}
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
   {
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",
