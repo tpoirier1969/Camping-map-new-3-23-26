@@ -39115,14 +39115,14 @@ window.CAMPING_LEADS = [
     "name": "Rock River Canyon Wilderness official camping-permission and wilderness boundary review",
     "countyRegion": "Alger / Onota and Rock River Townships / Eben Ice Caves / Rock River Falls",
     "leadType": "wilderness_area_rule_and_polygon_coordinate_rescue",
-    "likelyLayer": "Boat / Backpack or Boondocking / Dispersed area/rule if permitted and bounded",
-    "status": "official_boundary_recovered_operator_specific_rules_and_access_review_open",
+    "likelyLayer": "Federal Areas (hike-in dispersed camping context)",
+    "status": "area_outline_published_exact_site_not_claimed",
     "priority": "Medium",
     "sourceType": "US Forest Service Hiawatha official wilderness and Onota Township planning",
     "coordinate": null,
     "coordinateConfidence": "Final USDA FS statutory-area polygon available; no campground, pad or eligible campsite point confirmed",
-    "blocker": "NCTA’s maintaining chapter documents dispersed camping on the wilderness side of Cole Creek Road and cautions that land north of it may be private. USDA EDW legal boundary recovered (object 379; WID 499; area 367). Boundary alone is not a verified hike-in route, posted-condition check, landowner parcel cross-check, or legal campsite point. Some access crosses private parcels and the Eben Ice Caves approach has separate safety and seasonal concerns. Do not use road, ford or parking proxies.",
-    "nextAction": "Review the recovered official boundary against actual ownership, public trail access, current local closure/posting sources and Forest Order R910-16-10. Capture an honest wilderness reference outline if eligible through the existing overlay system, not a campsite dot or a claim that every acre is campable. Exact named campsites require separate evidence and safe coordinates. The Munising Ranger District is the final authority for any unresolved local access question (906-387-2512); no outreach made.",
+    "blocker": "No exact pad or drive-in access verified. Outline is a wilderness reference, not an eligibility map.",
+    "nextAction": "No additional campsite point without exact evidence. Follow current postings and public access; private approaches and research-area restrictions are not encoded.",
     "sourceUrl": "https://www.fs.usda.gov/r09/hiawatha/wilderness",
     "relatedSourceUrls": [
       "https://www.fs.usda.gov/r09/hiawatha/wilderness/sustainable-recreation-strategy-rock-river-canyon-wilderness-eben-ice-caves",
@@ -39131,12 +39131,13 @@ window.CAMPING_LEADS = [
       "https://wilderness.net/visit-wilderness/?ID=499",
       "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_Wilderness_02/MapServer/0",
       "https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=5",
-      "https://northcountrytrail.org/maps/nct_mi_up_gpx.zip"
+      "https://northcountrytrail.org/maps/nct_mi_up_gpx.zip",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/use-wilderness-areas"
     ],
-    "relatedActiveOrPendingRecord": "No designated Rock River Canyon campsite confirmed in loaded Michigan active files or pending records",
-    "lastCheckedVersion": "v23.1.177",
+    "relatedActiveOrPendingRecord": "mi-rock-river-canyon-wilderness-backpack-area",
+    "lastCheckedVersion": "v23.1.228",
     "notes": "GIS: EDW_Wilderness_02/MapServer/0, final Rock River Canyon Wilderness polygon object 379, wilderness ID 10794010343, WID 499, area ID 367, 5,262.548 GIS acres; exportable in WGS84. The historical H0I monitoring point is outside this polygon; do not merge the leads. The April 2026 NCTA waypoint export treats the local Falls access as Parking, not Camping.",
-    "lastCheckedDate": "2026-12-06"
+    "lastCheckedDate": "2026-12-17"
   },
   {
     "id": "mi-v231168-alger-chatham-hidden-meadow-hipcamp-exact-location-rescue",

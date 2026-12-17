@@ -8,13 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.227 adds two Federal Areas references for Bay de Noc–Grand Island Trail assembly camping. Parent `7375f483056afb9f05772f0832d81db25cdba1ba`, v23.1.226. **812 actual MI campsite records**, 6 pending, 2,050 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.228 adds the Rock River Canyon Wilderness Federal Areas outline. Parent `513c1ab5ea6c71142d75a23cc129a5770e8fc701`, v23.1.227. **812 actual MI campsite records**, 6 pending, 2,050 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Added South and Middle Bay de Noc–Grand Island Trail assembly camping references (no change to drive-in or campsite counts). North remains an open access/rules lead.
-**Latest research check:** First omission screen flagged existing Bay de Noc–Grand Island Trail, Rock River Canyon Wilderness and Big Island Lake Wilderness leads for reconciliation as areas/systems, not exact-site candidates.
+**Latest integration:** Mapped Rock River Canyon as a hike-in area outline, not a campsite or vehicle overnight. Bay de Noc South and Middle are already mapped; North remains unresolved.
+**Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
 **Next safe action:** Continue the Menominee Cedar River corridor for firsthand drive-in overnights. Reconcile documented camping systems against active records and both area layers, including the parked ledgers highlighted below. Avoid repeating stale Delta searches.
 
+
+### December 17 — Rock River Canyon Wilderness camping area
+
+- Added `mi-rock-river-canyon-wilderness-backpack-area` to Federal Areas, using the [USDA Forest Service wilderness GIS](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_Wilderness_02/MapServer/0) feature 379 and the [maintaining chapter’s trail guide](https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=5). Area outline only; no precise pads, parking, or vehicle overnight.
+- [Dispersed camping restrictions](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest) and the [wilderness vehicle order](https://www.fs.usda.gov/r09/hiawatha/alerts/use-wilderness-areas) apply. The outline does not encode postings, private access or research-area restrictions. Updated the existing Alger lead in place; counts and county gates unchanged.
+- [Big Island Lake Wilderness order](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-big-island-lake-wilderness) verified for the Schoolcraft queue; no map change there.
 
 ### December 17 — Two Bay de Noc–Grand Island assembly camping areas
 

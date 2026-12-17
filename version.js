@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.227";
-window.CAMPING_APP_BUILD = "mi-bay-de-noc-assembly-camping-areas";
-window.CAMPING_DATA_VERSION = "v23.1.227";
-window.CAMPING_DATA_BUILD = "mi-bay-de-noc-assembly-camping-areas";
-window.CAMPING_VERSION = "v23.1.227";
+window.CAMPING_APP_VERSION = "v23.1.228";
+window.CAMPING_APP_BUILD = "mi-rock-river-wilderness-camping-area";
+window.CAMPING_DATA_VERSION = "v23.1.228";
+window.CAMPING_DATA_BUILD = "mi-rock-river-wilderness-camping-area";
+window.CAMPING_VERSION = "v23.1.228";
 window.CAMPING_BUILD = {
-  version: "v23.1.227",
-  build: "mi-bay-de-noc-assembly-camping-areas",
-  dataVersion: "v23.1.227",
-  dataBuild: "mi-bay-de-noc-assembly-camping-areas",
+  version: "v23.1.228",
+  build: "mi-rock-river-wilderness-camping-area",
+  dataVersion: "v23.1.228",
+  dataBuild: "mi-rock-river-wilderness-camping-area",
   released: "2026-12-17",
-  label: "Add two Bay de Noc trail camping areas"
+  label: "Map Rock River Canyon hike-in camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
