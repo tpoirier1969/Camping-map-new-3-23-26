@@ -8,13 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.228 adds the Rock River Canyon Wilderness Federal Areas outline. Parent `513c1ab5ea6c71142d75a23cc129a5770e8fc701`, v23.1.227. **812 actual MI campsite records**, 6 pending, 2,050 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.229 adds Faithorn Township Sturgeon Bend Campground. Parent `429c1b417b8b6b863115990c62ccdfc9aef916d9`, v23.1.228. **813 actual MI campsite records**, 6 pending, 2,050 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Mapped Rock River Canyon as a hike-in area outline, not a campsite or vehicle overnight. Bay de Noc South and Middle are already mapped; North remains unresolved.
+**Latest integration:** Sturgeon Bend is a named Michigan municipal campground, distinct from the four Wisconsin paddle-in sites and the existing river-system marker. No new boondocking pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
 **Next safe action:** Continue the Menominee Cedar River corridor for firsthand drive-in overnights. Reconcile documented camping systems against active records and both area layers, including the parked ledgers highlighted below. Avoid repeating stale Delta searches.
 
+
+### December 17 — Faithorn Township Campground
+
+- Added Sturgeon Bend Township Park Campground to Rustic / Primitive from the [Michigan DNR overnight listing](https://www.michigan.gov/recsearch/parks/Menominee), official park map, and [named campground locator](https://outdoormichigan.org/feature/11477). Michigan-side developed facility, not an exact pad or boat ramp. Current rates, season and water are not confirmed. Existing Wisconsin camping records unchanged.
+- Cedar River County Road 551 / Schuster lead: [Michigan DNR Escanaba Compartment 47 review, p. 2](https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2023/esc047_comp_info.pdf#page=2) documents dispersed use and old campground on the east bank in NESE Sec. 28; it also identifies locked and ORV-only approaches. DNR MiFI layer 5 feature 480 (FCKey 33047, WGS84) recovers the footprint. Cross-check overlap with Cedar River Pathway, the one-mile campground exclusion, special conservation areas, and current routes/postings before creating an area or promoting any exact pin. Old campground not verified open.
 
 ### December 17 — Rock River Canyon Wilderness camping area
 

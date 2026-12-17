@@ -13269,6 +13269,45 @@
     "dataCorrectionFile": "data/states/MI2.js",
     "dataCorrectionVersion": "v23.1.225",
     "dataCorrectionDate": "2026-12-11"
+  },
+  {
+    "id": "mi-menominee-sturgeon-bend-township-campground",
+    "name": "Sturgeon Bend Township Park Campground",
+    "lat": 45.61596,
+    "lng": -87.7802,
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "countyRegion": "Menominee County / Faithorn Township",
+    "layer": "rustic",
+    "subtype": "municipal rustic campground",
+    "siteForm": "designated municipal campground",
+    "rawCategory": "Rustic / Primitive",
+    "categoryLabel": "Rustic / Primitive",
+    "layerLabel": "Rustic / Primitive",
+    "owner": "Faithorn Township",
+    "description": "Designated rustic campground on the Michigan bank of the Menominee River. The Michigan DNR identifies it as Faithorn Township Campground, separate from the Wisconsin paddle-in campsites. Outdoor Michigan reports sites without hookups.",
+    "website": "https://www.michigan.gov/recsearch/parks/Menominee",
+    "sourceName": "Michigan DNR park listing and official map; Outdoor Michigan campground locator",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/Menominee",
+    "sourceCheckedDate": "2026-12-17",
+    "sourceEvidenceUrls": [
+      "https://www.michigan.gov/recsearch/parks/Menominee",
+      "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsI-N/Menominee_River_map.pdf#page=3",
+      "https://outdoormichigan.org/feature/11477"
+    ],
+    "coordinateSourceUrl": "https://outdoormichigan.org/feature/11477",
+    "coordinateConfidence": "Named campground locator cross-checked against the official Michigan DNR park map; not the separate boat launch or a campsite pad.",
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Campground-level marker",
+    "cost": "Current fee not verified",
+    "costNeedsReview": true,
+    "access": "Use the official map to reach the campground. The adjacent boat launch is separate; check local road conditions, seasonal access, and current rates before travel.",
+    "season": "Current operating dates not verified",
+    "verificationStatus": "verified-designated-township-campground-location",
+    "verificationDate": "2026-12-17",
+    "dataCorrectionFile": "data/states/MI2.js",
+    "dataCorrectionVersion": "v23.1.229",
+    "dataCorrectionDate": "2026-12-17"
   }
 ];
   const ids=new Set(list.map(site=>site&&site.id));
