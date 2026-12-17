@@ -1628,6 +1628,41 @@
   },
   "lastChecked": "2026-12-17"
 },
+{
+  "id": "mi-z1-road-state-forest-dispersed-area",
+  "name": "Z-1 Road State Forest — Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-boondocking-rule-area-outline",
+  "status": "available",
+  "sourceName": "Michigan DNR Compartment 33026 review and public land, road and conservation GIS",
+  "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Escanaba/2025/esc026_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest",
+  "boundaryRepresents": "Guide outline of about 279 acres of mapped state forest along Z-1 Road south of Shakey Lakes. The dedicated Shakey Lakes Natural Area, private or unverified surface ownership, and the nearby boat launch are not included. Not an exact campsite or a legal survey.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Michigan DNR allows dispersed camping on eligible state forest land subject to its rules and current postings. The compartment review identifies public-road access, not a designated campsite.",
+  "caution": "Approach from County Road G-12 / 352 via Z-1 Road. Some interior DNR two-tracks are listed open, but verify signs, gates, mud, snow and vehicle clearance. No usable pull-off, trailer access or winter maintenance is confirmed.",
+  "rulesSummary": "Free dispersed camping on eligible state forest land, with a DNR registration card posted at the campsite. No developed facilities.",
+  "rulesDetails": [
+    "Camp more than one mile from a state forest campground, where camping is not posted closed. Use only eligible public land.",
+    "Stay out of the Shakey Lakes Natural Area, private land, road shoulders and the boat launch. The outline does not show a specific overnight spot.",
+    "Verify local conditions and fire restrictions. Do not block roads or gates."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Dispersed camping guide area, not a campsite"
+        },
+        "geometry": {"type":"Polygon","coordinates":[[[-87.842894,45.3920065],[-87.8428101,45.3993336],[-87.8376732,45.3993884],[-87.8376593,45.3994043],[-87.8376237,45.4030808],[-87.8326127,45.4031237],[-87.8326399,45.3994511],[-87.8275893,45.399501],[-87.8277159,45.3921499],[-87.842894,45.3920065]]]}
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
   {
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",

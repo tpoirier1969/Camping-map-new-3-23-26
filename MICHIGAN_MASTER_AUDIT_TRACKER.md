@@ -8,13 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.234 adds one Oak Hill Road State / Local Areas outline. Parent `5ed1ec5ae9e0aa406d702335dfe6706fe07ad357`, v23.1.233. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.235 adds one Z-1 Road State / Local Areas outline. Parent `bf60e1f23a94b60ac8ec3f4279c7ed7359bc3a8f`, v23.1.234. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Oak Hill Road State Forest: about 323 mapped acres of inland dispersed camping area, no exact pin. Former riverside campground and launch excluded.
+**Latest integration:** Z-1 Road State Forest: about 279 mapped acres of inland dispersed camping area, no exact pin. Shakey Lakes Natural Area and the launch are excluded.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
-**Next safe action:** Continue Menominee with a distinct new candidate. Keep the launch and old campground off overnight layers and do not repeat Oak Hill or Pemene under alternate names.
+**Next safe action:** Continue with a distinct Menominee corridor. Do not repeat the Z-1, Oak Hill or Pemene outlines or treat adjacent launch/day-use areas as overnight.
 
+
+### December 17 — Z-1 Road State Forest dispersed camping area
+
+- [DNR Compartment 33026 pp. 1–2](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2025/esc026_comp_info.pdf#page=2) describes county-road access and two-tracks but no developed facilities. [State forest rules](https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest) govern eligible land here; the report is not a designated campsite listing.
+- Clipped [MiFI 5/459](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/5/459) to active [DNR acreage parcels with complete surface rights](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4). Removed all overlap with [legally dedicated Shakey Lakes Natural Area and other mapped conservation layers](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/HCVA_Data_Public/FeatureServer), with a 10 m separation plus conservative inset. No state park or state forest campground near enough to affect the screened tract. The valid displayed outline covers about 279 acres after inset and simplification; no pad, launch, or exact parking point is included as a destination.
+- TIGERweb road Z-1 (OID 11033373618892) connects directly to the county G-12 / 352 road and crosses about 803 m of the guide area. Adjacent DNR two-tracks 52521 and 24139 are listed open; no seasonal, pull-off, rig or winter guarantee. The existing Oak Hill outline is separate; the Shakey Lakes county campground is unchanged. Rollback: revert this one outline, tracker entry and version together. No campsite count change.
 
 ### December 17 — Oak Hill Road State Forest dispersed camping area
 

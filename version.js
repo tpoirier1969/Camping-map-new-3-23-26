@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.234";
-window.CAMPING_APP_BUILD = "mi-oak-hill-road-dispersed-area";
-window.CAMPING_DATA_VERSION = "v23.1.234";
-window.CAMPING_DATA_BUILD = "mi-oak-hill-road-dispersed-area";
-window.CAMPING_VERSION = "v23.1.234";
+window.CAMPING_APP_VERSION = "v23.1.235";
+window.CAMPING_APP_BUILD = "mi-z1-road-dispersed-area";
+window.CAMPING_DATA_VERSION = "v23.1.235";
+window.CAMPING_DATA_BUILD = "mi-z1-road-dispersed-area";
+window.CAMPING_VERSION = "v23.1.235";
 window.CAMPING_BUILD = {
-  version: "v23.1.234",
-  build: "mi-oak-hill-road-dispersed-area",
-  dataVersion: "v23.1.234",
-  dataBuild: "mi-oak-hill-road-dispersed-area",
+  version: "v23.1.235",
+  build: "mi-z1-road-dispersed-area",
+  dataVersion: "v23.1.235",
+  dataBuild: "mi-z1-road-dispersed-area",
   released: "2026-12-17",
-  label: "Map Oak Hill Road dispersed camping area"
+  label: "Map Z-1 Road dispersed camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
