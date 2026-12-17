@@ -8,13 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.230 adds Wallace River County Park Campground. Parent `63b74a20ca14a67c9b117e66f8de571a06ca44e9`, v23.1.229. **814 actual MI campsite records**, 6 pending, 2,048 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.231 adds Fox Park, Shakey Lakes and Kleinke. Parent `7037b681e519ae0b568afe8dd2d4d2099fe0e56c`, v23.1.230. **817 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Wallace River County Park is a four-site paid county campground. Retired two coordinate-rescue aliases, with no new boondocking pin.
+**Latest integration:** Three paid Menominee campgrounds restored: Fox (Rustic / Primitive), Shakey Lakes and Kleinke (Modern). No new boondocking pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
 **Next safe action:** Continue the Menominee Cedar River corridor for firsthand drive-in overnights. Reconcile documented camping systems against active records and both area layers, including the parked ledgers highlighted below. Avoid repeating stale Delta searches.
 
+
+### December 17 — Three Menominee campground coordinate rescues
+
+- Added [Fox Park](https://www.menomineecountyparks.com/parks/camping/fox_park/), [Shakey Lakes](https://www.menomineecountyparks.com/parks/camping/shakey_lakes_park/), and [Kleinke](https://www.menomineecountyparks.com/parks/camping/kleinke_park/) using campground-specific listings, operator camp maps and aerial footprint checks. These are not exact pad locations, free camping, or new boondocking locations. Fox currently has electricity and portable toilets; Shakey Lakes and Kleinke have electricity, showers and flush toilets.
+- Retired `mi-v23192-lead-kleinke-park`, `mi-v23192-lead-shakey-lakes-park`, and `mi-v231130-fox-park-cedarville-current-campground`. The [dated 2027 reservations notice](https://www.menomineecountyparks.com/parks/) conflicts with older closing dates on the Wallace and Kleinke pages; the entries distinguish the dates and advise checking late-season availability. County stays open.
 
 ### December 17 — Wallace River County Park coordinate rescue
 
