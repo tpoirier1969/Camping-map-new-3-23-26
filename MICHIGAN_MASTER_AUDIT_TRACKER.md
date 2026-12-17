@@ -8,13 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last confirmed:** v23.1.232 adds Powers Veterans Memorial Park Campground. Parent `5b2f8a7651d2b0a4f59cb5fb580f0657c8be7e24`, v23.1.231. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last confirmed:** v23.1.233 adds one Pemene Creek State / Local Areas outline. Parent `7dc1c0358dbd124f55a1a8a3ab0b53ef6d65d383`, v23.1.232. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** Powers Veterans Memorial Park is a paid township Rustic / Primitive campground, distinct from the Benzie County state forest namesake. No new boondocking pin.
+**Latest integration:** Pemene Creek State Forest dispersed camping is shown as an area, not an exact overnight pin. The nearby township campground and cross-border river camps remain separate.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
 **Next safe action:** Continue the Menominee Cedar River corridor for firsthand drive-in overnights. Reconcile documented camping systems against active records and both area layers, including the parked ledgers highlighted below. Avoid repeating stale Delta searches.
 
+
+### December 17 — Pemene Creek State Forest dispersed camping area
+
+- [DNR Compartment 33007, p. 2](https://www.michigandnr.com/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2027/esc007_comp_info.pdf#page=2) identifies camping as a permitted-use context and Houte’s Spur from CR 577 as the primary approach. [State road inventory](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNR_ROADS/FeatureServer/0) shows the four intersecting primary dirt-road segments (13783, 35411, 37636, 39764) state-managed and open in the closure field. No through-route, winter maintenance, trailer clearance, or exact overnight pull-off verified.
+- [DNR forest polygon 440](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/5/440) intersected with [DNR mapped surface rights](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4) (28 active 100% acreage parcels). The 628-acre intersection was inset by 2 metres and simplified at 1 metre for a checked, approximately 623-acre guide outline, entirely inside the source intersection. No overlap in the DNR Parks Unit Boundary layer; no State Forest campground in the enlarged search envelope covering the one-mile setback. The tract is 861.7 m or more from the entire affected three PLSS quarters, clearing the 805 m conservative buffer for [LUOD 4.31(2)](https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf?rev=f074a32156cb481fa510c1e78324cd77#page=18). Eligible land only and current postings control.
+- Reconciled both area files, loaded Michigan data and ledgers: the Wisconsin Pemene Falls canoe site and existing Sturgeon Bend Township campground are distinct. Added one State / Local Areas outline, no campsite pin or county-gate change. Roll back by reverting the outline, unified version, and tracker entry together.
 
 ### December 17 — Powers / Spalding Veterans Memorial Park
 
