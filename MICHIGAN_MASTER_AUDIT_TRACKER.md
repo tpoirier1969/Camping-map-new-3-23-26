@@ -8,13 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.236 adds one Ross Creek / Klatt Road State / Local Areas outline. Parent `86d032dafced1a071f6d707ff9a303b9f98d8a4b`, v23.1.235. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.237 adds one DeTemple Road State / Local Areas outline. Parent `06fa035eb0b7d68b116321e59b9a532b5bfe203e`, v23.1.236. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** About 110 acres of Ross Creek uplands off Klatt Road. One dispersed camping guide outline, no campsite pin.
+**Latest integration:** About 45 acres of DeTemple Road uplands, one dispersed camping guide outline and no campsite pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
-**Next safe action:** Continue a distinct Menominee corridor. Do not repeat Ross Creek, Z-1, Oak Hill, Pemene, or the wet Hayward Lake tract.
+**Next safe action:** Continue a distinct Menominee corridor. Do not repeat DeTemple Road, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
 
+
+### December 17 — DeTemple Road uplands
+
+- [DNR Compartment 33002 pp. 1–2 and stand map](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Escanaba/2019/esc002_comp_info.pdf#page=2) reports dispersed camping with no maintained sites, and access from both DeTemple branches. [MDOT Act 51 route](https://www.arcgis.com/home/item.html?id=fd51983b6bf54f699e77781d762c4a00) calls county approach PR1331003 “Detempie”; legal-system feature 778673 is county-local. Forest road [9347](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0/9347) is within 2.8 m of that route, and connects to mapped 17758 and 2426. The aerial shows the physical junction. Not a verified individual camp pad, surface clearance or winter access.
+- Clipped [MiFI stand 153607](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/3/153607) to active 100% state surface acreage, buffered [NWI wetlands](https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0) by 12 m, inset state parcel edges by 5 m, simplified by 2 m and kept the largest contiguous dry piece. 45.09 acres, interior reference 45.6102878, -87.6791287. No state forest campground or state park in the checked one-mile-plus envelope; Carney Fen and its mapped conservation boundaries are outside the outline, nearest mapped HCVA more than 900 m away. Current signs control.
+- One outline; no new campsite pin, active count or county closure. Revert outline, version and this tracker block together. Berg Farm remains unlisted where the dry forest lacks a verified vehicle continuation.
 
 ### December 17 — Ross Creek uplands off Klatt Road
 
