@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.261 adds a 133.63-acre inland guide off County Road 414 in Luce. Parent `8774fa4d4a4e4dfde215dd964173ef17fcb88b1a`, v23.1.260. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete. One more area outline; no campsite marker.
-**Current geographic lock:** Luce public areas, trail camps and county roster. Earlier counties remain OPEN.
-**Binding NEXT geographic queue:** **Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** Chris Brown Lake Road guide is inland outside mapped water restrictions, not a lakeshore or drive-in campsite.
-**Next safe action:** Check Luce 42023 Rabbit Patch/NCT and the existing Tank Lake listing, then rotate to Iron. Hold 42127/Borgstrom until the route and closure checks below are resolved.
+**Last integrated:** v23.1.262 adds the 43.56-acre North Country Trail backpack-camping guide east of Muskallonge. Parent `f9e19303ff0e0ccd25560754e5ac4d0f76771333`, v23.1.261. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete. One new area only.
+**Current geographic lock:** Rotate to Iron's public forest camping audit; Luce remains OPEN for remaining bounded sources. Earlier counties also remain OPEN.
+**Binding NEXT geographic queue:** **Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with Luce and earlier county work resumed for specific new evidence.
+**Latest integration:** Official NCT-adjacent public forest hike-in camping guide, without shoreline or road access promises.
+**Next safe action:** Compare Iron County Ottawa and local inventories to map, starting with Paint River/Blockhouse and existing Iron County rule-area guides. Luce Tank Lake s905 is a verified firsthand overnight record; the absence of another indexed report is not a reason to remove it.
+
+### December 18 — Luce: North Country Trail backpack camping east of Muskallonge
+
+- [Michigan DNR compartment 42023](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Newberry/2021/new023_comp_info.pdf#page=2) documents dispersed camping along the North Country Trail and cautions that the area's sandy forest roads are difficult. [NCTA October 30, 2026 GeoPDF page 67](https://northcountrytrail.org/maps/mi_map_series_up.pdf#page=67) supplied the current maintained trail alignment; vectors and mapped surface confirm over 2 km of adjacent trail inside the nearby state surface query. Parking and vehicle access were not assumed from the trail outlet.
+- Retained 43.56 acres of state upland inside stand 3 (37189), at about 46.67171, −85.56290, entirely Luce County. Clipped to active state surface with 5 m inset; removed mapped water/wetland setback (400 ft), forest roads and trail margins, conservation features, park and more than a mile around state forest campgrounds (2 km per agency point filter). At least 2.87 km from the nearest state forest campground point and 3.78 km from mapped park boundary. No existing outline overlap. Do not promote coastal or private parcels, claim exact tent pads, or suggest Coast Guard Line Road as a dependable route.
+- No active campground/pending/lead disposition changed. Reversal removes only this guide and restores its release metadata. No county completion.
 
 ### December 18 — Luce: Chris Brown Lake Road inland uplands
 
