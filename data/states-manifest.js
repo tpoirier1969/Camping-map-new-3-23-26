@@ -630,14 +630,15 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 598,
+    "count": 599,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",
       "data/supplements/wi-mi-closeout-cleanup-v23.1.56.js",
       "data/supplements/wi-northern-closeout-v23.1.123.js",
       "data/supplements/wi-seven-worker-reconciliation-v23.1.124.js",
-      "data/supplements/wi-oconto-fanny-lake-v23.1.358.js"
+      "data/supplements/wi-oconto-fanny-lake-v23.1.358.js",
+      "data/supplements/wi-forest-himley-lake-v23.1.359.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -646,7 +647,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.118: Removes the misleading Bayfield County Forest generic point at 46.55, -91.05. The official Wisconsin DNR county-forest polygon remains the source-backed Bayfield dispersed-camping rule-area context.",
       "v23.1.123: Wisconsin northern five-worker reconciliation adds nine active records, splits the combined Audie/Perch record, applies official/community enrichments, removes 35 duplicate/superseded/contradicted runtime rows, reconciles Wisconsin leads/rejects, and adds the repository-first worker baseline rule.",
       "v23.1.124: Reconciles four Wisconsin blank-spot workers and three technical GIS/component workers. Adds Van Loon canoe camp and two Wood County Wildlife Area seasonal primitive areas; corrects county-forest layers/statuses; adds and enriches official area outlines; and reconciles all named leads and rejected traps without creating arbitrary forest, landing, parking or road-center pins.",
-      "v23.1.358: Wisconsin pass begins in Oconto County; promotes the five Fanny Lake walk-in campsites as one non-routing Boat / Backpack group. No new drive-in site or exact pad coordinates."
+      "v23.1.358: Wisconsin pass begins in Oconto County; promotes the five Fanny Lake walk-in campsites as one non-routing Boat / Backpack group. No new drive-in site or exact pad coordinates.",
+      "v23.1.359: Adds the verified fee-bearing Himley Lake camping area in Forest County as a single non-routing rustic reference; confirms FR 2860 approach, retains the exact-component lead, and leaves the separate launch rejected as a campsite."
     ]
   },
   "WY": {
