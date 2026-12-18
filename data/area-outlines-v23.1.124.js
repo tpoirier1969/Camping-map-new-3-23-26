@@ -8978,7 +8978,7 @@
   "name": "J.W. Wells State Park — North Rustic Campsites",
   "stateCode": "MI",
   "category": "State / Local Areas · Paid designated rustic camping",
-  "campingLayer": "primitive",
+  "campingLayer": "rustic",
   "opportunityKind": "operator-designated-camping-vicinity",
   "status": "available",
   "sourceName": "Michigan DNR state park maps and 2027 rates, matched to aerial imagery",

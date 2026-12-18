@@ -2817,3 +2817,180 @@
 ];
   for(const r of additions) if(!list.some(x=>x.id===r.id))list.push(r);
 })();
+
+
+/* v23.1.323: official DNR facility and access corrections, existing stable IDs. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const verified={
+  "s50": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeMQT",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeMQT",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeMQT",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "sourceName": "Michigan DNR facility page and state forest campground amenity table",
+    "verificationStatus": "verified-current-dnr-facility-and-fee",
+    "layer": "rustic",
+    "subtype": "rustic",
+    "categoryLabel": "Rustic / Primitive",
+    "layerLabel": "Rustic / Primitive",
+    "cost": "$20/night listed by Michigan DNR.",
+    "costDisplay": "$20/night listed by Michigan DNR.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "showers": "No",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "name": "Bass Lake State Forest Campground (Marquette)",
+    "countyRegion": "Marquette",
+    "description": "22 first-come rustic campsites on eastern Bass Lake west of Gwinn; distinct from the similarly named Luce campground.",
+    "access": "M-35 to Horseshoe Lake Road and West Crooked Lake Lane. The campground, fishing/picnic area and ramp are distinct; posted conditions apply. Recreation Passport required."
+  },
+  "s51": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeLuce",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeLuce",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeLuce",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "sourceName": "Michigan DNR facility page and state forest campground amenity table",
+    "verificationStatus": "verified-current-dnr-facility-and-fee",
+    "layer": "rustic",
+    "subtype": "rustic",
+    "categoryLabel": "Rustic / Primitive",
+    "layerLabel": "Rustic / Primitive",
+    "cost": "$20/night listed by Michigan DNR.",
+    "costDisplay": "$20/night listed by Michigan DNR.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "showers": "No",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "countyRegion": "Luce",
+    "description": "18 first-come rustic campsites for tents and small trailers northwest of Newberry. Do not confuse with the Marquette County campground.",
+    "access": "Approach via M-123, County Road 407 and Carlson Camp Road. Walk down from the campground to Bass Lake. Recreation Passport required.",
+    "season": "DNR lists the campground open all year; that does not guarantee winter plowing or access."
+  },
+  "s549": {
+    "name": "Little Presque Isle — Rustic Hike-In Cabins",
+    "layer": "info",
+    "subtype": "rental cabins only",
+    "categoryLabel": "Info / Reference",
+    "layerLabel": "Info / Reference",
+    "markerType": "system",
+    "website": "https://www.michigan.gov/recsearch/parks/LittlePresque",
+    "sourceName": "Michigan DNR Little Presque Isle lodging and 2027 reservation rates",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/LittlePresque",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/LittlePresque",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "description": "DNR offers six reservable walk-in cabins near Harlow Lake. No tent or RV camping is allowed in this recreation area. The map marker is a general reference, not a campsite, cabin or car access.",
+    "access": "Follow the DNR cabin map and booking directions. A marked walk of up to 0.75 mile is required. Recreation Passport required for vehicle entry.",
+    "amenities": "Each cabin sleeps up to eight. Wood stove, bunks, table and fire ring; hand-pump water and vault toilet nearby; no electricity or running water. Cabins 4 and 5 have a paid pet option.",
+    "showers": "No",
+    "cost": "DNR 2027 listed rate: $100/night.",
+    "costDisplay": "DNR 2027 listed rate: $100/night; confirm at booking.",
+    "costSourceName": "Michigan DNR 2027 camping and lodging rates",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2027,
+    "costNeedsReview": false,
+    "season": "DNR lists year-round cabin reservations; book before travel.",
+    "reviewSummary": "Cabin lodging only. Not a drive-up campground.",
+    "verificationStatus": "verified-dnr-cabin-only-no-camping"
+  },
+  "s604": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/MerwinCreek",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/MerwinCreek",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/MerwinCreek",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "sourceName": "Michigan DNR facility page and state forest campground amenity table",
+    "verificationStatus": "verified-current-dnr-facility-and-fee",
+    "layer": "rustic",
+    "subtype": "rustic",
+    "categoryLabel": "Rustic / Primitive",
+    "layerLabel": "Rustic / Primitive",
+    "cost": "$20/night listed by Michigan DNR.",
+    "costDisplay": "$20/night listed by Michigan DNR.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "showers": "No",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "name": "Merwin Creek State Forest Campground",
+    "countyRegion": "Schoolcraft",
+    "owner": "Schoolcraft County (campground manager)",
+    "description": "Ten paid rustic campsites managed by Schoolcraft County on the Manistique River.",
+    "access": "Merwin Creek Road. Confirm opening and local road conditions with the county before travel.",
+    "amenities": "Vault toilets and hand-pump water reported; no hookups. First come, first served.",
+    "season": "The state directs users to Schoolcraft County for current opening and operation.",
+    "reviewSummary": "DNR table lists $20, while an older camper report gives $15. Confirm the posted county fee on arrival."
+  },
+  "s609": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/MilakokiaLake",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/MilakokiaLake",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/MilakokiaLake",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "sourceName": "Michigan DNR facility page and state forest campground amenity table",
+    "verificationStatus": "verified-current-dnr-facility-and-fee",
+    "layer": "rustic",
+    "subtype": "rustic",
+    "categoryLabel": "Rustic / Primitive",
+    "layerLabel": "Rustic / Primitive",
+    "cost": "$20/night listed by Michigan DNR.",
+    "costDisplay": "$20/night listed by Michigan DNR.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "showers": "No",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "name": "Milakokia Lake State Forest Campground",
+    "countyRegion": "Mackinac",
+    "description": "35 first-come campsites in two rustic loops on northeast Milakokia Lake, without hookups. Sites 12–35 are more suitable for larger trailers.",
+    "access": "From US-2 use East Milakokia Lake Road and Pike Lake Grade. Recreation Passport required.",
+    "amenities": "Vault toilets, hand-pump water and a small-watercraft ramp.",
+    "season": "DNR lists year-round operation; verify winter approach conditions."
+  },
+  "s862": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsn-z/SouthManistique",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsn-z/SouthManistique",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsn-z/SouthManistique",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "sourceName": "Michigan DNR facility page and state forest campground amenity table",
+    "verificationStatus": "verified-current-dnr-facility-and-fee",
+    "layer": "rustic",
+    "subtype": "rustic",
+    "categoryLabel": "Rustic / Primitive",
+    "layerLabel": "Rustic / Primitive",
+    "cost": "$20/night listed by Michigan DNR.",
+    "costDisplay": "$20/night listed by Michigan DNR.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "showers": "No",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "name": "South Manistique Lake State Forest Campground",
+    "countyRegion": "Mackinac",
+    "description": "30 first-come rustic campsites on South Manistique Lake. No hookups; site 27 is a pull-through.",
+    "access": "From Curtis use South Curtis Road, Long Pointe Road, Sherman Road and Randall Road. Recreation Passport required.",
+    "amenities": "Vault toilets, hand-pump water and carry-in paddle access at the south end of camp.",
+    "season": "DNR lists year-round operation, but the campground and seasonal roads are not plowed."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(verified,row.id))Object.assign(row,verified[row.id]);
+})();

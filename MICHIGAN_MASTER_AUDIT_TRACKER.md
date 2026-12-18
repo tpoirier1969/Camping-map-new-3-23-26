@@ -8,11 +8,21 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.322 places Wells north campground’s detached rustic cluster; parent `24f906984f9bf8778f7873e88d60a5d9887b1e85`. **898 Michigan point records and 43 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.323 updates six existing Michigan DNR records; parent `eb86733278fdda5470f09fe1d52910e9a9cbcdef`. **898 Michigan point records and 43 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Three paid rustic sites represented by one context-only guide, not the modern Wells loops, rental cabins or routing point.
-**Next safe action:** Menominee unresolved access and municipal/land-unit closure proof; targeted new Baraga and Alger sources.
+**Latest integration:** Corrected three mislabeled modern pins to designated rustic, separated the two Bass Lake identities in map labels, and marked Little Presque Isle as rental cabins only. Wells area camping subtype now uses the app’s canonical rustic key.
+**Next safe action:** Menominee unresolved access and local closure proof; targeted new Baraga and Alger sources.
+
+### December 18 — DNR roster follow-through, six existing records corrected
+
+Rechecked all 50 U.P. records in the [current DNR roster](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table) against the earlier source crosswalk, not as a new point count. 49 were already mapped (48 camping, one rental); Forest Lake remains closed and rejected. Supplement fixes preserve stable IDs and positions:
+
+- **Little Presque Isle `s549`**: the [property](https://www.michigan.gov/recsearch/parks/LittlePresque) explicitly forbids camping and lists six paid walk-in rental cabins. Its [2027 reservation rate](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) is $100 per night, with year-round reservations, overriding the less specific old $84 amenity-row rate for the 2027 booking period. Moved out of Modern into Info/Reference, not Boat / Backpack camping or an exact-site pin.
+- **Milakokia `s609` and South Manistique `s862`**: [Milakokia](https://www.michigan.gov/recsearch/sfcampgroundsa-m/MilakokiaLake) and [South Manistique](https://www.michigan.gov/recsearch/sfcampgroundsn-z/SouthManistique) independently establish paid rustic/no hookups, 35 and 30 sites. County from DNR roster, not Curtis/Germfask postal labels. South Manistique’s generic secondary amenity paragraphs reference unrelated Gemini Lake; do not copy them.
+- **Merwin Creek `s604`**: [DNR](https://www.michigan.gov/recsearch/sfcampgroundsa-m/MerwinCreek) says ten sites and county management; state roster lists $20, older [camper report](https://maps.campendium.com/us/gulliver-mi/nature/merwin-creek-state-forest-campground) $15. Report the state price with a posted-rate caveat. The state directions coordinate and older camping point differ about 400 m. Aerial shows a visible loop and spur near the existing campground reference; retained stable reference rather than infer exact pads or move it to a possibly day-use separate spur.
+- **Bass Lake `s50` and `s51`**: [Marquette](https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeMQT) and [Luce](https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeLuce) locate two different grounds, with 22 and 18 sites. The Marquette facility is not in the aggregate amenity roster; relabeled it rather than deduplicating.
+- No active-point, pending, lead or rejection count change. No closure claim; use previous release to reverse.
 
 ### December 18 — Wells north rustic cluster, Menominee
 
