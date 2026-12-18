@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.245";
-window.CAMPING_APP_BUILD = "mi-d4-road-uplands-dispersed-area";
-window.CAMPING_DATA_VERSION = "v23.1.245";
-window.CAMPING_DATA_BUILD = "mi-d4-road-uplands-dispersed-area";
-window.CAMPING_VERSION = "v23.1.245";
+window.CAMPING_APP_VERSION = "v23.1.246";
+window.CAMPING_APP_BUILD = "mi-menominee-river-cross-border-reference";
+window.CAMPING_DATA_VERSION = "v23.1.246";
+window.CAMPING_DATA_BUILD = "mi-menominee-river-cross-border-reference";
+window.CAMPING_VERSION = "v23.1.246";
 window.CAMPING_BUILD = {
-  version: "v23.1.245",
-  build: "mi-d4-road-uplands-dispersed-area",
-  dataVersion: "v23.1.245",
-  dataBuild: "mi-d4-road-uplands-dispersed-area",
+  version: "v23.1.246",
+  build: "mi-menominee-river-cross-border-reference",
+  dataVersion: "v23.1.246",
+  dataBuild: "mi-menominee-river-cross-border-reference",
   released: "2026-12-18",
-  label: "Map County Road D-4 dispersed camping guide area"
+  label: "Clarify the Menominee River cross-border camping reference"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

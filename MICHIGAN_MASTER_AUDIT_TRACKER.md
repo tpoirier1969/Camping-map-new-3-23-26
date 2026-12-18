@@ -8,12 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.244 adds one Cedar River East Uplands State / Local Areas outline. Parent `94da8fca461d8aa90b9dbfccf4b55cb3f259d16d`, v23.1.243. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.246 corrects the legacy Menominee River system marker to Info / Reference. Parent `df25bbe8e50ebc51d46bc54e098e7868939fc7c0`, v23.1.245. **818 active Michigan runtime rows** (including references), 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN; Delta and Alger remain OPEN for specific new evidence.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** One 12.77-acre upland dispersed camping guide east of County Road 551. No campsite pin.
-**Latest research check:** Verified uplands and public approach; the long wetland approach means no drive-in claim.
-**Next safe action:** Screen a distinct Menominee corridor, not a second outline from this approach without a distinct opportunity.
+**Latest integration:** Reclassified one Michigan cross-border guide marker as Info / Reference; did not move or remove Tod’s waypoint or count it as a Michigan canoe campsite. D-4’s 16.03-acre guide stays live.
+**Latest research check:** County booking index entries all present; Michigan DNR’s Faithorn label is Sturgeon Bend. The four canoe camps on the Wisconsin shore already have a separate Wisconsin record.
+**Next safe action:** Reconcile remaining Menominee inventory lanes; run active/public/private and no-camping disposition checks before county closure.
+
+### December 18 — Menominee River two-state campground reconciliation
+
+- [Michigan DNR](https://www.michigan.gov/recsearch/parks/Menominee) and [Wisconsin DNR](https://dnr.wisconsin.gov/topic/parks/menominee/recreation/camping) place Stoney Hill, Grand Isle, Pemebonwon and Pemene Falls canoe camps on the Wisconsin side. Existing Wisconsin record `wi-menominee-river-canoe-campsites` retained. Michigan DNR’s Faithorn Township Campground is the separately active Sturgeon Bend Township Park Campground; no duplicate Michigan campground added.
+- Reclassified `mi-v231116-menominee-river-primitive-river-camp-system` to Info / Reference, preserving ID and Tod’s broad waypoint. Neither a campsite, launch nor overnight parking; added the source and distinct shore/access warnings.
+- [County booking index](https://www.menomineecountyparks.com/parks/camping/) lists four bookable locations, all already mapped: Shakey Lakes, Kleinke, Wallace River County Park and township-owned Fox Park. Wallace is not the separately active City of Menominee River Park. No new campsites, pending or lead changes. Menominee remains open; this is a bounded public-directory and cross-border system check, not the county closeout. Reverse by restoring just the prior MI2 record, this tracker block/checkpoint and unified version.
 
 ### December 18 — County Road D-4 Uplands
 
