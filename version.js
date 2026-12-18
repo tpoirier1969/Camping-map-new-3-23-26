@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.333";
-window.CAMPING_APP_BUILD = "mi-alger-munising-tourist-park";
-window.CAMPING_DATA_VERSION = "v23.1.333";
-window.CAMPING_DATA_BUILD = "mi-alger-munising-tourist-park";
-window.CAMPING_VERSION = "v23.1.333";
+window.CAMPING_APP_VERSION = "v23.1.334";
+window.CAMPING_APP_BUILD = "mi-dickinson-genes-pond-and-fairgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.334";
+window.CAMPING_DATA_BUILD = "mi-dickinson-genes-pond-and-fairgrounds";
+window.CAMPING_VERSION = "v23.1.334";
 window.CAMPING_BUILD = {
-  version: "v23.1.333",
-  build: "mi-alger-munising-tourist-park",
-  dataVersion: "v23.1.333",
-  dataBuild: "mi-alger-munising-tourist-park",
+  version: "v23.1.334",
+  build: "mi-dickinson-genes-pond-and-fairgrounds",
+  dataVersion: "v23.1.334",
+  dataBuild: "mi-dickinson-genes-pond-and-fairgrounds",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

@@ -34751,6 +34751,24 @@ window.CAMPING_LEADS = [
     "sourceUrl": "https://keweenawbay.org/wp-content/uploads/BaragaRecPlan2023-27.pdf#page=12"
   },
   {
+    "id": "mi-lead-dickinson-norway-rock-lake-launch-camping",
+    "state": "MI",
+    "name": "Rock Lake public access historic camping spaces — Norway Township",
+    "countyRegion": "Dickinson / Norway Township",
+    "leadType": "historical_public_overnight_terms",
+    "likelyLayer": "rustic",
+    "website": "https://static1.squarespace.com/static/6776e32eba93ec4c29e24351/t/697cf3fe6d3e0f50653aaffd/1769796606923/Breitung%2BTwp%2BParks%2BRec%2BPlan%2B-%2BFINAL%2B01262026.pdf#page=18",
+    "sourceUrl": "https://static1.squarespace.com/static/6776e32eba93ec4c29e24351/t/697cf3fe6d3e0f50653aaffd/1769796606923/Breitung%2BTwp%2BParks%2BRec%2BPlan%2B-%2BFINAL%2B01262026.pdf#page=18",
+    "sourceUrls": [
+      "https://static1.squarespace.com/static/6776e32eba93ec4c29e24351/t/697cf3fe6d3e0f50653aaffd/1769796606923/Breitung%2BTwp%2BParks%2BRec%2BPlan%2B-%2BFINAL%2B01262026.pdf#page=18",
+      "https://static1.squarespace.com/static/6776e32eba93ec4c29e24351/t/684083fecb2c880bf7ce3b98/1749058561734/7a%2B-%2BBreitung%2BTwp%2BRecreation%2BPlan%2B2020-2024.pdf#page=13",
+      "https://outdoormichigan.org/feature/11577"
+    ],
+    "notes": "Final 2026 Breitung recreation inventory lists camping spaces at the 80-acre Rock Lake public access complex under Norway Township, as did the preceding plan. Current boat launch listing verifies the ramp but no overnight permission; four vehicle/trailer spaces are not proof of four overnight sites. Do not use the launch as a campsite location. Different Rock Lake from Alger.",
+    "nextStep": "Obtain current DNR operating permission and a named camp footprint separate from the boat launch. Eligible adjacent forest, if independently supported, is a separate area.",
+    "status": "Needs primary current overnight verification"
+  },
+  {
     "id": "mi-lead-baraga-historic-ford-pequaming-marina-rv",
     "state": "MI",
     "name": "Historic Ford Ol’ Town Marina — Pequaming RV camping",

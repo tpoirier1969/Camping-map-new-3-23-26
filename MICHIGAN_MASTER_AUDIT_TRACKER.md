@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.333 refreshes Munising Tourist Park and closes Alger documented-source review; parent `e84d151be3fc2b21d9e5dfc5a57b850d1439fde1`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **3 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.334 verifies two Dickinson campgrounds and records one distinct Rock Lake lead; parent `727423d4e56f774a12553508a00f4110794e4873`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **3 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Dickinson → Schoolcraft → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Verified Munising Tourist Park rates/dates and documented Alger sources, retained all unresolved access leads.
+**Latest integration:** Updated Gene’s Pond and Dickinson County Fairgrounds; new Rock Lake camping report remains unverified.
 **Next safe action:** Continue immediately to Dickinson and Schoolcraft county matrices; check out-of-county listings by coordinates.
+
+### December 18 — Dickinson: Gene’s Pond, Norway Fairgrounds and a historical Rock Lake lead
+
+- [DNR Gene’s Pond facility](https://www.michigan.gov/recsearch/sfcampgroundsa-m/genespond) and [current amenity roster](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table) establish 14 paid rustic sites, $20/night, open all year on paper, first-come with no reservation, 15-day cap, conditional road and water service. Confirm at the actual campground, not at the separate lake access. Restore previous record to reverse.
+- [Norway’s public camping listing](https://www.norwaymi.com/trailheads/biggest-little-fair-in-the-up-norway-michigan) confirms the 144-site south section operates spring–fall with daily, weekly and monthly rates. This is not event-only parking. No exact current price or special-event eligibility claimed. Stable site ID and location retained.
+- [Final 2026 Breitung recreation inventory](https://static1.squarespace.com/static/6776e32eba93ec4c29e24351/t/697cf3fe6d3e0f50653aaffd/1769796606923/Breitung%2BTwp%2BParks%2BRec%2BPlan%2B-%2BFINAL%2B01262026.pdf#page=18) lists camping spaces at the 80-acre Rock Lake access facility under Norway Township, consistent with the [prior plan](https://static1.squarespace.com/static/6776e32eba93ec4c29e24351/t/684083fecb2c880bf7ce3b98/1749058561734/7a%2B-%2BBreitung%2BTwp%2BRecreation%2BPlan%2B2020-2024.pdf#page=13). Modern [ramp source](https://outdoormichigan.org/feature/11577) does not confirm an operated campground or parking overnight. Record a specific historical lead, not a pin or current permission. The Rock Lake name in Alger is unrelated. Seek current state overnight rules and separate footprint; the mapped boat ramp is not a substitute.
+- Two existing records amended and one investigated lead added. No point, polygon, or active camping count change.
 
 ### December 18 — Alger documented-source closeout
 

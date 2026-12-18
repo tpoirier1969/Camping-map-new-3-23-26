@@ -3504,3 +3504,45 @@
   "amenities": "Tent sites, water/electric RV sites and select full hookups; bathrooms and showers. Verify your specific site type during reservation."
 });
 })();
+
+/* v23.1.334: current Dickinson facility operation and campground details. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const patch={
+  "s330": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/genespond",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/genespond",
+    "sourceName": "Michigan DNR site and amenity roster",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/genespond",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "cost": "$20/night in the DNR campground table; first come, first served.",
+    "costDisplay": "$20 per night plus Recreation Passport for vehicle entry. Register and pay at the campground kiosk.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "season": "DNR lists open all year. Check snowfall, unplowed road conditions, and seasonal hand-pump service.",
+    "description": "Fourteen rustic camps for tents and trailers on Gene’s Pond. No advance reservations; 15-day maximum and carry in/carry out.",
+    "access": "DNR directs about 6.5 miles northwest of Felch via County Roads 581 and 422. Use signed campground, not the boat-launch parking lot.",
+    "amenities": "Vault toilets and hand-pump drinking water when in service. No hookups, showers or trash bins."
+  },
+  "mi-v231315-dickinson-fairgrounds-norway": {
+    "sourceUrls": [
+      "https://www.norwaymi.com/trailheads/biggest-little-fair-in-the-up-norway-michigan",
+      "https://www.dickinsoncountyfair.com/"
+    ],
+    "website": "https://www.norwaymi.com/trailheads/biggest-little-fair-in-the-up-norway-michigan",
+    "sourceUrl": "https://www.norwaymi.com/trailheads/biggest-little-fair-in-the-up-norway-michigan",
+    "sourceName": "Downtown Norway visitor listing for the public campground",
+    "description": "Norway’s visitor listing identifies 144 campground sites on the south end of the Dickinson County Fairgrounds. General camping is distinct from event registrations.",
+    "season": "Local visitor listing says spring through fall. Confirm exact operating dates and avoid assuming 2027 fair access is included.",
+    "access": "Use the south-end campground, not fair event parking. Verify event restrictions and campsite availability.",
+    "cost": "Paid campground; daily, weekly and monthly rates advertised, confirm current price."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
+})();
