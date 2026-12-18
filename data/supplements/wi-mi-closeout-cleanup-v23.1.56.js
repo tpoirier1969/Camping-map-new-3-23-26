@@ -1337,3 +1337,31 @@
     reviewSummary:'Two independent paddlers documented the island camp; the current agency inventory lists the named area open with no fee. No live site-condition assessment.',
     verificationStatus:'verified-federal-camping-area-paddle-in',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.291',dataCorrectionDate:'2026-12-18'});
 })();
+
+/* v23.1.292: named rustic vehicle-access area; no assumption it is free. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const id='mi-v231292-rock-rapids-dispersed-campsites';
+  if(list.some(x=>x.id===id))return;
+  const edw='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0';
+  const guide='https://www.baymills.org/_files/ugd/869f65_7fba2dde7cfc4514bd8e2a85c8c99925.pdf#page=2';
+  const mvum='https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha4_MVUM_e_size_Back_StIgnace_20250603.pdf';
+  const onx='https://www.onxmaps.com/offroad/trails/us/michigan/rock-rapids-spur-yo65rlvp9z0v';
+  const order='https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest';
+  list.push({id,name:'Rock Rapids dispersed campsites — Carp River',lat:46.091409,lng:-84.986997,stateCode:'MI',stateName:'Michigan',
+    layer:'rustic',subtype:'vehicle-access primitive camping area',siteForm:'named federal camping area',
+    rawCategory:'Rustic / Primitive',categoryLabel:'Rustic / Primitive',layerLabel:'Rustic / Primitive',sourceFolder:'Mackinac Hiawatha recreation',
+    owner:'USDA Forest Service — Hiawatha National Forest',website:guide,sourceUrl:edw,
+    sourceName:'Forest Service recreation inventory feature 5101538, Carp River canoe guide and motor vehicle map',
+    sourceUrls:[edw,guide,mvum,onx,order],
+    description:'Primitive campsites on the Carp River in the Rock Rapids area. The Forest Service guide describes vehicle access to the established campsites. This is the named camping-area point, not the rapids, swimming spot or a particular pad.',
+    access:'Sandy forest-road approach in the FR 3755 spur network. Use signed open routes and existing sites; verify with the latest forest map and use high clearance if conditions warrant. No trailer turnaround, winter road access or utility service verified.',
+    amenities:'Primitive; bring water and pack out waste. Do not confuse this with the developed Carp River Campground near Lake Huron.',
+    season:'Confirm road and site conditions locally; not a winter access recommendation.',
+    cost:'The Forest Service inventory flags a fee but no amount is confirmed.',costDisplay:'Fee may apply; amount unverified. Do not assume free.',costNeedsReview:true,costSourceUrl:edw,
+    locationPrecision:'Forest Service representative point for the camping area, not a particular pad, bridge or launch.',exactCampsiteLocation:false,
+    reviewSummary:'Forest Service canoe guide and independent trail photos corroborate vehicle-access primitive camping. Confirm current fee and posted restrictions.',
+    verificationStatus:'verified-named-vehicle-access-camping-area-fee-unresolved',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.292',dataCorrectionDate:'2026-12-18'});
+})();

@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.291 adds Fish Lake Island paddle-in camping area; parent `97cbcbc779bec9469e61cf871aab90b81bccbeee`. **849 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.292 adds Rock Rapids primitive camping area; parent `9e50e1d4ee1f4b9078e1eb1f362d84f3166cd9b2`. **850 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, especially omitted places and access.
 **Binding NEXT geographic queue:** **Hiawatha and Ottawa federal roster named mismatches → county closeout evidence**.
-**Latest integration:** One free, nonmotor camping area corroborated; no road or site-pad claim.
-**Next safe action:** Check Salt Lake, Little Soldier, High Banks and Rock Rapids exact federal approaches before any drive-in labeling; county closeout evidence still required.
+**Latest integration:** One documented vehicle-access primitive camping area. Fee not verified; not listed as free.
+**Next safe action:** Check Salt Lake, Little Soldier Lake and High Banks exact approaches, then reconcile the other federal and county source-system gates.
+
+### December 18 — Mackinac: Rock Rapids primitive camping area
+
+- Forest Service [recreation inventory](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0), feature 5101538, lists an open named camping area at 46.091409, −84.986997. Census places it in Mackinac County; the nearest active map point was more than 8 km away. The [Carp River canoe guide](https://www.baymills.org/_files/ugd/869f65_7fba2dde7cfc4514bd8e2a85c8c99925.pdf#page=2), including the original page 3 map, distinguishes Rock Rapids area A, the rapids themselves and the separate 3458 bridge access B. The guide expressly describes vehicle access and primitive campsites by A via a sandy dirt road; independent [onX trail photos and report](https://www.onxmaps.com/offroad/trails/us/michigan/rock-rapids-spur-yo65rlvp9z0v) and the [USFS motor vehicle use map](https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha4_MVUM_e_size_Back_StIgnace_20250603.pdf) corroborate the local spur network. No promise about current road conditions, complete passenger-vehicle access, winter or trailer fit.
+- Inventory fee flag is Y. The linked [Recreation.gov record](https://www.recreation.gov/camping/campgrounds/251521) did not confirm a fee amount or booking. Derivative directories conflict and are not independent no-fee proof. Publish Rustic / Primitive with fee status under review, not as no-fee boondocking. The original [DNR fishing access](https://www.michigandnr.com/publications/pdfs/ArcGISOnline/StoryMaps/fish_troutTrails/PDFs/TT2017105.pdf#page=1) coordinate points at a distinct spot near the rapids and is not used for the marker.
+- No guessed pad, launch, count or second area. Existing developed Carp River campground unchanged. Reverse the single new record and its metadata. No county closure.
 
 ### December 18 — Alger: Fish Lake Island paddle-in camping area
 

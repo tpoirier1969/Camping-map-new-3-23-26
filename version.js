@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.291";
-window.CAMPING_APP_BUILD = "mi-fish-lake-island-paddle-in";
-window.CAMPING_DATA_VERSION = "v23.1.291";
-window.CAMPING_DATA_BUILD = "mi-fish-lake-island-paddle-in";
-window.CAMPING_VERSION = "v23.1.291";
+window.CAMPING_APP_VERSION = "v23.1.292";
+window.CAMPING_APP_BUILD = "mi-rock-rapids-primitive-camping";
+window.CAMPING_DATA_VERSION = "v23.1.292";
+window.CAMPING_DATA_BUILD = "mi-rock-rapids-primitive-camping";
+window.CAMPING_VERSION = "v23.1.292";
 window.CAMPING_BUILD = {
-  version: "v23.1.291",
-  build: "mi-fish-lake-island-paddle-in",
-  dataVersion: "v23.1.291",
-  dataBuild: "mi-fish-lake-island-paddle-in",
+  version: "v23.1.292",
+  build: "mi-rock-rapids-primitive-camping",
+  dataVersion: "v23.1.292",
+  dataBuild: "mi-rock-rapids-primitive-camping",
   released: "2026-12-18",
-  label: "Add Fish Lake Island paddle-in camping area"
+  label: "Add Rock Rapids primitive camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
