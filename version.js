@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.354";
-window.CAMPING_APP_BUILD = "mi-drummond-glen-cove-pilot-harbor";
-window.CAMPING_DATA_VERSION = "v23.1.354";
-window.CAMPING_DATA_BUILD = "mi-drummond-glen-cove-pilot-harbor";
-window.CAMPING_VERSION = "v23.1.354";
+window.CAMPING_APP_VERSION = "v23.1.355";
+window.CAMPING_APP_BUILD = "mi-delta-days-river-pathway-closeout";
+window.CAMPING_DATA_VERSION = "v23.1.355";
+window.CAMPING_DATA_BUILD = "mi-delta-days-river-pathway-closeout";
+window.CAMPING_VERSION = "v23.1.355";
 window.CAMPING_BUILD = {
-  version: "v23.1.354",
-  build: "mi-drummond-glen-cove-pilot-harbor",
-  dataVersion: "v23.1.354",
-  dataBuild: "mi-drummond-glen-cove-pilot-harbor",
+  version: "v23.1.355",
+  build: "mi-delta-days-river-pathway-closeout",
+  dataVersion: "v23.1.355",
+  dataBuild: "mi-delta-days-river-pathway-closeout",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

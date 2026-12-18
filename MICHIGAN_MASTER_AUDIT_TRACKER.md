@@ -8,11 +8,26 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.354 maps documented Drummond camping areas and closes Chippewa. **897 Michigan point records and 63 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **13 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.355 adds Days River and completes the Delta county source pass. **897 Michigan point records and 64 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **14 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** Two separate Glen Cove and Pilot Harbor nonmotor camping areas; no new drive-in or parking pin.
-**Next safe action:** Chippewa documented-source pass closed. Continue immediately to the Delta closeout.
+**Binding NEXT geographic queue:** **Marquette last; Delta field/road research stays open for specific new evidence**.
+**Latest integration:** Days River hike-in guide and three Delta manager-rule updates, no new exact sites.
+**Next safe action:** Delta documented-source pass closed; keep named field leads open. Continue immediately to Marquette.
+
+### December 18 — Delta documented-source closeout, field leads stay open
+
+- **Days River Pathway:** [Direct published overnight guidance](https://www.michigan.org/property/days-river-pathway-0) expressly allows backpacking along the pathway. Matched all 22 [DNR hiking segments](https://gisagodnr.state.mi.us/arcgis/rest/services/DNR/DNRTrailsOPENDATA/MapServer/2) named Days River Pathway and marked open, to [DNR state surface parcels](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4), mapped wetlands/DNR waters and forest and county roads. Four screened uplands (99.89 acres combined) avoid the 300 m trailhead envelope, nearby mapped wetlands and water, road buffers and the pathway tread. [DNR trail entrance](https://www.michigan.gov/recsearch/trails/days-river-pathway) is near Gladstone, distinct from the smaller Days River Nature Trail closer to the mouth. No vehicle, exact pad, river crossing or parking permission. Registration required; use the signed trail and follow posting.
+- [County 2027 booking](https://deltacountymi.gov/parks/) for Pioneer Trail Park and O.B. Fuller opens December 1. Use county [current published rates](https://deltacountymi.gov/parks/rates-fees-policies/) and distinct seasonal-staff booking rules. The County Forest's [operator page](https://deltacountymi.gov/parks/forestland/) verifies free permit-only rustic camping near Cornell, no water/restrooms and possible spring gate closure. No new campsite at the gate or road.
+- [County roster and planning layers](https://deltacountymi.gov/township-information/) cover 14 townships, two cities and Garden Village. Checked official 12 state license labels, public and private campground sources, county day-use rules and public land accounts. Park Place of the North remains the current licensed/unverified visitor-access exception; no permanent closure assertion.
+
+| Geography | Final documented-source disposition |
+|---|---|
+| Escanaba, Gladstone, Wells, Escanaba Township, Ford River, Bark River | Pioneer Trail, O.B. Fuller, Gladstone Bay and U.P. State Fair grounds accounted for; formal sites not boondocking. City waterfront, Ford River day recreation and county day-use areas not overnight proxies. |
+| Cornell, Baldwin, Brampton, Maple Ridge | Free rustic county permit system, Days River Pathway walk-in camping, separately verified roads and federal access review. Boney Falls actual campground is in Marquette; county names and popular directions do not override geographic location. |
+| Masonville, Ensign, Nahma, Bay de Noc, Fairbanks, Garden Township/Village | Rapid River Falls and Sac Bay are day use. Live private parks, Haymeadow free site, qualifying national forest campgrounds, Bay de Noc NCT assembly guides, Fayette, Portage Bay and Garden Bay Ridge remain distinct. Withdrawn campground proposal and boat/road proxy leads not promoted. |
+| Explicit open leads | Peninsula Point and NF-13 are unresolved lawful approach/footprint cases despite firsthand stays; existing Sucker River community candidates remain separately pending under prior rules. Delta stays open for new specific evidence, not repeated broad internet passes or a claim that these places were disproved. |
+
+30 points and the Days River area guide accounted for. State and county camping rules checked separately from motor travel. This completes the county source pass, **not** the named field checks, which remain open as directed. No new exact pin or ledger change.
 
 ### December 18 — Chippewa documented-source closeout and Drummond Glen Cove/Pilot Harbor
 
@@ -1406,7 +1421,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Clare | LP | — | — | — | — | — | OPEN |  |
 | Clinton | LP | — | — | — | — | — | OPEN |  |
 | Crawford | LP | — | — | — | — | — | OPEN |  |
-| Delta | UP | — | P | P | P | P | OPEN | Dec. 17–18: specific source checks and trail-system update; exact boondocking leads remain open. |
+| Delta | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources); OPEN (field leads) | Dec. 18 v23.1.355: 30 points, 12 license dispositions, Days River guide; reopen pending access with new evidence. |
 | Dickinson | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.334: seven townships, three cities, 10 licenses, 10 active camping points / two closed info markers / four area guides. |
 | Eaton | LP | — | — | — | — | — | OPEN |  |
 | Emmet | LP | — | — | — | — | — | OPEN |  |

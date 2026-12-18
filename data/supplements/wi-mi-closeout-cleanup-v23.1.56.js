@@ -4240,3 +4240,50 @@
   "dataCorrectionVersion": "v23.1.353"
 });
 })();
+
+/* v23.1.355: Delta county bookings and forest permit linkage. */
+(function(){
+  const z=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(z))return;
+  const p={
+  "s650": {
+    "sourceUrl": "https://deltacountymi.gov/parks/",
+    "sourceUrls": [
+      "https://deltacountymi.gov/parks/",
+      "https://deltacountymi.gov/parks/rates-fees-policies/"
+    ],
+    "season": "The county has closed the 2026 camping season. 2027 online stays opened December 1; the campground generally opens in May. Verify specific dates and site numbering.",
+    "access": "Register for a designated site through the county’s campground link. Seasonal and monthly stays are handled by county park staff; camping is not permitted in the day-use area."
+  },
+  "s716": {
+    "sourceUrl": "https://deltacountymi.gov/parks/",
+    "sourceUrls": [
+      "https://deltacountymi.gov/parks/",
+      "https://deltacountymi.gov/parks/rates-fees-policies/"
+    ],
+    "cost": "$25 rustic tent, $40 electric/water, $45 full-hookup or waterfront; see current county charges.",
+    "costDisplay": "Current posted county rate examples: $25 rustic tent, $40 electric/water, $45 full hookup or waterfront; Pioneer cabin price separate.",
+    "costCheckedYear": 2026,
+    "costCheckedDate": "2026-12-18",
+    "costSourceUrl": "https://deltacountymi.gov/parks/rates-fees-policies/",
+    "costNeedsReview": false,
+    "season": "2027 online stays opened December 1; camping generally opens in May. Check current site number and dates on the booking page.",
+    "access": "Designated sites only; book with Delta County. An announced future bathhouse project is not a current campground closure."
+  },
+  "mi-delta-county-forestland-rustic-camping-permit-rule-area-v23082": {
+    "website": "https://deltacountymi.gov/parks/forestland/",
+    "sourceUrl": "https://deltacountymi.gov/parks/forestland/",
+    "sourceUrls": [
+      "https://deltacountymi.gov/parks/forestland/",
+      "https://deltacountymi.gov/wp-content/uploads/2026/03/parks-rules-day-use-full.pdf#page=1"
+    ],
+    "access": "Obtain the free county permit before camping. County warns of spring gate closure during thaw, poor southeast secondary road and no facilities. This is a rule reference, not a verified campsite or vehicle waypoint.",
+    "cost": "Free county permit required.",
+    "costDisplay": "Delta County publishes free rustic camping permits through the Parks Manager.",
+    "costNeedsReview": false,
+    "costSourceUrl": "https://deltacountymi.gov/parks/forestland/",
+    "costCheckedDate": "2026-12-18"
+  }
+};
+  for(const x of z)if(Object.hasOwn(p,x.id))Object.assign(x,p[x.id]);
+})();
