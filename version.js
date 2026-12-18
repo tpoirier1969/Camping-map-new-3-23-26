@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.349";
-window.CAMPING_APP_BUILD = "mi-keweenaw-primitive-camping-islands";
-window.CAMPING_DATA_VERSION = "v23.1.349";
-window.CAMPING_DATA_BUILD = "mi-keweenaw-primitive-camping-islands";
-window.CAMPING_VERSION = "v23.1.349";
+window.CAMPING_APP_VERSION = "v23.1.350";
+window.CAMPING_APP_BUILD = "mi-keweenaw-registered-camp-offtrail";
+window.CAMPING_DATA_VERSION = "v23.1.350";
+window.CAMPING_DATA_BUILD = "mi-keweenaw-registered-camp-offtrail";
+window.CAMPING_VERSION = "v23.1.350";
 window.CAMPING_BUILD = {
-  version: "v23.1.349",
-  build: "mi-keweenaw-primitive-camping-islands",
-  dataVersion: "v23.1.349",
-  dataBuild: "mi-keweenaw-primitive-camping-islands",
+  version: "v23.1.350",
+  build: "mi-keweenaw-registered-camp-offtrail",
+  dataVersion: "v23.1.350",
+  dataBuild: "mi-keweenaw-registered-camp-offtrail",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

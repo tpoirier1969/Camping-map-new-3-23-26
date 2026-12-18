@@ -4110,3 +4110,14 @@
 };
   for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
 })();
+
+/* v23.1.350: NPS off-trail permit reference at the two arrival-area campgrounds. */
+(function(){
+  const a=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(a))return;
+  const ids=new Set(["mi-v231127-isro-washington-creek","mi-v231127-isro-rock-harbor"]);
+  for(const x of a)if(ids.has(x.id)){
+    x.description+=" For off-trail overnight camping, consult the NPS off-trail permit and zone map. Only the zone assigned on your permit and not currently closed is eligible. This is a designated campground, not an off-trail site.";
+    x.sourceUrls=[...new Set([...(x.sourceUrls||[]),"https://www.nps.gov/isro/planyourvisit/off-trail-camping.htm","https://www.nps.gov/isro/planyourvisit/upload/ISRO_Web_Accessible_Backcountry_Camping_Zones.pdf"])];
+  }
+})();

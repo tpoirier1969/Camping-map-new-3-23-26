@@ -8,11 +8,25 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.349 adds two Keweenaw county primitive island systems. **895 Michigan point records and 58 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **10 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.350 adds reserved-program tent and trailer camping and closes the Keweenaw source pass. **895 Michigan point records and 59 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **11 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Keweenaw → Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** Two paddle-in Keweenaw island camping area guides, no beach or parking pin.
-**Next safe action:** Gogebic documented-source pass closed. Continue immediately to Keweenaw.
+**Binding NEXT geographic queue:** **Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
+**Latest integration:** One reserved Keweenaw retreat-camping guide and two NPS permit referrals, not new campground pins.
+**Next safe action:** Keweenaw documented-source pass closed. Continue immediately to Mackinac.
+
+### December 18 — Keweenaw documented-source closeout
+
+Reviewed Ahmeek and [the five townships](https://keweenawcountyonline.org/docs/RecreationPlan.pdf#page=6), state forest/park and conservancy lands, current coastal access, municipal camp inventory, EGLE licenses, NPS facilities and operator bookings. All 49 geographic points reconciled, including 36 unique NPS designated backcountry campground records and the extant mainland systems.
+
+| Geography | Evidence and map disposition |
+|---|---|
+| Allouez, Ahmeek, Five Mile Point and Eagle River | Ahmeek Copper Mine Camp and Sunset Bay remain private. Veale, Great Sand Bay and ordinary waterfront access are not overnight sites. Gratiot River County Park is day use only under current posted/manager guidance; no inherited camping there. |
+| Eagle Harbor / M-26, US-41, Copper Harbor and Grant Township | Bailey and Medora documented county island camping guides specify paddle/boat access. Fort Wilkins East/West and rustic group site, Lake Fanny Hooe, Trails End, and East Bluff all separate. Keweenaw Mountain Lodge nighttime stargazing is not camping. A county strategy to add water-trail stops is not evidence of new camping permission. |
+| Keweenaw Point, Sherman/Houghton townships, Gay and Lac La Belle | Current DNR map separates state-forest High Rock Bay and Montreal parcels from new parks-designated-only lands and private/closed places. No general shoreline/vehicle permission inferred. Gay Dockside, Wilderness Resort and reserved winter Mount Bohemia distinct. Thayer Lake vehicle approach remains a named unverified lead. |
+| Isle Royale | All 36 named NPS campgrounds matched; designation or closure, backcountry permits and transport are separate. Linked [off-trail permit instructions](https://www.nps.gov/isro/planyourvisit/off-trail-camping.htm) and the [NPS zone map](https://www.nps.gov/isro/planyourvisit/upload/ISRO_Web_Accessible_Backcountry_Camping_Zones.pdf) to Rock Harbor and Washington Creek for planning. PDF has georeferencing but no publishable zone vector layer and explicitly is not for navigation. Without current assigned-zone boundaries, seasonal overlays and eagle/portage/setback exclusions, no blanket polygon, open-zone guarantee or new routes. |
+| Conditional program camping | [Gitche Gumee](https://www.gitche.net/cabin-tours) offers tent/trailer accommodation for confirmed programs and [group retreats](https://www.gitche.net/general-clean). [Campus campground map](https://9bca9396-9060-400a-a80d-51bab5057040.filesusr.com/ugd/0337c2_1cf80a3816734f63b57688bcfce7c257.pdf#page=1) and [aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.298,47.4115,-88.2832,47.4187&bboxSR=4326&imageSR=4326&size=1450,800&f=image) identify the camping loop above the ballfield east of the creek. Inset 0.73 acres within the public parcel viewer’s Bible Conference parcel 403-18-101-001, feature 445; not the exact licensed camping boundary. Program/retreat arrangement required; not the unrelated commercial Chocolay RV park and not ordinary transient camping. |
+
+Ten Keweenaw licenses now accounted for with nine visitor facilities and one program-only area guide. Added one nonrouting retreat guide; two existing arrivals enhanced, no new point or ledger change. The earlier [Bailey/Medora closeout](#december-18--keweenaw-lake-bailey-and-lake-medora-paddle-in-camping) remains two separate outlines. Signed off as a sourced pass, not a guarantee about every shoreline or road condition.
 
 ### December 18 — Keweenaw: Lake Bailey and Lake Medora paddle-in camping
 
@@ -1364,7 +1378,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Kalamazoo | LP | — | — | — | — | — | OPEN |  |
 | Kalkaska | LP | — | — | — | — | — | OPEN |  |
 | Kent | LP | — | — | — | — | — | OPEN |  |
-| Keweenaw | UP | P | P | P | P | P | OPEN | Dec. 18: High Rock Bay/Montreal ownership and Fort Wilkins, East Bluff integrated; local inventory remaining. |
+| Keweenaw | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.350: 49 geographic points, 36 NPS named campgrounds, all ten license dispositions and three new guides. |
 | Lake | LP | — | — | — | — | — | OPEN |  |
 | Lapeer | LP | — | — | — | — | — | OPEN |  |
 | Leelanau | LP | — | — | — | — | — | OPEN |  |
