@@ -8,11 +8,45 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.303 adds one licensed paid visitor campground after parcel and aerial verification; parent `dc8c6eee966d763a1760598b3e6eb6d9df4e0680`. **867 Michigan runtime rows**, 4 pending, 2,041 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.304 checks all 22 Menominee/Delta license records, adds Vagabond, and corrects Nahma in place; parent `38c10f70a7322bf0bbeecf37a2042bb3a30ca762`. **868 Michigan runtime rows**, 4 pending, 2,040 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Raber Bay Landing campground position verified and added. 40 of the 48 licenses now map to active campground entries; eight have special eligibility or unresolved current access.
-**Next safe action:** Continue with Menominee licensed-campground crosswalk and dispersed area review; keep eastern access exceptions and exact Delta route in their current states until distinct evidence arrives.
+**Latest integration:** Added one paid campground, corrected the public booking link at Nahma, and reconciled 22 state licenses. One Delta listing remains short of verified current visitor access.
+**Next safe action:** Check mapped public-land camping access and remaining place-anchor gaps in Menominee. Keep Delta open only for specific new access evidence.
+
+### December 18 — Menominee and Delta: 22 license cross-checks, Vagabond and Nahma
+
+From the [current EGLE license viewer](https://app.powerbigov.us/view?r=eyJrIjoiZjQ1MTFlYjAtNzQ0My00ODgxLTk4MWMtYzM1ODA4OWMzNjdiIiwidCI6ImQ1ZmI3MDg3LTM3NzctNDJhZC05NjZhLTg5MmVmNDcyMjVkMSJ9), December 17 refresh: 10 Menominee and 12 Delta records. All rows read, excluding the header, matched in full against the runtime and existing ledgers.
+
+| County | License and facility | Map disposition |
+|---|---|---|
+| Menominee | 1827 Chalk Hills | s183 |
+| Menominee | 1829 Fox Park | mi-menominee-fox-park-campground |
+| Menominee | 1830 Kleinke Park | mi-menominee-kleinke-park-campground |
+| Menominee | 1831 Coyote RV | mi-menominee-coyote-rv-campground |
+| Menominee | 1832 River Park | mi-menominee-wallace-river-county-park; not the City of Menominee facility or Grayling |
+| Menominee | 1833 Shakey Lakes | mi-menominee-shakey-lakes-campground |
+| Menominee | 1834 Spalding Veterans Memorial | mi-menominee-veterans-memorial-park-powers-campground |
+| Menominee | 1835 Sturgeon Bend | mi-menominee-sturgeon-bend-township-campground |
+| Menominee | 2327 J.W. Wells | mi-menominee-wells-modern-campground; detached rustic option documented on the existing record; no invented marker |
+| Menominee | 2461 Cedar River North | s179 |
+| Delta | 1351 Garden Bay Ridge | mi-delta-bayridge-rv-park at 15651 17.5 Road |
+| Delta | 1355 O.B. Fuller | s650 |
+| Delta | 1356 Gladstone Bay | mi-delta-gladstone-bay-campground |
+| Delta | 1357 Nahma Lakeside Landing | mi-v23199-nahma-resort-campground; current operator at same named premises and street address as historic Nahma Resort, update existing row |
+| Delta | 1358 Park Place of the North | Active state license and older stays, not permanent closure; current visitor terms unverified, existing hold clarified |
+| Delta | 1359 Pioneer Trail | s716 |
+| Delta | 1361 U.P. State Fair | mi-delta-up-state-fairgrounds-campground |
+| Delta | 1362 Vagabond | mi-v231304-vagabond-resort-campground; added, old coordinate-rescue lead retired |
+| Delta | 1363 Whispering Valley | mi-delta-whispering-valley-rv-park |
+| Delta | 1364 Whitefish Hill | mi-delta-whitefish-hill-rv-park |
+| Delta | 2299 Fayette | s290 |
+| Delta | 2406 Portage Bay | s740 |
+
+- **Vagabond:** [First-party campsites and rates](https://www.vagabondresort.com/campground--fishing.html) and [state visitor listing](https://www.michigan.org/property/vagabond-resort-and-campground) confirm public paid camping. The [published campground approach](https://www.passport-america.com/forms/33rdEdition/States/Michigan.pdf#page=6) 45.869606, −86.948478 abuts the mapped internal campground road west of County 513 T Road on [the aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.9503,45.86855,-86.9463,45.8706&bboxSR=4326&imageSR=4326&size=900,520&format=jpg&f=image). [OSM](https://www.openstreetmap.org/node/2915928417) independently places the named caravan site in that same western property, about 122 m inland. County geometry confirms Delta and nearest prior active camping record is 4.3 km away. Campground approach, not cabin, shore, or pad.
+- **Nahma:** [Current first-party name](https://nahmalakesidelanding.com/) and [Campspot park/site map](https://www.campspot.com/park/nahma-lakeside-landing-campground-and-lodging-llc-nahma-mi) verify the same address, paid visitor bookings, 49 RV sites and five cabins shown in the booking inventory, with no tent site listed. Retain stable ID and campground-area locator. Do not imply a separate golf campground or promise price/space just because the reservation filter showed a rate.
+- **Park Place:** Current license plus [two public firsthand reports](https://localitybiz.com/37090589/park-place-of-the-north-escanaba) displayed as about two years old supports recollection of the exact place and visitor use then. No current operator page, rate, or date-verified public access in the available source. Correct the outdated former/closure implication, retain hold and do not publish a paid site as boondocking. No outreach sent.
+- Menominee 10/10 and Delta 11/12 licenses now map to active campgrounds; this is not coverage of every permit-free area, community camp, or local facility. One net addition, one renamed campground, one resolved lead retired and one historical rejection updated. Revert these rows and release to undo. No county closure.
 
 ### December 18 — Chippewa: Raber Bay Landing actual campground locator
 
@@ -775,7 +809,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Marquette | UP | P | P | — | — | — | OPEN | Huron, Van Riper, Pinnacle, Craig and Boney Falls audited; countywide stages incomplete. |
 | Mason | LP | — | — | — | — | — | OPEN |  |
 | Mecosta | LP | P | P | P | P | — | OPEN | v23.1.128 integrated Tubbs Lake Mainland, Tubbs Lake Island, Haymarsh Lake; county directory also has 4 preexisting campgrounds. Wider private, township, and remote camping sweep NOT closed. Oct 14 continuation: partial operator-discovery and TinyFish QA; see log below. |
-| Menominee | UP | — | P | P | P | P | OPEN | Dec. 17–18: state forest areas, county parks and utility group camping; exact access and whole-county review remain. |
+| Menominee | UP | — | P | P | P | P | OPEN | Dec. 17–18: 10/10 current EGLE licenses matched; state forest areas, county parks and utility groups audited. Exact access and remaining whole-county anchors are open. |
 | Midland | LP | — | — | — | — | — | OPEN |  |
 | Missaukee | LP | — | — | — | — | — | OPEN |  |
 | Monroe | LP | — | — | — | — | — | OPEN |  |

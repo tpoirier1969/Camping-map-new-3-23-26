@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 867,
+    "count": 868,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.304: Reconciled 22 Menominee and Delta licenses, added Vagabond and updated Nahma; 868 Michigan runtime rows.",
       "v23.1.303: Added paid Raber Bay Landing campground at verified camping-area position; 867 Michigan runtime rows.",
       "v23.1.302: Reconciled 48 Mackinac and Chippewa campground licenses and updated one existing alias; 866 Michigan runtime rows.",
       "v23.1.300: Correct Forest Road 3536 community guide and retired alias; 866 Michigan runtime rows.",

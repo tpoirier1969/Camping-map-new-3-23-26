@@ -1731,3 +1731,38 @@
     locationPrecision:'Township parcel and aerial-verified campground area, not an individual pad or entrance.',exactCampsiteLocation:false,
     verificationStatus:'verified-current-license-and-public-visitor-campground',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.303',dataCorrectionDate:'2026-12-18'});
 })();
+
+/* v23.1.304: restore Vagabond visitor campground and update current Nahma operation. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  if(!Array.isArray(list))return;
+  const id='mi-v231304-vagabond-resort-campground';
+  const site='https://www.vagabondresort.com/campground--fishing.html';
+  const verified={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.304',dataCorrectionDate:'2026-12-18'};
+  if(!list.some(r=>r.id===id))list.push({id,name:'Vagabond Resort & Campground',lat:45.869606,lng:-86.948478,
+    stateCode:'MI',stateName:'Michigan',layer:'private',rawCategory:'Private',categoryLabel:'Private Campgrounds',layerLabel:'Private Campgrounds',
+    subtype:'private rustic and full-hookup camping',owner:'Private operator',siteForm:'campground',exactCampsiteLocation:false,
+    website:site,sourceUrl:site,sourceName:'Campground operator, destination map and EGLE CG-1362',
+    sourceUrls:[site,'https://www.vagabondresort.com/maps--attractions.html','https://www.passport-america.com/forms/33rdEdition/States/Michigan.pdf#page=6','https://www.openstreetmap.org/node/2915928417'],
+    description:'Paid tent, trailer and RV camping on the Stonington Peninsula. Private campground with both rustic and serviced sites, not the federal Little Bay de Noc campground.',
+    access:'8935 County 513 T Road, Rapid River. Operator directions: three miles south of US-2 via County Road 513. Spot marks camping-area approach, not a pad or office.',
+    amenities:'Rustic or 30 amp and full hookups by site, picnic table, fire pit, modern restroom/shower, water fill and dump station.',
+    cost:'Published daily rates: $25 rustic, $35 electric, $40 water/electric and $45 full hookups. Confirm before travel.',
+    costDisplay:'$25–$45 nightly as published; confirm for your dates.',costIsFree:false,costNeedsReview:false,costSourceUrl:site,costCheckedDate:'2026-12-18',
+    locationPrecision:'Published campground access-area point corroborated by aerial; not a campsite pad.',
+    verificationStatus:'verified-current-operator-and-license',...verified});
+  const n=list.find(r=>r.id==='mi-v23199-nahma-resort-campground');
+  if(n) {
+    const official='https://nahmalakesidelanding.com/';
+    const booking='https://www.campspot.com/park/nahma-lakeside-landing-campground-and-lodging-llc-nahma-mi';
+    Object.assign(n,{name:'Nahma Lakeside Landing Campground & Lodging',
+      alternateNames:['Nahma Resort Campground','Upper Peninsula Golf and Lake Resort','No-Nah-Ma Resort'],
+      description:'Paid public campground and cabin lodging near Big Bay de Noc, at the historic Nahma Resort site. No separate campground for the old resort name.',
+      website:official,sourceUrl:booking,sourceName:'Current campground operator, public booking and EGLE CG-1357',sourceUrls:[official,booking],
+      amenities:'Booking inventory lists water/electric back-in RV sites and cabins; no tent sites listed. Check exact site size and utilities when reserving.',
+      access:'13723 Main Street, Nahma. Use the operator reservation map for the campground entrance and assigned site.',
+      cost:'Paid visitor campground; see live booking for current rates and fees.',costDisplay:'Paid; check booking for your dates.',costIsFree:false,costNeedsReview:false,costSourceUrl:booking,costCheckedDate:'2026-12-18',
+      locationPrecision:'Existing campground-area marker with same operator address; not an assigned pad.',
+      verificationStatus:'verified-current-operator-and-license',...verified});
+  }
+})();

@@ -12827,14 +12827,14 @@ window.CAMPING_REJECTED = [
     "id": "mi-v231116-retired-mi-v23192-lead-park-place-of-the-north",
     "state": "MI",
     "name": "Park Place of the North",
-    "countyRegion": "",
+    "countyRegion": "Delta County / Ford River corridor",
     "rejectedAsLayer": "Lead ledger candidate",
     "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "Business/operator, Ford River/Escanaba map/POI, reservation and current-status searches. No current public campground or RV booking product was proved.",
+    "sourceSummary": "Business/operator, Ford River/Escanaba map/POI, reservation and current-status searches. Current EGLE CG-1358 license and older firsthand visitor reports corroborate historical visitor camping. Current transient booking and eligibility remain unverified. No permanent closure established.",
     "relatedActiveOrPendingRecord": "—",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Treat as stale/former until a current operator provides public transient camping.",
-    "sourceUrl": ""
+    "lastCheckedVersion": "v23.1.304",
+    "notes": "Hold as no current visitor-access proof, not closed. Recheck only on current operator listing, recent independently dated stays or evidence of binding visitor rules.",
+    "sourceUrl": "https://localitybiz.com/37090589/park-place-of-the-north-escanaba"
   },
   {
     "id": "mi-v231116-retired-mi-v23192-lead-hiawatha-nf-garden-peninsula-dispersed-area-rule-geometry",

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.303";
-window.CAMPING_APP_BUILD = "mi-raber-bay-landing-campground";
-window.CAMPING_DATA_VERSION = "v23.1.303";
-window.CAMPING_DATA_BUILD = "mi-raber-bay-landing-campground";
-window.CAMPING_VERSION = "v23.1.303";
+window.CAMPING_APP_VERSION = "v23.1.304";
+window.CAMPING_APP_BUILD = "mi-menominee-delta-license-crosswalk";
+window.CAMPING_DATA_VERSION = "v23.1.304";
+window.CAMPING_DATA_BUILD = "mi-menominee-delta-license-crosswalk";
+window.CAMPING_VERSION = "v23.1.304";
 window.CAMPING_BUILD = {
-  version: "v23.1.303",
-  build: "mi-raber-bay-landing-campground",
-  dataVersion: "v23.1.303",
-  dataBuild: "mi-raber-bay-landing-campground",
+  version: "v23.1.304",
+  build: "mi-menominee-delta-license-crosswalk",
+  dataVersion: "v23.1.304",
+  dataBuild: "mi-menominee-delta-license-crosswalk",
   released: "2026-12-18",
-  label: "Add Raber Bay Landing campground"
+  label: "Reconcile Menominee and Delta campground licenses"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
