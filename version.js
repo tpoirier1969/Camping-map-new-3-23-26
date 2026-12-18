@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.338";
-window.CAMPING_APP_BUILD = "mi-schoolcraft-seney-seasonal-permit-guide";
-window.CAMPING_DATA_VERSION = "v23.1.338";
-window.CAMPING_DATA_BUILD = "mi-schoolcraft-seney-seasonal-permit-guide";
-window.CAMPING_VERSION = "v23.1.338";
+window.CAMPING_APP_VERSION = "v23.1.339";
+window.CAMPING_APP_BUILD = "mi-luce-muskallonge-headquarters";
+window.CAMPING_DATA_VERSION = "v23.1.339";
+window.CAMPING_DATA_BUILD = "mi-luce-muskallonge-headquarters";
+window.CAMPING_VERSION = "v23.1.339";
 window.CAMPING_BUILD = {
-  version: "v23.1.338",
-  build: "mi-schoolcraft-seney-seasonal-permit-guide",
-  dataVersion: "v23.1.338",
-  dataBuild: "mi-schoolcraft-seney-seasonal-permit-guide",
+  version: "v23.1.339",
+  build: "mi-luce-muskallonge-headquarters",
+  dataVersion: "v23.1.339",
+  dataBuild: "mi-luce-muskallonge-headquarters",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

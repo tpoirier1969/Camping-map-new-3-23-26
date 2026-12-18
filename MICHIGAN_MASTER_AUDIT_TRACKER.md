@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.338 publishes Seney Refuge seasonal permit rules and closes Schoolcraft source review; parent `517ccae2dd0b46489af3febdffd5ba113b1a8ed1`. **895 Michigan point records and 52 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **5 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.339 checks Muskallonge and Headquarters Lake current DNR listings; parent `e59c9e02b0fb4e81d0f19891e73885f662064cad`. **895 Michigan point records and 52 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **5 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Luce → Iron → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Added a clearly marked permit-only seasonal rule guide in Schoolcraft; no new general Seney camping allowed.
+**Latest integration:** Current Muskallonge reservation pause and Headquarters Lake equestrian availability corrected.
 **Next safe action:** Schoolcraft documented-source review closed below. Continue immediately to Luce.
+
+### December 18 — Luce: current Muskallonge and Headquarters Lake camping instructions
+
+- [DNR Muskallonge Lake alert](https://www.michigan.gov/recsearch/parks/muskallonge) still displays “Reservations temporarily unavailable” in its published campground details. December 14, 2026 was an anticipated update, not a reopening date. Record current warning without deleting this established campground or asserting future closure duration/rate. No alternate dispersed permission inferred inside the state park.
+- [Headquarters Lake’s official campground](https://www.michigan.gov/recsearch/sfcampgroundsa-m/headquarterslakeeq) explicitly says the nine campsites are reservable online, first priority in practice for horse campers, $20 per [state forest amenity table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table). DNR shows open year-round but unplowed; potable water when hand pump is in service, vault toilet and no electric. Fix generic first-come/season guidance in place.
+- [Luce land-use order chapter 4](https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/%20LUOD_Chap_IV_State_Forest_Lands.pdf#page=16) separates the closed historic Two Hearted River Canoe Camp (Order 4.3, T49N R10W section 22) from the established Mouth of Two Hearted and Reed & Green. Closure covers the named campground, not the whole section. Order 4.27 explicitly excludes the Blind Sucker mouth parking lot, specified Manistique Lake lands, and 400 ft on specified Two Hearted reaches. Reserve final Luce closure for the full geography and sources; neither dry land near water nor a parking point proves camping.
 
 ### December 18 — Schoolcraft documented-source county closeout
 

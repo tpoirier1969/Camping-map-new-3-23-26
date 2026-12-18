@@ -3625,3 +3625,44 @@
 };
   for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
 })();
+
+/* v23.1.339: flag Muskallonge reservations and verify Headquarters Lake equestrian camping. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const a={
+  "s628": {
+    "website": "https://www.michigan.gov/recsearch/parks/muskallonge",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/muskallonge",
+    "sourceName": "Michigan DNR current Muskallonge Lake State Park alert",
+    "cost": "Previous posted rate $35 20/30A, $40 50A; upcoming rate not verified while reservations are paused.",
+    "costDisplay": "DNR still reports reservations temporarily unavailable for an enhancement project. Rates from the previous season are not a 2027 quote.",
+    "season": "DNR’s campground page still shows reservations temporarily unavailable as checked December 18, 2026. The announced December 14 target was for an update, not reopening. No confirmed 2027 dates.",
+    "currentStatus": "2027 camping reservations paused according to the DNR’s currently posted notice; no verified reopening update.",
+    "verificationDate": "2026-12-18",
+    "costNeedsReview": true
+  },
+  "s373": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/headquarterslakeeq",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/headquarterslakeeq",
+    "sourceName": "Michigan DNR Headquarters Lake facility and amenity table",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/headquarterslakeeq",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "description": "Nine reservable equestrian campsites at Headquarters Lake. DNR asks visitors without horses to use other nearby campgrounds when practical.",
+    "cost": "$20 per night per DNR campground roster; vehicle Recreation Passport separate.",
+    "costDisplay": "DNR identifies $20 nightly rustic fee. Use the site-specific state reservation link for availability.",
+    "costSourceName": "DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "access": "From Newberry take M-123 and County Road 407. Reserve all nine sites in the state camping system; this is not first come, first served.",
+    "season": "DNR lists open all year but roads and the campground are not plowed. Confirm actual winter access and drinking-water service.",
+    "amenities": "Equestrian and normal tent/trailer sites, vault toilets, hand-pump drinking water in service, no electric hookups. Carry-in water access at the day-use area is separate.",
+    "showers": "No"
+  }
+};
+  for(const row of rows)if(Object.hasOwn(a,row.id))Object.assign(row,a[row.id]);
+})();
