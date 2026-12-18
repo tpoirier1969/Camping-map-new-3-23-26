@@ -45,16 +45,16 @@ window.CAMPING_AREA_OUTLINES = (window.CAMPING_AREA_OUTLINES || []).concat(
     "outSR": 4326,
     "boundaryRepresents": "Bayfield County Forest land polygon from official WI DNR county forest data; not the whole county.",
     "exactCampingBoundary": false,
-    "officialCampingLegality": "Official county forest plan documents dispersed camping rules; ordinary dispersed camping generally does not require a permit, with stay/location restrictions. Confirm current plan/rules before camping.",
-    "caution": "Official county forest land outline only. This boundary does not mean every point inside it is legal to camp. Confirm county permit/rules, exclusions, roads, closures, postings, and site-specific restrictions before camping. Official county plan documents county forest camping rules; boundary does not encode restricted areas, stay limits, postings, or closures.",
+    "officialCampingLegality": "Dispersed camping is generally allowed on Bayfield County Forest without a permit; groups of more than 20 need a permit.",
+    "caution": "This outline shows county forest land, not legal campsites or confirmed drive-in access. Verify land ownership, the county's Access Management road and trail map, closures and posted restrictions before camping.",
     "recommendedUse": "context-only",
-    "rulesSummary": "Official county forest plan documents dispersed camping rules; ordinary dispersed camping generally does not require a permit, with stay/location restrictions. Confirm current plan/rules before camping.",
+    "rulesSummary": "14 days maximum at one site. Then move at least one mile if staying in the county forest, unless the administrator directs otherwise.",
     "rulesDetails": [
-      "Official county forest plan supports dispersed camping on Bayfield County Forest land.",
-      "Confirm stay limits, location restrictions, road/parking legality, and any temporary closures before camping.",
-      "The outline does not encode parcels where camping is restricted, temporarily closed, or practically inaccessible."
+      "County Code §12-2-6: no overnight camping on town or county forest roads or access trails, at picnic areas or at boat landings.",
+      "Use only routes open to your vehicle and do not obstruct any road or trail. Check the county’s Access Management maps and posted signs."
     ],
-    "labelPlacement": "one label per major separated polygon part; tiny fragments suppressed to avoid clutter"
+    "labelPlacement": "one label per major separated polygon part; tiny fragments suppressed to avoid clutter",
+    "rulesSourceUrl": "https://www.bayfieldcounty.wi.gov/DocumentCenter/View/11704/Chapter-700-900-Final-20210325?bidId=#page=49"
   },
   {
     "id": "wi-price-county-forest-outline-v2311",
