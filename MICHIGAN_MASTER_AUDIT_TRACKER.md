@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.351 adds Kewadin Shores RV park and records Bay City Lake closure. **896 Michigan point records and 59 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **11 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.352 adds the Bois Blanc township camping guide and updates mainland park details. **896 Michigan point records and 60 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **11 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** One tribal RV park and one official closure recorded in Mackinac.
+**Latest integration:** One designated township airport-side ground camping guide; five mainland campground records corrected.
 **Next safe action:** Keweenaw documented-source pass closed. Continue immediately to Mackinac.
+
+### December 18 — Mackinac: Bois Blanc campground and Straits loop reconciliation
+
+- [Township airport page](https://www.boisblanctownship.gov/government/airport-6y1/#camping) plus [adopted rules §2.8](https://www.boisblanctownship.gov/download/17911/airport-rules-and-regulations-2024-revised.pdf#page=8) expressly authorize first-come camping in the small designated grass area by privy, campfire area and picnic tables. [A firsthand stay](https://www.marksetcetera.com/airplane-camping-at-6y1-bois-blanc-island/) places it near the southwest corner of the **car** lot; the [aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.5142,45.7630,-84.4918,45.7698&bboxSR=4326&imageSR=4326&size=1500,660&f=image) separates the ground-side context from hangars, aprons and runway. Mapped a deliberately approximate nonrouting area guide, never an exact pad, airport parking, runway directions or vehicle-overnight permission. Campfires require a burn permit; only the designated well near terminal is potable. Lake Mary and Bible Road remain separate.
+- [DNR confirms three booked Straits loops](https://www.michigan.gov/recsearch/parks/straits/), [the park plan](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsO-S/straits_camp_map.pdf?rev=7a01c31260bc46afb6de86caef5e7a0f#page=1) distinguishes Upper from Lower East and West, and [2027 tariffs](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) distinguish electric and semi-modern rates and season. Keep both stable IDs but place and name each for the developed Upper and Lower campground areas rather than two generic Straits markers. Father Marquette Memorial closure is unrelated to these campground loops. No separate duplicate Lower East and West venue pins.
+- Added primary sources for [Castle Rock](https://castlerockcampark.com/About/about.html), [Loon’s Point](https://www.loonspointcampground.com/park-rates) and [Tiki](https://www.tikirvpark.com/). Each is a private paid operator; no generic public-site statement or stale night rate retained.
+- One area guide, five revised geographic points, no new point or changed ledger. Mackinac final audit next.
 
 ### December 18 — Mackinac: Kewadin Shores RV park and Bay City Lake camping prohibition
 

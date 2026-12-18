@@ -4121,3 +4121,81 @@
     x.sourceUrls=[...new Set([...(x.sourceUrls||[]),"https://www.nps.gov/isro/planyourvisit/off-trail-camping.htm","https://www.nps.gov/isro/planyourvisit/upload/ISRO_Web_Accessible_Backcountry_Camping_Zones.pdf"])];
   }
 })();
+
+/* v23.1.352: distinct Straits campground areas and verified Mackinac operators. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const patch={
+  "s883": {
+    "name": "Straits State Park — Upper Campground",
+    "lat": 45.854078,
+    "lng": -84.721921,
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/straits/",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/straits/",
+      "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsO-S/straits_camp_map.pdf?rev=7a01c31260bc46afb6de86caef5e7a0f#page=1",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "description": "Upper loop of Straits State Park’s three-loop system. Larger, more open bluff campsites, some pull-through, with 20/30-amp and some 50-amp sites.",
+    "access": "Use the official state park reservation site; the Upper loop is distinct from both Lower loops and the memorial.",
+    "season": "Published 2027 reservable camping season: May 15 through October 14.",
+    "cost": "$43 or $48/night by service (2027 published modern rates).",
+    "costDisplay": "Published 2027 modern rates are $43 or $48; confirm site category on booking.",
+    "costNeedsReview": false,
+    "costCheckedYear": 2027,
+    "costCheckedDate": "2026-12-18",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "locationPrecision": "Representative developed Upper Campground area, not the park entrance or an individual pad."
+  },
+  "s884": {
+    "name": "Straits State Park — Lower East and West Campgrounds",
+    "lat": 45.849193,
+    "lng": -84.717683,
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/straits/",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/straits/",
+      "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsO-S/straits_camp_map.pdf?rev=7a01c31260bc46afb6de86caef5e7a0f#page=1",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "description": "Two lakeshore Lower loops of the same Straits State Park campground system. Generally smaller sites for tents and short trailers, with some larger pads.",
+    "access": "Reserve a specific lower site using the DNR park page. Map shows the developed Lower campground vicinity, not two extra independently priced facilities or shoreline camping.",
+    "season": "Published 2027 reservable camping season: May 15 through October 14.",
+    "cost": "Published 2027: $38 semi-modern no-electric and up to $48 for modern sites.",
+    "costDisplay": "Confirm the 2027 rate for your exact site in the state booking system. Group sites have separate rules and fee.",
+    "costNeedsReview": false,
+    "costCheckedYear": 2027,
+    "costCheckedDate": "2026-12-18",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "locationPrecision": "Representative developed Lower campground area, not an individual pad, park entrance or beach."
+  },
+  "s169": {
+    "website": "https://castlerockcampark.com/About/about.html",
+    "sourceUrl": "https://castlerockcampark.com/About/about.html",
+    "sourceName": "Castle Rock Lakefront Campark operator",
+    "description": "Private paid visitor campground on Mackinac Trail. Not Castle Rock Ponds dispersed camping, federal lake frontage or a municipal park.",
+    "access": "Drive-in to the operator at 2811 Mackinac Trail. Site-specific utility mix, seasonal rates and reservations through the operator."
+  },
+  "s564": {
+    "website": "https://www.loonspointcampground.com/park-rates",
+    "sourceUrl": "https://www.loonspointcampground.com/park-rates",
+    "sourceName": "Loons Point private operator 2026 rates",
+    "description": "Private paid campground and marina on M-134, separately operated from Cedarville RV and Hessel.",
+    "cost": "Operator’s 2026 tariff: $25 rustic tent, $30 electric tent, standard RV from $40; current 2027 price not verified.",
+    "costDisplay": "Published 2026 rates only; check the operator for current exact date and site rates.",
+    "costSourceUrl": "https://www.loonspointcampground.com/park-rates",
+    "costCheckedYear": 2026,
+    "costCheckedDate": "2026-12-18",
+    "costNeedsReview": true,
+    "access": "Drive-in visitor campsites by reservation through the private operator."
+  },
+  "s915": {
+    "website": "https://www.tikirvpark.com/",
+    "sourceUrl": "https://www.tikirvpark.com/",
+    "sourceName": "Tiki RV Park operator",
+    "description": "Private paid campground at 200 S Airport Road, St. Ignace, within walking distance of ferry docks. Separate from the airport campground on Bois Blanc.",
+    "access": "Use the operator’s current reservation listing for available drive-in sites and rates."
+  }
+};
+  for(const x of rows)if(Object.hasOwn(patch,x.id))Object.assign(x,patch[x.id]);
+})();

@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.352: Map Bois Blanc designated township camping and distinguish Straits Upper and Lower loops.",
       "v23.1.351: Add Kewadin Shores RV Park and reject the closed Bay City Lake campground; 896 Michigan points.",
       "v23.1.350: Add Keweenaw reserved-program camping and clarify Isle Royale off-trail permit referrals.",
       "v23.1.349: Map Lakes Bailey and Medora paddle-in county island guides without campground pins.",
