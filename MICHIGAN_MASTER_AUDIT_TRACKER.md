@@ -8,11 +8,16 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.272 reconciles Fort Wilkins camping components and Montreal River land status; parent `278b8b503574dd67623300ce1d4e35ce685f8040`. **833 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Keweenaw and next actionable Mackinac inventory. Gogebic and Ontonagon remain open for exact source and access follow-up.
-**Binding NEXT geographic queue:** **Keweenaw → Mackinac → Chippewa → Marquette**, leaving precise earlier blockers documented.
-**Latest integration:** Three real Fort Wilkins campground components fixed and priced; Montreal River community guide now has state-forest parcel corroboration.
-**Next safe action:** Check Keweenaw’s local and TNC remaining leads for current overnight policy; rotate to Mackinac (Round Island official access/camping, then designated state/local roster).
+**Last integrated:** v23.1.273 adds Round Island Wilderness boat-in camping area; parent `9a7b4c2f022cf80cb3969e3cf3a3ca3786338fa8`. **834 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Mackinac. Keweenaw, Gogebic and Ontonagon remain OPEN for exact access or omitted-site follow-up.
+**Binding NEXT geographic queue:** **Mackinac → Chippewa → Marquette**, preserving earlier precise blockers.
+**Latest integration:** Round Island Wilderness area marker, no exact pad and no vehicle or lighthouse overnight claim.
+**Next safe action:** Check Mackinac’s documented local sites, including Hendricks Township and Little Brevort legacy South; check Search Bay federal boundaries and road status. Rotate to Chippewa when actionable evidence dries up.
+
+### December 18 — Mackinac: Round Island Wilderness boat-in camping
+
+- [Forest Service Recreation Sites record 5085409](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5085409), same-fetched Hiawatha district dataset, identifies **ROUND ISLAND CAMPING AREA**, open and without fee, at 45.835276, −84.613046. The [2025 Forest Service project record](https://www.fs.usda.gov/sopa/components/reports/sopa-110910-2025-04.pdf#page=7) separately names existing Scout Camp and Northeast Sandy Beach camping areas. [Local paddling operator](https://mackinackayak.com/round-island) corroborates the boat-access camping opportunity. The privy project is not proof of completed work. The marker is the official area locator, distinct from the lighthouse, not a new pad or landing. Verify conditions, current Forest Service restrictions and safe water access; no drive-in use.
+- No matching standalone camping marker or outline in the complete runtime. The current wilderness boundary export and alternate archive did not return files during the check. Use one Boat / Backpack camping-area reference, not a theoretical centroid or campsite. Upgrade to the verified wilderness outline when obtainable instead of adding a second representation. No county sign-off. Revert this release to remove this one point.
 
 ### December 18 — Keweenaw: Fort Wilkins campground identities and Montreal River state forest
 

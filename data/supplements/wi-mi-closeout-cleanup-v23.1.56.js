@@ -498,3 +498,37 @@
     verificationStatus:'state-forest-surface-confirmed-approach-site-specific'
   });
 })();
+
+/* v23.1.273: quiet, boat-access camping area in the Straits of Mackinac. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if (!Array.isArray(list)) return;
+  const id='mi-v231273-round-island-wilderness-boat-camping-area';
+  if (list.some(x=>x.id===id)) return;
+  const plan='https://www.fs.usda.gov/sopa/components/reports/sopa-110910-2025-04.pdf#page=7';
+  const edw='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5085409';
+  const rules='https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest';
+  list.push({
+    id,name:'Round Island Wilderness — Boat-In Camping Area',
+    lat:45.835276,lng:-84.613046,stateCode:'MI',stateName:'Michigan',
+    layer:'boat-backpack',categoryLabel:'Boat / Backpack',layerLabel:'Boat / Backpack',
+    rawCategory:'Boat / Backpack',subtype:'boat-access wilderness camping area',siteForm:'agency camping-area reference',
+    owner:'U.S. Forest Service — Hiawatha National Forest',sourceFolder:'Hiawatha National Forest wilderness',
+    website:plan,sourceUrl:plan,sourceName:'U.S. Forest Service — Round Island camping-area and wilderness toilet records',
+    officialSourceUrl:edw,sourceUrls:[edw,plan,rules,'https://mackinackayak.com/round-island'],
+    description:'Free primitive camping area in Round Island Wilderness in the Straits of Mackinac. The Forest Service names Scout Camp and Northeast Sandy Beach camping areas. This marker represents the agency camping area, not an individual campsite or the lighthouse.',
+    access:'Boat access only; no ferry campsite service, dock, assured landing, or safe launch route represented. The Straits carry commercial and ferry traffic and are exposed to changing wind and waves. Check your route and landing conditions before traveling.',
+    amenities:'No developed utilities or drinking water. The Forest Service’s privy replacement proposal does not verify current facilities. Pack out all trash.',
+    cost:'No fee in the Forest Service camping-area inventory.',costIsFree:true,
+    costDisplay:'Free primitive camping area in the Forest Service inventory. Verify current permits and rules before travel.',
+    costSourceName:'USFS Recreation Sites inventory, feature 5085409',costSourceUrl:edw,costCheckedDate:'2026-12-18',costNeedsReview:false,
+    trailheads:'No vehicle or trailhead overnight access represented. Not a lighthouse camping or landing marker.',
+    season:'Water and landing conditions control access; obey Forest Service orders and posted restrictions.',
+    reviewSummary:'Agency-documented boat-in wilderness camping, not a drive-in campground or blanket permission to camp on the island.',
+    locationPrecision:'Official camping-area point, not an individual campsite, access or boundary.',
+    coordinateConfidence:'High for the agency’s named area locator; tent-pad and landing coordinates unverified.',
+    exactCampsiteLocation:false,verificationStatus:'verified-usfs-camping-area-reference',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.273',dataCorrectionDate:'2026-12-18'
+  });
+})();

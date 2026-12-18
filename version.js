@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.272";
-window.CAMPING_APP_BUILD = "mi-fort-wilkins-components-and-montreal-river";
-window.CAMPING_DATA_VERSION = "v23.1.272";
-window.CAMPING_DATA_BUILD = "mi-fort-wilkins-components-and-montreal-river";
-window.CAMPING_VERSION = "v23.1.272";
+window.CAMPING_APP_VERSION = "v23.1.273";
+window.CAMPING_APP_BUILD = "mi-mackinac-round-island-wilderness";
+window.CAMPING_DATA_VERSION = "v23.1.273";
+window.CAMPING_DATA_BUILD = "mi-mackinac-round-island-wilderness";
+window.CAMPING_VERSION = "v23.1.273";
 window.CAMPING_BUILD = {
-  version: "v23.1.272",
-  build: "mi-fort-wilkins-components-and-montreal-river",
-  dataVersion: "v23.1.272",
-  dataBuild: "mi-fort-wilkins-components-and-montreal-river",
+  version: "v23.1.273",
+  build: "mi-mackinac-round-island-wilderness",
+  dataVersion: "v23.1.273",
+  dataBuild: "mi-mackinac-round-island-wilderness",
   released: "2026-12-18",
-  label: "Correct Fort Wilkins camping locations and Montreal River land context"
+  label: "Map the Round Island Wilderness boat-in camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
