@@ -2724,3 +2724,96 @@
 ];
   for(const r of additions) if(!list.some(x=>x.id===r.id))list.push(r);
 })();
+
+/* v23.1.319: two independently verified named Michigamme Reservoir campgrounds. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  if(!Array.isArray(list))return;
+  const additions=[
+  {
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "county": "Iron",
+    "layer": "private",
+    "rawCategory": "Private Campgrounds",
+    "layerLabel": "Private Campgrounds",
+    "categoryLabel": "Private Campgrounds",
+    "owner": "We Energies",
+    "siteForm": "campground",
+    "subtype": "utility-operated designated rustic campground",
+    "exactCampsiteLocation": false,
+    "costIsFree": false,
+    "costNeedsReview": false,
+    "costSourceUrl": "https://www.we-energies.com/environment/wilderness-shores",
+    "costCheckedDate": "2026-12-18",
+    "verificationStatus": "verified-operator-labeled-campground-and-aerial",
+    "verificationDate": "2026-12-18",
+    "dataCorrectionVersion": "v23.1.319",
+    "dataCorrectionDate": "2026-12-18",
+    "season": "Generally Memorial Day weekend to September 30; operator rules prohibit camping after the seasonal close.",
+    "website": "https://www.we-energies.com/environment/wilderness-shores",
+    "sourceUrl": "https://www.we-energies.com/environment/pdf/wilderness-shores-nwarea-map.pdf",
+    "sourceName": "WE Energies NW-area designated campground map and current fee rules, health district license crosswalk and Michigan aerial",
+    "id": "mi-v231319-iron-wilderness-shores-area-19",
+    "name": "Wilderness Shores Area 19 — Challancin Landing",
+    "lat": 46.17543,
+    "lng": -88.30236,
+    "description": "Utility-operated paid rustic campground on Michigamme Reservoir. Area 19 is the named Challancin Landing campground; the adjoining launch is not a separate campground or a place to sleep in a vehicle.",
+    "access": "Use the signed Challancin Landing approach from the Iron County side. The marker denotes part of the campground loop, not the boat ramp, an individual reservation or any shortcut around the dam.",
+    "amenities": "Operator map lists 20 designated campsites with drinking water and toilets. Do not assume utility hookups or trailer access to every numbered site.",
+    "cost": "$15/night standard; register and pay upon arrival. Operator limit: 15 days per season per recreation area.",
+    "costDisplay": "$15/night, designated sites only.",
+    "sourceUrls": [
+      "https://www.we-energies.com/environment/wilderness-shores",
+      "https://www.we-energies.com/environment/pdf/wilderness-shores-nwarea-map.pdf",
+      "https://didhd.org/campgrounds",
+      "https://outdoormichigan.org/feature/11389",
+      "https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer"
+    ],
+    "locationPrecision": "Representative branching lane in the named camping zone on the peninsula. Different from the adjacent boat ramp and launch lot."
+  },
+  {
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "county": "Iron",
+    "layer": "private",
+    "rawCategory": "Private Campgrounds",
+    "layerLabel": "Private Campgrounds",
+    "categoryLabel": "Private Campgrounds",
+    "owner": "We Energies",
+    "siteForm": "campground",
+    "subtype": "utility-operated designated rustic campground",
+    "exactCampsiteLocation": false,
+    "costIsFree": false,
+    "costNeedsReview": false,
+    "costSourceUrl": "https://www.we-energies.com/environment/wilderness-shores",
+    "costCheckedDate": "2026-12-18",
+    "verificationStatus": "verified-operator-labeled-campground-and-aerial",
+    "verificationDate": "2026-12-18",
+    "dataCorrectionVersion": "v23.1.319",
+    "dataCorrectionDate": "2026-12-18",
+    "season": "Generally Memorial Day weekend to September 30; operator rules prohibit camping after the seasonal close.",
+    "website": "https://www.we-energies.com/environment/wilderness-shores",
+    "sourceUrl": "https://www.we-energies.com/environment/pdf/wilderness-shores-nwarea-map.pdf",
+    "sourceName": "WE Energies NW-area designated campground map and current fee rules, health district license crosswalk and Michigan aerial",
+    "id": "mi-v231319-iron-wilderness-shores-area-20",
+    "name": "Wilderness Shores Area 20 — South Bay / Way Dam Road",
+    "lat": 46.14718,
+    "lng": -88.2037,
+    "description": "Utility-operated paid, designated 22-site rustic campground on the Michigamme Reservoir’s south shore. Not Area 19, a free public pull-off or a separate Way Dam Road campground pin.",
+    "access": "Use signed access from Way Dam Road on the south side and move into the appropriate numbered camping area. Never use a dam or boat ramp as a road or overnight stop.",
+    "amenities": "Operator lists drinking water and toilets; standard and premium site fees apply. Verify road conditions and rig fit.",
+    "cost": "$15/night standard or $20/night for posted premium sites; register and pay on arrival. Operator limit: 15 days per season per area.",
+    "costDisplay": "$15 standard / $20 premium per night.",
+    "sourceUrls": [
+      "https://www.we-energies.com/environment/wilderness-shores",
+      "https://www.we-energies.com/environment/pdf/wilderness-shores-nwarea-map.pdf",
+      "https://didhd.org/campgrounds",
+      "https://outdoormichigan.org/feature/11391",
+      "https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer"
+    ],
+    "locationPrecision": "Representative location in signed shoreline campsite lane inland of the reservoir and east of the ramp; no exact site assignment implied."
+  }
+];
+  for(const r of additions) if(!list.some(x=>x.id===r.id))list.push(r);
+})();

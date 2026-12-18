@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.318";
-window.CAMPING_APP_BUILD = "mi-up-campground-license-finish";
-window.CAMPING_DATA_VERSION = "v23.1.318";
-window.CAMPING_DATA_BUILD = "mi-up-campground-license-finish";
-window.CAMPING_VERSION = "v23.1.318";
+window.CAMPING_APP_VERSION = "v23.1.319";
+window.CAMPING_APP_BUILD = "mi-iron-wilderness-shores-areas-19-20";
+window.CAMPING_DATA_VERSION = "v23.1.319";
+window.CAMPING_DATA_BUILD = "mi-iron-wilderness-shores-areas-19-20";
+window.CAMPING_VERSION = "v23.1.319";
 window.CAMPING_BUILD = {
-  version: "v23.1.318",
-  build: "mi-up-campground-license-finish",
-  dataVersion: "v23.1.318",
-  dataBuild: "mi-up-campground-license-finish",
+  version: "v23.1.319",
+  build: "mi-iron-wilderness-shores-areas-19-20",
+  dataVersion: "v23.1.319",
+  dataBuild: "mi-iron-wilderness-shores-areas-19-20",
   released: "2026-12-18",
-  label: "Finish all 15 U.P. campground license crosswalks"
+  label: "Map Michigamme Reservoir Wilderness Shores camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.318 completes all **217 EGLE licenses across 15 U.P. counties**, adds six paid campgrounds in Schoolcraft and Marquette; parent `a00c94ff803424d08c4eb1695f1853c737e1dac9`. **896 Michigan point records and 40 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.319 maps Wilderness Shores Areas 19 and 20 on Michigamme Reservoir; parent `3756950ada9f707309d8dab043ae2a046cd2b465`. **898 Michigan point records and 40 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete. 217 U.P. EGLE rows already source-reconciled.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Finish source-wide license disposition, including visitor-rights and exact-location exceptions. Not a county or public camping closure; licensing does not cover many dispersed opportunities.
-**Next safe action:** Return to the source/route closeout order: Iron reservoir designated paid camping and free water/forest-area checks, Sturgeon Landing confirmation, then county-by-county named access, seasonal and visual QA. Continue Delta only with new concrete lead.
+**Latest integration:** Placements and named public approaches distinguish two paid reservoir camping groups from their launches; no free camping or extra facilities inferred.
+**Next safe action:** Treat Mountain Lake as a held specific reservation-area lead, investigate more free paddling/forest camping and county closeout (Menominee/Baraga/Alger), not more permit-only records without a location.
+
+### December 18 — Michigamme Reservoir Areas 19 and 20 located
+
+[We Energies campground map](https://www.we-energies.com/environment/pdf/wilderness-shores-nwarea-map.pdf) and [current rules](https://www.we-energies.com/environment/wilderness-shores), Iron/Dickinson health district and EGLE 1531/1532 match both campground names. The lake shape, both approach roads, branching campsite drives, clearings and separate ramp shapes agree with Michigan 2022 NAIP. **Area 19 Challancin Landing:** 20 rustic sites, $15, pin at camp interior 46.17543/−88.30236. **Area 20 South Bay / Way Dam Road:** 22 sites, $15 standard/$20 premium, pin in camp at 46.14718/−88.20370. Both pay/register locally. Historic near-duplicate directory rows at boat launches not added. An inherited rejected coarse cluster is not used as active or exact; this is fresh proof for two separate names, not reinstating the entire cluster.
+
+**Mountain Lake (CG-1527)** is separately named and expressly reservation-only on the same operator map. It gives no exact camping footprint, number of units or unambiguous route and no current public site-specific reservation workflow surfaced. Do not map the water, generic property or spur from the schematic as camping. Historic GPX/database points for other Mountain Lakes are not relevant.
 
 ### December 18 — completed EGLE U.P. license matrix (217 source rows)
 
@@ -167,8 +173,8 @@ Separately verified three distinct Republic Township offerings: [Moose Rapids](h
 | Iron | 1528 Paint River Hills | mi-v231313-iron-paint-river-hills; currently seasonal and operator expects May 2027 opening. |
 | Iron | 1529 Pentoga Park | s682 |
 | Iron | 1530 Runkle Lake | mi-v231263-iron-runkle-lake |
-| Iron | 1531 South Bay Area 20 | Confirmed paid camp; must separate north/south road approach and nearby launch before local placement. |
-| Iron | 1532 Wilderness Shores Area 19 | Confirmed paid camp; distinguish from Challancin Landing. Active operator map now provides a reviewed promotion path despite retired coarse historic cluster. |
+| Iron | 1531 South Bay Area 20 | mi-v231319-iron-wilderness-shores-area-20 (Way Dam Road south bank; distinct from ramp). |
+| Iron | 1532 Wilderness Shores Area 19 | mi-v231319-iron-wilderness-shores-area-19, Challancin Landing campground. Do not count the ramp or alternate directory as another campground. |
 | Iron | 2312 Bewabic | s76; audit other similarly named nearby legacy record separately. |
 | Iron | 2422 Deer Lake | s236 |
 | Iron | 2423 Glidden Lake | s338 |
