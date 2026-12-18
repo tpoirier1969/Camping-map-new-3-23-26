@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.308";
-window.CAMPING_APP_BUILD = "mi-chippewa-two-federal-area-guides";
-window.CAMPING_DATA_VERSION = "v23.1.308";
-window.CAMPING_DATA_BUILD = "mi-chippewa-two-federal-area-guides";
-window.CAMPING_VERSION = "v23.1.308";
+window.CAMPING_APP_VERSION = "v23.1.309";
+window.CAMPING_APP_BUILD = "mi-ontonagon-gogebic-license-crosswalk";
+window.CAMPING_DATA_VERSION = "v23.1.309";
+window.CAMPING_DATA_BUILD = "mi-ontonagon-gogebic-license-crosswalk";
+window.CAMPING_VERSION = "v23.1.309";
 window.CAMPING_BUILD = {
-  version: "v23.1.308",
-  build: "mi-chippewa-two-federal-area-guides",
-  dataVersion: "v23.1.308",
-  dataBuild: "mi-chippewa-two-federal-area-guides",
+  version: "v23.1.309",
+  build: "mi-ontonagon-gogebic-license-crosswalk",
+  dataVersion: "v23.1.309",
+  dataBuild: "mi-ontonagon-gogebic-license-crosswalk",
   released: "2026-12-18",
-  label: "Map Little Soldier and Salt Lake areas"
+  label: "Reconcile western U.P. campground licenses"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

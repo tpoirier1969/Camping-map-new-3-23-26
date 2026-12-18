@@ -1787,3 +1787,41 @@
     locationPrecision:'Representative location inside named campground footprint, distinct from Goodman Brook launch.',
     verificationStatus:'verified-operator-and-mapped-camping-footprint',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.305',dataCorrectionDate:'2026-12-18'});
 })();
+
+/* v23.1.309: individual western U.P. visitor campground matches, not boondocking. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  if(!Array.isArray(list))return;
+  const common={stateCode:'MI',stateName:'Michigan',layer:'private',rawCategory:'Private',categoryLabel:'Private Campgrounds',layerLabel:'Private Campgrounds',
+    subtype:'private paid campground',owner:'Private operator',siteForm:'campground',costIsFree:false,exactCampsiteLocation:false,
+    verificationStatus:'verified-license-paid-public-visitor-campground',verificationDate:'2026-12-18',dataCorrectionDate:'2026-12-18',dataCorrectionVersion:'v23.1.309'};
+  const rows=[
+    {id:'mi-v231309-union-river-big-bear-campground',name:'Union River Big Bear Campground',lat:46.8181578,lng:-89.6174041,
+      description:'Privately operated paid tent and RV campground opposite the Lake Superior beach near the Porcupine Mountains entrance. Separate from every Union Bay state-park campground.',
+      access:'35653 107th Engineers Memorial Highway near Silver City. Use site map and book a site sized for your rig; operator lists 20–36 ft limits by site.',
+      amenities:'20/30/50 amp options, water and sewer by site, restrooms/showers, dump station and Wi-Fi.',
+      cost:'Paid; see live booking for your dates. Operator lists a $6 reservation fee.',costNeedsReview:false,
+      website:'https://unionriverbigbear.com/rates-sites/',sourceUrl:'https://unionriverbigbear.com/rates-sites/',costSourceUrl:'https://www.campspot.com/park/union-rivers-big-bear-campground',
+      sourceName:'Operator site plan and booking, EGLE CG-2048',sourceUrls:['https://unionriverbigbear.com/rates-sites/','https://www.campspot.com/park/union-rivers-big-bear-campground','https://maps.app.goo.gl/yR63bB7UNfo1Xiqs5'],
+      locationPrecision:'Operator-linked campground access area; not a specific site or the beach.'},
+    {id:'mi-v231309-hoop-n-holler-rv-campground',name:'Hoop N Holler RV Campground',lat:46.56961,lng:-89.63317,
+      description:'Small licensed paid campground attached to the tavern on northwestern Lake Gogebic, physically distinct from the tavern parking and lake access.',
+      access:'115 Hoop N Holler Road, Merriweather. Confirm currently available visitor stays, campground access and rates with the operator before travel.',
+      amenities:'Operator advertised eight full-hookup 50 amp sites in the Chamber publication; exact current service by site not confirmed.',
+      cost:'Paid; current nightly rate and availability not published in the sources checked.',costNeedsReview:true,
+      website:'https://www.lakegogebicarea.com/wp-content/uploads/2024/01/Lake-Gogebic-Times-2024.pdf#page=21',sourceUrl:'https://www.lakegogebicarea.com/wp-content/uploads/2024/01/Lake-Gogebic-Times-2024.pdf#page=21',
+      sourceName:'Current EGLE CG-2042, operator chamber advertisement and mapped RV area',
+      sourceUrls:['https://www.lakegogebicarea.com/wp-content/uploads/2024/01/Lake-Gogebic-Times-2024.pdf#page=21','https://maps.campendium.com/us/merriweather-mi/food-drink/hoopn-holler-tavern-rv-park-merriweather'],
+      locationPrecision:'Aerial-confirmed representative RV camping area next to tavern; not an individual pad.'},
+    {id:'mi-v231309-north-shore-campground-lac-vieux-desert',name:'North Shore Campground — Lac Vieux Desert',lat:46.158703,lng:-89.126232,
+      description:'Licensed paid private campground on the Michigan shore of Lac Vieux Desert, not the Forest Service campground or a boat launch.',
+      access:'E24885 Misery Bay Road, Watersmeet, via County Highway 210 / Indian Village Road. Follow operator directions for the final approach.',
+      amenities:'Operator lists 46 wooded water/electric sites, bathhouse with showers, dump station and dock access.',
+      cost:'Published campground rate $51 nightly; confirm current rates and site terms before travel.',
+      costDisplay:'$51/night as published; confirm current rate.',costNeedsReview:false,costCheckedDate:'2026-12-18',costSourceUrl:'https://exploringthenorth.com/campnorth/shore.html',
+      website:'https://exploringthenorth.com/campnorth/shore.html',sourceUrl:'https://exploringthenorth.com/campnorth/shore.html',
+      sourceName:'Operator-facing visitor listing, western U.P. tourism, EGLE CG-1414',sourceUrls:['https://exploringthenorth.com/campnorth/shore.html','https://www.uptravel.com/listing/north-shore-campground/5691/','https://www.allstays.com/Campgrounds-details/48438.htm'],
+      locationPrecision:'Named campground locator on its aerial-verified RV loops, not an individual pad.'}
+  ];
+  for(const r of rows)if(!list.some(x=>x.id===r.id))list.push({...common,...r});
+})();

@@ -8,11 +8,41 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.308 adds two verified no-fee Chippewa area guides with explicit motor limits; parent `ed8845ad8c04130d0f03ee83337fc13dad2c3330`. **869 Michigan runtime rows and 35 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.309 checks all 18 Ontonagon/Gogebic licenses and adds three verified visitor campgrounds; parent `2419dd20f7082360d790e5c6db7b98ef4df73885`. **872 Michigan runtime rows and 35 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Little Soldier Lake and Salt Lake are now area guides. Neither is a drive-in pad or part of the closest paid campground.
-**Next safe action:** Rotate to the western U.P. operator and county sources, keeping earlier eastern and Delta access leads where specific independent proof is needed.
+**Latest integration:** Added three paid western U.P. campgrounds confirmed by licenses plus operator evidence and aerial positions; no new boondocking claim.
+**Next safe action:** Follow distinct western U.P. leads, including current Gogebic Lodge/Timbers/Hesse camping status, and other county source matrices; do not repeat concluded package checks.
+
+### December 18 — Gogebic and Ontonagon: 18 licenses reconciled, three paid visitor campgrounds added
+
+The [official EGLE viewer](https://app.powerbigov.us/view?r=eyJrIjoiZjQ1MTFlYjAtNzQ0My00ODgxLTk4MWMtYzM1ODA4OWMzNjdiIiwidCI6ImQ1ZmI3MDg3LTM3NzctNDJhZC05NjZhLTg5MmVmNDcyMjVkMSJ9) displayed 10 Ontonagon and eight Gogebic licenses, all transcribed excluding the header. All match the map after this release; a license is not a reopening notice for temporarily closed park campground components.
+
+| County | License and facility | Map disposition |
+|---|---|---|
+| Ontonagon | 2040 Bergland Township Park | s1054 |
+| Ontonagon | 2041 Bond Falls | s1090 and s1091 operator campground groups; one license, no additional dam/boat launch overnight pin |
+| Ontonagon | 2042 Hoop N Holler | mi-v231309-hoop-n-holler-rv-campground |
+| Ontonagon | 2043 Ontonagon County Park | s1056 on Lake Gogebic |
+| Ontonagon | 2044 Ontonagon Township Park | s666 on Lake Superior, not s1056 |
+| Ontonagon | 2045 River Road RV | s1049 |
+| Ontonagon | 2046 Stannard Township Park | s875 |
+| Ontonagon | 2048 Union River Big Bear | mi-v231309-union-river-big-bear-campground, private not the state campground |
+| Ontonagon | 2342 Porcupine Mountains East — Union Bay | s1030, retains 2027 closure; nearby paid group and outpost are distinct |
+| Ontonagon | 3021 North Coast Adventures | mi-v231288-hamiltons-north-coast-campground |
+| Gogebic | 1413 Ironwood Tourist Park / Curry Park | s1051 |
+| Gogebic | 1414 North Shore Campground | mi-v231309-north-shore-campground-lac-vieux-desert |
+| Gogebic | 1415 Lake Gogebic County Park | s497, distinct from both Ontonagon County Park and DNR State Park |
+| Gogebic | 1416 Little Girls Point | s545 |
+| Gogebic | 1417 Eddy Park | mi-v231269-eddy-park-sunday-lake-campground |
+| Gogebic | 2302 Lake Gogebic State Park | s498; [current closure](https://www.michigan.gov/recsearch/parks/lakegogebic) Oct. 13, 2026–June 7, 2027 unchanged |
+| Gogebic | 2303 Porcupine Mountains West | s748 at Presque Isle Rustic; no claim on all wilderness permits |
+| Gogebic | 3054 Stargazers UP | s1050 |
+
+- **Union River Big Bear (Ontonagon):** [Operator map, overnight site mix and rates](https://unionriverbigbear.com/rates-sites/), [live booking](https://www.campspot.com/park/union-rivers-big-bear-campground) and [named position](https://maps.campendium.com/us/silver-city-mi/camping-rv/union-river-big-bear-campground) agree on 35653 107th Engineers Memorial Highway. The [operator-linked directions](https://maps.app.goo.gl/yR63bB7UNfo1Xiqs5) independently identify the exact business title and return 46.8181578, −89.6174041. Aerial and operator schematic agree the campground is across the road from the day-use beach and east of the river; the locator identifies the campground access area. Nearest inherited map entry is the separate DNR group camp 362 m away, not a duplicate or alternate name.
+- **Hoop N Holler (Ontonagon):** Active EGLE CG-2042 and [operator advertisement published by the Lake Gogebic Chamber](https://www.lakegogebicarea.com/wp-content/uploads/2024/01/Lake-Gogebic-Times-2024.pdf#page=21) identify eight 50-amp full-hookup campsites at 115 Hoop N Holler Road. The [independent paid overnight report](https://maps.campendium.com/us/merriweather-mi/food-drink/hoopn-holler-tavern-rv-park-merriweather) is older and not relied on for current price. [Georeferenced imagery](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-89.6367,46.5670,-89.6285,46.5723&bboxSR=4326&imageSR=4326&size=920,650&format=jpg&f=image) shows the RV area on the west side of the gravel lane next to the tavern. Put the area marker there at 46.56961, −89.63317, roughly 24 m from the directory's business marker; not the tavern, pier, beach or a free overnight lot. Confirm current dates and short-stay availability.
+- **North Shore (Gogebic):** Active EGLE CG-1414, [operator details/directions](https://exploringthenorth.com/campnorth/shore.html), [regional tourism](https://www.uptravel.com/listing/north-shore-campground/5691/) and [exact named campground locator](https://www.allstays.com/Campgrounds-details/48438.htm) identify the visitor campground at E24885 Misery Bay Road. [Aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-89.1306,46.1557,-89.1206,46.1612&bboxSR=4326&imageSR=4326&size=1000,750&format=jpg&f=image) confirms the 46.158703, −89.126232 locator in the RV loops, not the boat launch or nearby properties. This is a private campground, distinct from the Forest Service Lac Vieux Desert facility across the state line.
+- Both counties' 18 licenses are accounted for, but separately operating municipal, forest, utility and private opportunities still need other source passes. Three additions only; all existing points, area guides and ledgers unchanged. Revert these new entries and the release to undo. No county closure.
 
 ### December 18 — Chippewa: Little Soldier Lake and Salt Lake no-fee area guides
 
