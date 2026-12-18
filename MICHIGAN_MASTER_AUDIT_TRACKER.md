@@ -8,11 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.263 corrects Paint River Forks and adds Runkle, Klint Safford and Ottawa Perch Lake in Iron. Parent `12447a75bd76c6d2fa426aaafe552e586f44c80a`, v23.1.262. **831 Michigan runtime rows**, 6 pending, 2,039 leads, 833 rejected, 0/83 counties complete.
-**Current geographic lock:** Iron official, nonmodern and geographical accuracy audit; counties previously worked remain OPEN.
-**Binding NEXT geographic queue:** **Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Return to earlier counties for distinct outstanding proof.
-**Latest integration:** One free federal campground restored to the correct location; three source-backed paid campgrounds; one legacy boating access ruled out as camping.
-**Next safe action:** Bates Township Sunset Lake public $20 campground confirmed; approximate campground locators disagree with the launch locator and both aerial endpoint requests timed out. Use township site plan or a defensible visible campground pin. Check Bewabic/Bewabik pair and Iron Ottawa nonmodern scope.
+**Last integrated:** v23.1.264 fixes two Ottawa National Forest campground coordinates. Parent `46b0ae81f49e0db4190e6d6087c7527bad2b8e58`, v23.1.263. **831 Michigan runtime rows**, 6 pending, 2,039 leads, 833 rejected, 0/83 counties complete. No new campsite rows.
+**Current geographic lock:** Iron and Ottawa map-reference errors checked; county remains OPEN. Begin Baraga nonmodern after the verified correction, then Houghton. Outstanding source-backed Iron leads are tracked for exact access.
+**Binding NEXT geographic queue:** **Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; resume exact Iron/Luce and other open county blockers where new proof is available.
+**Latest integration:** Courtney Lake no longer drops viewers at Norway Lake in Iron County; Moosehead Lake uses its true Gogebic campground position.
+**Next safe action:** Baraga nonmodern/Sturgeon Gorge system and community sources. For Iron, pick up We Energies exact campground-group geometry from [official Northwest maps](https://www.we-energies.com/environment/pdf/wilderness-shores-nwarea-map.pdf) (Areas 9, 10, 13, 14, 19, 20, 22 and 27 in the relevant Iron map area). Sunset Lake still needs defensible campground coordinates. Do not substitute launch or dam markers.
+
+### December 18 — Ottawa campground location corrections revealed by Iron preflight
+
+- [Courtney Lake](https://www.fs.usda.gov/r09/ottawa/recreation/courtney-lake-campground) and [USFS GIS 5115741](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5115741) agree at 46.75241443, −88.94030846. The former s1032 coordinates duplicated the unrelated Norway Lake facility about 42 km away in Iron County. Moved the original ID only, correctly into Ontonagon County, and recorded equestrian sites 1–6 and two walk-in sites. Norway Lake remains unchanged with its own campground identity.
+- [Moosehead Lake](https://www.fs.usda.gov/r09/ottawa/recreation/moosehead-lake-campground) and [USFS GIS 5114918](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5114918) agree at 46.24162668, −89.60435854, about 10.5 km from the inherited s1039 position. Corrected in place to the eight-site drive-in group in Gogebic County. No new campsite or fee change.
+- Iron's current Ottawa inventory matched Paint River Forks, Norway, Golden Lake, Lake Ottawa, Lake Ste. Kathryn and Perch Lake to map records. Camp Gibbs is a specialized sport site rather than a public campground; Camp Nesbit is listed as an organization site, not public transient walk-up camping. Neither added without further qualifying evidence.
+- **Upper Hemlock:** One actual overnight at an upstream portage was reported by a paddler (forum text and linked video are the same reporter). The [Lower Hemlock conservation owner](https://keweenawlandtrust.org/protected-lands/paint-river-lower-hemlock-rapids-conservation-easement) explicitly describes that adjacent tract as private and closed to public entry; public navigation is not permission to land or camp. State/federal parcel queries for Upper Hemlock timed out twice by separate paths. Do not plot the portage center as a campsite. Seek public parcel and legal campsite confirmation or another actual independent report.
+- Reversal restores only the two coordinate records and their prior release metadata. No county closure.
 
 ### December 18 — Iron: corrected Paint River Forks and three paid campground gaps
 

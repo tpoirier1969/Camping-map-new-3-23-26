@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.263";
-window.CAMPING_APP_BUILD = "mi-iron-paint-forks-runkle-klint-perch";
-window.CAMPING_DATA_VERSION = "v23.1.263";
-window.CAMPING_DATA_BUILD = "mi-iron-paint-forks-runkle-klint-perch";
-window.CAMPING_VERSION = "v23.1.263";
+window.CAMPING_APP_VERSION = "v23.1.264";
+window.CAMPING_APP_BUILD = "mi-ottawa-courtney-moosehead-location-corrections";
+window.CAMPING_DATA_VERSION = "v23.1.264";
+window.CAMPING_DATA_BUILD = "mi-ottawa-courtney-moosehead-location-corrections";
+window.CAMPING_VERSION = "v23.1.264";
 window.CAMPING_BUILD = {
-  version: "v23.1.263",
-  build: "mi-iron-paint-forks-runkle-klint-perch",
-  dataVersion: "v23.1.263",
-  dataBuild: "mi-iron-paint-forks-runkle-klint-perch",
+  version: "v23.1.264",
+  build: "mi-ottawa-courtney-moosehead-location-corrections",
+  dataVersion: "v23.1.264",
+  dataBuild: "mi-ottawa-courtney-moosehead-location-corrections",
   released: "2026-12-18",
-  label: "Correct Paint River Forks and add three Iron County campgrounds"
+  label: "Correct Courtney Lake and Moosehead Lake campground map locations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
