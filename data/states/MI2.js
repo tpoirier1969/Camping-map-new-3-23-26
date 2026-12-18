@@ -13654,3 +13654,88 @@ window.CAMPING_STATE_DATA.MI.push(
   "dataCorrectionDate": "2026-12-18"
 }
 );
+
+// Dickinson first named campground additions, v23.1.250.
+window.CAMPING_STATE_DATA.MI.push(
+{
+  "id": "mi-dickinson-newberg-sawyer-lake-campground",
+  "name": "Gust Newberg Park Campground (Sawyer Lake)",
+  "lat": 46.18729,
+  "lng": -88.06012,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Dickinson County",
+  "layer": "modern",
+  "subtype": "township modern campground",
+  "siteForm": "designated drive-in campground",
+  "rawCategory": "Modern Campgrounds",
+  "categoryLabel": "Modern Campgrounds",
+  "layerLabel": "Modern Campgrounds",
+  "owner": "Sagola Township",
+  "description": "Paid township campground with 30 powered campsites on Sawyer Lake. Township labels rustic tent sites as coming soon; do not assume they are open.",
+  "website": "https://sagolatownship.com/parks/",
+  "sourceName": "Sagola Township campground and named campground/park locators checked against aerial imagery",
+  "sourceUrl": "https://sagolatownship.com/parks/",
+  "sourceEvidenceUrls": [
+    "https://sagolatownship.com/parks/",
+    "https://www.openstreetmap.org/node/2063842471",
+    "https://outdoormichigan.org/feature/11536"
+  ],
+  "coordinateSourceUrl": "https://www.openstreetmap.org/node/2063842471",
+  "coordinateConfidence": "Township address and park locator identify Sawyer Lake site; aerial position set in visible campground row, inland of the boat ramp.",
+  "exactCampsiteLocation": false,
+  "locationPrecision": "Campground-area point, not an individual pad.",
+  "address": "N12886 Sawyer Lake Road, Channing, MI 49815",
+  "cost": "$30 per night for powered camping per township list; verify current rate.",
+  "costNeedsReview": false,
+  "amenities": "50-amp power, water, showers, bathrooms, dump station, beach, pavilion and boat launch.",
+  "access": "Drive in from Sawyer Lake Road. This is the campground, not the launch or water access. Check availability with the township host.",
+  "season": "Contact the township for current season and availability.",
+  "verificationStatus": "verified-operator-and-aerial-campground",
+  "verificationDate": "2026-12-18",
+  "dataCorrectionFile": "data/states/MI2.js",
+  "dataCorrectionVersion": "v23.1.250",
+  "dataCorrectionDate": "2026-12-18"
+},
+{
+  "id": "mi-dickinson-summer-breeze-campground",
+  "name": "Summer Breeze Campground",
+  "lat": 45.8828,
+  "lng": -88.0561,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Dickinson County",
+  "layer": "private",
+  "subtype": "private RV and tent campground",
+  "siteForm": "designated drive-in campground",
+  "rawCategory": "Private Campgrounds",
+  "categoryLabel": "Private Campgrounds",
+  "layerLabel": "Private Campgrounds",
+  "owner": "Summer Breeze Campground",
+  "description": "Paid privately operated campground. Operator lists 70 sites: 28 full-hookup and 42 water/electric; also lists primitive tenting. Not boondocking.",
+  "website": "https://www.summerbreezecampground.com/?page_id=596",
+  "sourceName": "Campground operator, directions, site map and aerial imagery",
+  "sourceUrl": "https://www.summerbreezecampground.com/?page_id=596",
+  "sourceEvidenceUrls": [
+    "https://www.summerbreezecampground.com/?page_id=596",
+    "https://www.summerbreezecampground.com/?page_id=13",
+    "https://www.summerbreezecampground.com/?page_id=41"
+  ],
+  "coordinateSourceUrl": "https://www.summerbreezecampground.com/?page_id=13",
+  "coordinateConfidence": "Operator guide coordinate corroborated with aerial showing internal campground loops north of Twin Falls Road; point adjusted inside the loop.",
+  "exactCampsiteLocation": false,
+  "locationPrecision": "Campground-area point, not an individual pad.",
+  "address": "W8576 Twin Falls Road, Iron Mountain, MI 49801",
+  "cost": "Paid; consult operator booking for the selected dates and site.",
+  "costNeedsReview": false,
+  "amenities": "Full-hookup and water/electric sites, bathhouse, laundry, pool, pull-through sites, and primitive tent area.",
+  "access": "Use Twin Falls Road and the operator’s directions. Confirm trailer fit and site type when booking.",
+  "season": "Operator lists May 1 through mid-October.",
+  "verificationStatus": "verified-operator-and-aerial-campground",
+  "verificationDate": "2026-12-18",
+  "dataCorrectionFile": "data/states/MI2.js",
+  "dataCorrectionVersion": "v23.1.250",
+  "dataCorrectionDate": "2026-12-18",
+  "reservationUrl": "https://summer.bookmysites.com/"
+}
+);

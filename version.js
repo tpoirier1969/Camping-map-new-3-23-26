@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.249";
-window.CAMPING_APP_BUILD = "mi-menominee-cedar-river-north-equestrian-proof";
-window.CAMPING_DATA_VERSION = "v23.1.249";
-window.CAMPING_DATA_BUILD = "mi-menominee-cedar-river-north-equestrian-proof";
-window.CAMPING_VERSION = "v23.1.249";
+window.CAMPING_APP_VERSION = "v23.1.250";
+window.CAMPING_APP_BUILD = "mi-dickinson-newberg-summer-breeze-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.250";
+window.CAMPING_DATA_BUILD = "mi-dickinson-newberg-summer-breeze-campgrounds";
+window.CAMPING_VERSION = "v23.1.250";
 window.CAMPING_BUILD = {
-  version: "v23.1.249",
-  build: "mi-menominee-cedar-river-north-equestrian-proof",
-  dataVersion: "v23.1.249",
-  dataBuild: "mi-menominee-cedar-river-north-equestrian-proof",
+  version: "v23.1.250",
+  build: "mi-dickinson-newberg-summer-breeze-campgrounds",
+  dataVersion: "v23.1.250",
+  dataBuild: "mi-dickinson-newberg-summer-breeze-campgrounds",
   released: "2026-12-18",
-  label: "Verify Cedar River North rustic and equestrian campsite types"
+  label: "Add Gust Newberg and Summer Breeze campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

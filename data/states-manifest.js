@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 821,
+    "count": 823,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.250: Add Gust Newberg and Summer Breeze campgrounds in Dickinson County. 823 active Michigan runtime rows.",
       "v23.1.248: Add Island Resort & Casino RV Park in Harris Township after campground loop coordinate rescue. 821 Michigan runtime records.",
       "v23.1.247: Add J.W. Wells State Park Modern Campground and private Coyote RV Park & Campground in Menominee County. 820 Michigan runtime records.",
       "v23.1.232: Add Powers Veterans Memorial Park Campground, separate from the Benzie County namesake. 818 active Michigan records.",

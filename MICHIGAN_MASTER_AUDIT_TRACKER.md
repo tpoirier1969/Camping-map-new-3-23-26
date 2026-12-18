@@ -8,12 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.249 verifies Cedar River North’s rustic/equestrian campground details in Menominee. Parent `2b6e010cbf35b99b33293b41101dc837a11024d7`, v23.1.248. **821 active Michigan runtime rows**, 6 pending, 2,041 leads, 829 rejected, 0/83 counties complete.
-**Current geographic lock:** Menominee OPEN; Delta and Alger remain OPEN for specific new evidence.
-**Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** Cedar River North updated in place with exact campground types, official source, access and amenities. No new campground or point.
-**Latest research check:** Two features in the state's campground locator in the Menominee audit envelope both match mapped campgrounds. Current runtime points within the official Census county boundary: 12. This is baseline, not proof of a completed county inventory.
-**Next safe action:** Finish Menominee area/access, overnight-policy and remaining proof dispositions; do not duplicate closed/proposed campground checks. Continue bounded independent county work under the existing queue and closure gates.
+**Last integrated:** v23.1.250 adds Gust Newberg and Summer Breeze in Dickinson. Parent `84c2879ed63f3e004978318ceb43a4079a83eef1`, v23.1.249. **823 active Michigan runtime rows**, 6 pending, 2,041 leads, 829 rejected, 0/83 counties complete.
+**Current geographic lock:** Dickinson first named proof batch; Menominee OPEN with specifically documented remaining access conditions. Delta and Alger OPEN for specific new evidence.
+**Binding NEXT geographic queue:** **Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; pick up outstanding Menominee evidence when available.
+**Latest integration:** Added Newberg as Modern and Summer Breeze as Private. Both paid drive-in campgrounds; no boondocking or individual pad claims.
+**Latest research check:** Full manifest preflight found four Dickinson map points before this batch; two new distinct positions and source links verified. Pinned inside campground rather than at nearby boat access or main roads.
+**Next safe action:** Dickinson Lake Antoine county campground location proof, Stromberg's current camping status and Rivers Bend operator/booking plus exact loop; pursue dispersed state-forest opportunities separately.
+
+### December 18 — Dickinson: Newberg and Summer Breeze
+
+- [Sagola Township](https://sagolatownship.com/parks/) confirms Gust Newberg Park at N12886 Sawyer Lake Road, with 30 powered sites, water, showers, toilets and dump station. Separate proposed rustic tent sites are not confirmed open. Campground guide at 46.18729, −88.06012 uses the visible campsite row on aerial imagery, inland of the boat launch; [named park](https://outdoormichigan.org/feature/11536) and [campground locator](https://www.openstreetmap.org/node/2063842471) corroborate the property, not individual pads.
+- [Summer Breeze operator](https://www.summerbreezecampground.com/?page_id=596) gives 28 full-hookup and 42 water/electric sites, plus primitive tenting. [Directions](https://www.summerbreezecampground.com/?page_id=13) and [site map](https://www.summerbreezecampground.com/?page_id=41) match the visible campground loops north of Twin Falls Road. Pin 45.8828, −88.05610 inside the campground, not at the highway or a specific pad. Paid Private.
+- Confirmed no active duplicates or matching leads/pending aliases for these two properties in current data. Newberg is not the similarly named Newberg Road or Sawyer Lake boat launch. Lake Antoine is an operator-confirmed campground but conflicting guide coordinates required a distinct proof batch. Breen Township’s Stromberg is not mapped as the boat ramp without a distinctly verified campground footprint. Rivers Bend’s live operator site is genuine new evidence against the old stale-directory rejection; revisit with an exact current loop and booking match, rather than importing a historic point. Neither Dickinson nor Menominee is closed.
 
 ### December 18 — Cedar River North equestrian details and Menominee source reconciliation
 
