@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.258 maps a 25.12-acre Calumet Mine Road upland guide. Parent `f2a26000b42354cb7f7af1a5265c2302d09720f2`, v23.1.257. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete; one more area outline, no campsite marker.
-**Current geographic lock:** Dickinson and Schoolcraft have active nonmodern work; Menominee OPEN for specific access leads. Delta and Alger OPEN for specific evidence.
-**Binding NEXT geographic queue:** **Remaining Dickinson and Schoolcraft checks → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** Calumet Mine Road guide in Dickinson, 25.12 acres. No free drive-in site verified.
-**Next safe action:** Check Dickinson 12031 Buckler Road legal state uplands or Schoolcraft nonmodern candidates then rotate to Luce. Stromberg data conflict and Menominee Area 1 location remain documented open; no repeat of spent requests without new evidence.
+**Last integrated:** v23.1.259 maps a 104.20-acre Buckler Road upland guide. Parent `d0f14ec71a4a778a84612acaf821b55c94dcf31d`, v23.1.258. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete. One new area outline only.
+**Current geographic lock:** Next distinct county survey is Luce. Dickinson, Schoolcraft, Menominee, Delta and Alger remain OPEN with source and access checks not treated as closed.
+**Binding NEXT geographic queue:** **Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with distinct outstanding Dickinson and Schoolcraft checks as evidence becomes available.
+**Latest integration:** Buckler Road guide added beside county-mapped public access. No individual campsite, overnight parking or winter access.
+**Next safe action:** Luce systematic public camping roster, nonmodern and area layers first. For Schoolcraft, Seney NWR allows only permitted rifle-season hunters within ten yards of authorized roads west of Driggs River outside wilderness/natural areas; do not publish its whole refuge as open. The Refuge's current rules and August 2026 hunting map provide the next restricted-area proof route.
+
+### December 18 — Dickinson: Buckler Road upland camping guide
+
+- [Michigan DNR compartment 12031](https://www.michigandnr.com/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Crystal_Falls/2025/cry031_comp_info.pdf#page=2) identifies dispersed camping and access via Buckler Road and CR 581. Retained one valid 104.20-acre stand 19 (MiFI object 5256) component at about 46.13925, −87.72702, wholly Dickinson by Census. Active state surface inset 5 m; mapped wetlands/water buffered 300 ft and road corridors 20 m. No HCVA, park, state forest campground or trail closure returned in the envelope. No embedded guide overlap.
+- Public county [segment 621524](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/621524) and [736332](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/736332) adjacent to the guide remain within mapped state surface with no mapped wetland crossing. Road graph connects to CR 581 through public Buckler segments 810865, 638930 and 94817, then CR 581 segment 178989. Aerial confirms the visible corridor, not posting or conditions. No vehicle campsite, overnight parking, access beyond a gate or winter claim.
+- Reversal removes this single outline and restores associated version and tracker. No county completion.
 
 ### December 18 — Dickinson: Calumet Mine Road upland camping guide
 

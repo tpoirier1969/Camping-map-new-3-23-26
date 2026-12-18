@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.258";
-window.CAMPING_APP_BUILD = "mi-dickinson-calumet-mine-road-upland-guide";
-window.CAMPING_DATA_VERSION = "v23.1.258";
-window.CAMPING_DATA_BUILD = "mi-dickinson-calumet-mine-road-upland-guide";
-window.CAMPING_VERSION = "v23.1.258";
+window.CAMPING_APP_VERSION = "v23.1.259";
+window.CAMPING_APP_BUILD = "mi-dickinson-buckler-road-upland-guide";
+window.CAMPING_DATA_VERSION = "v23.1.259";
+window.CAMPING_DATA_BUILD = "mi-dickinson-buckler-road-upland-guide";
+window.CAMPING_VERSION = "v23.1.259";
 window.CAMPING_BUILD = {
-  version: "v23.1.258",
-  build: "mi-dickinson-calumet-mine-road-upland-guide",
-  dataVersion: "v23.1.258",
-  dataBuild: "mi-dickinson-calumet-mine-road-upland-guide",
+  version: "v23.1.259",
+  build: "mi-dickinson-buckler-road-upland-guide",
+  dataVersion: "v23.1.259",
+  dataBuild: "mi-dickinson-buckler-road-upland-guide",
   released: "2026-12-18",
-  label: "Map Calumet Mine Road dispersed camping uplands"
+  label: "Map Buckler Road dispersed camping uplands"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
