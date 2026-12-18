@@ -1622,3 +1622,30 @@
     locationPrecision:'Campground property; no individual pad or day-use launch.',
     exactCampsiteLocation:false,verificationStatus:'verified-current-federal-campground'});
 })();
+
+/* v23.1.299: free federal camping area, not a verified motor-route endpoint. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const id='mi-v231299-blue-joe-lake-camping-area';
+  if(list.some(z=>z.id===id))return;
+  const infra='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0';
+  const survey='https://mnfi.anr.msu.edu/reports/MNFI-Report-2019-10.pdf#page=18';
+  const mvum='https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha1_MVUM_e_size_Front_Munising_20250603_signed.pdf';
+  const onx='https://www.onxmaps.com/offroad/trails/us/michigan/little-indian-ffr-2257-edq0m57oj6ov';
+  const order='https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest';
+  list.push({id,name:'Blue Joe Lake — primitive camping area',lat:46.198097,lng:-86.575639,stateCode:'MI',stateName:'Michigan',
+    layer:'rustic',subtype:'named free primitive camping area',rawCategory:'Rustic / Primitive',categoryLabel:'Rustic / Primitive',layerLabel:'Rustic / Primitive',
+    sourceFolder:'Hiawatha named camping areas',owner:'USDA Forest Service — Hiawatha National Forest',
+    sourceName:'Forest Service facility 5105509 and documented Blue Joe Lake public-land access corridor',
+    sourceUrl:infra,website:order,sourceUrls:[infra,survey,mvum,onx,order],
+    description:'Named Forest Service no-fee camping area on Blue Joe Lake. Separate from nearby Cookson Lake campsites. This identifies the camping area, not a drive-up pad or boat launch.',
+    access:'The named lake is reached in the Forest Road 2257 corridor. The last section to the camp was not verified for vehicles, trailers or overnight parking; use only posted open routes and existing camping areas. Do not navigate a vehicle to this point.',
+    amenities:'Primitive; no potable water, toilets or other services confirmed. Pack out all waste.',
+    cost:'No camping fee listed in Forest Service inventory.',costDisplay:'No camping fee listed in Forest Service inventory.',costIsFree:true,costNeedsReview:false,costSourceUrl:infra,
+    season:'Check current Forest Service motor-use and access postings; no winter or road-condition claim.',
+    siteForm:'named federal camping area',exactCampsiteLocation:false,locationPrecision:'Named agency camping-area locator, not a tent pad, boat ramp or approved vehicle endpoint.',
+    reviewSummary:'Federal camping inventory matched to documented road corridor and named lake; exact last-mile vehicle access not established.',
+    verificationStatus:'verified-named-federal-camping-area-vehicle-approach-unverified',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.299',dataCorrectionDate:'2026-12-18'});
+})();

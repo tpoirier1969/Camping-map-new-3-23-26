@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.298 verifies the complete Sylvania wilderness roster and updates Clark Lake drive-in details; parent `e6cf1237ee308a541cbf5ded52a977a6712d93be`. **865 Michigan runtime rows**, 4 pending, 2,040 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.299 adds Blue Joe Lake primitive camping area; parent `f8cba77b38d77216cf3247f91c635203b53e0836`. **866 Michigan runtime rows**, 4 pending, 2,040 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Ottawa/NCT designated sites and Mackinac/Chippewa license exceptions → county closeout evidence**.
-**Latest integration:** Corrected two Sylvania records in place; no new active marker. Langford camping is currently listed closed and not mapped as active.
-**Next safe action:** Develop the remaining Mackinac/Chippewa license dispositions and the Blue Joe Lake nonmotor/road campsite proof; pursue other U.P. island and public-land systems.
+**Binding NEXT geographic queue:** **Hiawatha named/no-fee area roster and remaining Mackinac/Chippewa licenses → county closeout evidence**.
+**Latest integration:** One confirmed no-fee camping area; last-mile motor access not verified.
+**Next safe action:** Verify independent area access for Sand Lake or other named Hiawatha sites from current official docs. Reconcile remaining license and public-land source-system gates.
+
+### December 18 — Schoolcraft: Blue Joe Lake named no-fee camping area
+
+- Current [Forest Service recreation inventory](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0), feature 5105509, lists the named camping area OPEN and no fee at 46.198097, −86.575639. The older guide object 4822700 was already identified as Schoolcraft, not Alger. Census geometry agrees, and Camp Cook, Ironjaw and Cookson are separate; nearest already-mapped Cookson is about 1.13 km away.
+- [MNFI Forest Service field survey](https://mnfi.anr.msu.edu/reports/MNFI-Report-2019-10.pdf#page=18), its lake access about 215 m from the camping locator, confirms a two-track off FR 2257. The [signed Forest Service vehicle map](https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha1_MVUM_e_size_Front_Munising_20250603_signed.pdf) and [independent 2025 route report](https://www.onxmaps.com/offroad/trails/us/michigan/little-indian-ffr-2257-edq0m57oj6ov) verify the named road corridor. Those do not prove the spur or last steps as vehicle routes to the camp. Put the actual named camping area in Rustic / Primitive, not a confirmed drive-up boondock or pad. No boat ramp, vehicle turnaround, winter access or blanket shoreline permission inferred; [forest occupancy order](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest) applies.
+- Sand Lake stays separate: the camping-area inventory is real but search did not establish a current documented public approach distinct from nearest lakeside references. Do not substitute another Sand Lake or merge the two by source type. No county closure.
 
 ### December 18 — Gogebic: complete Sylvania backcountry booking roster and Clark Lake distinction
 

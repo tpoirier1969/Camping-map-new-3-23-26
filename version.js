@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.298";
-window.CAMPING_APP_BUILD = "mi-ottawa-sylvania-roster";
-window.CAMPING_DATA_VERSION = "v23.1.298";
-window.CAMPING_DATA_BUILD = "mi-ottawa-sylvania-roster";
-window.CAMPING_VERSION = "v23.1.298";
+window.CAMPING_APP_VERSION = "v23.1.299";
+window.CAMPING_APP_BUILD = "mi-blue-joe-lake-primitive-area";
+window.CAMPING_DATA_VERSION = "v23.1.299";
+window.CAMPING_DATA_BUILD = "mi-blue-joe-lake-primitive-area";
+window.CAMPING_VERSION = "v23.1.299";
 window.CAMPING_BUILD = {
-  version: "v23.1.298",
-  build: "mi-ottawa-sylvania-roster",
-  dataVersion: "v23.1.298",
-  dataBuild: "mi-ottawa-sylvania-roster",
+  version: "v23.1.299",
+  build: "mi-blue-joe-lake-primitive-area",
+  dataVersion: "v23.1.299",
+  dataBuild: "mi-blue-joe-lake-primitive-area",
   released: "2026-12-18",
-  label: "Verify Sylvania’s 50-site wilderness roster and Clark Lake campground"
+  label: "Add Blue Joe Lake primitive camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
