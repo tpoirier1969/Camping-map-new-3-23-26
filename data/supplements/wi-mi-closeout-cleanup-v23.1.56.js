@@ -2994,3 +2994,82 @@
 };
   for(const row of rows)if(Object.hasOwn(verified,row.id))Object.assign(row,verified[row.id]);
 })();
+
+
+/* v23.1.327: distinguish and update three existing Baraga paid campgrounds. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const facts={
+  "s47": {
+    "website": "https://www.michigan.gov/recsearch/parks/Baraga",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/Baraga",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/Baraga",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+      "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/baraga_camp_map.pdf?rev=a6f79b8c58974ec0a57c9f9d9e8a489f"
+    ],
+    "sourceName": "Michigan DNR park, campground map and 2027 rates",
+    "cost": "2027: $30 or $35 electric; South Camp full hookup $40 or $45.",
+    "costDisplay": "DNR 2027: $30/night (20/30 amp) or $35 (50 amp) in both loops. South full hookups: $40 (20/30 amp) or $45 (50 amp). Recreation Passport and booking fees are separate.",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costSourceName": "Michigan DNR 2027 reservation rates",
+    "costCheckedYear": 2027,
+    "costCheckedDate": "2026-12-18",
+    "costNeedsReview": false,
+    "season": "South Camp: May 1–September 30, 2027. North Camp: May 1–October 31, 2027. DNR lists the modern toilet and shower building for each reservable season.",
+    "amenities": "The 95-site campground has North and South loops, a toilet/shower building and sanitation station. Full-hookup options are in the South loop.",
+    "showers": "Yes, during the published reservable season."
+  },
+  "s658": {
+    "name": "Ojibwa Campground — Sand Point",
+    "website": "https://www.campspot.com/park/ojibwa-campground-baraga-mi",
+    "sourceUrl": "https://www.campspot.com/park/ojibwa-campground-baraga-mi",
+    "sourceUrls": [
+      "https://www.campspot.com/park/ojibwa-campground-baraga-mi",
+      "https://www.ojibwacasino.com/tribal-enterprises",
+      "https://maps.campendium.com/us/baraga-mi/camping-rv/ojibwa-campground-recreation-area"
+    ],
+    "sourceName": "Keweenaw Bay Indian Community enterprise listing and campground reservation page",
+    "countyRegion": "Baraga",
+    "owner": "Keweenaw Bay Indian Community",
+    "description": "Paid tribal campground on Sand Point by its lighthouse and recreation area. It is not the smaller Ojibwa Casino RV Park beside the casino.",
+    "access": "Use Sand Point campground directions, not the casino street address shown on the booking page. Reserve through the campground’s booking link. No individual pad position represented.",
+    "amenities": "Electric sites, fill and dump station, playgrounds and recreation paths per booking listing. Check your site type and available amenities for your dates.",
+    "cost": "Paid, see booking for your dates.",
+    "costDisplay": "The campground booking page provides date-specific rates; no single current flat fee verified.",
+    "costSourceUrl": "https://www.campspot.com/park/ojibwa-campground-baraga-mi",
+    "costSourceName": "Campground reservation listing",
+    "costCheckedYear": 2026,
+    "costCheckedDate": "2026-12-18",
+    "costNeedsReview": true,
+    "season": "Check current campground booking dates; no year-round availability claimed.",
+    "reviewSummary": "Separate Sand Point property. Do not substitute casino rates or a nearby campsite count."
+  },
+  "s1062": {
+    "name": "Ojibwa Casino Baraga RV Park",
+    "website": "https://www.ojibwacasino.com/ojibwa-casino-baraga-rv-park",
+    "sourceUrl": "https://www.ojibwacasino.com/ojibwa-casino-baraga-rv-park",
+    "sourceUrls": [
+      "https://www.ojibwacasino.com/ojibwa-casino-baraga-rv-park",
+      "https://www.ojibwacasino.com/ojibwa-casino-hotel-baraga"
+    ],
+    "sourceName": "Ojibwa Casino Baraga operator RV park, rate and hotel listings",
+    "countyRegion": "Baraga",
+    "owner": "Ojibwa Casino / Keweenaw Bay Indian Community",
+    "description": "Paid 12-site full-hookup RV park east of the casino parking lot. Separate from Sand Point and from the Marquette casino RV park.",
+    "access": "Use the casino RV park entrance. Call the Ojibwa Motel front desk to reserve. No consent for RV camping in the casino lot inferred.",
+    "amenities": "Water, sewer and 20/30/50-amp electric service. Ask operator about other services.",
+    "cost": "$30/night per operator.",
+    "costDisplay": "Operator lists $30 nightly. Call motel front desk to reserve and confirm current dates.",
+    "costSourceUrl": "https://www.ojibwacasino.com/ojibwa-casino-baraga-rv-park",
+    "costSourceName": "Ojibwa Casino Baraga operator rates",
+    "costCheckedYear": 2026,
+    "costCheckedDate": "2026-12-18",
+    "costNeedsReview": false,
+    "season": "Operator lists reservations by phone and does not publish fixed seasonal dates on this page.",
+    "reviewSummary": "Full-hookup casino RV park; existing campground marker, not a free overnight lot."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
+})();

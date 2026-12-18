@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.326 is live (commit `76a934c56ac28cae16e934122cd10276cd50dc8f`, Pages run 50350810175). **898 Michigan point records and 46 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, **1 U.P. county signed off for the documented-source pass**.
+**Last integrated:** v23.1.327 refreshes three Baraga County campground records; parent `a2277e18623c0e21ef4f0752b4771b3f6f8b7d92`. **898 Michigan point records and 46 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, **1 U.P. county signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Baraga and Alger independent source closeout → remaining U.P. county matrices; Delta remains open for specific evidence**.
-**Latest integration:** Menominee audited inventory = 14 mapped campground-level points and 17 separately mapped area guides. Current unresolved approach and proposal exceptions recorded below; no app version change for this sign-off.
-**Next safe action:** Baraga west/central compartment uplands and operator check; Alger walk-in access and authority gaps. No repeat Menominee countywide scan without genuinely new information.
+**Binding NEXT geographic queue:** **Baraga and Alger independent source closeout → remaining U.P. county matrices; Delta open for specific evidence**.
+**Latest integration:** Distinct Sand Point and Casino Ojibwa Baraga campgrounds verified, and 2027 Baraga State Park rates/dates corrected; stale Huron permissions lead narrowed instead of restarting it.
+**Next safe action:** Baraga uplands and independently sourced Point Abbaye construction disposition, then Alger campable public ground.
+
+### December 18 — Baraga 2027 state park and two distinct tribal campgrounds
+
+- [Baraga DNR facility](https://www.michigan.gov/recsearch/parks/Baraga) and [2027 reservation rates](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) explicitly show the existing 95-site facility in two loops. Electric $30/$35 throughout, South full hookups $40/$45. South closes September 30, North October 31, both start May 1 in the 2027 list. Preserve `s47` and both loops in one entry; no generic state park duplicate.
+- [Tribal enterprise listing](https://www.ojibwacasino.com/tribal-enterprises) names Sandpoint campground; [Campspot](https://www.campspot.com/park/ojibwa-campground-baraga-mi) confirms its independent paid overnight product. The booking contact address is the casino, not the Sand Point campground footprint. Keep already mapped `s658`; do not use the administrative address to move it. Its facility-specific booking rate/season should be checked before travel. Do not copy any variable count from the region’s older tourism page.
+- [Casino’s own campground](https://www.ojibwacasino.com/ojibwa-casino-baraga-rv-park) gives $30/night by phone, with 20/30/50A, water and sewer. [Casino hotel page](https://www.ojibwacasino.com/ojibwa-casino-hotel-baraga) reports 12 designated full-hookup sites east of the casino lot. Keep `s1062`, not a second casino pin or permission to sleep in its parking lot. Different from both Sand Point and Ojibwa Casino Marquette. Resolved stale joint search lead.
+- [Mouth of the Huron DNR entry](https://www.michigan.gov/dnr/places/state-parks/guided-trips) and [Baraga forest review](https://www.michigandnr.com/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Baraga/2022/bar080_comp_info.pdf#page=2) already support `s621`’s dispersed area and earlier December update. The old lead incorrectly still said no agency found. Updated status to motor approach and exact parcel boundaries only; retained camper evidence, no second pin or beach-driving claim. No active or ledger count change, and no Baraga county sign-off.
 
 ### December 18 — Menominee documented-source county closeout, 14 facility points / 17 area guides
 
