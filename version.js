@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.316";
-window.CAMPING_APP_BUILD = "mi-groveland-state-forest-dispersed";
-window.CAMPING_DATA_VERSION = "v23.1.316";
-window.CAMPING_DATA_BUILD = "mi-groveland-state-forest-dispersed";
-window.CAMPING_VERSION = "v23.1.316";
+window.CAMPING_APP_VERSION = "v23.1.317";
+window.CAMPING_APP_BUILD = "mi-luce-schoolcraft-license-omissions";
+window.CAMPING_DATA_VERSION = "v23.1.317";
+window.CAMPING_DATA_BUILD = "mi-luce-schoolcraft-license-omissions";
+window.CAMPING_VERSION = "v23.1.317";
 window.CAMPING_BUILD = {
-  version: "v23.1.316",
-  build: "mi-groveland-state-forest-dispersed",
-  dataVersion: "v23.1.316",
-  dataBuild: "mi-groveland-state-forest-dispersed",
+  version: "v23.1.317",
+  build: "mi-luce-schoolcraft-license-omissions",
+  dataVersion: "v23.1.317",
+  dataBuild: "mi-luce-schoolcraft-license-omissions",
   released: "2026-12-18",
-  label: "Map eligible uplands near Groveland Mine Ponds"
+  label: "Map Luce and Schoolcraft licensed camping omissions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

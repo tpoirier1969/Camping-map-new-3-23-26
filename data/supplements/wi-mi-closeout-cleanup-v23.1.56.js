@@ -2362,3 +2362,127 @@
 ];
   for(const r of additions) if(!list.some(x=>x.id===r.id))list.push(r);
 })();
+
+/* v23.1.317: three licensed visitor facility omissions, not boondocking. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  if(!Array.isArray(list))return;
+  const additions=[
+  {
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "layer": "private",
+    "rawCategory": "private campground",
+    "layerLabel": "Private Campgrounds",
+    "categoryLabel": "Private Campgrounds",
+    "owner": "Private operator",
+    "siteForm": "campground",
+    "exactCampsiteLocation": false,
+    "subtype": "paid tent and RV campground",
+    "costIsFree": false,
+    "costNeedsReview": true,
+    "verificationStatus": "verified-licensed-visitor-camping-and-location",
+    "verificationDate": "2026-12-18",
+    "dataCorrectionVersion": "v23.1.317",
+    "dataCorrectionDate": "2026-12-18",
+    "id": "mi-v231317-schoolcraft-jack-pine-lodge",
+    "name": "Jack Pine Lodge Campground",
+    "county": "Schoolcraft",
+    "lat": 46.15192,
+    "lng": -86.39382,
+    "website": "https://www.jackpinelodgeup.com/index.php?page=Home",
+    "sourceUrl": "https://www.jackpinelodgeup.com/index.php?page=Home",
+    "sourceUrls": [
+      "https://www.jackpinelodgeup.com/index.php?page=Home",
+      "https://www.michiganrvandcampgrounds.org/member-info/jack-pine-lodge-and-campground/",
+      "https://www.openstreetmap.org/node/7779184515",
+      "https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer"
+    ],
+    "sourceName": "Michigan active campground license, operator or regional visitor evidence and state aerial",
+    "description": "Paid private visitor campground next to its lodge and the Haywire trail in Schoolcraft County, not the federal Jackpine Lake dispersed campsite or the ORV parking lot.",
+    "access": "5350N State Highway M-94 north of Manistique, use the operator’s campground check-in and signed lanes north of the road.",
+    "amenities": "Published water and electric sites, many full hookups, showers and lodge/camp store; verify exact setup by site.",
+    "season": "Industry listing reports roughly early May to late October; check current operating dates.",
+    "locationPrecision": "Named campground point in actual signed campground footprint, aerial corroborated. No particular site implied.",
+    "cost": "Paid; confirm current fees and dates with the operator."
+  },
+  {
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "layer": "private",
+    "rawCategory": "private campground",
+    "layerLabel": "Private Campgrounds",
+    "categoryLabel": "Private Campgrounds",
+    "owner": "Private operator",
+    "siteForm": "campground",
+    "exactCampsiteLocation": false,
+    "subtype": "paid tent and RV campground",
+    "costIsFree": false,
+    "costNeedsReview": true,
+    "verificationStatus": "verified-licensed-visitor-camping-and-location",
+    "verificationDate": "2026-12-18",
+    "dataCorrectionVersion": "v23.1.317",
+    "dataCorrectionDate": "2026-12-18",
+    "id": "mi-v231317-schoolcraft-woodstar-beach",
+    "name": "Woodstar Beach Campground",
+    "county": "Schoolcraft",
+    "lat": 45.8712825,
+    "lng": -86.3364552,
+    "website": "https://www.michigan.org/property/woodstar-beach-campground",
+    "sourceUrl": "https://www.michigan.org/property/woodstar-beach-campground",
+    "sourceUrls": [
+      "https://www.michigan.org/property/woodstar-beach-campground",
+      "https://www.michiganwatertrails.org/location.asp?aid=504&ait=av",
+      "https://www.openstreetmap.org/node/2917986978",
+      "https://cms3.revize.com/revize/manistique/ManistiqueVisitorsGuide2024%28web%29.pdf#page=40",
+      "https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer"
+    ],
+    "sourceName": "Michigan active campground license, operator or regional visitor evidence and state aerial",
+    "description": "Paid private Lake Michigan campground away from downtown Manistique on the Thompson shore; tents and RVs. Not the nearby roadside shore or a free beach overnight.",
+    "access": "1786 South Little Harbor Road, Manistique mailing address. Follow campground signage; it is not the Cedar/Indian Lake State Park location in some secondary directories.",
+    "amenities": "Tourism and water trails report 30-amp RV options, tent sites, showers, potable water and a dump station. Verify availability with the campground.",
+    "season": "Seasonal; published prior-year dates are not a 2027 schedule.",
+    "locationPrecision": "Address-matched GNIS/OSM campground location and Michigan aerial coastal track; conflicting far-away directory positions rejected.",
+    "cost": "Paid; confirm current fees and dates with the operator."
+  },
+  {
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "layer": "private",
+    "rawCategory": "private campground",
+    "layerLabel": "Private Campgrounds",
+    "categoryLabel": "Private Campgrounds",
+    "owner": "Private operator",
+    "siteForm": "campground",
+    "exactCampsiteLocation": false,
+    "subtype": "paid tent and RV campground",
+    "costIsFree": false,
+    "costNeedsReview": true,
+    "verificationStatus": "verified-licensed-visitor-camping-and-location",
+    "verificationDate": "2026-12-18",
+    "dataCorrectionVersion": "v23.1.317",
+    "dataCorrectionDate": "2026-12-18",
+    "id": "mi-v231317-luce-big-lake-mcmillan",
+    "name": "Big Lake Campground — McMillan",
+    "county": "Luce",
+    "lat": 46.24932,
+    "lng": -85.7215,
+    "website": "https://tahquamenoncountry.com/pdfs/2024-Explore-Tahquamenon-Area-Summer-Guide.pdf#page=25",
+    "sourceUrl": "https://tahquamenoncountry.com/pdfs/2024-Explore-Tahquamenon-Area-Summer-Guide.pdf#page=25",
+    "sourceUrls": [
+      "https://tahquamenoncountry.com/pdfs/2024-Explore-Tahquamenon-Area-Summer-Guide.pdf#page=25",
+      "https://www.hipcamp.com/en-US/land/michigan-big-lake-campground-3-06yhzdze",
+      "https://thedyrt.com/camping/michigan/big-lake-campground-2",
+      "https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer"
+    ],
+    "sourceName": "Michigan active campground license, operator or regional visitor evidence and state aerial",
+    "description": "Licensed private lakeside campground on Big Lake in Luce County, not the state forest Big Lake Campground in Baraga County or a campground in Vilas County.",
+    "access": "1255 County Road 135, McMillan. Follow campground signs and contact the operator to confirm they have a transient site for your dates.",
+    "amenities": "Lake and beach access, tent and RV camping; confirm hookups and services by assigned site.",
+    "season": "Ask for current open dates and site availability.",
+    "locationPrecision": "Address and two named campground locators align with the narrow south shore camping area shown in aerial; not a cottage pin or individual pad.",
+    "cost": "Paid; confirm current fees and dates with the operator."
+  }
+];
+  for(const r of additions) if(!list.some(x=>x.id===r.id))list.push(r);
+})();

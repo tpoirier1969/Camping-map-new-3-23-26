@@ -8,11 +8,41 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.316 adds a no-fee state-forest dispersed planning outline at Groveland and completes Alger license reconciliation; parent `4bd574f64d0abbaf12461eafa01180b0ac8ff6d0`. **887 Michigan point records and 39 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.317 resolves remaining Luce license omissions, adds two Schoolcraft campgrounds; parent `1969046cff3831f1a61c9971e54214597f14899e`. **890 Michigan point records and 40 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Mapped 6.8 acres by Groveland outside the wildlife management area, not as a drive-in site; 12 Alger EGLE rows all match existing sites.
-**Next safe action:** Confirm and map known newly found Luce and Schoolcraft licensed omissions, reconcile Marquette unmatched facilities, then finish Iron reservoir route distinctions and county closeout prerequisites.
+**Latest integration:** Luce’s two withheld licenses now mapped (Big Lake campground and an accurately scoped museum camping guide); Schoolcraft gained Jack Pine Lodge and Woodstar Beach. No alias to similarly named places.
+**Next safe action:** Finish Schoolcraft’s three remaining paid camping cluster locations and verify Marquette license exceptions; return to real dispersed sources after completing the bounded license matrix.
+
+### December 18 — Luce roster and two Schoolcraft omissions
+
+All 21 Luce licenses accounted for by 20 existing/new point records and one non-routing paid camping guide. Big Lake in McMillan is not the state forest Baraga facility. [Logging Museum](https://www.loggingmuseum.com/index.php) advertises $10 tent or $20 rustic electric overnight camping plus tax and asks visitors to call. Michigan aerial corroborates its established property but not the exact camping pad or parking, so show an area guide rather than a driving pin.
+
+| Luce EGLE | Name | Disposition |
+|---|---|---|
+| 1705 | Big Lake | mi-v231317-luce-big-lake-mcmillan |
+| 1706 | Luce County Park | s570 |
+| 1707 | Newberry Campground | mi-v231112-newberry-campground |
+| 1709 | Kritters | mi-v231112-kritters-campground |
+| 1711 | Tahquamenon Logging Museum | mi-luce-tahquamenon-logging-museum-paid-camping-area (camping property guide, not parking) |
+| 2321 | Muskallonge Lake State Park | s628 |
+| 2433 | Bass Lake | s51 (Luce only) |
+| 2434 | Blind Sucker 1 | s105 |
+| 2435 | Blind Sucker 2 | s104 |
+| 2436 | Bodi Lake | s119 |
+| 2437 | Culhane Lake | s229 |
+| 2438 | Headquarters Lake Equestrian | s373 |
+| 2439 | High Bridge | mi-v231127-dnr-sfcg675 |
+| 2440 | Holland Lake | s401 |
+| 2441 | Lake Superior | s521 |
+| 2442 | Mouth of Two Hearted River | s622 |
+| 2443 | Natalie | s635 |
+| 2444 | Perch Lake | s684 |
+| 2445 | Pike Lake | s697 |
+| 2446 | Pretty Lake | s750 |
+| 2447 | Reed & Green Bridge | s766 |
+
+Schoolcraft additions: [Jack Pine Lodge](https://www.jackpinelodgeup.com/index.php?page=Home) (CG-2180, campground named independently from trailhead and federal lake) and [Woodstar Beach](https://www.michigan.org/property/woodstar-beach-campground) (CG-2181, distinct south shore campground). Several directories misplace Woodstar; official address and [named campground object](https://www.openstreetmap.org/node/2917986978) agree and the shore footprint is corroborated by Michigan aerial. Neither is free.
 
 ### December 18 — Groveland east uplands and the Alger license crosswalk
 
