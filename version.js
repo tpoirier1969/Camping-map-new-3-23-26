@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.305";
-window.CAMPING_APP_BUILD = "mi-chalk-hill-area-four";
-window.CAMPING_DATA_VERSION = "v23.1.305";
-window.CAMPING_DATA_BUILD = "mi-chalk-hill-area-four";
-window.CAMPING_VERSION = "v23.1.305";
+window.CAMPING_APP_VERSION = "v23.1.306";
+window.CAMPING_APP_BUILD = "mi-alger-three-federal-area-guides";
+window.CAMPING_DATA_VERSION = "v23.1.306";
+window.CAMPING_DATA_BUILD = "mi-alger-three-federal-area-guides";
+window.CAMPING_VERSION = "v23.1.306";
 window.CAMPING_BUILD = {
-  version: "v23.1.305",
-  build: "mi-chalk-hill-area-four",
-  dataVersion: "v23.1.305",
-  dataBuild: "mi-chalk-hill-area-four",
+  version: "v23.1.306",
+  build: "mi-alger-three-federal-area-guides",
+  dataVersion: "v23.1.306",
+  dataBuild: "mi-alger-three-federal-area-guides",
   released: "2026-12-18",
-  label: "Map Chalk Hill Area 4 in Michigan"
+  label: "Map three Alger no-fee camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

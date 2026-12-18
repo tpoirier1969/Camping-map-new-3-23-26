@@ -8568,3 +8568,35 @@
     if(!window.CAMPING_AREA_OUTLINES.some(x => clean(x.id) === clean(row.id))) window.CAMPING_AREA_OUTLINES.push(row);
   });
 })();
+
+/* v23.1.306: named federal no-fee camping area references, not site pins or drive-in routes. */
+(function(){
+  if(!Array.isArray(window.CAMPING_AREA_OUTLINES))return;
+  const order='https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest';
+  const catalog='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/';
+  const rows=[
+    ['mi-alger-halfmoon-lake-nofee-camping-area','Halfmoon Lake',5087112,-86.65878005,46.25256992,835],
+    ['mi-alger-rock-lake-nofee-camping-area','Rock Lake',5089688,-86.65897205,46.25005272,599],
+    ['mi-alger-hike-lake-nofee-camping-area','Hike Lake',5092473,-86.66054295,46.24797362,352]
+  ];
+  for(const [id,name,objectId,lng,lat,metres] of rows){
+    if(window.CAMPING_AREA_OUTLINES.some(row=>row.id===id)) continue;
+    window.CAMPING_AREA_OUTLINES.push({id,name:name+' — No-fee Camping Area',stateCode:'MI',
+      category:'Federal Areas · Backpack camping',campingLayer:'boat-backpack',
+      opportunityKind:'official-no-fee-camping-area-reference',status:'available',
+      sourceName:'Forest Service recreation inventory and surface ownership, NWI and signed motor-vehicle map',
+      sourceUrl:catalog+objectId,rulesSourceUrl:order,
+      boundaryRepresents:'Forest Service inventory-area reference on public forest land, not a campsite, an entrance, a vehicle destination or a legal boundary.',
+      exactCampingBoundary:false,
+      officialCampingLegality:'Agency lists this named camping area as open and no fee. Use eligible forest land and obey current posted restrictions.',
+      caution:'Nonmotor planning only. No confirmed marked summer trail, parking, boat launch or legal vehicle route to this marker. Nearby wetlands and water can block a direct approach; verify a safe walk-in route and authorized parking before travel.',
+      recommendedUse:'context-only',rulesSummary:'No fee listed. Camp at least 50 feet from water unless posted otherwise; never camp at the reference dot just because it is mapped.',
+      rulesDetails:[
+        'Nearest mapped public motor segment is FR 2269F (high clearance), approximately '+metres+' m away in a straight line, not a walking distance or recommended approach.',
+        'Stay on eligible Forest Service land; avoid private land, wetland crossings, fire restrictions and signed closures.',
+        'Council Lake’s nearby permit-required camps are a separate area. No drive-in camping or winter road access is implied.'
+      ],
+      geojson:{type:'FeatureCollection',features:[{type:'Feature',properties:{label:'Approximate camping-area reference only'},geometry:{type:'Point',coordinates:[lng,lat]}}]},
+      lastChecked:'2026-12-18',dataCorrectionVersion:'v23.1.306',dataCorrectionFile:'data/area-outlines-v23.1.124.js'});
+  }
+})();

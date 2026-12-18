@@ -8,11 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.305 adds the verified Michigan-side Chalk Hill Area 4 campground, resolves its border error and documents two access blockers; parent `e1c7d6790c5e995b7ce9a8c382e7291c82510c96`. **869 Michigan runtime rows**, 4 pending, 2,040 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.306 adds three Forest Service no-fee camping-area guides in Alger, without claiming drive-in access; parent `1eccfbab8f97a975301bc6243d5d6f5e4f52ff9d`. **869 Michigan runtime rows and 33 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Added four-site paid Chalk Hill Area 4 and corrected the prior Wisconsin attribution. Candidate state forest roads intersect a still-listed Forest Island closure and remain unlisted.
-**Next safe action:** Continue with U.P. named no-fee and operator campsite positions. For Menominee, return only with distinct evidence for Area 1, Forest Islands approach or event-only camping; no repeat searches on routes already evaluated.
+**Latest integration:** Added named Halfmoon, Rock and Hike Lake guide references. Three obsolete access-hold leads retired; no trail, campsite or vehicle route fabricated.
+**Next safe action:** Test the same federal-land and wetland check on the next distinct no-fee Hiawatha area set, then rotate counties. Do not conflate fee-required Council Lake with nearby open no-fee inventory.
+
+### December 18 — Alger: Halfmoon, Rock and Hike Lake no-fee area guides
+
+- Requeried the [official Forest Service recreation inventory](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0) on December 18: **Halfmoon 5087112, Rock 5089688, Hike 5092473** are distinct **CAMPING AREA**, OPEN, fee flag N. These are ordinary area references, not three individual campsite pads or a new reservation system. Council Lake's nearby permit-based sites and the unrelated lake names elsewhere are unchanged.
+- Census county geometry puts all three in Alger. All overlap one current [Forest Service acquired surface parcel, feature 65146](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/65146). [NWI polygons](https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0) show nearby wetland/water; all three inventory references touch the same connected upland component after a 5 m property inset and 50 ft wetland/water margin. It extends to the public road corridor. The direct-line approaches would cross mapped wetlands, especially Halfmoon (about 204 m), so they are **not** published as navigable routes.
+- [Closest mapped public road segment](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22337899) is Bay de Noc Spur F (FR 2269F), at straight-line distances of about 835 m, 599 m and 352 m. Its current MVUM class is high clearance. No public motor connector to any marker is verified. The mapped snow trail does not establish a customary summer walking entrance, parking area or marked route; all three guides say this explicitly. A derivative site’s “drive-up” label conflicts with its own road measurements and is not independent firsthand evidence.
+- [Forest Order R910-16-10](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest) prohibits dispersed camping within 50 ft of water unless posted otherwise and requires a permit at certain specifically named sites including Council Lake, not these three. Check posted site rules, access, and route conditions. No historic geometry fixes, legal-boundary polygons, trail distances, areas of blanket permission or site counts inferred.
+- Use the existing Federal Areas / Boat–Backpack planning layer with three labeled non-routing references. Retire only the earlier 31827/31828/31829 entries whose reason was that a motor pad or marked trail could not be identified; unresolved approach remains explicitly visible in each guide. No point-layer or fee count change. Reverse these three additions and restore the corresponding leads to undo. No county closure.
 
 ### December 18 — Menominee: Chalk Hill Area 4 corrected to Michigan, west-road and locale checks
 
