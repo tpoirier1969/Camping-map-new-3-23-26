@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.336";
-window.CAMPING_APP_BUILD = "mi-schoolcraft-manistique-indian-lake-details";
-window.CAMPING_DATA_VERSION = "v23.1.336";
-window.CAMPING_DATA_BUILD = "mi-schoolcraft-manistique-indian-lake-details";
-window.CAMPING_VERSION = "v23.1.336";
+window.CAMPING_APP_VERSION = "v23.1.337";
+window.CAMPING_APP_BUILD = "mi-schoolcraft-fox-river-pathway-backpack";
+window.CAMPING_DATA_VERSION = "v23.1.337";
+window.CAMPING_DATA_BUILD = "mi-schoolcraft-fox-river-pathway-backpack";
+window.CAMPING_VERSION = "v23.1.337";
 window.CAMPING_BUILD = {
-  version: "v23.1.336",
-  build: "mi-schoolcraft-manistique-indian-lake-details",
-  dataVersion: "v23.1.336",
-  dataBuild: "mi-schoolcraft-manistique-indian-lake-details",
+  version: "v23.1.337",
+  build: "mi-schoolcraft-fox-river-pathway-backpack",
+  dataVersion: "v23.1.337",
+  dataBuild: "mi-schoolcraft-fox-river-pathway-backpack",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

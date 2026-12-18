@@ -8,11 +8,15 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.336 verifies municipal Manistique and two Indian Lake campground descriptions; parent `943138895e80d6a9ac7d99fcb5b0b1575109da66`. **895 Michigan point records and 50 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **4 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.337 adds an explicitly permitted Fox River Pathway backpack area; parent `94b7fb098cf124f8777a1af8bebcfb263b068a96`. **895 Michigan point records and 51 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **4 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Schoolcraft → Luce → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Corrected Manistique’s operator and the two Indian Lake 2027 campground calendars and rates.
+**Latest integration:** Added two screened DNR forest uplands as one free Fox River Pathway walk-in camping guide.
 **Next safe action:** Dickinson documented-source review closed below. Continue immediately to Schoolcraft and Luce.
+
+### December 18 — Schoolcraft: Fox River Pathway walk-in camping now visible
+
+[Michigan’s official pathway listing](https://www.michigan.org/property/fox-river-pathway) directly permits backpack dispersed camping more than one mile from the state campgrounds. Two state forest subsets in Schoolcraft (51.92 and 47.42 acres), adjacent to open [DNR trails 7356 and 7161](https://gisagoegle.state.mi.us/arcgis/rest/services/DNR/DNRTrailsOPENDATA/FeatureServer/2), are wholly on [active dedicated Forestry surface](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/2) and dry upland forest inventory, with a public trail approach. Screened over a mile from all nearby DNR campground sites; excluded [Little Fox/Stanley Lake wildlife land](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRWILDLandsOPENDATA/FeatureServer/2/131), local roads, mapped NWI (70 m) and streams (90 m), leaving extra distance beyond the Natural River plan's 200-foot vegetation strip. Trail and parcel insets applied. Non-routing, not a campsite pin or general road camping claim. One new area guide (two shapes), counts unchanged elsewhere.
 
 ### December 18 — Schoolcraft: three campground guidance corrections
 
