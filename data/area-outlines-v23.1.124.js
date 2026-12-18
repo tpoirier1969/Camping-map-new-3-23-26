@@ -3688,6 +3688,95 @@
   },
   "lastChecked": "2026-12-17"
 },
+{
+  "id": "mi-sturgeon-landing-uplands-dispersed-area",
+  "name": "Sturgeon Landing Uplands — Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-boondocking-rule-area-outline",
+  "status": "available",
+  "sourceName": "Michigan DNR Compartment 33031 review, state surface ownership and public road inventory",
+  "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Escanaba/2023/esc031_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest",
+  "boundaryRepresents": "Scouting outline of about 10 acres of inland state forest near Sturgeon Landing Road. Excludes mapped wetlands, the road and adjoining private land. Not a campsite, parking area, or property survey.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "These inland acres are mapped state forest. Dispersed camping follows Michigan DNR rules and current postings. The Sturgeon Landing boat launch and riverbank are not part of this area.",
+  "caution": "From County Road 352 (G-12), take Sturgeon Landing Road (Y-2) south, then follow it west to the mapped DNR forest road. The dirt approach can become very poor in wet weather. Check current signs and gates. No marked pad, parking, turnaround, winter maintenance or trailer clearance is verified.",
+  "rulesSummary": "Free dispersed camping where permitted; post a Michigan DNR camp registration card. No developed facilities.",
+  "rulesDetails": [
+    "Camp more than one mile from any state forest campground. Check signs, closures, fire restrictions and ground conditions.",
+    "Post a Michigan DNR camp registration card. Do not camp on the roadway, at the junction or at the boat launch.",
+    "The outlined land is for scouting dispersed camping on foot; road access is not a promise of a place to park or sleep in a vehicle."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Dispersed camping guide area, not a campsite"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -87.8414768,
+                45.3559557
+              ],
+              [
+                -87.8414718,
+                45.356648
+              ],
+              [
+                -87.8412875,
+                45.357413
+              ],
+              [
+                -87.8392503,
+                45.3567407
+              ],
+              [
+                -87.8383888,
+                45.3567341
+              ],
+              [
+                -87.8376775,
+                45.3565907
+              ],
+              [
+                -87.8367301,
+                45.3562927
+              ],
+              [
+                -87.8362778,
+                45.3562104
+              ],
+              [
+                -87.8358623,
+                45.3562183
+              ],
+              [
+                -87.8353225,
+                45.3561279
+              ],
+              [
+                -87.8353126,
+                45.3558415
+              ],
+              [
+                -87.8414768,
+                45.3559557
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
   {
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",

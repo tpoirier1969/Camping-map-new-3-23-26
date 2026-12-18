@@ -8,13 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.240 adds one County Road 366 State / Local Areas outline. Parent `4f517bc544d40fe26d5176641c5f6958154fdcac`, v23.1.239. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.241 adds one Sturgeon Landing Uplands State / Local Areas outline. Parent `cd375cdce143c716410c27495f00531c1bb821e8`, v23.1.240. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** About 7 acres of County Road 366 aspen uplands, one dispersed camping guide outline and no campsite pin.
-**Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
-**Next safe action:** Continue a distinct Menominee corridor. Do not repeat County Road 366, South Fox, Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
+**Latest integration:** One dispersed camping guide area of about 10 acres south of County Road 352 via Sturgeon Landing Road. No campsite pin.
+**Latest research check:** Verified state surface, buffered mapped wetland/HCVA, public road approach and no mapped temporary closure or state forest campground in the candidate search envelope.
+**Next safe action:** Continue a distinct Menominee corridor. Do not repeat Sturgeon Landing, County Road 366, South Fox, Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
 
+
+### December 17 — Sturgeon Landing Uplands
+- One State / Local Areas guide outline (10.39 acres); no developed site, landing, roadside overnight parking, or verified rig clearance. [DNR Compartment 33031, p. 2](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Escanaba/2023/esc031_comp_info.pdf#page=2) identifies the county and state dirt-road access and wet-weather limitations. [Earlier compartment review](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Compartment_Map_Packets/33031_comp_info.pdf#page=1) documents recreational camping use. Current [Michigan DNR state forest camping rules](https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest) govern the area.
+- Public county County Road 352/G-12 junction at about 45.4069, -87.8273; Y-2/Sturgeon Landing Road joins DNR forest roads 14346/30300 at 45.35627, -87.83501. DNR NonDNR_Roads public/open route checked to County Road 352 (DNR road inventory feature 127185); county segments 235932, 390539, 238365, 101607, 116806, 367581, 138511, 345244, 148534, 820264, 162204, 12572, 360743, 370502. Aerial imagery corroborates both junctions. Road 14346 in checked state surface. No claims about surface conditions today, legal parking, or gate status beyond mapped restrictions.
+- Geometry: MiFI stand 11 OBJECTID 19978, intersected with active state surface acreage parcels, 5 m inset, subtracted mapped NWI wetlands and HCVA 0/4/5 plus 100 ft buffer and road corridors plus 20 m; used one valid inland component near the forest road with final 2 m inset/simplification. No DNR mapped temporary closure or state forest campground across the checked envelope (-87.88,45.317,-87.79,45.422), extending more than one mile beyond the outline. No overlap with existing map areas; Big Bear Point SFCG (Otsego County; s82) is unrelated. Menominee remains OPEN.
 
 ### December 17 — County Road 366 aspen uplands
 
