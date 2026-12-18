@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.328";
-window.CAMPING_APP_BUILD = "mi-abbaye-uplands-le-chance-creek";
-window.CAMPING_DATA_VERSION = "v23.1.328";
-window.CAMPING_DATA_BUILD = "mi-abbaye-uplands-le-chance-creek";
-window.CAMPING_VERSION = "v23.1.328";
+window.CAMPING_APP_VERSION = "v23.1.329";
+window.CAMPING_APP_BUILD = "mi-baraga-campground-duplicates-and-rustic-details";
+window.CAMPING_DATA_VERSION = "v23.1.329";
+window.CAMPING_DATA_BUILD = "mi-baraga-campground-duplicates-and-rustic-details";
+window.CAMPING_VERSION = "v23.1.329";
 window.CAMPING_BUILD = {
-  version: "v23.1.328",
-  build: "mi-abbaye-uplands-le-chance-creek",
-  dataVersion: "v23.1.328",
-  dataBuild: "mi-abbaye-uplands-le-chance-creek",
+  version: "v23.1.329",
+  build: "mi-baraga-campground-duplicates-and-rustic-details",
+  dataVersion: "v23.1.329",
+  dataBuild: "mi-baraga-campground-duplicates-and-rustic-details",
   released: "2026-12-18",
-  label: "Map Abbaye forestry uplands and Le Chance Creek camping"
+  label: "Reconcile Baraga legacy points and campground details"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

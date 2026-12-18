@@ -3073,3 +3073,145 @@
 };
   for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
 })();
+
+
+/* v23.1.329: merge Witz duplicate into stable ID and honor the existing bridge rejection. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const facts={
+  "s1018": {
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "layer": "private",
+    "rawCategory": "Private",
+    "categoryLabel": "Private Campgrounds",
+    "layerLabel": "Private Campgrounds",
+    "subtype": "private paid campground",
+    "owner": "Private operator",
+    "siteForm": "campground",
+    "costIsFree": false,
+    "exactCampsiteLocation": false,
+    "verificationStatus": "verified-license-paid-public-visitor-campground",
+    "verificationDate": "2026-12-18",
+    "dataCorrectionDate": "2026-12-18",
+    "dataCorrectionVersion": "v23.1.329",
+    "id": "s1018",
+    "name": "Witz Marina Campground",
+    "lat": 46.886687,
+    "lng": -88.210481,
+    "description": "Paid campground at Witz Marina near Skanee. The camping area is distinct from the marina basin, ramp and any township strips.",
+    "access": "12793 Witz Road, Skanee. Follow designated campground access around the basin; confirm site, vehicle fit and seasonal conditions.",
+    "amenities": "County lists 50 campsites; waterways guide notes tent camping and restrooms. Check current hookups and services independently.",
+    "cost": "Paid; confirm current fees and availability. No winter access implied.",
+    "costNeedsReview": true,
+    "website": "https://www.michiganwatertrails.org/location.asp?aid=310&ait=av",
+    "sourceUrl": "https://www.baragacountytourism.org/attractions",
+    "sourceName": "Arvon Township, Baraga visitor inventory, aerial and EGLE CG-1096",
+    "sourceUrls": [
+      "https://arvontownship.org/township-businesses/",
+      "https://www.baragacountytourism.org/attractions",
+      "https://www.michiganwatertrails.org/location.asp?aid=310&ait=av"
+    ],
+    "locationPrecision": "Representative point in the visible campground row, not a boat launch or individual pad.",
+    "supersededDuplicateId": "mi-v231311-witz-marina-campground"
+  },
+  "s606": {
+    "name": "Michigamme Beach Campground",
+    "layer": "rustic",
+    "subtype": "municipal rustic campground",
+    "layerLabel": "Rustic / Primitive",
+    "categoryLabel": "Rustic / Primitive",
+    "website": "https://michigammetownship.com/parks-rec/",
+    "sourceUrl": "https://michigammetownship.com/parks-rec/",
+    "sourceUrls": [
+      "https://michigammetownship.com/parks-rec/",
+      "https://michigammetownship.com/important-information/",
+      "https://michigammetownship.com/PDF/Recreation-Plan-2021-2026.pdf#page=7"
+    ],
+    "sourceName": "Michigamme Township campground rules and dated public notice",
+    "owner": "Michigamme Township",
+    "description": "Paid rustic township campground south of town, opposite the beach area. Separate from private Michigamme Shores, Van Riper State Park and the township ramp.",
+    "access": "First come, first served. Follow township directions and payment instructions. This pin is for the campground, not the swimming beach or boat ramp.",
+    "amenities": "Portable toilets when open. No hookups or dump station advertised.",
+    "showers": "No",
+    "season": "General township page lists June 1–September 30; its 2026 dated notice opened May 18 weather permitting. Confirm current-year opening.",
+    "cost": "$15/night, 15-night maximum per township.",
+    "costDisplay": "Township lists $15/night and a 15-night limit. No reservations.",
+    "costSourceName": "Michigamme Township campground rules",
+    "costSourceUrl": "https://michigammetownship.com/parks-rec/",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false
+  },
+  "s86": {
+    "website": "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/big_erics_bridge.pdf?hash=EED9B1953F28263206A35ECF97C9CDEC&rev=cf52f5acf6fb4f5390adb683d3d49aba#page=1",
+    "sourceUrl": "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/big_erics_bridge.pdf?hash=EED9B1953F28263206A35ECF97C9CDEC&rev=cf52f5acf6fb4f5390adb683d3d49aba#page=1",
+    "sourceName": "Michigan DNR site or campground map and current amenity table",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/big_erics_bridge.pdf?hash=EED9B1953F28263206A35ECF97C9CDEC&rev=cf52f5acf6fb4f5390adb683d3d49aba#page=1",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "countyRegion": "Baraga",
+    "description": "21 designated rustic campsites on the Huron River, as numbered on the official DNR campground plan. Distinct from the river-mouth dispersed area.",
+    "access": "Use the campground approach in the state map near Big Eric’s Bridge. No unofficial bridge or shoreline camping implied.",
+    "season": "DNR lists conditions as weather dependent. Check road conditions and this campground’s availability before travel.",
+    "cost": "$20/night listed by Michigan DNR.",
+    "costDisplay": "DNR amenity table lists $20/night. Pay at campground kiosk; Recreation Passport is separate.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "amenities": "No electric hookups. Vault toilets and potable hand-pump water when in service.",
+    "showers": "No",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false
+  },
+  "s88": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BigLakeUpper",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BigLakeUpper",
+    "sourceName": "Michigan DNR site or campground map and current amenity table",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/BigLakeUpper",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "countyRegion": "Baraga",
+    "description": "15 rustic first-come sites for tents and small trailers on the east shore of Big Lake. Not privately operated Big Lake in Luce County.",
+    "access": "From Covington use M-28, West Plains Road and Big Lake Road. Check local road and trail markings; the small campground ramp is separate.",
+    "season": "DNR lists conditions as weather dependent. Check road conditions and this campground’s availability before travel.",
+    "cost": "$20/night listed by Michigan DNR.",
+    "costDisplay": "DNR amenity table lists $20/night. Pay at campground kiosk; Recreation Passport is separate.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "amenities": "No electric hookups. Vault toilets and potable hand-pump water when in service.",
+    "showers": "No",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false
+  },
+  "s465": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/KingLake",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/KingLake",
+    "sourceName": "Michigan DNR site or campground map and current amenity table",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/KingLake",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "countyRegion": "Baraga",
+    "description": "Six rustic tent and small-trailer camps on north King Lake. No power hookups or reservations.",
+    "access": "DNR directs from Covington via US-141, US-41 and King Lake Road. Check current route and road conditions.",
+    "season": "DNR lists conditions as weather dependent. Check road conditions and this campground’s availability before travel.",
+    "cost": "$20/night listed by Michigan DNR.",
+    "costDisplay": "DNR amenity table lists $20/night. Pay at campground kiosk; Recreation Passport is separate.",
+    "costSourceName": "Michigan DNR state forest campground amenity table",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "amenities": "No electric hookups. Vault toilets and potable hand-pump water when in service.",
+    "showers": "No",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false
+  }
+};
+  for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
+  const omit=new Set(["mi-v231311-witz-marina-campground","s888"]);
+  window.CAMPING_STATE_DATA.MI=rows.filter(row=>!omit.has(row.id));
+})();

@@ -34751,6 +34751,28 @@ window.CAMPING_LEADS = [
     "sourceUrl": "https://keweenawbay.org/wp-content/uploads/BaragaRecPlan2023-27.pdf#page=12"
   },
   {
+    "id": "mi-lead-baraga-historic-ford-pequaming-marina-rv",
+    "state": "MI",
+    "name": "Historic Ford Ol’ Town Marina — Pequaming RV camping",
+    "countyRegion": "Baraga / Pequaming",
+    "leadType": "historical_public_overnight_terms",
+    "likelyLayer": "Private",
+    "status": "current_public_terms_unverified",
+    "priority": "Low",
+    "sourceType": "Historic county tourism and camper report, current marina-only listing",
+    "coordinate": null,
+    "coordinateConfidence": "No defensible currently available campground position; do not use marina or Ford Bungalow.",
+    "blocker": "Historic county guide and firsthand July 2019 report confirm an old five-space private RV operation. Current public listing is marina-only; no current public transient camping, rates, operation or intake verified.",
+    "nextAction": "Reopen only with operator or recent first-hand public transient overnight camping plus an identifiable camping footprint. Do not count the privately owned historic village or marina parking.",
+    "lastCheckedVersion": "v23.1.329",
+    "sourceUrl": "https://www.baragacountytourism.org/attractions",
+    "sourceUrls": [
+      "https://www.baragacountytourism.org/wp-content/uploads/2012/09/Travel-Guide.pdf#page=1",
+      "https://jeanbatchelder.blogspot.com/2019/07/",
+      "https://upheritage.nmu.edu/baraga"
+    ]
+  },
+  {
     "id": "mi-v23192-lead-mouth-of-the-huron-dispersed-legality-source-upgrade",
     "state": "MI",
     "name": "Mouth of the Huron dispersed legality/source upgrade",
