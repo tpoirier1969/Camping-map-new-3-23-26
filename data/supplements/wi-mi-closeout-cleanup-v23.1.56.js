@@ -1505,3 +1505,39 @@
   ];
   for(const row of rows)if(!list.some(x=>x.id===row.id))list.push({...checked,...row});
 })();
+
+/* v23.1.296: mapped North Country Trail overnight hiker shelters. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const faq='https://northcountrytrail.org/files/chapters/pwc/PWC-FAQ-Dec-2025.pdf#page=6';
+  const gps='https://northcountrytrail.org/files/chapters/pwc/PWC%20GPS%20Readings-2014.pdf';
+  const maps='https://northcountrytrail.org/maps/mi_map_series_up.pdf';
+  const checked={stateCode:'MI',stateName:'Michigan',layer:'boat-backpack',rawCategory:'Boat / Backpack',categoryLabel:'Boat / Backpack',layerLabel:'Boat / Backpack',
+    sourceFolder:'North Country Trail Peter Wolfe Chapter',owner:'North Country Trail Association — Peter Wolfe Chapter',siteForm:'backpacking shelter',
+    subtype:'walk-in hiker shelter',website:faq,sourceName:'Maintaining NCTA chapter location and overnight shelter guide',cost:'No fee listed; first come, no reservations.',
+    costDisplay:'No fee listed; no reservations.',costSourceUrl:faq,exactCampsiteLocation:false,season:'Check current trail conditions and closures; no road or winter parking guarantee.',
+    verificationStatus:'verified-maintaining-trail-chapter-shelter',verificationDate:'2026-12-18',dataCorrectionDate:'2026-12-18',dataCorrectionVersion:'v23.1.296'};
+  const rows=[
+    {id:'mi-v231296-old-victoria-nct-shelter',name:'Old Victoria North Country Trail Shelter',lat:46.70436,lng:-89.22758,
+      sourceUrl:gps+'#page=8',sourceUrls:[faq,gps,'https://northcountrytrail.org/files/chapters/pwc/PWC_16-32_May2026.pdf#page=2'],
+      description:'Four-bunk screened overnight shelter for North Country Trail hikers, northeast of the historic Old Victoria village. The historic buildings are not the camping site.',
+      access:'Walk in on the NCT northeast of the restoration, on the signed trail. No drive-in or permission to overnight in the village parking lot.',
+      amenities:'No power, privy or potable water. Bring water or treat water from a confirmed source; do not count on the seasonal pipe.',
+      locationPrecision:'Approximate shelter position published by the maintaining chapter, not the village or parking lot.'},
+    {id:'mi-v231296-oren-krumm-nct-shelter',name:'Oren Krumm North Country Trail Shelter',lat:46.580131,lng:-88.60031,
+      sourceUrl:gps+'#page=15',sourceUrls:[faq,gps+'#page=15',maps+'#page=26'],
+      description:'Four-bunk screened overnight shelter for North Country Trail hikers overlooking the Sturgeon River near Tibbetts Falls. Not a vehicle campsite or the similarly named trail in Keweenaw County.',
+      access:'Walk in via the signed NCT spur. The chapter describes the shelter as about 1.8 trail miles west of the Plains Road parking trailhead. This is not a vehicle route or overnight parking authorization.',
+      amenities:'Rustic privy and a fire ring. No power or potable water; pack water or filter it.',
+      locationPrecision:'Maintaining chapter GPS point for the shelter itself, not the spur junction.'},
+    {id:'mi-v231296-manger-lynch-nct-shelter',name:'Matt and Luke Manger-Lynch North Country Trail Shelter',lat:46.62313,lng:-88.29086,
+      sourceUrl:gps+'#page=21',sourceUrls:[faq,gps+'#page=21',maps+'#page=30'],
+      description:'Four-bunk screened overnight shelter for North Country Trail hikers in the Summit area near the Sturgeon River headwaters. Not a drive-in campsite or a Craig Lake State Park pad.',
+      access:'Walk in on the signed NCT and its short shelter spur. Use the current trail map rather than routing to the point via logging roads.',
+      amenities:'Rustic privy. No power or potable water; bring or treat water.',
+      locationPrecision:'Maintaining chapter GPS point for the shelter, independently supported by the current trail map.'}
+  ];
+  for(const row of rows)if(!list.some(x=>x.id===row.id))list.push({...checked,...row});
+})();

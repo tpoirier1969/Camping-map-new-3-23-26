@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 862,
+    "count": 865,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.296: Map three North Country Trail overnight hiker shelters; 865 Michigan runtime rows.",
       "v23.1.295: Restore three verified eastern Chippewa camping resorts; 862 Michigan runtime rows.",
       "v23.1.294: Restore five verified Chippewa visitor campgrounds; 859 Michigan runtime rows.",
       "v23.1.293: Restore four verified Mackinac private visitor campgrounds; 854 Michigan runtime rows.",

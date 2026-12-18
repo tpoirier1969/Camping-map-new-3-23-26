@@ -8,11 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.295 restores three eastern Chippewa private campgrounds; parent `6868ac04077c3d9f3196ca934217d86959e91feb`. **862 Michigan runtime rows**, 6 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. final county-by-county proof, especially omitted camping and access.
-**Binding NEXT geographic queue:** **Mackinac/Chippewa licensed exceptions and Hiawatha/Ottawa federal mismatches → county closeout evidence**.
-**Latest integration:** Three paid private campgrounds, no inferred unrestricted access. Retired one now-resolved coordinate lead.
-**Next safe action:** Raber Bay Landing exact developed campground parcel, Water’s Edge current transient policy, separate Cedar Bay camp eligibility, and remaining Mackinac license exceptions. Continue verified boondocking areas independently.
+**Last integrated:** v23.1.296 maps three North Country Trail overnight shelters; parent `913aa43c5e8ed01b8f967a751b1509596fe91c6c`. **865 Michigan runtime rows**, 6 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. final county-by-county proof, alongside deliberate coverage of permitted nonmotor camping.
+**Binding NEXT geographic queue:** **NCT/USFS Ottawa designated camping and Mackinac/Chippewa licensed exceptions → county closeout evidence**.
+**Latest integration:** Three walk-in overnight shelters in Ontonagon and Baraga under Boat / Backpack. No road camping or exact pad added.
+**Next safe action:** Cross-check other maintaining NCT chapters for omitted overnight shelters or signed camping areas, then finish remaining identified license exceptions and federal approaches. Raber Bay and Waters Edge remain distinct pending checks.
+
+### December 18 — Ontonagon and Baraga: Peter Wolfe Chapter overnight shelter roster
+
+- The [maintaining NCT chapter guide](https://northcountrytrail.org/files/chapters/pwc/PWC-FAQ-Dec-2025.pdf#page=6) confirms all three named overnight hiker shelters, four screened bunks each, no reservations, and no power or potable water. Use no-fee-listed language rather than implying campsite bookings or guaranteed space.
+- **Old Victoria**, Ontonagon County, 46.70436, −89.22758, is the explicitly approximate shelter coordinate in the [chapter GPS log](https://northcountrytrail.org/files/chapters/pwc/PWC%20GPS%20Readings-2014.pdf), confirmed as active in the [May 2026 segment guide](https://northcountrytrail.org/files/chapters/pwc/PWC_16-32_May2026.pdf#page=2). Not the nearby historic cabins, village parking or a water point.
+- **Oren Krumm**, Baraga County, 46.580131, −88.60031, matches the named shelter coordinate (not the spur junction) on [chapter GPS p. 15](https://northcountrytrail.org/files/chapters/pwc/PWC%20GPS%20Readings-2014.pdf#page=15) and [updated NCT map p. 26](https://northcountrytrail.org/maps/mi_map_series_up.pdf#page=26). No connection to the similarly named Keweenaw County trail.
+- **Matt and Luke Manger-Lynch**, Baraga County, 46.62313, −88.29086, matches [chapter GPS p. 21](https://northcountrytrail.org/files/chapters/pwc/PWC%20GPS%20Readings-2014.pdf#page=21) and [updated map p. 30](https://northcountrytrail.org/maps/mi_map_series_up.pdf#page=30). Use the current signed hiking route, not old logging-road directions from the waypoint sheet.
+- Exact name/alias cross-check against active, pending, outline and research ledgers yielded no duplicate; nearest prior active records were 4.2–8.2 km away. Three Boat / Backpack locations; preserve road, dispersed area and county status unchanged. Revert the three rows and release metadata to undo.
 
 ### December 18 — Chippewa: three eastern visitor campgrounds
 

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.295";
-window.CAMPING_APP_BUILD = "mi-eastern-chippewa-camping-resorts";
-window.CAMPING_DATA_VERSION = "v23.1.295";
-window.CAMPING_DATA_BUILD = "mi-eastern-chippewa-camping-resorts";
-window.CAMPING_VERSION = "v23.1.295";
+window.CAMPING_APP_VERSION = "v23.1.296";
+window.CAMPING_APP_BUILD = "mi-nct-peter-wolfe-hiker-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.296";
+window.CAMPING_DATA_BUILD = "mi-nct-peter-wolfe-hiker-shelters";
+window.CAMPING_VERSION = "v23.1.296";
 window.CAMPING_BUILD = {
-  version: "v23.1.295",
-  build: "mi-eastern-chippewa-camping-resorts",
-  dataVersion: "v23.1.295",
-  dataBuild: "mi-eastern-chippewa-camping-resorts",
+  version: "v23.1.296",
+  build: "mi-nct-peter-wolfe-hiker-shelters",
+  dataVersion: "v23.1.296",
+  dataBuild: "mi-nct-peter-wolfe-hiker-shelters",
   released: "2026-12-18",
-  label: "Restore three eastern Chippewa camping resorts"
+  label: "Map three North Country Trail hiker shelters"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
