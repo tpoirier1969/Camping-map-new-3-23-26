@@ -1020,3 +1020,45 @@
     verificationStatus:'verified-current-dnr-site-mix-and-2027-rates'
   });
 })();
+
+/* v23.1.284: reconcile the entire official Isle Royale campground inventory. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const camping='https://www.nps.gov/isro/planyourvisit/camping.htm';
+  const roster='https://www.nps.gov/isro/planyourvisit/greenstone-campground-table.htm';
+  const conditions='https://www.nps.gov/isro/planyourvisit/current-conditions-at-isle-royale.htm';
+  const paddle='https://www.nps.gov/isro/planyourvisit/inland-lake-paddling-campgrounds.htm';
+  const docks='https://www.nps.gov/isro/planyourvisit/boat-in-campgrounds.htm';
+  const trail='https://www.nps.gov/isro/planyourvisit/trail-accessible-campgrounds.htm';
+  const bear='https://www.nps.gov/isro/planyourvisit/food-storage.htm';
+  const zoo='https://www.nps.gov/isro/learn/news/isle-royale-closes-tent-and-group-campsites-at-four-campgrounds.htm';
+  const paddleOnly=new Set(['wood-lake','intermediate-lake','lake-whittlesey','lake-richie-canoe']);
+  const boatIslands=new Set(['beaver-island','belle-isle','birch-island','caribou-island','grace-island','tookers-island']);
+  const dockListed=new Set(['chippewa-harbor','daisy-farm','duncan-bay','duncan-narrows','hay-bay','malone-bay','mccargoe-cove','merrit-lane','moskey-basin','rock-harbor','siskiwit-bay','three-mile','todd-harbor','washington-creek']);
+  const wolf=new Set(['three-mile','daisy-farm','moskey-basin','caribou-island']);
+  for(const r of list){
+    if(!(r.id==='s65'||r.id.startsWith('mi-v231127-isro-')))continue;
+    const key=r.id==='s65'?'beaver-island':r.id.slice('mi-v231127-isro-'.length);
+    const isPaddle=paddleOnly.has(key),isBoat=boatIslands.has(key),atWater=dockListed.has(key);
+    const sources=[camping,roster,conditions,bear,isPaddle?paddle:(isBoat||atWater)?docks:trail];
+    if(wolf.has(key))sources.push(zoo);
+    Object.assign(r,{
+      cost:'Small-party/boater camping permit has no extra charge; park entrance fee is separate.',
+      costDisplay:'NPS: overnight permit required. No separate camping charge for boaters or parties of six or fewer; park entrance fees still apply. Advance reservations and a $25 permit for camping groups of seven or more where group sites exist.',
+      costSourceName:'National Park Service overnight permits and camping fees',costSourceUrl:camping,costIsFree:false,costNeedsReview:false,costCheckedYear:2026,costCheckedDate:'2026-12-18',
+      season:'Islands closed November 1–April 15. Next general reopening April 16, 2027; check park, docks, ferry and site-specific status before travel.'+(wolf.has(key)?' This campground had tent and hammock restrictions in late 2026; check current camping limits when the park reopens.':''),
+      access:isPaddle?'This campground is accessible only by canoe or kayak on inland lakes; plan portages and check NPS routes.':isBoat?'Water access via Lake Superior only. Check the NPS dock table, approach conditions and current park notices.':atWater?'Use NPS trail and dock tables for this campground. Verify ferry or private boat access and site-specific dock rules. No drive-in vehicle access.':'Use the NPS trail map to hike in. No direct vehicle route or overnight dock indicated in the campground inventory.',
+      sourceUrls:[...new Set([r.sourceUrl,...sources].filter(Boolean))],
+      verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.284',dataCorrectionDate:'2026-12-18'
+    });
+    if(isPaddle)r.subtype='paddle-in-only national park campground';
+    if(isBoat)r.subtype='water-access-only national park campground';
+    if(key==='beaver-island')Object.assign(r,{
+      amenities:'Three shelters and no individual tent pads in the NPS table; no hookups or drive-up facilities. Follow current dock and food-storage rules.',
+      trailheads:'Washington Harbor near Windigo, on a separate island.',exactCampsiteLocation:false,
+      reviewSummary:'Shelter and permitted dock overnight option on Isle Royale, not Beaver Island in Lake Michigan.'
+    });
+  }
+})();

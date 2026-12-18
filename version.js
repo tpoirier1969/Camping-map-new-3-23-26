@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.283";
-window.CAMPING_APP_BUILD = "mi-menominee-campground-proof";
-window.CAMPING_DATA_VERSION = "v23.1.283";
-window.CAMPING_DATA_BUILD = "mi-menominee-campground-proof";
-window.CAMPING_VERSION = "v23.1.283";
+window.CAMPING_APP_VERSION = "v23.1.284";
+window.CAMPING_APP_BUILD = "mi-isle-royale-camp-access-review";
+window.CAMPING_DATA_VERSION = "v23.1.284";
+window.CAMPING_DATA_BUILD = "mi-isle-royale-camp-access-review";
+window.CAMPING_VERSION = "v23.1.284";
 window.CAMPING_BUILD = {
-  version: "v23.1.283",
-  build: "mi-menominee-campground-proof",
-  dataVersion: "v23.1.283",
-  dataBuild: "mi-menominee-campground-proof",
+  version: "v23.1.284",
+  build: "mi-isle-royale-camp-access-review",
+  dataVersion: "v23.1.284",
+  dataBuild: "mi-isle-royale-camp-access-review",
   released: "2026-12-18",
-  label: "Update Chalk Hills and Wells campground details"
+  label: "Correct access and season for all 36 Isle Royale campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

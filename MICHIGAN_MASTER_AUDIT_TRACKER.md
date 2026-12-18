@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.283 updates Chalk Hills and Wells campground details; parent `98be1790988001ed8683bf394bcc2089502d3d06`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. county-by-county source reconciliation. Menominee local inventory checked, not closed; reopen only specific leads.
-**Binding NEXT geographic queue:** **Alger high-value exception and closeout review → Menominee licensing and operator dispositions**, while remaining U.P. counties stay in scope.
-**Latest integration:** Two Menominee paid campground records now give current fees and accurate facilities. No new generic pins.
-**Next safe action:** Match the exact site cluster for Wells rustic, not the cabin or modern centroid; find original authority and scope for Alger Tyoga and compare the current drive-in pending points to mapped public roads/land if source endpoints return.
+**Last integrated:** v23.1.284 reconciles camping access and permits across all 36 Isle Royale campground records; parent `082170fae342676836a72f8a2b189a15cf7c5683`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. county and source-system closure review; no Lower Peninsula.
+**Binding NEXT geographic queue:** **Alger and Menominee exact exceptions → Keweenaw mainland/county closure standards**, preserving earlier specific blockers.
+**Latest integration:** Isle Royale campground roster complete against NPS; all 36 active records now distinguish access, fees and seasonal limits.
+**Next safe action:** Scope Isle Royale off-trail zones separately from the marked campgrounds; preserve NPS closed and private areas. Alger Tyoga's latest December board minutes do not clear the agreement/footprint blocker; move to a new specific Alger candidate rather than rereading.
+
+### December 18 — Keweenaw: present-day Isle Royale NPS campground inventory
+
+- All **36** current [NPS-named campgrounds](https://home.nps.gov/isro/planyourvisit/blind-low-vision.htm) match unique Boat / Backpack IDs, including Beaver Island s65 plus 35 NPS GIS records added previously. [Main camping page](https://www.nps.gov/isro/planyourvisit/camping.htm), [official campground table](https://www.nps.gov/isro/planyourvisit/greenstone-campground-table.htm), [inland paddle list](https://www.nps.gov/isro/planyourvisit/inland-lake-paddling-campgrounds.htm), trail and [dock list](https://www.nps.gov/isro/planyourvisit/boat-in-campgrounds.htm) distinguish route types. Updated fees and access clarity without changing names, coordinates or layers. The earlier Beaver Island drive-up amenities sentence was erroneous; three shelters and no individual tent sites, no driving. Four named inland paddle-only and six detached island records now explicitly describe their verified access limits.
+- [NPS winter conditions](https://www.nps.gov/isro/planyourvisit/current-conditions-at-isle-royale.htm) confirm islands closed November 1 through April 15 and next opening April 16, 2027. That does not imply all ferries, docks or facilities resume then. The [August 28, 2026 announcement](https://www.nps.gov/isro/learn/news/isle-royale-closes-tent-and-group-campsites-at-four-campgrounds.htm) barred tent and hammock use at four campgrounds through October 31, not permanent closure or a 2027 determination. Record the historical warning only. Camping permit no extra fee for boaters or up to six; entry fee separate. No new campsite or closure count. Revert release to remove this metadata patch only. NPS roster subtask reconciled; Keweenaw county audit remains open.
+- **Alger check:** [December 7 draft Onota board minutes](https://www.onotatownship.org/_files/ugd/bbc2e7_686cb5590bb94dacb3f4cb8750743bab.pdf?index=true) and [November 30 minutes](https://www.onotatownship.org/_files/ugd/bbc2e7_09656a2c2f3b4ae8b1e05955eeb5a42f.pdf?index=true) contain no signed Tyoga agreement, mapped footprint, or superseding operational authority. Untimed township recreation statement cannot lift the current warning. Do not repeat those sources. Sucker River exact coordinates and separate road conditions were already checked and remain pending, no newly located permission or west-pad approach.
 
 ### December 18 — Menominee local and operator source reconciliation
 
