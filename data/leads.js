@@ -1384,30 +1384,6 @@ window.CAMPING_LEADS = [
     "sourceFile": "Pasted text (3).txt"
   },
   {
-    "id": "wi-lead-cnf-robinson-lake-cluster",
-    "state": "WI",
-    "name": "Robinson Lake community cluster official/MVUM validation",
-    "countyRegion": "Forest County / CNF Robinson Lake roads",
-    "leadType": "community_source_and_official_status_rescue",
-    "likelyLayer": "Boondocking / Dispersed",
-    "status": "active_downgraded_to_pending",
-    "priority": "High",
-    "sourceType": "The Dyrt / CNF MVUM / official map",
-    "coordinate": {
-      "lat": 46.026656,
-      "lng": -88.928646
-    },
-    "coordinateConfidence": "Exact app pin; two-site cluster claimed",
-    "blocker": "Only one independently attributable camper was recovered and no official campsite designation was found.",
-    "nextAction": "Recover two additional independent reports or official campsite/MVUM proof; verify ownership and road status.",
-    "relatedActiveOrPendingRecord": "wi-forest-robinson-lake-community-reported-v23114",
-    "sourceSummary": "CNF dispersed rules allow general forest dispersed camping but require rule compliance and MVUM checks; do not use lake centers or boat landings. ([US Forest Service][1])",
-    "leadRejectedFileResult": "v23.1.124 SEVEN-WORKER RECONCILIATION",
-    "lastCheckedVersion": "v23.1.124",
-    "notes": "Active record downgraded to Needs Verification in v23.1.123.",
-    "sourceFile": "Pasted text (3).txt"
-  },
-  {
     "id": "wi-lead-cnf-himley-lake-coordinate-rescue",
     "state": "WI",
     "name": "Himley Lake individual pad / island components",
