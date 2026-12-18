@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.281";
-window.CAMPING_APP_BUILD = "mi-mccormick-backpack-area";
-window.CAMPING_DATA_VERSION = "v23.1.281";
-window.CAMPING_DATA_BUILD = "mi-mccormick-backpack-area";
-window.CAMPING_VERSION = "v23.1.281";
+window.CAMPING_APP_VERSION = "v23.1.282";
+window.CAMPING_APP_BUILD = "mi-horseshoe-mackinac-wilderness";
+window.CAMPING_DATA_VERSION = "v23.1.282";
+window.CAMPING_DATA_BUILD = "mi-horseshoe-mackinac-wilderness";
+window.CAMPING_VERSION = "v23.1.282";
 window.CAMPING_BUILD = {
-  version: "v23.1.281",
-  build: "mi-mccormick-backpack-area",
-  dataVersion: "v23.1.281",
-  dataBuild: "mi-mccormick-backpack-area",
+  version: "v23.1.282",
+  build: "mi-horseshoe-mackinac-wilderness",
+  dataVersion: "v23.1.282",
+  dataBuild: "mi-horseshoe-mackinac-wilderness",
   released: "2026-12-18",
-  label: "Add McCormick Wilderness backpack camping area reference"
+  label: "Add backpack camping areas at Horseshoe Bay and Mackinac Wilderness"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

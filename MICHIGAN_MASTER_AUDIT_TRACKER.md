@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.281 adds a McCormick Wilderness backpack camping-area reference; parent `924469c308afb33c9288cae1959a190378ea1886`. **842 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. cross-county omissions; earlier specific leads remain open.
-**Binding NEXT geographic queue:** **U.P. cross-county coverage and closure review**, preserving named blockers.
-**Latest integration:** Mapped McCormick’s documented backpack-only dispersed camping as an area reference, not a campsite.
-**Next safe action:** Reconcile additional federal wilderness systems and existing reports without repeating unavailable McCormick boundary endpoints. Continue county-specific inventory and QA; Van Riper group coordinate still exact-research only.
+**Last integrated:** v23.1.282 adds Horseshoe Bay and Mackinac Wilderness backpack camping areas; parent `962fa5017a417ff4143c0e8b48792d6506c95a45`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. cross-county omissions and closure review. Exact unresolved access leads stay open.
+**Binding NEXT geographic queue:** **Upper Peninsula county-by-county source and QA closure review**, not Lower Peninsula.
+**Latest integration:** Mapped two documented Mackinac County backpack camping areas; no campsite pads, parking-lot camping or motor access asserted.
+**Next safe action:** Screen Delirium's actual camping and access, not the neighboring state forest as a proxy. Verify exact Van Riper group location only with better source. Prioritize repeatable closure checks for nearest-to-complete Alger and next Menominee.
+
+### December 18 — Mackinac: two wilderness systems and Foley Creek distinction
+
+- **Horseshoe Bay:** [Congressional designation report](https://www.govinfo.gov/content/pkg/SERIALSET-13738_00_00-008-0206-0000/pdf/SERIALSET-13738_00_00-008-0206-0000.pdf#page=3) explicitly describes hiking and overnight camping in this wilderness. [Forest Order R910-16-10](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest) gives current dispersed limits including no camping within 50 ft of water unless otherwise posted. [Discover St. Ignace](https://stignace.com/hiking-walking/foley-creek-trail/) distinguishes the open trail and closed former Foley Creek Campground. [Published representative interior location](https://wildernessatlas.com/wilderness/horseshoe-bay-wilderness/) 45.975, −84.719 is not the lot or a beach campsite. Do not infer beach permission or use the historic developed entry.
+- **Mackinac Wilderness:** [Federal Carp River profile](https://www.fws.gov/rivers/river/carp) identifies a variety of non-motorized camping experiences and the NCT in the river corridor; [Michigan Trails guide](https://mitrails.org/trail/north-country-trail-%C2%96-mackinac-county/) directly describes primitive camping on the wilderness-crossing section. Limit to eligible land and actual forest rules, not the guide's broad “anywhere” wording. [Published interior location](https://wildernessatlas.com/wilderness/mackinac-wilderness/) 46.063, −84.842 is distinct from paid Carp River s166 and the separately regulated Pine River corridor. [Census county geometry](https://tigerweb.geo.census.gov/tigerweb/) puts both new references in Mackinac County.
+- **Delirium held:** [DNR compartment 45048](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Compartment_Map_Packets/45048_comp_info.pdf#page=1) reports hunting and dispersed camping on adjoining state land but cannot prove access or camping inside the federal wilderness. No purported campsite, outline or permission extrapolated. Seek named federal current access/activity source or scoped on-the-ground camping account. The other two systems had no matching stable point, outline or ledger name. Two additions, no other runtime or ledger edits. Revert release to undo. No county sign-off.
 
 ### December 18 — Marquette/Baraga: McCormick Wilderness
 

@@ -946,3 +946,40 @@
     verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.281',dataCorrectionDate:'2026-12-18'
   });
 })();
+
+/* v23.1.282: two Mackinac County hike-in wilderness areas, not vehicle sites. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const order='https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest';
+  const report='https://www.govinfo.gov/content/pkg/SERIALSET-13738_00_00-008-0206-0000/pdf/SERIALSET-13738_00_00-008-0206-0000.pdf#page=3';
+  const foley='https://stignace.com/hiking-walking/foley-creek-trail/';
+  const carp='https://www.fws.gov/rivers/river/carp';
+  const nct='https://mitrails.org/trail/north-country-trail-%C2%96-mackinac-county/';
+  const common={stateCode:'MI',stateName:'Michigan',layer:'boat-backpack',subtype:'hike-in dispersed wilderness camping area',siteForm:'approximate area reference',
+    rawCategory:'Boat / Backpack',categoryLabel:'Boat / Backpack',layerLabel:'Boat / Backpack',sourceFolder:'Mackinac County federal wilderness',
+    owner:'USDA Forest Service — Hiawatha National Forest',website:order,showers:'No.',
+    amenities:'No developed campsite facilities. Treat water and pack out waste.',
+    season:'Check current closures, trail/road conditions and fire restrictions. No winter vehicle access or campsite access promised.',
+    cost:'No developed campground fee listed.',costDisplay:'Dispersed camping; verify current restrictions and registrations.',costNeedsReview:true,
+    exactCampsiteLocation:false,locationPrecision:'Approximate wilderness reference; not a campsite, access point or legal boundary.',
+    reviewSummary:'Camp on eligible federal land only. Read current closures, private boundaries and forest order; stay at least 50 feet from water unless posted otherwise.',
+    verificationStatus:'verified-wilderness-backpack-camping-opportunity-area-only',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.282',dataCorrectionDate:'2026-12-18'};
+  const rows=[
+    {...common,id:'mi-v231282-horseshoe-bay-wilderness-backpack',name:'Horseshoe Bay Wilderness — backpack camping area',lat:45.975,lng:-84.719,
+      sourceUrl:report,sourceName:'Congressional wilderness report, Forest Service rules and local trail guide',
+      sourceUrls:[report,order,foley,'https://wildernessatlas.com/wilderness/horseshoe-bay-wilderness/'],
+      description:'Primitive hike-in camping on eligible Hiawatha National Forest land inland from Lake Huron. The marker references the wilderness, not a campsite or permission to camp on the beach.',
+      access:'Hike from the Foley Creek day-use trail area. No camping at the closed former Foley Creek campground or its parking lot. No vehicle route to the area marker.',
+      trailheads:'Foley Creek Trail connection to Horseshoe Bay Trail.'},
+    {...common,id:'mi-v231282-mackinac-wilderness-backpack',name:'Mackinac Wilderness — backpack camping area',lat:46.063,lng:-84.842,
+      sourceUrl:carp,sourceName:'National Wild and Scenic River information, Forest Service rules and Mackinac County trail guide',
+      sourceUrls:[carp,nct,order,'https://wildernessatlas.com/wilderness/mackinac-wilderness/'],
+      description:'Dispersed hike-in camping in eligible parts of Mackinac Wilderness, away from closed areas, wetlands, river setbacks and private inholdings. Not the developed Carp River campground or Pine River corridor.',
+      access:'Hike the North Country Trail or other signed public trails. Use a separate trailhead locator, not this interior area point. No legal motor approach or camp pad verified.',
+      trailheads:'North Country Trail and Carp River Hiking Trail.'}
+  ];
+  for(const r of rows)if(!list.some(x=>x.id===r.id))list.push(r);
+})();
