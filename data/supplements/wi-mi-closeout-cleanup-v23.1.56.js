@@ -4287,3 +4287,69 @@
 };
   for(const x of z)if(Object.hasOwn(p,x.id))Object.assign(x,p[x.id]);
 })();
+
+/* v23.1.356: Marquette operators and current posted rates. */
+(function(){
+  const x=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(x))return;
+  const p={
+  "s922": {
+    "name": "Marquette Tourist Park Campground",
+    "website": "https://marquettemi.gov/community-services/parks-and-recreation/tourist-park/",
+    "sourceUrl": "https://marquettemi.gov/community-services/parks-and-recreation/tourist-park/",
+    "sourceUrls": [
+      "https://marquettemi.gov/community-services/parks-and-recreation/tourist-park/",
+      "https://marquettemi.gov/wp-content/uploads/2026/10/Fee-Schedule-FY2027_adopted.pdf#page=30"
+    ],
+    "access": "Use the city’s campground reservation system and designated campground driveway, not the separate beach or trail parking.",
+    "cost": "$30 primitive/tent, $45 electric or $55 full hookup (2027).",
+    "costDisplay": "Published 2027 nightly rates: tent $30, electric $45, full hookup $55; $7 city reservation fee.",
+    "costCheckedYear": 2027,
+    "costCheckedDate": "2026-12-18",
+    "costSourceUrl": "https://marquettemi.gov/wp-content/uploads/2026/10/Fee-Schedule-FY2027_adopted.pdf#page=30",
+    "costNeedsReview": false
+  },
+  "s306": {
+    "website": "https://www.noquetrails.org/forestville-campground",
+    "sourceUrl": "https://www.noquetrails.org/forestville-campground",
+    "sourceName": "Noquemanon Trails Network operator",
+    "description": "Designated paid NTN rustic campground, not the Forestville Basin or a trailhead overnight parking lot.",
+    "cost": "$30/night per operator.",
+    "costDisplay": "Noquemanon Trails Network lists $30/night. Trail donations and firewood are separate.",
+    "costCheckedYear": 2026,
+    "costCheckedDate": "2026-12-18",
+    "costSourceUrl": "https://www.noquetrails.org/forestville-campground",
+    "costNeedsReview": false,
+    "access": "Use the NTN campsite page for size, check-in and booking details; do not camp in the adjacent trailhead lot."
+  },
+  "s289": {
+    "website": "https://forsythtownship.org/campground/",
+    "sourceUrl": "https://www.campspot.com/park/farquar-mesta-tourist-park-campground",
+    "sourceUrls": [
+      "https://forsythtownship.org/campground/",
+      "https://www.campspot.com/park/farquar-mesta-tourist-park-campground"
+    ],
+    "season": "Booking lists a seasonal closure October 12 through May 7; confirm the individual nightly date online.",
+    "cost": "Booking lists $30 electric or from $43 full hookup; verify tent rate separately.",
+    "costDisplay": "Published booking prices depend on facility and date; standard electric from $30 and full hookups from $43.",
+    "costCheckedYear": 2026,
+    "costCheckedDate": "2026-12-18",
+    "costSourceUrl": "https://www.campspot.com/park/farquar-mesta-tourist-park-campground",
+    "costNeedsReview": true
+  },
+  "s687": {
+    "website": "https://www.travelmarquette.com/directory/perkins-park/",
+    "sourceUrl": "https://www.travelmarquette.com/directory/perkins-park/",
+    "season": "Seasonal Big Bay county campground on Lake Independence; check county schedule and posted winter conditions.",
+    "description": "Distinct county campground, not the Lake Independence day lot, winter fishing access or an overnight boat-launch site."
+  },
+  "s191": {
+    "website": "https://chocolayrivercamping.com/overview/",
+    "sourceUrl": "https://chocolayrivercamping.com/overview/",
+    "sourceName": "Private Chocolay River RV & Campgrounds operator",
+    "description": "Paid private 75-site drive-in campground off M-28 with hookups and tent sites. Separate from river township paddle-in platforms and Ojibwa Casino RV Park.",
+    "access": "Use signed Eagles Pass Trail and the operator’s booking page. Don’t use the township launch or casino entrance."
+  }
+};
+  for(const row of x)if(Object.hasOwn(p,row.id))Object.assign(row,p[row.id]);
+})();

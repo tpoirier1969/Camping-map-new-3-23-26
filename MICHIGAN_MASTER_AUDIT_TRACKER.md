@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.355 adds Days River and completes the Delta county source pass. **897 Michigan point records and 64 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **14 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.356 adds Ojibwa Marquette and Chocolay township platforms. **898 Michigan point records and 65 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **14 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Marquette last; Delta field/road research stays open for specific new evidence**.
-**Latest integration:** Days River hike-in guide and three Delta manager-rule updates, no new exact sites.
+**Latest integration:** Paid Ojibwa RV park, two designated paddle-in platforms in one guide, and five local listing updates.
 **Next safe action:** Delta documented-source pass closed; keep named field leads open. Continue immediately to Marquette.
+
+### December 18 — Marquette: Ojibwa, Chocolay township tent platforms, and current local operators
+
+- [Tribal Ojibwa Marquette RV park](https://www.ojibwacasino.com/ojibwa-casino-marquette-rv-park), [authorized current booking and verified guest stays](https://www.campspot.com/park/ojibwa-casino-rv-park-marquette-mi) and [Chocolay recreation plan](https://chocolay.gov/wp-content/uploads/2024/12/2025-Rec-Plan-adopted-12.17.24.pdf#page=63) establish the 57 developed sites. [Georeferenced aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.2495,46.4808,-87.2400,46.4880&bboxSR=4326&imageSR=4326&f=image) verifies the distinct RV loop at 46.4837271, -87.2438792 north of casino lot, not the older free casino parking lead, host office or Ojibwa Baraga.
+- **Chocolay River Access Park:** [Adopted township plan](https://chocolay.gov/wp-content/uploads/2024/12/2025-Rec-Plan-adopted-12.17.24.pdf#page=34) names two raised platforms and parcel 52-02-203-010-00 at 137 W. Main, while [Ordinance 72](https://chocolay.gov/wp-content/uploads/2025/07/Ordinance-72-Township-Properties.pdf#page=2) forbids camping except designated campsites. Use [trail organization's paddler listing](https://hiawathawatertrail.org/campsites.html) together with township confirmation, not its offsite longitude. The town's address/plan and [mapped park parcel feature 45238](https://services9.arcgis.com/6EuFgO4fLTqfNOhu/ArcGIS/rest/services/MarquetteParcelData/FeatureServer/2/45238) show actual location; map an inset nonrouting park orientation, not pad coordinates, boat launch parking or a claim about independent current authorization. No overnight vehicles or altered boardwalk status implied.
+- Updated [Tourist Park city 2027 rates](https://marquettemi.gov/community-services/parks-and-recreation/tourist-park/), [Forestville operator $30 rate](https://www.noquetrails.org/forestville-campground), [Farquar-Metsa township](https://forsythtownship.org/campground/) and named booking, [Perkins](https://www.travelmarquette.com/directory/perkins-park/) and separate [private Chocolay River campground](https://chocolayrivercamping.com/overview/). One new paid point, one named paddle area, five listing metadata corrections, no ledger change. Marquette remaining: whole-county sourcing exceptions, verification and final U.P. sign-off.
 
 ### December 18 — Delta documented-source closeout, field leads stay open
 

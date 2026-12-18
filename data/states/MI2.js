@@ -13971,3 +13971,49 @@ window.CAMPING_STATE_DATA.MI.push(
 };
   if(!x.some(y=>y.id===row.id))x.push(row);
 })();
+
+/* v23.1.356: Ojibwa Marquette designated RV facilities, not casino parking. */
+(function(){
+  const x=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(x))return;
+  const row={
+  "id": "mi-v231356-ojibwa-casino-marquette-rv-park",
+  "name": "Ojibwa Casino Marquette RV Park",
+  "lat": 46.4837271,
+  "lng": -87.2438792,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Marquette / Chocolay",
+  "layer": "private",
+  "subtype": "private campground",
+  "rawCategory": "private campground",
+  "categoryLabel": "Private Campgrounds",
+  "layerLabel": "Private Campgrounds",
+  "siteForm": "designated tribal operator RV campground",
+  "owner": "Keweenaw Bay Indian Community",
+  "description": "Separate paid 57-site RV campground south of M-28 at 105 Acre Trail, distinct from casino parking, Ojibwa Baraga, and nearby Chocolay River RV Campground.",
+  "access": "Reserve through the campground operator or its booking service. Take Acre Trail from M-28 and follow campground signs. Not general overnight parking or free boondocking.",
+  "amenities": "Full-hookup RV sites including 14 pull-through options, potable water, bathhouse, showers and waste station.",
+  "season": "Check current dates through the operator booking page; winter site services not verified.",
+  "cost": "Paid RV camping; rates depend on dates and site type.",
+  "costDisplay": "Check the current rate at the operator-linked booking page. Older free casino parking reports describe a different use and do not apply to these developed sites.",
+  "costNeedsReview": true,
+  "costSourceUrl": "https://www.campspot.com/park/ojibwa-casino-rv-park-marquette-mi",
+  "costSourceName": "Ojibwa Marquette RV park booking",
+  "website": "https://www.ojibwacasino.com/ojibwa-casino-marquette-rv-park",
+  "sourceUrl": "https://www.campspot.com/park/ojibwa-casino-rv-park-marquette-mi",
+  "sourceName": "Tribal park and authorized booking plus township map and aerial",
+  "sourceUrls": [
+    "https://www.ojibwacasino.com/ojibwa-casino-marquette-rv-park",
+    "https://www.campspot.com/park/ojibwa-casino-rv-park-marquette-mi",
+    "https://chocolay.gov/wp-content/uploads/2024/12/2025-Rec-Plan-adopted-12.17.24.pdf#page=63",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.2495,46.4808,-87.2400,46.4880&bboxSR=4326&imageSR=4326&f=image"
+  ],
+  "locationPrecision": "Representative modern RV campground area, not an exact pad, casino parking lot or street waypoint.",
+  "exactCampsiteLocation": false,
+  "verificationDate": "2026-12-18",
+  "verificationStatus": "verified-current-reservable-tribal-campground",
+  "dataCorrectionVersion": "v23.1.356"
+};
+  if(!x.some(y=>y.id===row.id))x.push(row);
+})();
