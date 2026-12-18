@@ -13527,3 +13527,86 @@
   const keys=new Set(list.map(site=>String(site&&site.name||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()));
   additions.forEach(site=>{const key=String(site.name||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();if(!ids.has(site.id)&&!keys.has(key)){list.push(site);ids.add(site.id);keys.add(key);}});
 })();
+
+// Menominee campground inventory: v23.1.247.
+window.CAMPING_STATE_DATA.MI.push(
+{
+  "id": "mi-menominee-wells-modern-campground",
+  "name": "J.W. Wells State Park Modern Campground",
+  "lat": 45.39052,
+  "lng": -87.36486,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Menominee County / Cedar River",
+  "layer": "modern",
+  "subtype": "state park modern campground",
+  "siteForm": "designated drive-in campground",
+  "rawCategory": "Modern Campgrounds",
+  "categoryLabel": "Modern Campgrounds",
+  "layerLabel": "Modern Campgrounds",
+  "owner": "Michigan DNR",
+  "description": "Michigan DNR lists 150 sites in north and south campground loops on Green Bay. Designated paid state park campground, not a boondocking location.",
+  "website": "https://www.michigan.gov/recsearch/parks/jwwells",
+  "sourceName": "Michigan DNR listing and campground map; named campground outline and aerial",
+  "sourceUrl": "https://www.michigan.gov/recsearch/parks/jwwells",
+  "coordinateSourceUrl": "https://mapcarta.com/W985861740",
+  "exactCampsiteLocation": false,
+  "locationPrecision": "Campground-area point verified against aerial imagery, not an individual pad.",
+  "address": "N7670 Highway M-35, Cedar River, MI 49813",
+  "cost": "Paid campground. Check current rates and availability with the operator.",
+  "costNeedsReview": false,
+  "amenities": "30- or 50-amp electric at every site, toilet and shower building, sanitation station, potable water at the station and an accessible playground.",
+  "access": "Enter the state park off M-35 and follow campground signs. The pin is in the campground loops, not the day-use beach, lodge or office.",
+  "season": "Check Michigan DNR reservation inventory and current facilities before travel. Recreation Passport required for vehicle entry.",
+  "verificationStatus": "verified-campground-source-and-aerial",
+  "verificationDate": "2026-12-18",
+  "dataCorrectionFile": "data/states/MI2.js",
+  "dataCorrectionVersion": "v23.1.247",
+  "dataCorrectionDate": "2026-12-18",
+  "sourceEvidenceUrls": [
+    "https://www.michigan.gov/recsearch/parks/jwwells",
+    "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/wells_camp_map.pdf?rev=fef618fb3c514f3fbe954ad52ca83dc9",
+    "https://mapcarta.com/W985861740"
+  ],
+  "reservationUrl": "https://midnrreservations.com/"
+},
+{
+  "id": "mi-menominee-coyote-rv-campground",
+  "name": "Coyote RV Park & Campground",
+  "lat": 45.40735,
+  "lng": -87.64033,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Menominee County / Stephenson",
+  "layer": "private",
+  "subtype": "private RV and tent campground",
+  "siteForm": "designated drive-in campground",
+  "rawCategory": "Private Campgrounds",
+  "categoryLabel": "Private Campgrounds",
+  "layerLabel": "Private Campgrounds",
+  "owner": "Coyote RV Park & Campground",
+  "description": "Privately operated paid campground west of Stephenson, with RV pull-throughs and tent sites. Not boondocking.",
+  "website": "https://www.michigan.org/property/coyote-rv-park-campground",
+  "sourceName": "Pure Michigan and current campground directories; aerial",
+  "sourceUrl": "https://www.michigan.org/property/coyote-rv-park-campground",
+  "coordinateSourceUrl": "https://maps.campendium.com/us/stephenson-mi/camping-rv/coyote-rv-park-campground",
+  "exactCampsiteLocation": false,
+  "locationPrecision": "Campground-area point verified against aerial imagery, not an individual pad.",
+  "address": "W6182 County Road G-12, Stephenson, MI 49887",
+  "cost": "Paid campground. Check current rates and availability with the operator.",
+  "costNeedsReview": false,
+  "amenities": "About 50 water/electric sites; some septic hookups, dump station, bathrooms and showers.",
+  "access": "Drive in from County Road G-12. Marker moved just inside the visible campground access loop, off the county road.",
+  "season": "Check availability and current dates with the operator.",
+  "verificationStatus": "verified-campground-source-and-aerial",
+  "verificationDate": "2026-12-18",
+  "dataCorrectionFile": "data/states/MI2.js",
+  "dataCorrectionVersion": "v23.1.247",
+  "dataCorrectionDate": "2026-12-18",
+  "sourceEvidenceUrls": [
+    "https://www.michigan.org/property/coyote-rv-park-campground",
+    "https://maps.campendium.com/us/stephenson-mi/camping-rv/coyote-rv-park-campground",
+    "https://www.goodsam.com/campgrounds-rv-parks/michigan/stephenson/coyote-rv-park-and-campground/cgid-201131341"
+  ]
+}
+);

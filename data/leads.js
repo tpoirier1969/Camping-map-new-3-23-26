@@ -34843,25 +34843,6 @@ window.CAMPING_LEADS = [
     "notes": ""
   },
   {
-    "id": "mi-v23192-lead-j-w-wells-state-park-campground",
-    "state": "MI",
-    "name": "J.W. Wells State Park Campground",
-    "countyRegion": "Menominee / Cedar River / M-35",
-    "leadType": "up_public_discovery_coordinate_or_correction_rescue_v23192",
-    "likelyLayer": "Modern Campgrounds",
-    "status": "coordinate_rescue",
-    "priority": "High",
-    "sourceType": "UP public-discovery worker return",
-    "coordinate": null,
-    "coordinateConfidence": "NO HONEST ACTIVE-MAP COORDINATE ACCEPTED",
-    "blocker": "DNR proof strong, but exact campground loop coordinate not captured.",
-    "nextAction": "Acquire official/operator map, reservation map, Google/Apple/Bing map POI, OSM/Overpass point, DNR/USFS GIS, aerial-confirmed campground loop, or direct agency/operator confirmation. Do not use lake centers, park centroids, offices, boat launches, ferry docks, beaches, trailheads, or broad property centers.",
-    "relatedActiveOrPendingRecord": null,
-    "lastCheckedVersion": "v23.1.92",
-    "leadRejectedFileResult": "Added/retained as durable lead from U.P. public-discovery workers because the active import gate would not accept missing/weak/ambiguous coordinates or unresolved proof.",
-    "notes": ""
-  },
-  {
     "id": "mi-v23192-lead-island-resort-and-casino-rv-park",
     "state": "MI",
     "name": "Island Resort & Casino RV Park",
@@ -35597,25 +35578,6 @@ window.CAMPING_LEADS = [
     "lastCheckedVersion": "v23.1.115",
     "leadRejectedFileResult": "Retained from Worker 2 section C; not promoted without sufficient proof.",
     "notes": "Worker action: NEEDS VERIFICATION. Coordinate action: KEEP / VERIFY COORDINATE. Duplicate relationship: No duplicate found."
-  },
-  {
-    "id": "mi-v231115-w2-c-j-w-wells-state-park",
-    "state": "MI",
-    "name": "J.W. Wells State Park",
-    "countyRegion": "Existing Michigan active-record review",
-    "leadType": "active_record_follow_up",
-    "likelyLayer": "Modern or state park campground pending DNR amenities",
-    "status": "active_record_follow_up",
-    "priority": "High",
-    "sourceType": "Source confirms J.W. Wells has a 150-site campground/cabins; official DNR URL needs current recsearch rescue. Wikipedia",
-    "coordinate": null,
-    "coordinateConfidence": "NO NEW ACTIVE COORDINATE — retain as lead until the stated acquisition path is complete.",
-    "blocker": "Obvious DNR state park campground missing from accessible data if absent live",
-    "nextAction": "Official DNR recsearch / map coordinate",
-    "relatedActiveOrPendingRecord": "J.W. Wells State Park",
-    "lastCheckedVersion": "v23.1.115",
-    "leadRejectedFileResult": "Retained from Worker 2 section C; not promoted without sufficient proof.",
-    "notes": "Worker action: LEAD ONLY / COORDINATE RESCUE. Coordinate action: NO ACTIVE ROW FOUND. Duplicate relationship: No duplicate found in accessible package."
   },
   {
     "id": "mi-v231115-w2-c-menominee-river-state-recreation-area",

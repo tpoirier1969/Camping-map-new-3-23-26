@@ -8,12 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.246 corrects the legacy Menominee River system marker to Info / Reference. Parent `df25bbe8e50ebc51d46bc54e098e7868939fc7c0`, v23.1.245. **818 active Michigan runtime rows** (including references), 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.247 adds J.W. Wells and Coyote campgrounds in Menominee. Parent `6305944f189c0479dbc159e68f44d60849a2f554`, v23.1.246. **820 active Michigan runtime rows**, 6 pending, 2,043 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN; Delta and Alger remain OPEN for specific new evidence.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** Reclassified one Michigan cross-border guide marker as Info / Reference; did not move or remove Tod’s waypoint or count it as a Michigan canoe campsite. D-4’s 16.03-acre guide stays live.
-**Latest research check:** County booking index entries all present; Michigan DNR’s Faithorn label is Sturgeon Bend. The four canoe camps on the Wisconsin shore already have a separate Wisconsin record.
-**Next safe action:** Reconcile remaining Menominee inventory lanes; run active/public/private and no-camping disposition checks before county closure.
+**Latest integration:** Added the 150-site Wells state park campground to Modern and Coyote RV Park to Private, and retired two duplicate Wells leads. Neither is boondocking.
+**Latest research check:** Official listings and aerial-confirmed campground areas, not adjacent roads, lodges or day-use features.
+**Next safe action:** Reconcile Menominee dispersed/water/overnight corridors and remaining named leads with actual runtime inventory before closure.
+
+### December 18 — Wells and Coyote campground additions
+
+- **J.W. Wells State Park Modern Campground** (45.39052, −87.36486): [Michigan DNR](https://www.michigan.gov/recsearch/parks/jwwells) lists 150 sites in two loops, 30/50-amp hookups, toilet/shower building, potable water at the sanitation station and accessible playground. [Official campground map](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/wells_camp_map.pdf?rev=fef618fb3c514f3fbe954ad52ca83dc9) and [named campground footprint](https://mapcarta.com/W985861740) agree with aerial imagery on the campground loops east of M-35. Not a pin for any pad, beach, day-use lot or lodging. Retired both county rescue aliases for this same campground.
+- **Coyote RV Park & Campground** (45.40735, −87.64033): [Pure Michigan](https://www.michigan.org/property/coyote-rv-park-campground), [Good Sam campground listing](https://www.goodsam.com/campgrounds-rv-parks/michigan/stephenson/coyote-rv-park-and-campground/cgid-201131341) and [named locator](https://maps.campendium.com/us/stephenson-mi/camping-rv/coyote-rv-park-campground) agree on the active W6182 G-12 facility. Aerial shows the pads and access loop; placed the area pin inside the campground, not on G-12. Not related to the South Dakota Joy Ranch lead.
+- Both are paid designated drive-in campgrounds; no dispersed claim or county closure. Revert both original data records, manifest count, lead dispositions, tracker block/checkpoint and unified version together.
 
 ### December 18 — Menominee River two-state campground reconciliation
 
