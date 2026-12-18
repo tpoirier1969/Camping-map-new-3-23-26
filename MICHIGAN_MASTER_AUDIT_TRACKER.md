@@ -8,11 +8,16 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.280 adds free Boney Falls and Prickett Lake rustic campgrounds; parent `56d8173ffe48fc4ffd0b3c817db317582cf38a87`. **841 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** Marquette and U.P. cross-county omissions; earlier specific leads remain open.
-**Binding NEXT geographic queue:** **Marquette/Baraga border → U.P. cross-county coverage and closure review**.
-**Latest integration:** Two free drive-in utility-operated campgrounds, with exact operator locator and verified county.
-**Next safe action:** Add a sourced McCormick backpack camping-area reference if the official boundary file remains unavailable; confirm Van Riper group position. Continue through named county-specific gaps.
+**Last integrated:** v23.1.281 adds a McCormick Wilderness backpack camping-area reference; parent `924469c308afb33c9288cae1959a190378ea1886`. **842 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. cross-county omissions; earlier specific leads remain open.
+**Binding NEXT geographic queue:** **U.P. cross-county coverage and closure review**, preserving named blockers.
+**Latest integration:** Mapped McCormick’s documented backpack-only dispersed camping as an area reference, not a campsite.
+**Next safe action:** Reconcile additional federal wilderness systems and existing reports without repeating unavailable McCormick boundary endpoints. Continue county-specific inventory and QA; Van Riper group coordinate still exact-research only.
+
+### December 18 — Marquette/Baraga: McCormick Wilderness
+
+- [NCTA's local segment guide](https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=31) explicitly confirms dispersed camping in the federal wilderness and describes its west trailhead off CR 607. The [Forest Service incident map](https://ftp.wildfire.gov/public/incident_specific_data/eastern/michigan/2024_SummitLake_MIOTF240430/maps/McCormickWildernessTopoMap_22x34_MIOTF.pdf) and [agency acreage inventory](https://www.fs.usda.gov/land/staff/lar/LA2023/LARTable7.pdf#page=24) distinguish the legal wilderness from surrounding forest and non-federal acreage. [Separate camping accounts](https://www.reddit.com/r/canoecamping/comments/1xfaun7/mccormick_wilderness/) corroborate use. The [published interior locator](https://wildernessatlas.com/wilderness/mccormick-wilderness/) at 46.686, −88.000 is a representative area only, distinct from [western parking](https://www.outdoormichigan.org/feature/11713) at 46.64201, −88.0468.
+- Wilderness Connect's McCormick zip timed out. No inferred outline, inholding exclusion geometry, designated pad, winter vehicle access or motor camping claim. Retain a single Boat / Backpack area reference for both counties until official detailed boundary geometry is available. No duplicate active name/location. Revert release to remove the one reference. No county sign-off.
 
 ### December 18 — Marquette and Houghton: free UPPCO campground reconciliation
 

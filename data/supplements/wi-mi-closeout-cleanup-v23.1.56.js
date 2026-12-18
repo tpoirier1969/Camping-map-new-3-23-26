@@ -917,3 +917,32 @@
   ];
   for(const r of rows)if(!list.some(x=>x.id===r.id))list.push(r);
 })();
+
+/* v23.1.281: add an honestly approximate McCormick backpack-camping area reference. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const id='mi-v231281-mccormick-wilderness-backpack-area';
+  if(list.some(x=>x.id===id))return;
+  const route='https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=31';
+  const forest='https://www.fs.usda.gov/r09/ottawa';
+  const fmap='https://ftp.wildfire.gov/public/incident_specific_data/eastern/michigan/2024_SummitLake_MIOTF240430/maps/McCormickWildernessTopoMap_22x34_MIOTF.pdf';
+  const area='https://wildernessatlas.com/wilderness/mccormick-wilderness/';
+  list.push({id,name:'McCormick Wilderness — backpack camping area',stateCode:'MI',stateName:'Michigan',lat:46.686,lng:-88,
+    layer:'boat-backpack',subtype:'hike-in dispersed wilderness camping area',siteForm:'approximate area reference',
+    rawCategory:'Boat / Backpack',categoryLabel:'Boat / Backpack',layerLabel:'Boat / Backpack',sourceFolder:'Baraga and Marquette wilderness',
+    owner:'USDA Forest Service — Ottawa National Forest',website:forest,sourceUrl:route,sourceName:'North Country Trail Association and Forest Service wilderness maps',
+    sourceUrls:[route,fmap,area,'https://www.fs.usda.gov/media/228569','https://www.outdoormichigan.org/feature/11713'],
+    description:'Dispersed hike-in camping on eligible federal lands in McCormick Wilderness, spanning Baraga and Marquette counties. Approximate area marker only, not a campsite, access point, or legal boundary.',
+    access:'Navigate to the west trailhead from County Road 607 using the NCTA guide, near 46.64201, −88.0468. The marker is not drivable. Trail can be faint and unblazed; do not rely on vehicle access from the rough eastern route.',
+    amenities:'No developed camping facilities. Treat water and pack out waste.',showers:'No.',
+    trailheads:'White Deer Lake Trail and the North Country National Scenic Trail.',
+    season:'Check closures, road and water conditions, and fire and camping restrictions before departure. No winter vehicle access or trailer fit promised.',
+    cost:'No developed campground fee listed.',costDisplay:'Dispersed camping; verify any current rules or registration at the trailhead.',costNeedsReview:true,
+    exactCampsiteLocation:false,locationPrecision:'Approximate published wilderness interior marker; not a campsite, access point or legal boundary.',
+    reviewSummary:'Confirm eligible federal land, postings, ownership, setbacks, stay limits, fire restrictions and any permit requirements. Private inholdings and closed areas are excluded.',
+    verificationStatus:'verified-wilderness-backpack-camping-opportunity-area-only',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.281',dataCorrectionDate:'2026-12-18'
+  });
+})();

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.280";
-window.CAMPING_APP_BUILD = "mi-boney-and-prickett-free-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.280";
-window.CAMPING_DATA_BUILD = "mi-boney-and-prickett-free-campgrounds";
-window.CAMPING_VERSION = "v23.1.280";
+window.CAMPING_APP_VERSION = "v23.1.281";
+window.CAMPING_APP_BUILD = "mi-mccormick-backpack-area";
+window.CAMPING_DATA_VERSION = "v23.1.281";
+window.CAMPING_DATA_BUILD = "mi-mccormick-backpack-area";
+window.CAMPING_VERSION = "v23.1.281";
 window.CAMPING_BUILD = {
-  version: "v23.1.280",
-  build: "mi-boney-and-prickett-free-campgrounds",
-  dataVersion: "v23.1.280",
-  dataBuild: "mi-boney-and-prickett-free-campgrounds",
+  version: "v23.1.281",
+  build: "mi-mccormick-backpack-area",
+  dataVersion: "v23.1.281",
+  dataBuild: "mi-mccormick-backpack-area",
   released: "2026-12-18",
-  label: "Add free Boney Falls and Prickett Lake rustic campgrounds"
+  label: "Add McCormick Wilderness backpack camping area reference"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
