@@ -8,17 +8,31 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.346 adds Victoria Highlands and updates Ontonagon public campsite rules; parent `70b1af62a3c83e577cb57e21f57fce56d1468042`. **894 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **8 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.346 adds Victoria Highlands and updates Ontonagon public campsite rules; parent `70b1af62a3c83e577cb57e21f57fce56d1468042`. **894 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **9 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Ontonagon → Gogebic → Keweenaw → remaining U.P. county matrices; Delta stays open for specific new evidence**.
+**Binding NEXT geographic queue:** **Gogebic → Keweenaw → Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
 **Latest integration:** Mapped a free Victoria Highlands NCT upland area and verified three public campground rules.
-**Next safe action:** Houghton documented-source pass closed. Continue immediately to Ontonagon.
+**Next safe action:** Ontonagon documented-source pass closed. Continue immediately to Gogebic.
+
+### December 18 — Ontonagon documented-source closeout
+
+Reviewed the [county township roster](https://ontonagoncounty.org/township/), [adopted recreation inventory](https://static1.squarespace.com/static/5f5784a77a79a6713d7c703d/t/657c80209a058523339393b2/1702658090198/Ontonagon%2BCounty%2BRec%2BPlan_2023-27_FINAL.pdf#page=23), county and public operator rules, all ten current state license rows, independently named overnight sources, forest road designations and actual county geography. Twenty-five county points plus the Victoria uplands guide. One point is a seasonal/2027 closure notice, not an available campground.
+
+| County area / systems | Evidence and disposition |
+|---|---|
+| Lake Superior coast, county seat and M-64 corridor | Ontonagon Township and private River Road are separate. Hamilton’s, Union River Big Bear, Union River Outpost and Union Bay Rustic Group remain separate. Union Bay Modern stays informational and unavailable for the 2027 season. No overnight claim for day parking, municipal beach or marina. |
+| Lake Gogebic, Bergland, Carp Lake and Porcupine Mountains | County park, Bergland Township, Timbers and Hoop N Holler are distinct. The DNR state campground and Gogebic County park are separate facilities across the county line. Designated Porkies hike-in sites are not dispersed camping; Lost Creek and White Pine outposts are not launch or tower parking. The existing FR 360 listing is in Ontonagon despite its Marenisco mailing label. |
+| Greenland, Bohemia, Rockland and the NCT | Courtney Lake, the Old Victoria trail shelter and the Trap Hills backpack guide stay distinct. Victoria uplands mapped as hike-in only, with no direction into the dangerous ford or through private inholdings. Greenland’s Stenson Park and Abbott-Fox day features do not establish camping. |
+| Stannard, Haight, Matchwood, McMillan and Interior; US-45/M-28 and the flowage | Stannard remains a designated campground, not free roadside parking. Bond Falls East/West are separate operator locations under one license; no launch pin added. Robbins Pond stays separate from Bond Falls; Ontonagon River and Crowned Creek community locations keep their qualified access notes. |
+| Private-only exception | [Pure Air Paradise](https://www.hipcamp.com/en-US/land/michigan-pure-air-paradise-5x5hyxz1) advertises actual paid overnight camping, but the host releases the address after booking. Reviewable named exception; do not publish an approximate or inferred property coordinate. |
+
+Coverage is a source reconciliation, not an all-roads inspection. All ten licensed facilities match a map record or an explicitly closed campground component. The private address and unresolved motor approaches remain bounded exceptions, not reasons to repeat already exhausted countywide searches.
 
 ### December 18 — Ontonagon: Victoria Trail uplands and municipal booking corrections
 
 - [Peter Wolfe Segment 19](https://northcountrytrail.org/files/chapters/pwc/PWC_16-32_May2026.pdf#page=9) describes potential hiking camps and a mixed federal/private corridor. Intersected the signed NCT track with Ottawa surface objects 112260, 61644, 62206, 62323, 64969, 133 by the [seasonal FR 733-F segment](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22398224), excluding private inholdings, mapped water, wetland, 480 m around the ford and state/county boundary mismatches. One 86.51-acre planning subset is wholly in Ontonagon with a direct foot connection to the signed NCT, not a river-crossing or overnight parking waypoint. The [current federal rules](https://www.fs.usda.gov/r09/ottawa/recreation/camping-cabins) govern actual dispersed use. The roadway is not a designated campsite or assured overnight parking. No route via ford is recommended.
 - [Township Park](https://ontonagontownshippark.com/rates-and-rules) is first come/no advance campsite bookings other than possible same-day hold; local and nonlocal rate classes differ. [County Park](https://ontonagoncounty.org/wp-content/uploads/2026/04/Park-Rules.pdf#page=1) on Lake Gogebic requires a permit and reserves only seasonal sites. Separate them by official rules and waters. [NCTA December 2025 guide](https://northcountrytrail.org/files/chapters/pwc/PWC-FAQ-Dec-2025.pdf#page=5) and active license support Stannard campground's identity; an older 2020 closure is not current evidence of permanent closure. Current tariff/opening days remain unverified.
-- One non-routing area guide and three amended records. County pass remains underway. No geographic point or research-ledger count change.
+- One non-routing area guide and three amended records. No geographic point or research-ledger count change.
 
 ### December 18 — Houghton documented-source closeout
 
@@ -1341,7 +1355,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Oakland | LP | — | — | — | — | — | OPEN |  |
 | Oceana | LP | — | — | — | — | — | OPEN |  |
 | Ogemaw | LP | — | — | — | — | — | OPEN |  |
-| Ontonagon | UP | — | P | P | P | P | OPEN | Dec. 18: Ottawa, Porkies, Bond Falls and Crowned Creek checks; site access and wider public directory remain. |
+| Ontonagon | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.346: 25 geographic points, Victoria uplands, all ten licensed labels; access and private exceptions retained. |
 | Osceola | LP | — | — | — | — | — | OPEN |  |
 | Oscoda | LP | — | — | — | — | — | OPEN |  |
 | Otsego | LP | — | — | — | — | — | OPEN |  |
