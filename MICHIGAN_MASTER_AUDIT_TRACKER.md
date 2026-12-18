@@ -8,12 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.253 adds one designated utility-operated rustic campground, Wilderness Shores Recreation Area 3. Parent `7e4451f8bd2159c28f14ffdc625701f536fe7fda`, v23.1.252. **826 Michigan runtime rows**, 6 pending, 2,041 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** Dickinson nonmodern/access proof; Menominee OPEN with Area 1 and prior access conditions recorded. Delta and Alger OPEN for specific new evidence.
-**Binding NEXT geographic queue:** **Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; pick up outstanding Menominee evidence when available.
-**Latest integration:** One paid, four-site campground group separate from Chalk Hills Campground s183. No new boondocking or county completion.
-**Latest research check:** Utility operator rules and map confirm designated groups; Area 3 geographic match, Area 1 location still unresolved.
-**Next safe action:** Check Dickinson Stromberg and the distinct 12077 Merriman/Calumet Mine corridor. Revisit Area 1 only with clear loop/destination geometry or a first-party pin.
+**Last integrated:** v23.1.254 corrects Lake Nineteen Campsite s1074 to Boat / Backpack. Parent `aada259b68435d1a1f713c6937e2b1dc646077dd`, v23.1.253. **826 Michigan runtime rows**, 6 pending, 2,041 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** Schoolcraft access and camping-area audit underway; Dickinson and Menominee remain OPEN with exact outstanding checks; Delta and Alger OPEN for specific new evidence.
+**Binding NEXT geographic queue:** **Finish remaining Dickinson and Schoolcraft checks → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; pick up outstanding Menominee evidence when available.
+**Latest integration:** One existing Schoolcraft campsite corrected; no new point or county closure.
+**Latest research check:** Big Island Lake Wilderness designated camping confirmed. Agency boundary and shapefile identified; direct data reads timed out. Use a boundary guide rather than requiring all individual pads, with designated-sites direction.
+**Next safe action:** Check Schoolcraft independently named omissions; obtain Big Island Lake boundary when source transmission is restored. Dickinson Stromberg and 12077 Merriman/Calumet Mine remain distinct. Menominee Area 1 needs a reliable campground-group location.
+
+### December 18 — Schoolcraft: Lake Nineteen access correction and Big Island evidence
+
+- [Forest Service](https://www.fs.usda.gov/r09/hiawatha/recreation/lake-nineteen-campsites) and [Recreation.gov](https://www.recreation.gov/camping/campgrounds/273344) independently publish the same operator distinction: one designated $8 tent-only campsite on the eastern shore, reached by boat or by foot/horse via Pine Marten Run Trail. Separate west-shore launch near Ironjaw is not the campsite. No toilet or drinking water. Existing coordinate 46.1722, −86.5438 was retained as an approximate guide, spatially confirmed in Schoolcraft County; no conflation with drive-up Ironjaw. Corrected misleading drive-up listing in place from Rustic / Primitive to Boat / Backpack. Restore only the old s1074 record and associated release metadata if reversing.
+- The [July 2025 USFS wilderness map publication](https://store.avenza.com/products/hiawatha-nf-big-island-lake-wilderness-us-forest-service-r9-map) identifies twelve designated campsites, and [the agency-distributed camping map](https://content.govdelivery.com/attachments/MIDNR/2019/09/23/file_attachments/1290731/big-island-lake-wilderness.pdf) shows campsite, trail and portage symbols. Recover named wilderness polygon via Forest Service EDW or the [individual Wilderness Connect download](https://wilderness.net/GIS/Big_Island_Lake.zip). All direct geometry downloads timed out this pass. No general camping permission across the outline or exact pad positions are implied; use an area guide when geometry is recovered and keep individual points as leads. Keep open and move to independent Schoolcraft targets rather than repeating the same timeouts.
 
 ### December 18 — Menominee: Wilderness Shores Recreation Area 3
 
