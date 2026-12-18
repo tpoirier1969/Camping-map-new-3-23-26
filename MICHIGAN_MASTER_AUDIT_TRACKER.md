@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.290 corrects Government Island and Marion Lake regular loops; adds Brevoort Dam walk-in and Marion group camping; parent `d60d70ed6fd17fe5fa508d601e62eb79fa21640d`. **848 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.291 adds Fish Lake Island paddle-in camping area; parent `97cbcbc779bec9469e61cf871aab90b81bccbeee`. **849 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, especially omitted places and access.
 **Binding NEXT geographic queue:** **Hiawatha and Ottawa federal roster named mismatches → county closeout evidence**.
-**Latest integration:** Two new camping entries and two stable coordinate corrections. No extra pins for several unproven facility approaches.
-**Next safe action:** Check Salt Lake, Little Soldier and High Banks exact federal approaches; designated Noquet and Skeels area proof remains labeled unresolved because no latest physical access or camping authorization was verified at the reported locators.
+**Latest integration:** One free, nonmotor camping area corroborated; no road or site-pad claim.
+**Next safe action:** Check Salt Lake, Little Soldier, High Banks and Rock Rapids exact federal approaches before any drive-in labeling; county closeout evidence still required.
+
+### December 18 — Alger: Fish Lake Island paddle-in camping area
+
+- Federal recreation inventory [layer 0](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0), feature 5086184, lists the same named camping area open and no-fee (not enabled as a booking listing), at 46.224575, −86.638564. Feature coordinates and its legacy recorded latitude/longitude differ by about one metre. The earlier ownership and distance checks place this on the island, not at the road or launch.
+- [2012 firsthand paddle](https://coopster.org/indian-river-mi-august-2012.html) and [2016 firsthand landing and photo](https://marierust.blogspot.com/2016/07/widewaters-hiawatha-national-forest.html) corroborate a camp on the largest island. Neither is a claimed overnight by those authors; the latter observed a campsite occupied early. [Current Forest Service page](https://www.fs.usda.gov/r09/hiawatha/recreation/widewaters-campground) confirms a Fish Lake boat ramp, [federal river guidance](https://www.fws.gov/rivers/guidance/river/indian) confirms dispersed campsites, and [current forest order](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest) remains controlling.
+- Publish the named Boat / Backpack area, not a tent pad, landing pin, drive-in or winter route. The exact symbol PDF for other river waypoints remains uninspected after checking the [amended solicitation](https://sam.gov/opp/ecf02fdcd4dc4394b5357367a2bc7454/view) and [archival index](https://govtribe.com/file/government-file/c04-attachment-3-maps-dot-pdf); no other sites inferred. Prior Fish Lake lead retained and points to the mapped area; only exact landing remains unresolved. Revert only the added record and companion metadata to undo. No county complete.
 
 ### December 18 — Mackinac and Gogebic: agency camping-area positions and scopes
 

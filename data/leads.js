@@ -39374,8 +39374,8 @@ window.CAMPING_LEADS = [
     "name": "Indian River Fish Lake Island Camping Area",
     "countyRegion": "Alger County / Hiawatha National Forest",
     "leadType": "official_inventory_camp_area_access_and_footprint",
-    "likelyLayer": "Boat / Backpack only if camp and nonmotor access are verified",
-    "status": "official_camp_inventory_not_drive_in_nonmotor_camp_guide_unverified",
+    "likelyLayer": "Boat / Backpack area, not an individual pad",
+    "status": "mapped_as_paddle_in_area_precise_landing_not_verified",
     "priority": "Low for boondocking drive-in pass",
     "sourceType": "USFS Recreation Infrastructure; Census TIGER; USFS ownership and motor vehicle atlas; USGS orthophoto",
     "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/4803368",
@@ -39387,11 +39387,11 @@ window.CAMPING_LEADS = [
       "https://sam.gov/workspace/contract/opp/2e220eb6852f48429e4049742b86d9fc/view"
     ],
     "coordinate": null,
-    "coordinateConfidence": "Agency lookup guide 46.224566, -86.638558; not an accepted camping pin.",
+    "coordinateConfidence": "Agency area locator 46.224575, -86.638564; not an individual tent pad or landing.",
     "blocker": "Two independent paddlers photographed or observed the actual camp on the largest Fish Lake island in 2012 and 2016. Neither reports staying there; 2016 notes morning occupancy and a later on-foot visit. Historic island use, not proof of current pad, landing, posted permission or services. The nearest mapped motor approach is about 514 m away across or around water; this is not drive-up.",
-    "nextAction": "Obtain the readable current USFS canoe-trail map legend or current marked canoe landing and legal overnight footprint before publishing a nonmotor guide. SAM 12444526Q0039 Attachment 3 is a new locator, not an inspected or current camping authorization. Do not pin the boat launch or road.",
-    "lastCheckedDate": "2026-12-07",
-    "lastCheckedVersion": "v23.1.198"
+    "nextAction": "Area now mapped as mi-v231291-fish-lake-island-canoe-camping. Retain this lead only for a legible posted landing or campsite arrangement; no road access or overnight parking inferred.",
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.291"
   },
   {
     "id": "mi-20261206-alger-usfs-camp-area-71011",

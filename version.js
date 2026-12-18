@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.290";
-window.CAMPING_APP_BUILD = "mi-government-brevoort-and-marion";
-window.CAMPING_DATA_VERSION = "v23.1.290";
-window.CAMPING_DATA_BUILD = "mi-government-brevoort-and-marion";
-window.CAMPING_VERSION = "v23.1.290";
+window.CAMPING_APP_VERSION = "v23.1.291";
+window.CAMPING_APP_BUILD = "mi-fish-lake-island-paddle-in";
+window.CAMPING_DATA_VERSION = "v23.1.291";
+window.CAMPING_DATA_BUILD = "mi-fish-lake-island-paddle-in";
+window.CAMPING_VERSION = "v23.1.291";
 window.CAMPING_BUILD = {
-  version: "v23.1.290",
-  build: "mi-government-brevoort-and-marion",
-  dataVersion: "v23.1.290",
-  dataBuild: "mi-government-brevoort-and-marion",
+  version: "v23.1.291",
+  build: "mi-fish-lake-island-paddle-in",
+  dataVersion: "v23.1.291",
+  dataBuild: "mi-fish-lake-island-paddle-in",
   released: "2026-12-18",
-  label: "Correct Government Island and Marion Lake, add walk-in and group camping"
+  label: "Add Fish Lake Island paddle-in camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -1310,3 +1310,30 @@
     reviewSummary:'Separate paid group permit, not a second marker for the regular loops.',
     verificationStatus:'verified-federal-operator-bookable-group-campsite'});
 })();
+
+/* v23.1.291: a named paddle-in camping area, not a route or tent-pad pin. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const id='mi-v231291-fish-lake-island-canoe-camping';
+  if(list.some(x=>x.id===id))return;
+  const edw='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0';
+  const fws='https://www.fws.gov/rivers/guidance/river/indian';
+  const launch='https://www.fs.usda.gov/r09/hiawatha/recreation/widewaters-campground';
+  const order='https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest';
+  list.push({id,name:'Fish Lake Island — paddle-in camping area',lat:46.224575,lng:-86.638564,stateCode:'MI',stateName:'Michigan',
+    layer:'boat-backpack',subtype:'paddle-in backcountry tent camping',siteForm:'named federal camping area',
+    rawCategory:'Boat / Backpack',categoryLabel:'Boat / Backpack',layerLabel:'Boat / Backpack',sourceFolder:'Alger Hiawatha recreation',
+    owner:'USDA Forest Service — Hiawatha National Forest',website:fws,sourceUrl:edw,
+    sourceName:'Forest Service camping inventory feature 5086184; Wild & Scenic Rivers and independent paddling accounts',
+    sourceUrls:[edw,fws,launch,order,'https://marierust.blogspot.com/2016/07/widewaters-hiawatha-national-forest.html','https://coopster.org/indian-river-mi-august-2012.html'],
+    description:'Named primitive camping area on the largest island in Fish Lake along the Indian River canoe route. Separate from the fee campground at Widewaters. Use only the established camping area and follow current postings.',
+    access:'Paddle across the lake from a lawful launch. The Forest Service lists a Fish Lake boat ramp; check road and launch conditions first. No drive-in access, overnight parking or exact landing shown.',
+    amenities:'Primitive; no current services verified. Bring or treat water and pack out waste.',
+    season:'Check current forest postings, weather and water conditions; not a winter access recommendation.',
+    cost:'Forest Service inventory lists no camping fee.',costDisplay:'No camping fee listed for the island area.',costIsFree:true,costNeedsReview:false,costSourceUrl:edw,
+    locationPrecision:'Forest Service representative point on the island, not a landing or precise tent pad.',exactCampsiteLocation:false,
+    reviewSummary:'Two independent paddlers documented the island camp; the current agency inventory lists the named area open with no fee. No live site-condition assessment.',
+    verificationStatus:'verified-federal-camping-area-paddle-in',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.291',dataCorrectionDate:'2026-12-18'});
+})();
