@@ -3067,11 +3067,15 @@ function areaRulesHtml(site,outline){
   const rulesSourceUrl=outline.rulesSourceUrl||outline.rulesUrl||'';
   const boundary=friendlyAreaText(outline.boundaryRepresents,'General public-land/agency planning boundary.');
   const legal=friendlyAreaText(outline.officialCampingLegality||outline.rulesSummary||site.officialCampingLegality,'Camping may be allowed only where the current agency rules, maps, closures, permits, and posted signs allow it.');
+  // A specific status can coexist with an independently sourced fee/booking summary.
+  const summary=friendlyAreaText(outline.rulesSummary,'');
+  const campingDetails=summary&&!legal.toLowerCase().includes(summary.toLowerCase())?summary:'';
   const caution=friendlyAreaText(outline.caution,'This outline is not a legal campsite boundary and may include places where camping is not allowed.');
   const source=friendlyAreaText(outline.sourceName,'Official/source boundary data');
   const rules=[
     ['What this outline means',boundary],
     ['Camping status',legal],
+    ['Camping details',campingDetails],
     ['Important limitation',caution],
     ['Source',source]
   ].filter(r=>r[1]);

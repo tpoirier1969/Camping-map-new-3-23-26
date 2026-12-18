@@ -8,11 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.324 maps two no-fee Marquette County North Country Trail upland camping guides; parent `c2420de2f2dab2899e29a299944b8e2907634aee`. **898 Michigan point records and 45 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.325 shows recorded fee/reservation summaries in distinct area popups; parent `3569ddffab084df55673936a16723fdbcde1d683`. **898 Michigan point records and 45 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Two free walk-in camping guides near Lake LeVasseur and Mangum Road; no splashdown spot, boat launch, shelter or road represented as a campsite.
-**Next safe action:** Menominee unresolved access and local closure proof; targeted new Baraga and Alger evidence.
+**Latest integration:** Restored separate sourced camping details in area guides (including North Wells $20 and Rosebush $15); no data or routing changes.
+**Next safe action:** Complete the remaining Menominee public-access check for Collard and publish the county’s auditable closeout; targeted new Baraga and Alger evidence remains.
+
+### December 18 — Make recorded area fees and reservation details visible
+
+In the live v323 Wells map, the search correctly found separate modern and rustic entries and the popup showed site status, but the stored $20 and booking season were missing. The area renderer used this summary only as a fallback when an overnight status string was absent, hiding the separate fee and reservation field anywhere both were populated. Show a distinct **Camping details** row only where there is a non-duplicative summary, continuing to escape and render text safely. The non-routing warnings, existing source links, filters and map records are unchanged. Revert the small app patch and version to undo.
+
+### December 18 — Menominee River management proposals, not active campgrounds
+
+Reconciled [Michigan’s Quiver Falls Unit overnight table and 37.25 Lane concept](https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/PRD/MgtPlans-archive/MenomineeRiver_GMP.pdf?rev=8fc5f57aef664e3cb98f68cb08b99dee#page=39) with the [current Michigan recreation listing](https://www.michigan.gov/recsearch/parks/Menominee), the [Wisconsin shore camping roster](https://dnr.wisconsin.gov/topic/parks/menominee/recreation/camping) and exact current searches on the road and Quiver name. The 2017 plan lists no existing Michigan-side designated primitive or rustic camps there; the suggested campground and hike/boat access were proposals. Today's published four designated river camps are in Wisconsin, separately represented there; Michigan’s published Faithorn option is already on map as Sturgeon Bend Township. Do not use the state line, Pemene Falls overlook, landing or 37.25 Lane terminus as a Michigan campsite. Reopen on Michigan DNR confirmation of a new campground or other specifically authorized areas, not more rankings of old proposals. No changes to camp records.
 
 ### December 18 — Lake LeVasseur and Mangum/Sand River dispersed uplands, Marquette
 

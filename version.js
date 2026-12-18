@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.324";
-window.CAMPING_APP_BUILD = "mi-marquette-nct-levasseur-mangum-uplands";
-window.CAMPING_DATA_VERSION = "v23.1.324";
-window.CAMPING_DATA_BUILD = "mi-marquette-nct-levasseur-mangum-uplands";
-window.CAMPING_VERSION = "v23.1.324";
+window.CAMPING_APP_VERSION = "v23.1.325";
+window.CAMPING_APP_BUILD = "area-guide-camping-fees-and-rules";
+window.CAMPING_DATA_VERSION = "v23.1.325";
+window.CAMPING_DATA_BUILD = "area-guide-camping-fees-and-rules";
+window.CAMPING_VERSION = "v23.1.325";
 window.CAMPING_BUILD = {
-  version: "v23.1.324",
-  build: "mi-marquette-nct-levasseur-mangum-uplands",
-  dataVersion: "v23.1.324",
-  dataBuild: "mi-marquette-nct-levasseur-mangum-uplands",
+  version: "v23.1.325",
+  build: "area-guide-camping-fees-and-rules",
+  dataVersion: "v23.1.325",
+  dataBuild: "area-guide-camping-fees-and-rules",
   released: "2026-12-18",
-  label: "Map two no-fee North Country Trail upland guides"
+  label: "Show fee and reservation details in camping area popups"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
