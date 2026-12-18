@@ -3907,3 +3907,69 @@
 };
   for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
 })();
+
+/* v23.1.345: Houghton township and village primary campground operating details. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const patch={
+  "s1055": {
+    "website": "https://www.stantontownship.com/township-agate-beach.php",
+    "sourceUrl": "https://www.stantontownship.com/township-agate-beach.php",
+    "sourceName": "Stanton Township Agate Beach campground operator",
+    "cost": "$20/night; first-come, no reservations.",
+    "costDisplay": "Township charges $20/night; self-register and pay at setup. Day use is donation optional, not free camping.",
+    "costSourceUrl": "https://www.stantontownship.com/township-agate-beach.php",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "season": "Township states open year-round without plowing. Trash service May to October, depending on season.",
+    "description": "Stanton Township’s 25 rustic sites on Lake Superior, separate from the North Canal/Breakers day-use property.",
+    "access": "Use signed Agate Beach near Toivola. Select an open site and self-register using the mailbox and pipe. No driving or parking guarantee in snow.",
+    "amenities": "No hookups. Three pit toilets and hand-pump water when operational. Verify actual rig fit on unassigned sites."
+  },
+  "s1057": {
+    "website": "https://www.houghtoncountyarena.com/recreation-beach-campground.php",
+    "sourceUrl": "https://www.houghtoncountyarena.com/recreation-beach-campground.php",
+    "sourceName": "City of Hancock current campground price and reservation page",
+    "cost": "City lists $18/night tent, $28 regular, and $35 for select 50A, water, or waterfront sites.",
+    "costDisplay": "City’s posted nightly prices: $18 tents, $28 regular sites, and $35 select waterfront, water and 50A sites. Check final total for specific dates.",
+    "costSourceUrl": "https://www.houghtoncountyarena.com/recreation-beach-campground.php",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "season": "City says May 15–October 15. Reservations open at 9 a.m. on the first business day after January 1, per the current operator page.",
+    "description": "Hancock-operated wooded campground and beach across the canal from Houghton. 58 electric RV sites and 14 tent sites are distinct from free public beach access."
+  },
+  "s1060": {
+    "website": "https://www.lakelinden.net/campground.html",
+    "sourceUrl": "https://www.lakelinden.net/campground.html",
+    "sourceName": "Village of Lake Linden official campground and booking",
+    "cost": "Paid village campground; check current site dates and rates in official booking.",
+    "costDisplay": "Rates are not posted on the current village campground information page. Use its official linked booking tool rather than the older camper-reported rates.",
+    "costSourceUrl": "https://www.lakelinden.net/campground.html",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true,
+    "season": "Village page confirms campground open during the 2026 Torch Lake cleanup; the 2026 swim closure specifically applied to the beach. Check current campground booking dates and do not assume the same 2027 beach conditions.",
+    "description": "The village lists 27 water/electric sites and separate rustic sites for tents, distinct from the municipal day-use beach.",
+    "amenities": "27 sites with water and electric, rustic tent sites, and nearby restroom/pavilion facilities. No assurance about swimming while under advisories."
+  },
+  "s821": {
+    "website": "https://www.schoolcrafttownship.net/campground",
+    "sourceUrl": "https://www.schoolcrafttownship.net/campground",
+    "sourceName": "Schoolcraft Township official Big Traverse Bay campground reservation page",
+    "cost": "Paid township camping; verify posted current nightly rate at booking.",
+    "costDisplay": "Township requires an online reservation before all stays. Use its site-specific reservation link to confirm price.",
+    "costSourceUrl": "https://www.schoolcrafttownship.net/campground",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true,
+    "season": "Township’s 2027 camp-host notice gives mid-May to mid-October as the expected season. Confirm actual booking dates.",
+    "description": "Eight rustic tent sites and two rustic RV/trailer sites on Lake Superior. This is Schoolcraft Township in Houghton County, not Schoolcraft County.",
+    "access": "Reserve online before camping. Day park and boat ramp are separate uses; no overnight permission by parking at either.",
+    "amenities": "Hand pump and vault toilet, no hookups or Wi-Fi, limited cell service."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
+})();

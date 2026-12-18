@@ -8,11 +8,25 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.344 adds Marsin reserved retreat camping and verifies two Houghton campground records; parent `fb8246ffeb1db88eacb4655946304e520da652a8`. **894 Michigan point records and 55 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **7 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.345 updates four Houghton public campgrounds and closes the documented-source county review; parent `4b4699ac5d82fc4b0730a4232ac9696eddf4ac03`. **894 Michigan point records and 55 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **8 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Houghton → Ontonagon → Gogebic → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Added Houghton conditional Marsin tent camping; corrected Twin Lakes and Hart’s Trail Camp.
-**Next safe action:** Iron documented-source review closed below. Continue immediately to Houghton.
+**Binding NEXT geographic queue:** **Ontonagon → Gogebic → Keweenaw → remaining U.P. county matrices; Delta stays open for specific new evidence**.
+**Latest integration:** Verified Agate Beach, Hancock, Lake Linden and Big Traverse camping details directly with public operators.
+**Next safe action:** Houghton documented-source pass closed. Continue immediately to Ontonagon.
+
+### December 18 — Houghton documented-source closeout
+
+Screened both cities, five villages and 14 townships in the [county recreation plan and facility maps](https://www.houghtoncounty.net/docs/Recreation_Plan_2023-2028.pdf#page=23), 11 state license rows, current direct booking pages, DNR/Forest Service access and conservation sites, local commercial and firsthand reports, and current coordinate geometry. Do not mistake Lower Peninsula Houghton Lake for Houghton County, Schoolcraft Township for Schoolcraft County, or all Keweenaw Peninsula camping for Houghton.
+
+| Geography / systems | Mapped disposition |
+|---|---|
+| Houghton and Hancock, Portage Canal, Houghton RV Park, municipal beach and nearby college/park areas | Established city RV stands, Hancock campground and Keweenaw Waters clearly separate. [Hancock owner](https://www.houghtoncountyarena.com/recreation-beach-campground.php) lists 58 RV/14 tent sites and published $18–$35 rates. Free public swimming beach is not free camping. Michigan Tech public trailhead and waterfront municipal day facilities are not confirmed camping. |
+| Calumet, Laurium, Copper City, Lake Linden, Franklin, Hancock Township, Quincy, Osceola, Torch Lake and Schoolcraft townships | Hart’s private campground, village Lake Linden and Big Traverse are distinct. [Lake Linden operator](https://www.lakelinden.net/campground.html) shows 27 electric/water and tent options, with the documented 2026 EPA swim closure separate from camping. [Big Traverse township](https://www.schoolcrafttownship.net/campground) now lists eight tents and two RV sites without hookups, all prebooked. McLain State Park camping and Hancock beach stay separate. Hubbell Hideaway and Dreamland remain licensed without confirmed public booking/current campsite footprint, not implied parking. |
+| Stanton coastline, Adams/South Range, western forest roads, Redridge and Portage water reach | [Township Agate Beach](https://www.stantontownship.com/township-agate-beach.php) now lists 25 rustic sites, year-round without plowing, $20 and no power, replacing county plan's old designation suggesting power. [Current North Canal operator](https://stantontownship.com/township-north-canal-park.php) describes only day recreation, and firsthand visitor reporting shows posting against camping; do not use old county inventory's camps. Lake Perrault firsthand site remains on state-managed ground, and KLT Marsin reserved retreat and Le Chance hike/paddle have separate use rules. |
+| Chassell, Portage Township and Otter Lake/Sloughs, eastern shoreline | County and Portage Township plans describe day facilities, paddling and launches; no automatic authorization from trailheads, boat ramps, Otter Lake community grounds, or commercial forest acreage. Le Chance confirmed on trust property only, no private-road assumption for entry. |
+| Elm River, Laird, Duncan and southern Ottawa, M-26, M-38/M-28, Kenton and Prickett Lake | Twin Lakes and Emily remain separate and current; Bob Lake and Sparrow Rapids Ottawa matches checked, former Lower Dam Lake park reference is now a waterfront access, not Dickinson's namesake or presently verified Houghton campground. Prickett is a free UPPCO designated campground, identified by actual Laird coordinates rather than the Baraga reservoir centroid. Main road and wilderness trail options do not confer parking. |
+
+**QA and evidence gates:** 14 geographic points, two specific camping-area guides (Le Chance and Marsin), nine of 11 current license rows matched to visitor records, Dreamland and Hubbell separately retained as open checks on public reservation and footprint. Current positive findings were posted; old inaccurate day-use/transient assumptions not promoted. DNR and Ottawa cross-county points and the Keweenaw boundary preserved. No change to statewide point or outline counts for the four operator updates.
 
 ### December 18 — Houghton: Marsin reserved tent camping and two current campground records
 
@@ -1286,7 +1300,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Grand Traverse | LP | — | — | — | — | — | OPEN |  |
 | Gratiot | LP | — | — | — | — | — | OPEN |  |
 | Hillsdale | LP | — | — | — | — | — | OPEN |  |
-| Houghton | UP | — | P | P | P | P | OPEN | Dec. 18: Lake Perrault ownership and duplicate resolved; broader county checks remain. |
+| Houghton | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.345: 14 geographic camping points and two area guides; two specific unresolved license exceptions. |
 | Huron | LP | — | — | — | — | — | OPEN |  |
 | Ingham | LP | — | — | — | — | — | OPEN |  |
 | Ionia | LP | — | — | — | — | — | OPEN |  |

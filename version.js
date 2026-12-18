@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.344";
-window.CAMPING_APP_BUILD = "mi-houghton-marsin-reserved-tents";
-window.CAMPING_DATA_VERSION = "v23.1.344";
-window.CAMPING_DATA_BUILD = "mi-houghton-marsin-reserved-tents";
-window.CAMPING_VERSION = "v23.1.344";
+window.CAMPING_APP_VERSION = "v23.1.345";
+window.CAMPING_APP_BUILD = "mi-houghton-local-campground-operator-details";
+window.CAMPING_DATA_VERSION = "v23.1.345";
+window.CAMPING_DATA_BUILD = "mi-houghton-local-campground-operator-details";
+window.CAMPING_VERSION = "v23.1.345";
 window.CAMPING_BUILD = {
-  version: "v23.1.344",
-  build: "mi-houghton-marsin-reserved-tents",
-  dataVersion: "v23.1.344",
-  dataBuild: "mi-houghton-marsin-reserved-tents",
+  version: "v23.1.345",
+  build: "mi-houghton-local-campground-operator-details",
+  dataVersion: "v23.1.345",
+  dataBuild: "mi-houghton-local-campground-operator-details",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };
