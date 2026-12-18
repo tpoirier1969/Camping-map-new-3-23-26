@@ -3546,3 +3546,82 @@
 };
   for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
 })();
+
+/* v23.1.336: 2027 Indian Lake loops and Manistique’s separate municipal campground. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const facts={
+  "s420": {
+    "name": "Indian Lake State Park — South Unit Campground",
+    "website": "https://www.michigan.gov/recsearch/parks/indianlake",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/indianlake",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/indianlake",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "sourceName": "Michigan DNR Indian Lake facility and 2027 state park rates",
+    "description": "Indian Lake’s South Unit developed campground. Separate from the West Shore campground, several road miles away.",
+    "cost": "2027 DNR: $34/$39 modern electric; $29/$34 semi-modern, depending on service.",
+    "costDisplay": "DNR 2027 South Unit: modern electric $34 (20/30 amp) or $39 (50 amp); semi-modern $29 or $34. Recreation Passport separate.",
+    "season": "2027 DNR reservable season May 1–October 31. Modern toilets/showers listed May 15–October 14.",
+    "amenities": "20/30 or selected 50 amp electric, some water views, accessible and pull-through sites, a sanitation station, toilets/showers when in season.",
+    "costSourceName": "Michigan DNR 2027 rates and operating dates",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false
+  },
+  "s421": {
+    "website": "https://www.michigan.gov/recsearch/parks/indianlake",
+    "sourceName": "Michigan DNR West Shore feature and 2027 state park rates",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/indianlake",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/indianlake",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "description": "Indian Lake West Shore wooded semi-modern campground off CR 455, distinct from the South Unit. 20-amp service, vault toilets and water points; no modern showers in this loop.",
+    "cost": "2027 DNR: $29/night, 20-amp semi-modern electric.",
+    "costDisplay": "$29 per site per night on 2027 DNR table. Recreation Passport is separate. DNR advertises showers at the other campground for a separate fee.",
+    "season": "2027: June 7–September 3, local first come, first served. DNR calls this “walk-in only”; drive-up vehicle access to designated sites, self-register at the West contact station or South office.",
+    "access": "Travel via County Road 455 to the West Shore entrance; not the South park entrance. Follow current on-site self-registration and weather notices.",
+    "amenities": "20A electric, vault toilets, drinking fountains and jug fillers. Carry-in launch is in the associated day-use area, not a campsite.",
+    "showers": "No showers at West Shore; DNR lists $5 per shower at the South campground.",
+    "costSourceName": "Michigan DNR 2027 rates and operating dates",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false
+  },
+  "s584": {
+    "layer": "modern",
+    "layerLabel": "Modern campgrounds",
+    "categoryLabel": "Modern Campground",
+    "rawCategory": "municipal campground",
+    "owner": "City of Manistique",
+    "website": "https://manistiquelakeshorecampground.org/",
+    "sourceUrl": "https://manistiquelakeshorecampground.org/",
+    "sourceUrls": [
+      "https://manistiquelakeshorecampground.org/",
+      "https://www.campspot.com/book/manistiquelakeshorecampground",
+      "https://cms3.revize.com/revize/manistique/5%20Year%20Rec%20Plan%202025-2029.pdf#page=29"
+    ],
+    "sourceName": "City of Manistique recreation plan and campground operator",
+    "description": "City-operated Lake Michigan campground with full-hookup RV pads and a separate tent-only rustic section. This is not an Indian Lake state park unit.",
+    "cost": "Paid municipal campground; check current nightly rate in the official booking calendar.",
+    "costDisplay": "The city’s campground links to its live booking calendar for rates by site and stay. Older aggregator starting prices removed.",
+    "costSourceName": "City campground booking calendar",
+    "costSourceUrl": "https://www.campspot.com/book/manistiquelakeshorecampground",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true,
+    "season": "Operator says 2027 bookings open January 1, 2027. Check bookable dates through its current calendar.",
+    "access": "320 Traders Point, Manistique. Paid campground entrance is separate from public day-use pavilion access.",
+    "amenities": "Paved pull-through options, 50/30-amp hookups, Wi-Fi, dump station, restrooms, showers, laundry and primitive tent sites.",
+    "showers": "Yes, per primary operator.",
+    "trailheads": "Adjacent to Manistique boardwalk and Lake Michigan shoreline.",
+    "reviewSummary": "Municipal Campground on the Lake Michigan waterfront, with separate tent and RV site types."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
+})();

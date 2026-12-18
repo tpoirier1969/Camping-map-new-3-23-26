@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.335";
-window.CAMPING_APP_BUILD = "mi-schoolcraft-thunspur-national-forest";
-window.CAMPING_DATA_VERSION = "v23.1.335";
-window.CAMPING_DATA_BUILD = "mi-schoolcraft-thunspur-national-forest";
-window.CAMPING_VERSION = "v23.1.335";
+window.CAMPING_APP_VERSION = "v23.1.336";
+window.CAMPING_APP_BUILD = "mi-schoolcraft-manistique-indian-lake-details";
+window.CAMPING_DATA_VERSION = "v23.1.336";
+window.CAMPING_DATA_BUILD = "mi-schoolcraft-manistique-indian-lake-details";
+window.CAMPING_VERSION = "v23.1.336";
 window.CAMPING_BUILD = {
-  version: "v23.1.335",
-  build: "mi-schoolcraft-thunspur-national-forest",
-  dataVersion: "v23.1.335",
-  dataBuild: "mi-schoolcraft-thunspur-national-forest",
+  version: "v23.1.336",
+  build: "mi-schoolcraft-manistique-indian-lake-details",
+  dataVersion: "v23.1.336",
+  dataBuild: "mi-schoolcraft-manistique-indian-lake-details",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

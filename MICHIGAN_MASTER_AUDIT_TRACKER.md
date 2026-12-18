@@ -8,11 +8,16 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.335 adds Schoolcraft’s Thunspur dispersed camping area; parent `c0341b9dd8c4650d8c339c28238bda0dcae8aeb6`. **895 Michigan point records and 50 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **4 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.336 verifies municipal Manistique and two Indian Lake campground descriptions; parent `943138895e80d6a9ac7d99fcb5b0b1575109da66`. **895 Michigan point records and 50 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **4 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Schoolcraft → Luce → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Added two connected Thunspur upland subsets as one federal dispersed area, not as precise sites.
+**Latest integration:** Corrected Manistique’s operator and the two Indian Lake 2027 campground calendars and rates.
 **Next safe action:** Dickinson documented-source review closed below. Continue immediately to Schoolcraft and Luce.
+
+### December 18 — Schoolcraft: three campground guidance corrections
+
+- [City plan](https://cms3.revize.com/revize/manistique/5%20Year%20Rec%20Plan%202025-2029.pdf#page=29), [municipal campground](https://manistiquelakeshorecampground.org/) and [city-linked reservations](https://www.campspot.com/book/manistiquelakeshorecampground) establish Manistique Lakeshore as city-run, not a state campground. Full-hookup pads and rustic tent sites coexist. Replace generic old aggregator pricing with the official booking link; 2027 booking opens January 1. Retain the facility’s stable record and location rather than conflating the separate day-use pavilion.
+- [Current park details](https://www.michigan.gov/recsearch/parks/indianlake) and [2027 DNR operating table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) distinguish Indian Lake South’s reservable May 1–October 31 and $29–39 by service from West Shore’s $29 and June 7–September 3 local first-come days. West's state table says “walk-in only,” while the detailed official instructions explain arrival and self-registration by vehicle; do not classify West as a hike-in site. One South marker and one West marker retained; no duplicated combined complex. Corrected stale West official URL and price. No other data or marker counts changed.
 
 ### December 18 — Schoolcraft: Thunspur / FR 2613 free dispersed area near CR 437
 
