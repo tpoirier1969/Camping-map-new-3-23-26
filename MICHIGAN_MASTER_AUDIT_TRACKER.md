@@ -8,11 +8,68 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.301 corrects Leg Lake and records a named Delta lead; parent `038d9054a86c529b5a41b4715255d38e7bb179d2`. **866 Michigan runtime rows**, 4 pending, 2,041 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.302 cross-checks all 48 current Mackinac/Chippewa EGLE licenses and updates the existing D&K alias; parent `15b64b9a20a60fb00b07a8b1c5d9a1355617efd5`. **866 Michigan runtime rows**, 4 pending, 2,041 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Hiawatha named/no-fee areas and remaining Mackinac/Chippewa licenses → county closeout evidence**.
-**Latest integration:** One two-site reservation record clarified; Delta reported van stay held due to no verified legal approach.
-**Next safe action:** Check Mackinac and Chippewa remaining licensed exceptions, the Sand Lake approach, or additional legal dispersed state uplands with independent road/ownership confirmation. Do not repeatedly probe the Delta route without new evidence.
+**Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
+**Latest integration:** 48 license rows accounted for; 39 match existing map components, nine remain special-access or unresolved. One name/source update, no new pin.
+**Next safe action:** Verify Raber Bay Landing’s campground position using official parcel or operator map evidence, move on to the next U.P. county source or legal dispersed upland if the position is unavailable. Do not repeatedly probe the Delta route without new evidence.
+
+### December 18 — Mackinac and Chippewa: two complete EGLE license crosswalks
+
+The [official Michigan EGLE campground roster](https://app.powerbigov.us/view?r=eyJrIjoiZjQ1MTFlYjAtNzQ0My00ODgxLTk4MWMtYzM1ODA4OWMzNjdiIiwidCI6ImQ1ZmI3MDg3LTM3NzctNDJhZC05NjZhLTg5MmVmNDcyMjVkMSJ9), refreshed December 17 per its interface, returned **24 Mackinac and 24 Chippewa licenses**. Licenses are not evidence of ordinary public admissions; several license holders are seasonal, members-only, or operate by retreat/event registration. Reconciled **39 license rows to existing map components (18 Mackinac, 21 Chippewa)**. Remaining nine are accounted for below; neither county is closed. Numbers omit the CG- prefix.
+
+| County | EGLE license and campground | Map disposition |
+|---|---|---|
+| Mackinac | 1712 Barefoot’s | Existing seasonal-only disposition; no confirmed visitor stays. |
+| Mackinac | 1714 Camp Chick A Ga Mi | Portage Township; no ordinary visitor camping verified. Not the Presque Isle Episcopal camp. |
+| Mackinac | 1715 Castle Rock Mackinac Trail Campark | s169 |
+| Mackinac | 1716 Cedar Bay Old Mill Point | [Registered retreat/event camping](https://cedarbay.us/events/grandcamp); not a general campground. |
+| Mackinac | 1717 Cedarville RV | mi-v231293-cedarville-rv-park |
+| Mackinac | 1718 Garnet Lake | s328 |
+| Mackinac | 1719 Hiawatha Sportsmen’s Club | Private membership facility; no general visitor camping verified. |
+| Mackinac | 1720 D&K | s556 Log Cabin Resort; corroborated by the [Curtis chamber entry](https://www.curtismi.com/index.php?page=Where_To_Stay). No second pin. |
+| Mackinac | 1723 Lakeshore RV | s524 |
+| Mackinac | 1725 Loon’s Point | s564 |
+| Mackinac | 1727 Michigan Vacation Village | Historical public listing; current transient operation and exact Diller Road entrance not verified. |
+| Mackinac | 1728 Byce’s | mi-v231293-byces-michihistrigan-campground |
+| Mackinac | 1729 Moose Lodge 999 | Lodge RV use indicated; no current general visitor eligibility verified. |
+| Mackinac | 1730 Reddmann’s Sleepy Hollow | mi-v231293-reddmanns-sleepy-hollow |
+| Mackinac | 1731 St. Ignace KOA | mi-st-ignace-mackinac-island-koa-holiday |
+| Mackinac | 1732 Tiki | s915 |
+| Mackinac | 2322 Straits State Park | s883 and s884; [one campground, three DNR loops](https://www.michigan.gov/recsearch/parks/straits), two inherited geographic references. Check loop positions before deciding how to represent them. Count as one license. |
+| Mackinac | 2448 Big Knob | s87 |
+| Mackinac | 2449 Black River | s98 |
+| Mackinac | 2450 Hog Island Point | s399 |
+| Mackinac | 2451 Little Brevort Lake North | s541 |
+| Mackinac | 2453 Milakokia | s609 |
+| Mackinac | 2454 South Manistique | s862 |
+| Mackinac | 3007 Island View | mi-v231293-island-view-camp-rv-park |
+| Chippewa | 1278 Aune Osborn | s33 |
+| Chippewa | 1279 Cedar Bay Mariners’ Cove | [20 sites for retreat guests](https://cedarbay.us/about/facilities/mariners-cove); distinct from Old Mill Point; no standing non-event campground terms found. |
+| Chippewa | 1282 Clear Lake Dafter | mi-v231294-clear-lake-dafter-campground |
+| Chippewa | 1283 Dan’s Resort | mi-v231294-dans-resort-campground |
+| Chippewa | 1284 Drummond Township | s926 |
+| Chippewa | 1287 Glen Gough | mi-v231294-glen-gough-township-campground |
+| Chippewa | 1288 H&H | mi-v231115-drummond-island-yacht-haven-h-h-resort-campground |
+| Chippewa | 1290 Kinross East | mi-v231294-kinross-rv-park-east |
+| Chippewa | 1291 Kinross West | mi-v231294-kinross-rv-park-west |
+| Chippewa | 1292 Glen’s Cove | mi-v231295-glens-cove-campground |
+| Chippewa | 1294 Raber Bay Landing | [Current operator](https://www.raberbaylanding.com/lodging) explicitly offers paid visitor camping at 26816 S Raber Bay Drive. Current state visitor listing agrees. Verify entrance or campground centroid in cadastral/aerial map before publishing. Nearby cabin/launch locator is not adequate. |
+| Chippewa | 1295 Drummond Trailhead | mi-v231295-drummond-trailhead-campground |
+| Chippewa | 1297 Paradise Point | mi-v231295-paradise-point-rv-park |
+| Chippewa | 1298 Sherman Park | mi-v231276-sherman-park-campground |
+| Chippewa | 1299 Soo Locks | mi-v231277-soo-locks-campground |
+| Chippewa | 1301 Trout Lake Township | s937 |
+| Chippewa | 1303 Water’s Edge | Current license, old public listings only; no recent operator statement or independently documented transient stay. Not Glen’s Cove. |
+| Chippewa | 1304 Drummond RV Park / Wa-Wen | s254 |
+| Chippewa | 2293 Brimley | s135 |
+| Chippewa | 2294 Tahquamenon | s569, s901, s902, s903; existing park camping components, separately managed wilderness bookings not counted as another license. |
+| Chippewa | 2386 Andrus | s18 |
+| Chippewa | 2387 DeTour | s244 |
+| Chippewa | 2388 Lime Island | mi-v231115-lime-island-state-recreation-area-tent-platform-camping |
+| Chippewa | 2389 Munuscong | s625 |
+
+In-place D&K alias correction only. No new marker is inferred from the license list. Reverse only the s556 alias/source change and tracker entry to undo. Further county clearance requires public-land, community, access, cleanup and other district/county sources; unresolved items and route blockers remain open.
 
 ### December 18 — Leg Lake reservation proof and a Delta firsthand overnight lead
 

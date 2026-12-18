@@ -1700,3 +1700,15 @@
     reviewSummary:'Two separate road approaches, capacities and winter restrictions verified. Do not treat the FR 2438 facilities as free dispersed camping.',
     verificationStatus:'verified-current-two-federal-reservation-sites',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.301',dataCorrectionDate:'2026-12-18'});
 })();
+
+(function(){
+  const row=window.CAMPING_STATE_DATA?.MI?.find(r=>r.id==='s556');
+  if(!row)return;
+  const chamber='https://www.curtismi.com/index.php?page=Where_To_Stay';
+  Object.assign(row,{
+    alternateNames:[...new Set([...(row.alternateNames||[]),'D&K Campground'])],
+    description:'Private resort campground on Big Manistique Lake in Curtis with campsites and cabins. Also listed as D&K in the state campground-license roster (CG-1720).',
+    sourceName:'Curtis Area Chamber of Commerce and Michigan EGLE campground licensing roster',
+    sourceUrl:chamber,sourceUrls:[row.website,chamber],
+    dataCorrectionVersion:'v23.1.302',dataCorrectionDate:'2026-12-18'});
+})();

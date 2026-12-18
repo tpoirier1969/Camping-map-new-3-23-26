@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.301";
-window.CAMPING_APP_BUILD = "mi-leg-lake-campground-approaches";
-window.CAMPING_DATA_VERSION = "v23.1.301";
-window.CAMPING_DATA_BUILD = "mi-leg-lake-campground-approaches";
-window.CAMPING_VERSION = "v23.1.301";
+window.CAMPING_APP_VERSION = "v23.1.302";
+window.CAMPING_APP_BUILD = "mi-mackinac-chippewa-license-crosswalk";
+window.CAMPING_DATA_VERSION = "v23.1.302";
+window.CAMPING_DATA_BUILD = "mi-mackinac-chippewa-license-crosswalk";
+window.CAMPING_VERSION = "v23.1.302";
 window.CAMPING_BUILD = {
-  version: "v23.1.301",
-  build: "mi-leg-lake-campground-approaches",
-  dataVersion: "v23.1.301",
-  dataBuild: "mi-leg-lake-campground-approaches",
+  version: "v23.1.302",
+  build: "mi-mackinac-chippewa-license-crosswalk",
+  dataVersion: "v23.1.302",
+  dataBuild: "mi-mackinac-chippewa-license-crosswalk",
   released: "2026-12-18",
-  label: "Correct Leg Lake campsite access and reservations"
+  label: "Reconcile Mackinac and Chippewa campground licenses"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
