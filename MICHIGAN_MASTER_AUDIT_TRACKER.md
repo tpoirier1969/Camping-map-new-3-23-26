@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.268 adds two verified Porcupine Mountains rustic destinations; parent `6550a1a98b7b25ed661021d5fcf485e3b324534c`. **832 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Ontonagon and Gogebic (state parks, local sites and dispersed access). Earlier counties remain OPEN.
-**Binding NEXT geographic queue:** **Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with exact earlier blockers preserved.
-**Latest integration:** White Pine Rustic Outpost and the separate Union Bay Rustic Group Camp, two paid campground areas.
-**Next safe action:** Continue the Ontonagon/Gogebic roster and missed rustic/boondocking sites; check Crowned Creek legal motor approach or rotate to Gogebic if sources cannot resolve it.
+**Last integrated:** v23.1.269 confirms Bond Falls public camping and adds Eddy Park; parent `794d5ee5377fd81ffbf43340248d17ecea51340e`. **833 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Gogebic now leads; Ontonagon remains open for exact access and roster follow-up. Earlier counties remain OPEN.
+**Binding NEXT geographic queue:** **Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with specific earlier blockers preserved.
+**Latest integration:** Bond Falls East and West updated in place and the missing Eddy Park campground mapped in Wakefield.
+**Next safe action:** Review Gogebic's unsupported Bobcat s117, preserve the separate official Bobcat Lake s118, and look for omitted lawful rustic and dispersed camping. Keep Crowned Creek community-only until road legality is established.
+
+### December 18 — Ontonagon and Gogebic: Bond Falls and Sunday Lake
+
+- [UPPCO’s July 2026 update](https://www.uppco.com/news-releases/discover-uppcos-hidden-gems-three-free-waterfront-campgrounds/) confirms 48 free sites total at Bond Falls, May 10–October 15 in its latest schedule, and a 14-night annual limit. [UPPCO’s posted brochure](https://www.uppco.com/wp-content/uploads/Bond-Falls-brochure_web.pdf) documents designated E and W sites, permit registration and road layouts; use the current announcement over older conflicting dates. Its two current linked component locations match existing s1090 and s1091 within five metres, so both stable pins and coordinates are preserved. West becomes Rustic / Primitive; East remains dispersed but explicitly operator-designated only. The state waterfall lot is not either campground.
+- [City of Wakefield](https://cityofwakefieldmi.gov/play/) operates the paid Eddy Park Campground on Sunday Lake, with RV hookups, tents and bathhouse. The [adopted local recreation plan](https://cityofwakefieldmi.gov/wp-content/uploads/2025/01/Recreation-Plan-Approved.pdf#page=35) separates the campground west of the swimming beach. [Mapped campground grounds](https://www.openstreetmap.org/way/1262257659), plan and aerial visible pads agree at 46.48398, −89.94528. No current exact rates asserted from the older rate PDF; one new established destination, no second pin or boondocking claim.
+- Crowned Creek active community point: DNR recreation boundary polygon 21 lies about 1.43 km away; [Forest Service surface dataset](https://apps.fs.usda.gov/arcx/rest/services/EDW/) polygon 98 contains the pin. Separate firsthand overnight reporting and a Campendium visit support the location, but an apparent driveway not shown in the local USFS MVUM query is not legal motor access proof. DNR’s named winter road closure is within the park; do not infer that it sets the exact legal approach to this point. Keep existing record conservative; no new South Boundary Road #2 pin (one visitor expressly did not stay there).
+- Only one new map record. Release is reversible as a unit. No county sign-off.
 
 ### December 18 — Ontonagon: two omitted rustic camping options in the Porkies
 

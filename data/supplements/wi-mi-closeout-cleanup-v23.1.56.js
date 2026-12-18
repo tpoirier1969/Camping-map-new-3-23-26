@@ -290,3 +290,56 @@
     if (!list.some(row => row.id === candidate.id)) list.push(Object.assign({},shared,candidate));
   }
 })();
+
+/* v23.1.269: confirm Bond Falls camping and add Wakefield’s municipal campground. */
+(function(){
+  'use strict';
+  const list = window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if (!Array.isArray(list)) return;
+  const uppco = 'https://www.uppco.com/news-releases/discover-uppcos-hidden-gems-three-free-waterfront-campgrounds/';
+  const brochure = 'https://www.uppco.com/wp-content/uploads/Bond-Falls-brochure_web.pdf';
+  const city = 'https://cityofwakefieldmi.gov/play/';
+  const checked = {verificationDate:'2026-12-18', dataCorrectionVersion:'v23.1.269', dataCorrectionDate:'2026-12-18'};
+  for (const [id, east] of [['s1090',false],['s1091',true]]) {
+    const row = list.find(x => x.id === id);
+    if (!row) continue;
+    const label = east ? 'Boondocking / Dispersed' : 'Rustic / Primitive';
+    Object.assign(row, {
+      owner:'Upper Peninsula Power Company — public utility recreation campground',
+      layer:east ? 'boondocking' : 'rustic',
+      subtype:east ? 'designated dispersed campsites' : 'rustic campground',
+      rawCategory:label, categoryLabel:label, layerLabel:label, sourceFolder:'UPPCO public recreation campgrounds', trailheads:'Use the operator’s map for the adjacent boat access and separate waterfall day-use area.', siteForm:east ? 'operator-designated dispersed campsites' : 'designated rustic campground',
+      description:east ? 'Free, scattered designated sites on the east side of Bond Falls Flowage. The utility operates this campground for public recreation; this is not unrestricted dispersed camping.' : 'Free, designated drive-in rustic camping in the traditional west-side campground at Bond Falls Flowage.',
+      website:uppco, sourceUrl:uppco, sourceName:'Upper Peninsula Power Company — current campground announcement',
+      sourceUrls:[uppco,brochure,'https://www.michigan.gov/recsearch/parks/bondfalls'],
+      access:east ? 'Use the operator’s east-side map and only signed E sites. Access varies by site; do not assume every spot accepts a tow rig. Register with the park manager.' : 'Use the operator’s west-side directions and the designated W sites. Register with the park manager.',
+      amenities:'Basic rustic services; fire rings, picnic tables and vault toilets. No hookups or showers. Check water and access for the specific site.',
+      showers:'No', costIsFree:true, cost:'Free; register for a permit.', costDisplay:'Free; register for a permit. UPPCO’s current published limit is 14 nights per year.',
+      costSourceName:'Upper Peninsula Power Company', costSourceUrl:uppco,
+      costCheckedDate:'2026-12-18', costCheckedYear:2026, costNeedsReview:false,
+      season:'Operator’s latest published season: May 10–October 15. Confirm opening and gate status before travel.',
+      reviewSummary:east ? 'Scattered rustic camping in designated spots, not open camping throughout the flowage.' : 'Traditional free rustic campground, not the state waterfall day-use area.',
+      locationPrecision:'Representative campground-area pin matching the operator’s component map/directions.', exactCampsiteLocation:false,
+      coordinateConfidence:'High for area, verified against the operator’s linked locator for this side of the flowage.',
+      verificationStatus:'verified-current-operator-free-camping', ...checked
+    });
+  }
+  const id='mi-v231269-eddy-park-sunday-lake-campground';
+  if (!list.some(x=>x.id===id)) list.push({
+    id, name:'Eddy Park Campground — Sunday Lake', lat:46.48398, lng:-89.94528,
+    stateCode:'MI', stateName:'Michigan', layer:'modern', subtype:'modern campground',
+    categoryLabel:'Modern Campgrounds', layerLabel:'Modern Campgrounds', rawCategory:'modern campground',
+    siteForm:'designated municipal campground', owner:'City of Wakefield',
+    website:city, sourceUrl:city, sourceName:'City of Wakefield — Eddy Park campground',
+    sourceUrls:[city,'https://cityofwakefieldmi.gov/wp-content/uploads/2025/01/Recreation-Plan-Approved.pdf#page=35','https://www.openstreetmap.org/way/1262257659'],
+    description:'Paid city campground on Sunday Lake in Wakefield; RV full hookups and tent camping. Separate from the adjacent beach and day-use park.',
+    access:'From Eddy Park Road, use the signed campground west of the swimming beach. Reserve through the city.',
+    amenities:'Full hookups on RV sites, plus showers and restrooms. Walk to the municipal beach.', showers:'Yes',
+    cost:'Paid; confirm current city rates.', costDisplay:'Paid municipal campground. Use the city’s campground rates link for current prices.',
+    costNeedsReview:true, costSourceName:'City of Wakefield campground rates', costSourceUrl:city,
+    season:'Seasonal operation; dates depend on weather and the current city schedule.',
+    locationPrecision:'Representative developed campground area, not the adjacent launch or beach.',
+    coordinateConfidence:'City property plan and mapped site boundary match visible developed pads.',
+    exactCampsiteLocation:false, verificationStatus:'verified-municipal-campground-and-site-area', ...checked
+  });
+})();
