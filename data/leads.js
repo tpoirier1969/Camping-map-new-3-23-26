@@ -38085,25 +38085,6 @@ window.CAMPING_LEADS = [
     "notes": "Do not use a unit centroid."
   },
   {
-    "id": "wi-lead-cnf-fanny-lake-five-sites",
-    "name": "Fanny Lake Campsites 1–5",
-    "countyRegion": "Forest / Jones Springs / FR 2938",
-    "leadType": "coordinate_status_or_geometry_rescue",
-    "likelyLayer": "Boat / Backpack",
-    "status": "official_walkin_component_geometry_followup",
-    "priority": "High",
-    "sourceType": "Worker 1–3 official/community research return",
-    "coordinate": null,
-    "coordinateConfidence": "Exact app pin where supplied; otherwise no honest point",
-    "blocker": "Five official walk-in shore campsites are supported near FR 2938 parking, but no honest individual point or subsite geometry was returned.",
-    "nextAction": "Query Recreation Site layer 0 and related subsite relationship for FANNY/JONES SPRING/managing organization 91304; otherwise obtain a georeferenced Jones Spring map and digitize all five pads.",
-    "relatedActiveOrPendingRecord": null,
-    "notes": "Wrong layer for drive-in boondocking; parking is not a campsite.",
-    "state": "WI",
-    "lastCheckedVersion": "v23.1.124",
-    "leadRejectedFileResult": "v23.1.124 SEVEN-WORKER RECONCILIATION"
-  },
-  {
     "id": "wi-lead-cnf-oconto-river-fishing-trail-three-sites",
     "name": "Oconto River Fishing Trail Campsites 1–3",
     "countyRegion": "Oconto / Bagley Rapids area",
