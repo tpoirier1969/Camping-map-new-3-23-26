@@ -13484,8 +13484,8 @@ window.CAMPING_REJECTED = [
     "rejectedAsLayer": "Lead ledger candidate",
     "rejectionType": "MERGE / REMOVE DUPLICATE",
     "sourceSummary": "Duplicate Indian Lake RV Resort lead",
-    "relatedActiveOrPendingRecord": "mi-v23192-lead-indian-lake-rv-resort-and-campground",
-    "lastCheckedVersion": "v23.1.116",
+    "relatedActiveOrPendingRecord": "mi-v231255-schoolcraft-indian-lake-rv-resort",
+    "lastCheckedVersion": "v23.1.255",
     "notes": "Retired from data/leads.js during Michigan Bulldog closeout. ",
     "sourceUrl": ""
   },

@@ -8,12 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.254 corrects Lake Nineteen Campsite s1074 to Boat / Backpack. Parent `aada259b68435d1a1f713c6937e2b1dc646077dd`, v23.1.253. **826 Michigan runtime rows**, 6 pending, 2,041 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** Schoolcraft access and camping-area audit underway; Dickinson and Menominee remain OPEN with exact outstanding checks; Delta and Alger OPEN for specific new evidence.
+**Last integrated:** v23.1.255 adds four source-backed private campgrounds in Schoolcraft. Parent `d47530a002fa6c508a59f5f9c367de7a295f2031`, v23.1.254. **830 Michigan runtime rows**, 6 pending, 2,040 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** Schoolcraft access and camping-area audit underway. Dickinson and Menominee remain OPEN; Delta and Alger OPEN for specific new evidence.
 **Binding NEXT geographic queue:** **Finish remaining Dickinson and Schoolcraft checks → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; pick up outstanding Menominee evidence when available.
-**Latest integration:** One existing Schoolcraft campsite corrected; no new point or county closure.
-**Latest research check:** Big Island Lake Wilderness designated camping confirmed. Agency boundary and shapefile identified; direct data reads timed out. Use a boundary guide rather than requiring all individual pads, with designated-sites direction.
-**Next safe action:** Check Schoolcraft independently named omissions; obtain Big Island Lake boundary when source transmission is restored. Dickinson Stromberg and 12077 Merriman/Calumet Mine remain distinct. Menominee Area 1 needs a reliable campground-group location.
+**Latest integration:** Four different paid campgrounds. Existing sites, area outlines and boondocking pins unchanged.
+**Latest research check:** Operator sites and independent campground locators matched. Big Island Lake Wilderness is designated camping; still needs boundary geometry for the planned outline.
+**Next safe action:** Prioritize Schoolcraft nonmodern opportunities and the remaining Dickinson access checks. Verify newly named Jack Pine and other public leads against runtime IDs. Reopen Menominee Area 1 when campground-group geometry is found.
+
+### December 18 — Schoolcraft: four campground property guides
+
+- [Campfire Shores](https://campfireshores.com/) opened in 2025 ([county development announcement](https://www.discoverschoolcraft.com/post/campfire-shores-celebrates-grand-opening-in-manistique)). [Tourism listing](https://www.visitmanistique.com/camp.shtml) documents five primitive and 22 RV sites; [named property locator](https://camplore.co/us/mi/campfire-shores) gives approximately 45.96445, −86.21075. It is not a new free campsite.
+- [Indian Lake RV Resort](https://www.campmanistique.com/) and its [reservation product](https://resnexus.com/resnexus/reservations/book/74796C6C-65C8-4FED-86B6-E456CA03F48B) confirm a separate RV and tent facility from Indian Lake State Park. [Two current locators](https://thedyrt.com/camping/michigan/indian-lake-rv-resort-campground) [agree](https://camplore.co/us/mi/indian-lake-rv-resort-and-campground) at group level, about 45.94757, −86.35607. Retired only the resolved exact-name coordinate lead and repointed its rejected duplicate reference.
+- Added two distinct operator sites near Germfask: [Northland Outfitters](https://www.northlandoutfittersup.com/contact-us) at 8174 M-77 ([locator](https://thedyrt.com/camping/michigan/northland-outfitters)) and [Big Cedar](https://www.bigcedarcampground.com/index.php?page=Location) at 7936 M-77 ([locator](https://thedyrt.com/camping/michigan/big-cedar-campground-and-canoe-livery)). Current public campground listings agree at property level with [Northland Campendium](https://maps.campendium.com/us/germfask-mi/camping-rv/northland-outfitters-campground-germfask) and [Big Cedar Campendium](https://maps.campendium.com/us/germfask-mi/camping-rv/big-cedar-campground); the legacy geographic Big Cedar marker farther south was not used. The two current campground locations are over one kilometre apart. These points are not ramps, individual pads, or verified overnight parking.
+- Reversal: remove the four new IDs, restore the Indian Lake lead and duplicate reference, and restore manifest/tracker/version together. No Schoolcraft completion claim.
 
 ### December 18 — Schoolcraft: Lake Nineteen access correction and Big Island evidence
 

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.254";
-window.CAMPING_APP_BUILD = "mi-schoolcraft-lake-nineteen-boat-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.254";
-window.CAMPING_DATA_BUILD = "mi-schoolcraft-lake-nineteen-boat-backpack";
-window.CAMPING_VERSION = "v23.1.254";
+window.CAMPING_APP_VERSION = "v23.1.255";
+window.CAMPING_APP_BUILD = "mi-schoolcraft-four-private-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.255";
+window.CAMPING_DATA_BUILD = "mi-schoolcraft-four-private-campgrounds";
+window.CAMPING_VERSION = "v23.1.255";
 window.CAMPING_BUILD = {
-  version: "v23.1.254",
-  build: "mi-schoolcraft-lake-nineteen-boat-backpack",
-  dataVersion: "v23.1.254",
-  dataBuild: "mi-schoolcraft-lake-nineteen-boat-backpack",
+  version: "v23.1.255",
+  build: "mi-schoolcraft-four-private-campgrounds",
+  dataVersion: "v23.1.255",
+  dataBuild: "mi-schoolcraft-four-private-campgrounds",
   released: "2026-12-18",
-  label: "Correct Lake Nineteen Campsite to boat, hike or horse access"
+  label: "Add four verified Schoolcraft County campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
