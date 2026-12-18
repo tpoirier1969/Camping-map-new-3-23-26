@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.260 maps a 31.96-acre Danaher Plains North guide. Parent `fc3e51b9a2f1009490bf6b8d5a492e663651373b`, v23.1.259. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete; one new area outline only.
-**Current geographic lock:** Luce public area and nonmodern inventory. Dickinson, Schoolcraft, Menominee, Delta and Alger remain OPEN despite released improvements.
+**Last integrated:** v23.1.261 adds a 133.63-acre inland guide off County Road 414 in Luce. Parent `8774fa4d4a4e4dfde215dd964173ef17fcb88b1a`, v23.1.260. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete. One more area outline; no campsite marker.
+**Current geographic lock:** Luce public areas, trail camps and county roster. Earlier counties remain OPEN.
 **Binding NEXT geographic queue:** **Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** Danaher Plains North guide in a documented Luce state forest compartment.
-**Next safe action:** Luce Newberry compartment 42127 Borgstrom Road inland corridor or 42023 Rabbit Patch marine/backpacking corridor. Do not treat The Nature Conservancy's Two Hearted River Forest Reserve as camping land; operator prohibits camping. Within other natural-river corridors, exclude posted restrictions and sensitive shore segments, do not infer drive-in overnight.
+**Latest integration:** Chris Brown Lake Road guide is inland outside mapped water restrictions, not a lakeshore or drive-in campsite.
+**Next safe action:** Check Luce 42023 Rabbit Patch/NCT and the existing Tank Lake listing, then rotate to Iron. Hold 42127/Borgstrom until the route and closure checks below are resolved.
+
+### December 18 — Luce: Chris Brown Lake Road inland uplands
+
+- [Newberry compartment 42035](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Newberry/2022/new035_comp_info.pdf#page=2) documents dispersed camping and access via CR 414 and forest roads. Retained a 133.63-acre component of forest inventory stand 31 (35701) near 46.61425, −85.49926, entirely Luce; state surface inset 5 m, roads excluded by 20 m, wetlands/mapped water by 400 ft and conservation features by 100 ft. It is not in the Chris Brown Swamp/Bog feature or overlapping an existing guide. Nearest [USGS mapped stream](https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6) is about 790 m from the outline and East Branch Two Hearted River about 1,231 m, outside [DNR Order 4.27's 400-foot exclusion](https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=16). Nearest inventoried campground is Reed & Green Bridge, over five kilometres from the center.
+- County segment 676793 and state road chain 7667/29131/1849/26605/14759 are mapped public/open in the checked route data and fully on mapped state surface. Approximately 192 m of forest segment 1849 crosses mapped wetlands even though the road tread is visible on aerial. No drive-in camping, parking, rig suitability, open gates or winter access implied. A foot-scouting guide only, using legal parking and public approach.
+- **Borgstrom/CR 393:** DNR confirms activity at compartment 42127 but not a clear arrival onto stand 82. East-side approach via public 488264 has about 2,810 m of mapped wetland crossing; the closest state spur-to-road gap is about 163 m on mapped state land, while the alternative to county segment 783576 leaves mapped state land by about 22 m. Check actual access and the separate Order 4.27(7) township/section closure before any outline. Do not connect road centerlines across private gaps or use the Third Creek shore as a shortcut.
+- Reversal removes the one inland guide and rolls back tracker/version, without changing any other rows. No county completion.
 
 ### December 18 — Luce: Danaher Plains North
 

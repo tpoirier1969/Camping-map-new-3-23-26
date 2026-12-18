@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.260";
-window.CAMPING_APP_BUILD = "mi-luce-danaher-plains-north-dispersed-guide";
-window.CAMPING_DATA_VERSION = "v23.1.260";
-window.CAMPING_DATA_BUILD = "mi-luce-danaher-plains-north-dispersed-guide";
-window.CAMPING_VERSION = "v23.1.260";
+window.CAMPING_APP_VERSION = "v23.1.261";
+window.CAMPING_APP_BUILD = "mi-luce-cr414-chris-brown-road-inland-guide";
+window.CAMPING_DATA_VERSION = "v23.1.261";
+window.CAMPING_DATA_BUILD = "mi-luce-cr414-chris-brown-road-inland-guide";
+window.CAMPING_VERSION = "v23.1.261";
 window.CAMPING_BUILD = {
-  version: "v23.1.260",
-  build: "mi-luce-danaher-plains-north-dispersed-guide",
-  dataVersion: "v23.1.260",
-  dataBuild: "mi-luce-danaher-plains-north-dispersed-guide",
+  version: "v23.1.261",
+  build: "mi-luce-cr414-chris-brown-road-inland-guide",
+  dataVersion: "v23.1.261",
+  dataBuild: "mi-luce-cr414-chris-brown-road-inland-guide",
   released: "2026-12-18",
-  label: "Map Danaher Plains North dispersed camping uplands"
+  label: "Map inland camping uplands off County Road 414 in Luce"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
