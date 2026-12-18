@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.343 adds Camp Christine call-ahead campsite guidance and closes Iron documented-source review; parent `68ba15341369a450543c70abfbcd4642e71d7f4a`. **894 Michigan point records and 54 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **7 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.344 adds Marsin reserved retreat camping and verifies two Houghton campground records; parent `fb8246ffeb1db88eacb4655946304e520da652a8`. **894 Michigan point records and 55 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **7 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Houghton → Ontonagon → Gogebic → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Added the licensed Camp Christine call-ahead property guide, not a generic launch or dispersed pin.
+**Latest integration:** Added Houghton conditional Marsin tent camping; corrected Twin Lakes and Hart’s Trail Camp.
 **Next safe action:** Iron documented-source review closed below. Continue immediately to Houghton.
+
+### December 18 — Houghton: Marsin reserved tent camping and two current campground records
+
+- [Keweenaw Land Trust](https://keweenawlandtrust.org/protected-lands/marsin-nature-retreat) specifically permits tents in conjunction with scheduled use of its lakeshore retreat, not the public daytime nature area. [Operator directions](https://keweenawlandtrust.org/sites/default/files/2019-11/MarsinDrivingDirections.pdf#page=1) give 47.181323/−88.635153. Aerial matches the described cluster of retreat buildings and adjacent developed yard. Added a non-routing orientation subset around this retreat, not assumed tent pads, boat landing or trailhead parking. Use the operator’s reservation form; no individual tent rental, drop-in, parking or overnight price is inferred. Kept separate from Le Chance and other KLT properties.
+- [DNR 2027 table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) gives Twin Lakes State Park $34/$39 by amp, May 15–October 14. Confirmed the Houghton official [park facility](https://www.michigan.gov/recsearch/parks/twinlakes), not the Lower Peninsula state forest campground. [Hart’s host](https://www.hipcamp.com/en-US/land/michigan-hart-s-trail-camp-llc-7rvhlxk8) confirms three site/rental types, private booking only, and no proof that the public trail is an overnight site. Replaced its generic social link with the listing; no other property moved.
+- One new area, two corrected existing point records. No change to number of geographic point records or scope exceptions.
 
 ### December 18 — Iron documented-source county closeout
 

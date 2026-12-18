@@ -3860,3 +3860,50 @@
 };
   for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
 })();
+
+/* v23.1.344: verify Twin Lakes 2027 and Hart’s Trail Camp owner booking. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const patch={
+  "s1064": {
+    "website": "https://www.michigan.gov/recsearch/parks/twinlakes",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/twinlakes",
+    "sourceName": "Michigan DNR current Twin Lakes State Park and 2027 table",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/twinlakes",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "cost": "2027 DNR: $34 for 20/30A, $39 for 50A.",
+    "costDisplay": "2027 DNR lists Twin Lakes State Park electric campsites at $34 (20/30 amp) or $39 (50 amp). The park’s mini-cabin is booked separately. Vehicle Recreation Passport separate.",
+    "season": "2027 DNR reservations May 15–October 14; modern restrooms for the reservable season.",
+    "costSourceName": "Michigan DNR 2027 rates and operating dates",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "description": "Drive-in electric campground at Twin Lakes State Park in Houghton County. Different named state forest campground in the Lower Peninsula is not this place."
+  },
+  "s1066": {
+    "name": "Hart’s Trail Camp",
+    "website": "https://www.hipcamp.com/en-US/land/michigan-hart-s-trail-camp-llc-7rvhlxk8",
+    "sourceUrl": "https://www.hipcamp.com/en-US/land/michigan-hart-s-trail-camp-llc-7rvhlxk8",
+    "sourceUrls": [
+      "https://www.hipcamp.com/en-US/land/michigan-hart-s-trail-camp-llc-7rvhlxk8",
+      "https://www.facebook.com/HartsTrailCamp/"
+    ],
+    "sourceName": "Camp host’s active booking listing",
+    "description": "Host advertises three bookable choices: tent-only, one RV/tent option, and a parked camper rental. Private property, not public dispersed camping or the trail staging area.",
+    "cost": "Paid private camping. Check host calendar and fees for your dates.",
+    "costDisplay": "Paid private booking by category; verify the current quote and availability directly with the host.",
+    "costSourceName": "Camp host booking listing",
+    "costSourceUrl": "https://www.hipcamp.com/en-US/land/michigan-hart-s-trail-camp-llc-7rvhlxk8",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true,
+    "season": "Check host’s posted dates and current access; winter camping not confirmed.",
+    "access": "Use host-provided arrival directions after booking; site and trails are on separate pieces of the campground experience. No overnight access inferred along public Trail 17/B."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
+})();

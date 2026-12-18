@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.344: Map Houghton Marsin reserved retreat and verify two campground records; 894 Michigan points.",
       "v23.1.343: Add Camp Christine call-ahead camping context and close Iron documented sources; 894 Michigan points.",
       "v23.1.342: Add Ponozzo Road dispersed uplands, verify Deer and Ottawa campground facts; 894 Michigan points.",
       "v23.1.341: Consolidate duplicate Iron park marker and correct Pentoga official booking; 894 Michigan points.",
