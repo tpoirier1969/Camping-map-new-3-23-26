@@ -8968,3 +8968,59 @@
 };
   if(!window.CAMPING_AREA_OUTLINES.some(row=>row.id===area.id))window.CAMPING_AREA_OUTLINES.push(area);
 })();
+
+
+/* v23.1.322: delineate the detached Wells rustic cluster without exact pad pins. */
+(function(){
+  if(!Array.isArray(window.CAMPING_AREA_OUTLINES))return;
+  const area={
+  "id": "mi-menominee-wells-rustic-camping-vicinity",
+  "name": "J.W. Wells State Park — North Rustic Campsites",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Paid designated rustic camping",
+  "campingLayer": "primitive",
+  "opportunityKind": "operator-designated-camping-vicinity",
+  "status": "available",
+  "sourceName": "Michigan DNR state park maps and 2027 rates, matched to aerial imagery",
+  "sourceUrl": "https://www.michigan.gov/recsearch/parks/JWWells",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+  "sourceUrls": [
+    "https://www.michigan.gov/recsearch/parks/JWWells",
+    "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/wells_map.pdf?rev=1f08dff755d94828a1ca39dc18e45b2b",
+    "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/wells_camp_map.pdf?rev=8c0db525da1749a9a2cd9420bae09bb2",
+    "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  ],
+  "boundaryRepresents": "Approximate campground vicinity south of Washington Cabin. Not an individual campsite, a driving waypoint or a legal boundary.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Michigan DNR marks three designated rustic campsites north of the modern campground. Camp only in the assigned or signed sites.",
+  "caution": "Check with the park for specific site access, availability and equipment limits. Do not route to this dot, camp at a cabin or stop on M-35. A Recreation Passport is required for vehicle entry.",
+  "recommendedUse": "context-only",
+  "rulesSummary": "DNR lists 2027 rustic camping at $20/night. The published Wells campground reservation window is May 1 to October 31; check the individual site before travel.",
+  "rulesDetails": [
+    "The rustic cluster is distinct from the modern electric loops. The park overview marks all three near the Cedar River Trail, just south of Washington Cabin. No hookups or private cabin facilities assumed."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Approximate north rustic campsite cluster, no navigation"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -87.36181,
+            45.39849
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "dataCorrectionVersion": "v23.1.322",
+  "dataCorrectionFile": "data/area-outlines-v23.1.124.js"
+};
+  if(!window.CAMPING_AREA_OUTLINES.some(row=>row.id===area.id))window.CAMPING_AREA_OUTLINES.push(area);
+})();

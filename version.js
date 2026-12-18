@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.321";
-window.CAMPING_APP_BUILD = "mi-menominee-wilderness-shores-area-1";
-window.CAMPING_DATA_VERSION = "v23.1.321";
-window.CAMPING_DATA_BUILD = "mi-menominee-wilderness-shores-area-1";
-window.CAMPING_VERSION = "v23.1.321";
+window.CAMPING_APP_VERSION = "v23.1.322";
+window.CAMPING_APP_BUILD = "mi-menominee-wells-north-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.322";
+window.CAMPING_DATA_BUILD = "mi-menominee-wells-north-rustic";
+window.CAMPING_VERSION = "v23.1.322";
 window.CAMPING_BUILD = {
-  version: "v23.1.321",
-  build: "mi-menominee-wilderness-shores-area-1",
-  dataVersion: "v23.1.321",
-  dataBuild: "mi-menominee-wilderness-shores-area-1",
+  version: "v23.1.322",
+  build: "mi-menominee-wells-north-rustic",
+  dataVersion: "v23.1.322",
+  dataBuild: "mi-menominee-wells-north-rustic",
   released: "2026-12-18",
-  label: "Map paid Rosebush Lake Area 1 camping vicinity"
+  label: "Map detached Wells north rustic camping vicinity"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

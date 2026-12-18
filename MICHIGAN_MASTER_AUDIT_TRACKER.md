@@ -8,11 +8,15 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.321 represents Wilderness Shores Area 1 at Rosebush Lake, Menominee County; parent `5113264f09721de4a396c68a12026bb6e20f9179`. **898 Michigan point records and 42 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.322 places Wells north campground’s detached rustic cluster; parent `24f906984f9bf8778f7873e88d60a5d9887b1e85`. **898 Michigan point records and 43 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Added signed Area 1 paid camping as a precise-enough non-routing vicinity, not its boat launch, dam or bridge; four campsites confirmed, not four pins.
-**Next safe action:** Menominee Wells detached rustic campground area placement and countywide source/alias closure proof. Then work credible new sources in Baraga and Alger before repeating searches with no new evidence.
+**Latest integration:** Three paid rustic sites represented by one context-only guide, not the modern Wells loops, rental cabins or routing point.
+**Next safe action:** Menominee unresolved access and municipal/land-unit closure proof; targeted new Baraga and Alger sources.
+
+### December 18 — Wells north rustic cluster, Menominee
+
+The [DNR park overview](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/wells_map.pdf?rev=1f08dff755d94828a1ca39dc18e45b2b) shows three campsite symbols immediately south of Washington Cabin, separate from the electric campground and away from the boat harbor. The [campground layout](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/wells_camp_map.pdf?rev=8c0db525da1749a9a2cd9420bae09bb2) independently confirms three rustic sites and five cabins. The [2027 rate table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) header and Wells Campground row align $20 with the **rustic camping** column, not the cabin/modern price. Four obvious map anchors (G-12 junction, M-35 park entrance, northern shoreline corner and campground shoreline corner) were matched to [public aerials](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer); the approximate inland cluster guide at 45.39849/−87.36181 avoids the highway, lake, modern loops and entrance. No assigned campsite coordinates, drive-in route, amenities or equipment limits inferred from the symbol location. No point or ledger changes; one area guide. No county sign-off.
 
 ### December 18 — Menominee’s Wilderness Shores Area 1 vicinity recovered
 
