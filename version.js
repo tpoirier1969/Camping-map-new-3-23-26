@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.340";
-window.CAMPING_APP_BUILD = "mi-luce-county-tahquamenon-details";
-window.CAMPING_DATA_VERSION = "v23.1.340";
-window.CAMPING_DATA_BUILD = "mi-luce-county-tahquamenon-details";
-window.CAMPING_VERSION = "v23.1.340";
+window.CAMPING_APP_VERSION = "v23.1.341";
+window.CAMPING_APP_BUILD = "mi-iron-bewabic-pentoga-official-details";
+window.CAMPING_DATA_VERSION = "v23.1.341";
+window.CAMPING_DATA_BUILD = "mi-iron-bewabic-pentoga-official-details";
+window.CAMPING_VERSION = "v23.1.341";
 window.CAMPING_BUILD = {
-  version: "v23.1.340",
-  build: "mi-luce-county-tahquamenon-details",
-  dataVersion: "v23.1.340",
-  dataBuild: "mi-luce-county-tahquamenon-details",
+  version: "v23.1.341",
+  build: "mi-iron-bewabic-pentoga-official-details",
+  dataVersion: "v23.1.341",
+  dataBuild: "mi-iron-bewabic-pentoga-official-details",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

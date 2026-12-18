@@ -3752,3 +3752,62 @@
 };
   for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
 })();
+
+/* v23.1.341: consolidate Bewabic alias while keeping the verified park campground and four walk-in pads. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const facts={
+  "s76": {
+    "lat": 46.08877011,
+    "lng": -88.43360979,
+    "website": "https://www.michigan.gov/recsearch/parks/bewabic",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/bewabic",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/bewabic",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+      "https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/bewabic_camp_map.pdf?rev=f8379ef420884725913e1af996f5b466",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRRecreationSearchPointsOPENDATA/FeatureServer/0/4264"
+    ],
+    "sourceName": "Michigan DNR campground GIS feature 4264 and 2027 Bewabic rates",
+    "siteForm": "official modern campground with walk-in tent sites",
+    "locationPrecision": "Exact DNR-published campground feature 4264, a campground reference, not a particular pad.",
+    "description": "One 130-site state campground in loops A, B and C, including four non-electric walk-in rustic sites. Not a separate county campground.",
+    "cost": "2027 DNR: $27 (20/30A) or $32 (50A) modern; semi-modern $22/$27. Verify walk-in tent rate during booking.",
+    "costDisplay": "Modern 20/30A $27, modern 50A $32; semi-modern 20/30A/toilets $22, 50A $27 per DNR for 2027. No separate walk-in rate quoted; Recreation Passport separate.",
+    "season": "DNR lists 2027 May 15–October 14 reservations and open shower/toilet buildings during the reservable season.",
+    "access": "Use Bewabic State Park’s campground road from the signed park entrance. Four rustic sites require a short walk of up to 125 yards from the designated parking area; site numbers were recently changed.",
+    "amenities": "130-site DNR campground; electric and modern toilets/showers in service. Four no-power walk-in tent sites are part of the same campground. Sanitation station and paved roads.",
+    "showers": "Yes during the published operating season.",
+    "costSourceName": "Michigan DNR 2027 rates and operating dates",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "consolidatedLegacyIds": [
+      "s78"
+    ]
+  },
+  "s682": {
+    "website": "https://parks.ironmi.com/parks/camping/pentoga_park/",
+    "sourceUrl": "https://parks.ironmi.com/parks/camping/pentoga_park/",
+    "sourceUrls": [
+      "https://parks.ironmi.com/parks/camping/pentoga_park/",
+      "https://ironmi.com/pentoga-park"
+    ],
+    "sourceName": "Iron County Pentoga Park official booking and operating page",
+    "description": "Iron County’s campground on Chicagon Lake, off CR 424. Do not substitute the county fairgrounds reservation page.",
+    "cost": "Paid county campground; verify the current nightly, monthly or seasonal rate at official booking.",
+    "costDisplay": "The county directly books paid campsites; confirm the current price rather than relying on an older aggregator tariff. Monthly rate requires a 30-day reservation.",
+    "costSourceName": "Iron County park reservation system",
+    "costSourceUrl": "https://parks.ironmi.com/parks/camping/pentoga_park/",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true,
+    "season": "County reports opening the Friday before Memorial Day; verify current end date and seasonal availability with the county.",
+    "amenities": "Water and 30A hookups, no sewer hookups at sites, dump station; two shower/restroom buildings. County pages differ on site totals."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
+  window.CAMPING_STATE_DATA.MI=rows.filter(row=>row.id!=="s78");
+})();

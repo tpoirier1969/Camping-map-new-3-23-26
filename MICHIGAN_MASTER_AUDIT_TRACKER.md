@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.340 refreshes Luce County and Tahquamenon camping details and closes Luce documented-source review; parent `8696206ee17cc026fa98369ed3970a5a88121206`. **895 Michigan point records and 52 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **6 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.341 consolidates Bewabic and corrects Pentoga Park; parent `0be008bb4a2485fc77862f66b92835b617972f50`. **894 Michigan point records and 52 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **6 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Iron → Houghton → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Replaced stale Luce County booking guidance and verified the three Tahquamenon backcountry sites.
+**Latest integration:** Corrected Bewabic’s actual campground marker and Pentoga’s official booking, removed one alias.
 **Next safe action:** Luce documented-source review closed below. Continue immediately to Iron.
+
+### December 18 — Iron: Bewabic alias removed, retain all actual sites
+
+- [Michigan DNR park GIS feature 4264](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRRecreationSearchPointsOPENDATA/FeatureServer/0/4264) explicitly locates the 130-site campground at 46.08877011/−88.43360979, near the legacy misspelled alias s78 and roughly a kilometer from s76. Both prior sites lie inside the same State Park polygon; there is no separate “Bewabik” local campground. Retain s76 and correct its route position to the agency’s named campground reference. Suppress s78 in runtime, not in archival source. [Park details](https://www.michigan.gov/recsearch/parks/bewabic) and [current layout](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/bewabic_camp_map.pdf?rev=f8379ef420884725913e1af996f5b466) confirm four walk-in non-electric sites in the modern complex, and no separate walk-in campground. Since posted numbers changed, use the current park roster for exact site number. [Official 2027 table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) confirms price classes and May 15–October 14 booking.
+- [Iron County Pentoga](https://ironmi.com/pentoga-park) and [its actual reservation page](https://parks.ironmi.com/parks/camping/pentoga_park/) verify paid overnight use and access, no second Iron County fairground campground on the county booking hub, and a 30-day condition for the monthly rate. County pages give different site counts, so did not publish one as exact, and replaced the old aggregator booking link/rate promise.
+- One fewer active point, no loss of an actual camping destination. No change to other authorities, areas, pending or research ledgers. Reverse just this supplemental block to restore both previous records and positions.
 
 ### December 18 — Luce documented-source county closeout
 
