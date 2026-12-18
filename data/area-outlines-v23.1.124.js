@@ -3266,6 +3266,255 @@
   },
   "lastChecked": "2026-12-17"
 },
+{
+  "id": "mi-south-fox-road-uplands-dispersed-area",
+  "name": "South Fox Road Uplands — Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-boondocking-rule-area-outline",
+  "status": "available",
+  "sourceName": "Michigan DNR Compartment 33043 and mapped state surface rights",
+  "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2028/esc043_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest",
+  "boundaryRepresents": "Guide outline of about 26 acres of mapped state forest uplands. Mapped wetlands and waterways are excluded. Not a campsite or legal survey.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "The DNR reports dispersed camping in this forest compartment and no maintained sites. Camp only on eligible state forest land under current rules and postings.",
+  "caution": "Approach via County Road 551 and county South Fox Lane (24.5), then the mapped South Fox forest road. Do not assume Camp K Road is an alternate approach. No marked pull-off, trailer access or winter maintenance is confirmed.",
+  "rulesSummary": "Free dispersed camping on eligible state forest land; post a DNR camp registration card. No developed facilities.",
+  "rulesDetails": [
+    "Camp more than one mile from a state forest campground. Obey current signs and closures.",
+    "Stay off roads and shoulders, wet ground and adjacent private land. Check unpaved road surface and clearance before committing.",
+    "Scout within the outline only; the road is not a campsite."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Dispersed camping guide area, not a campsite"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -87.3333043,
+                45.474704
+              ],
+              [
+                -87.3334564,
+                45.4752159
+              ],
+              [
+                -87.3335875,
+                45.4754297
+              ],
+              [
+                -87.333618,
+                45.4756323
+              ],
+              [
+                -87.3334878,
+                45.4756744
+              ],
+              [
+                -87.3333886,
+                45.4757617
+              ],
+              [
+                -87.3330826,
+                45.4758055
+              ],
+              [
+                -87.3328106,
+                45.4762752
+              ],
+              [
+                -87.3328084,
+                45.4770417
+              ],
+              [
+                -87.3329138,
+                45.4775755
+              ],
+              [
+                -87.3326431,
+                45.4780428
+              ],
+              [
+                -87.3317838,
+                45.4790826
+              ],
+              [
+                -87.331717,
+                45.4795857
+              ],
+              [
+                -87.3308719,
+                45.4799585
+              ],
+              [
+                -87.3304107,
+                45.4805868
+              ],
+              [
+                -87.3302342,
+                45.4811097
+              ],
+              [
+                -87.3300835,
+                45.4817589
+              ],
+              [
+                -87.3301131,
+                45.481802
+              ],
+              [
+                -87.3297702,
+                45.4825781
+              ],
+              [
+                -87.3294592,
+                45.4829808
+              ],
+              [
+                -87.3294096,
+                45.4832608
+              ],
+              [
+                -87.3292305,
+                45.4832596
+              ],
+              [
+                -87.3287205,
+                45.4834041
+              ],
+              [
+                -87.3284005,
+                45.4835311
+              ],
+              [
+                -87.3281609,
+                45.4835778
+              ],
+              [
+                -87.3282187,
+                45.4833302
+              ],
+              [
+                -87.3284146,
+                45.4830194
+              ],
+              [
+                -87.3288666,
+                45.482693
+              ],
+              [
+                -87.3291488,
+                45.4823124
+              ],
+              [
+                -87.3293132,
+                45.4819971
+              ],
+              [
+                -87.3293903,
+                45.4802741
+              ],
+              [
+                -87.3295311,
+                45.4797187
+              ],
+              [
+                -87.3305236,
+                45.4795155
+              ],
+              [
+                -87.3307882,
+                45.4791577
+              ],
+              [
+                -87.3308226,
+                45.4787845
+              ],
+              [
+                -87.3308121,
+                45.4779796
+              ],
+              [
+                -87.3309888,
+                45.4778101
+              ],
+              [
+                -87.3311227,
+                45.4775107
+              ],
+              [
+                -87.3311013,
+                45.477193
+              ],
+              [
+                -87.3310289,
+                45.4770022
+              ],
+              [
+                -87.331095,
+                45.4768367
+              ],
+              [
+                -87.3317019,
+                45.4763832
+              ],
+              [
+                -87.3316066,
+                45.4746044
+              ],
+              [
+                -87.3319076,
+                45.4743791
+              ],
+              [
+                -87.3323602,
+                45.4741147
+              ],
+              [
+                -87.3325482,
+                45.4741686
+              ],
+              [
+                -87.3325952,
+                45.4743349
+              ],
+              [
+                -87.3327238,
+                45.4744832
+              ],
+              [
+                -87.3330531,
+                45.4744913
+              ],
+              [
+                -87.3330888,
+                45.4745147
+              ],
+              [
+                -87.3330821,
+                45.4746365
+              ],
+              [
+                -87.3333043,
+                45.474704
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
   {
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",

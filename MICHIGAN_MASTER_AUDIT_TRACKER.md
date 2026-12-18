@@ -8,12 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.238 adds one Broberg Lane State / Local Areas outline. Parent `2eb02cc40e6fa7b05bac92fc7e13c716aad62883`, v23.1.237. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.239 adds one South Fox Road State / Local Areas outline. Parent `2bc1b0ffea4bf991ce11d9dca98463376eabcecd`, v23.1.238. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** About 34 acres of Broberg Lane oak uplands, one dispersed camping guide outline and no campsite pin.
+**Latest integration:** About 26 acres of South Fox Road uplands, one dispersed camping guide outline and no campsite pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
-**Next safe action:** Check the distinct South Fox Road corridor in Compartment 33043 for continuous public access. Do not repeat Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
+**Next safe action:** Continue a distinct Menominee corridor. Do not repeat South Fox, Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
+
+
+### December 17 — South Fox Road uplands
+
+- [DNR Compartment 33043, pp. 1–2](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2028/esc043_comp_info.pdf#page=2) documents dispersed use and South Fox access with no maintained sites. MDOT county Fox PR1325103 / feature 778034 connects at zero mapped gap to CR 551 (777955), which meets M-35. NonDNR Roads 539266, 273264 and 364649 are coded county, public and open to conventional vehicles; consecutive lines meet within 1.07 m and aerial imagery shows continuous tread. Open forest road segments 47012, 1381, 13394, 28971, 45891 and 36136 connect entirely on mapped state surface acreage. Camp K alternates are not verified.
+- Clip MiFI upland stand 39 (OBJECTID 147926) to active state surface acreage; remove NWI wetland/water and HCVA with 100 ft buffer; inset another 5 m and simplify at 2 m. Result 25.53 acres, interior 45.4789329, -87.3313606. No state forest campground or state park within the screened one-mile-plus envelope. Not a campsite, low-clearance promise or winter route.
+- No inventory, pin or county closure changes. Undo this outline, tracker block and version together.
 
 
 ### December 17 — Broberg Lane oak uplands
