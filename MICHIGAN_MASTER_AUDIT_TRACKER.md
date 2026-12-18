@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.279 corrects camping access at Pinnacle Falls and Craig Lake and adds two designated paddle-only campsites; parent `30b01ba366dfa75fed0d145e791ae114cf5140d6`. **839 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** Marquette and adjacent Baraga public camping systems. Earlier precise U.P. leads stay open.
-**Binding NEXT geographic queue:** **Marquette/Baraga border → U.P. cross-county coverage and closure review**, preserving earlier precise blockers.
-**Latest integration:** Two verified Craig Lake paddle-only sites added. Pinnacle Falls is walk-in and does not allow camping at the parking lot.
-**Next safe action:** Confirm McCormick federal boundary and Van Riper group position. Assess remaining county-specific source and QA gaps.
+**Last integrated:** v23.1.280 adds free Boney Falls and Prickett Lake rustic campgrounds; parent `56d8173ffe48fc4ffd0b3c817db317582cf38a87`. **841 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** Marquette and U.P. cross-county omissions; earlier specific leads remain open.
+**Binding NEXT geographic queue:** **Marquette/Baraga border → U.P. cross-county coverage and closure review**.
+**Latest integration:** Two free drive-in utility-operated campgrounds, with exact operator locator and verified county.
+**Next safe action:** Add a sourced McCormick backpack camping-area reference if the official boundary file remains unavailable; confirm Van Riper group position. Continue through named county-specific gaps.
+
+### December 18 — Marquette and Houghton: free UPPCO campground reconciliation
+
+- [UPPCO July 2026 campground guide](https://www.uppco.com/news-releases/discover-uppcos-hidden-gems-three-free-waterfront-campgrounds/) provides operating details and separate campground navigation links. Boney Falls and Prickett Lake are free, first come, May 15–October 15 in the latest published schedule, with 14 nights per year and leashed pets. These are designated rustic camps, not community boondocking pull-offs.
+- **Boney Falls:** Operator-linked campground point 45.9920529, −87.2709811 agrees with [Campendium’s campground location](https://maps.campendium.com/us/cornell-mi/nature/boney-falls-basin-campground-cornell) to about 24 m and is distinguishable from the [boat-launch point](https://outdoormichigan.org/feature/11141); operator photos show camp areas. [Visit Escanaba](https://visitescanaba.com/things-to-see-and-do/member/boney-falls-basin) corroborates approach off County Road 523 north of the dam turn. Census geometry verifies Marquette County, closing the specific earlier geographic handoff from Delta, not the county audit.
+- **Prickett Lake:** Operator-linked campground point 46.710228, −88.685407 falls in Houghton County. Its [2026 drawdown notice](https://www.uppco.com/news-releases/prickett-lake-drawdown-planned-for-2026-recreational-season/) explicitly distinguishes the campground near the affected launch and says it remained open during construction. Do not assume 2027 launch conditions or use the dam centroid. Both operator campgrounds are distinct from the two already mapped Bond Falls entries.
+- No active/pending/lead/rejected name or runtime coordinate duplicate within one km. Two additions; no other map records changed. Revert release to remove these entries. No county sign-off.
 
 ### December 18 — Marquette/Baraga: Pinnacle Falls and Craig Lake access corrections
 
@@ -566,7 +573,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Mackinac | UP | — | P | P | P | P | OPEN | Dec. 18: Round Island, Search Bay and Little Brevort audited; Bay City Lake and local roster still open. |
 | Macomb | LP | — | — | — | — | — | OPEN |  |
 | Manistee | LP | — | — | — | — | — | OPEN |  |
-| Marquette | UP | P | P | — | — | — | OPEN | Huron, Van Riper, Pinnacle and Craig access audited; countywide stages incomplete. |
+| Marquette | UP | P | P | — | — | — | OPEN | Huron, Van Riper, Pinnacle, Craig and Boney Falls audited; countywide stages incomplete. |
 | Mason | LP | — | — | — | — | — | OPEN |  |
 | Mecosta | LP | P | P | P | P | — | OPEN | v23.1.128 integrated Tubbs Lake Mainland, Tubbs Lake Island, Haymarsh Lake; county directory also has 4 preexisting campgrounds. Wider private, township, and remote camping sweep NOT closed. Oct 14 continuation: partial operator-discovery and TinyFish QA; see log below. |
 | Menominee | UP | — | P | P | P | P | OPEN | Dec. 17–18: state forest areas, county parks and utility group camping; exact access and whole-county review remain. |

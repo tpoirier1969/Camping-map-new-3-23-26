@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.279";
-window.CAMPING_APP_BUILD = "mi-pinnacle-craig-lake-overnight-types";
-window.CAMPING_DATA_VERSION = "v23.1.279";
-window.CAMPING_DATA_BUILD = "mi-pinnacle-craig-lake-overnight-types";
-window.CAMPING_VERSION = "v23.1.279";
+window.CAMPING_APP_VERSION = "v23.1.280";
+window.CAMPING_APP_BUILD = "mi-boney-and-prickett-free-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.280";
+window.CAMPING_DATA_BUILD = "mi-boney-and-prickett-free-campgrounds";
+window.CAMPING_VERSION = "v23.1.280";
 window.CAMPING_BUILD = {
-  version: "v23.1.279",
-  build: "mi-pinnacle-craig-lake-overnight-types",
-  dataVersion: "v23.1.279",
-  dataBuild: "mi-pinnacle-craig-lake-overnight-types",
+  version: "v23.1.280",
+  build: "mi-boney-and-prickett-free-campgrounds",
+  dataVersion: "v23.1.280",
+  dataBuild: "mi-boney-and-prickett-free-campgrounds",
   released: "2026-12-18",
-  label: "Correct camping access at Pinnacle Falls and Craig Lake; add two paddle-only sites"
+  label: "Add free Boney Falls and Prickett Lake rustic campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

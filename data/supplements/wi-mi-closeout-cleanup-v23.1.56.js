@@ -882,3 +882,38 @@
       verificationStatus:'verified-current-dnr-exact-paddle-in-campsite'});
   }
 })();
+
+/* v23.1.280: add two free, public-to-use UPPCO rustic campgrounds. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const info='https://www.uppco.com/news-releases/discover-uppcos-hidden-gems-three-free-waterfront-campgrounds/';
+  const boney='https://visitescanaba.com/things-to-see-and-do/member/boney-falls-basin';
+  const drawdown='https://www.uppco.com/news-releases/prickett-lake-drawdown-planned-for-2026-recreational-season/';
+  const good={stateCode:'MI',stateName:'Michigan',layer:'rustic',subtype:'free rustic campground',siteForm:'operator-designated rustic campground',
+    rawCategory:'Rustic / Primitive',categoryLabel:'Rustic / Primitive',layerLabel:'Rustic / Primitive',
+    owner:'Upper Peninsula Power Company',website:info,sourceUrl:info,sourceName:'Upper Peninsula Power Company campground information and directions',
+    season:'May 15–October 15 in the operator’s latest published schedule; confirm current conditions.',
+    cost:'Free, first come.',costDisplay:'Free; no reservations. Operator limit: 14 nights per year.',
+    costSourceName:'Upper Peninsula Power Company',costSourceUrl:info,costIsFree:true,costNeedsReview:false,costCheckedDate:'2026-12-18',
+    showers:'No showers documented.',exactCampsiteLocation:false,
+    locationPrecision:'Campground area point linked by its operator; not a numbered pad.',
+    verificationStatus:'verified-current-operator-campground-area',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.280',dataCorrectionDate:'2026-12-18'};
+  const rows=[
+    {...good,id:'mi-v231280-boney-falls-campground',name:'Boney Falls Campground (UPPCO)',lat:45.9920529,lng:-87.2709811,
+      sourceFolder:'Marquette campgrounds',sourceUrls:[info,boney,'https://maps.campendium.com/us/cornell-mi/nature/boney-falls-basin-campground-cornell','https://outdoormichigan.org/feature/11141'],
+      description:'Free managed rustic camping on the Escanaba River impoundment in Marquette County, despite Cornell and Gladstone mailing or visitor addresses.',
+      access:'Use the signed campground approach off County Road 523, separate from the dam turn. Follow the campground rather than a boat-launch pin. Check rig fit before committing.',
+      amenities:'Rustic campsites and nearby boat access; no hookups verified. Keep pets leashed.',
+      reviewSummary:'Designated public-to-use camping, not an undeveloped dispersed turnout or a boat-ramp overnight stay.'},
+    {...good,id:'mi-v231280-prickett-lake-campground',name:'Prickett Lake Campground (UPPCO)',lat:46.710228,lng:-88.685407,
+      sourceFolder:'Houghton campgrounds',sourceUrls:[info,drawdown,'https://outdoormichigan.org/feature/11682'],
+      description:'Free managed rustic camping beside Prickett Reservoir in Houghton County. Use the operator’s campground point, not the similarly named dam farther away.',
+      access:'Follow UPPCO’s campground directions. The adjacent boat launch had carry-in-only water access during the 2026 drawdown; check current launch and road conditions.',
+      amenities:'Rustic campsites with picnic table and fire ring examples shown by the operator; no hookups verified. Keep pets leashed.',
+      reviewSummary:'Campground remained open during the 2026 work. That historical launch restriction does not establish 2027 conditions.'}
+  ];
+  for(const r of rows)if(!list.some(x=>x.id===r.id))list.push(r);
+})();
