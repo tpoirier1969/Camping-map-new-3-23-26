@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.274: Verify official Search Bay dispersed area and distinguish active Little Brevort North from South boat access; 834 Michigan runtime rows.",
       "v23.1.273: Add Round Island Wilderness boat-access camping area; 834 Michigan runtime rows.",
       "v23.1.272: Correct Fort Wilkins East, West and group campground locations, retire a misplaced duplicate, verify Montreal River forest parcel. 833 Michigan runtime rows.",
       "v23.1.271: Add East Bluff Campground and caution for High Rock Bay; 834 Michigan runtime rows.",

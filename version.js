@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.273";
-window.CAMPING_APP_BUILD = "mi-mackinac-round-island-wilderness";
-window.CAMPING_DATA_VERSION = "v23.1.273";
-window.CAMPING_DATA_BUILD = "mi-mackinac-round-island-wilderness";
-window.CAMPING_VERSION = "v23.1.273";
+window.CAMPING_APP_VERSION = "v23.1.274";
+window.CAMPING_APP_BUILD = "mi-search-bay-and-little-brevort-audit";
+window.CAMPING_DATA_VERSION = "v23.1.274";
+window.CAMPING_DATA_BUILD = "mi-search-bay-and-little-brevort-audit";
+window.CAMPING_VERSION = "v23.1.274";
 window.CAMPING_BUILD = {
-  version: "v23.1.273",
-  build: "mi-mackinac-round-island-wilderness",
-  dataVersion: "v23.1.273",
-  dataBuild: "mi-mackinac-round-island-wilderness",
+  version: "v23.1.274",
+  build: "mi-search-bay-and-little-brevort-audit",
+  dataVersion: "v23.1.274",
+  dataBuild: "mi-search-bay-and-little-brevort-audit",
   released: "2026-12-18",
-  label: "Map the Round Island Wilderness boat-in camping area"
+  label: "Verify Search Bay dispersed camping and correct Little Brevort access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

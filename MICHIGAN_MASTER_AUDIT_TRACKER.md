@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.273 adds Round Island Wilderness boat-in camping area; parent `9a7b4c2f022cf80cb3969e3cf3a3ca3786338fa8`. **834 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Mackinac. Keweenaw, Gogebic and Ontonagon remain OPEN for exact access or omitted-site follow-up.
-**Binding NEXT geographic queue:** **Mackinac → Chippewa → Marquette**, preserving earlier precise blockers.
-**Latest integration:** Round Island Wilderness area marker, no exact pad and no vehicle or lighthouse overnight claim.
-**Next safe action:** Check Mackinac’s documented local sites, including Hendricks Township and Little Brevort legacy South; check Search Bay federal boundaries and road status. Rotate to Chippewa when actionable evidence dries up.
+**Last integrated:** v23.1.274 verifies Search Bay and distinguishes Little Brevort North/South; parent `cc1cfa5dd57f4f022e9a97802695a196c7dcc46e`. **834 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Mackinac. Keweenaw, Gogebic and Ontonagon remain OPEN for precise access or omitted-site follow-up.
+**Binding NEXT geographic queue:** **Mackinac → Chippewa → Marquette**, preserving earlier exact blockers.
+**Latest integration:** Search Bay remains free dispersed with verified agency area locator; South at Little Brevort no longer represents active camping and North is confirmed current.
+**Next safe action:** Investigate Bay City Lake as an informal state-forest opportunity, not a state-run campground; check current access and legal forest parcels. Continue Mackinac’s omitted official roster, then move to Chippewa.
+
+### December 18 — Mackinac: Search Bay and Little Brevort current operating status
+
+- [Recreation.gov](https://www.recreation.gov/camping/poi/10070918) confirms Search Bay from FR 3436 off M-134, undeveloped, no services. [Current USFS map record 5113018](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5113018), from the downloaded 0910 inventory, confirms no fee, open, location 45.994052, −84.516421. That is about 75 m from the existing s823 community coordinate. The [current local land trust guide](https://landtrust.org/wp-content/uploads/2025/08/LesChenMap2024.pdf#page=2) and multiple [actual guest reports](https://thedyrt.com/camping/michigan/search-bay-dispersed) support the common camping area. Corrected s823 and updated proof without a new duplicate pin. Do not import a separate spur 3436I campground yet, or use the old directory's highway locator.
+- [Michigan DNR’s current list](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table) and [North campground page](https://www.michigan.gov/recsearch/sfcampgroundsa-m/littlebrevort) verify North s541, 20 rustic sites, $20, first come, unplowed winter access. No relocation. South s542 was stated to be an operating campground in the old runtime, but is absent from the current DNR campground roster. [Current DNR-based boating listing](https://openboatlaunch.org/launch/little-brevort-lake-south-mi/) identifies the South ramp. [Historical directory](https://www.allstays.com/Campgrounds-details/21604.htm) says it reopened for boats only; generic resyndicated reviews name the North campground’s Switchback Ridge facilities. Keep stable s542 only as former campground / Info reference with no verified overnight use; no claim of a new legal prohibition or exact ramp coordinate.
+- Bay City Lake is a real lead. [DNR compartment 032](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Sault_Ste_Marie/2023/sau032_comp_info.pdf#page=2) says it ceased being a managed campground despite ongoing camping use. [Local conservation map](https://landtrust.org/wp-content/uploads/2025/08/LesChenMap2024.pdf#page=2) depicts public camping there, but verify exact state land, posted restrictions and public approach before adding. Do not import as a managed campground. No county sign-off.
 
 ### December 18 — Mackinac: Round Island Wilderness boat-in camping
 

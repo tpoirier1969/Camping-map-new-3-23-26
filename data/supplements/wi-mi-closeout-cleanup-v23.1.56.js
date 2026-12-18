@@ -532,3 +532,69 @@
     verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.273',dataCorrectionDate:'2026-12-18'
   });
 })();
+
+/* v23.1.274: Mackinac County official camping and legacy access reconciliation. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if (!Array.isArray(list)) return;
+  const search='https://www.recreation.gov/camping/poi/10070918';
+  const searchGis='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5113018';
+  const north='https://www.michigan.gov/recsearch/sfcampgroundsa-m/littlebrevort';
+  const table='https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table';
+  const south='https://openboatlaunch.org/launch/little-brevort-lake-south-mi/';
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.274',dataCorrectionDate:'2026-12-18'};
+  const lookup={
+    s823:{
+      lat:45.994052,lng:-84.516421,
+      description:'Free, undeveloped Forest Service camping area along Search Bay. This pin marks the mapped camping area, not a separate pull-off, campsite, or launch.',
+      owner:'U.S. Forest Service — Hiawatha National Forest',siteForm:'official dispersed camping area',
+      website:search,sourceUrl:search,sourceName:'Recreation.gov and Forest Service camping-area inventory',
+      sourceUrls:[search,searchGis,'https://landtrust.org/wp-content/uploads/2025/08/LesChenMap2024.pdf#page=2','https://thedyrt.com/camping/michigan/search-bay-dispersed'],
+      access:'From M-134, follow single-track Forest Road 3436 to the Search Bay camping area. Check current spur access, weather and posted limits. Do not assume room for a large tow rig or a winter vehicle approach.',
+      amenities:'No developed toilets, drinking water or tables. Pack in and pack out.',
+      showers:'No',cost:'Free',costIsFree:true,costDisplay:'Free in the USFS inventory; check current camping and fire rules.',
+      costSourceName:'Forest Service recreation inventory 5113018',costSourceUrl:searchGis,costNeedsReview:false,
+      costCheckedDate:'2026-12-18',costCheckedYear:2026,
+      trailheads:'Optional paddling access depends on water levels; no overnight use of a boat launch claimed.',
+      season:'Forest service marks the camping area open in its current inventory. Verify applicable winter/road restrictions before travel.',
+      reviewSummary:'Official free primitive camping area; multiple camper reports corroborate the shoreline cluster.',
+      exactCampsiteLocation:false,locationPrecision:'Official Forest Service camping-area locator, not an individual camp pad.',
+      coordinateConfidence:'High for the documented dispersed area, not an exact site or parking position.',
+      verificationStatus:'verified-official-free-dispersed-area'
+    },
+    s541:{
+      description:'DNR’s current campground on the northwest side of Little Brevort Lake: 20 first-come sites for tents and small trailers. Distinct from South’s boat access.',
+      owner:'Michigan DNR',website:north,sourceUrl:north,sourceName:'Michigan DNR — campground listing and amenity table',sourceUrls:[north,table],
+      access:'Drive in from Brevort via Worth and Ozark roads. Sites and approach are not plowed in winter.',
+      cost:'$20/night',costDisplay:'$20/night in the current DNR table; vehicle Recreation Passport required.',
+      costSourceName:'Michigan DNR state forest campground table',costSourceUrl:table,costCheckedDate:'2026-12-18',costCheckedYear:2026,costNeedsReview:false,
+      amenities:'Vault toilets, hand-pump drinking water, no electric hookups; carry-in or boat launch access.',showers:'No',
+      trailheads:'The 2.25-mile Switchback Ridge Pathway begins at the North campground.',
+      season:'DNR lists year-round operation, but the campground and seasonal approach are unplowed.',
+      reviewSummary:'Paid designated rustic campground. This is the current DNR campground listing for Little Brevort Lake.',
+      verificationStatus:'verified-current-dnr-north-campground'
+    },
+    s542:{
+      name:'Little Brevort Lake South — Boat Access / Former Campground',
+      layer:'info',subtype:'former campground and boating reference',
+      rawCategory:'Info / Reference',categoryLabel:'Info / Reference',layerLabel:'Info / Reference',
+      siteForm:'historical campground / boating access reference',owner:'Michigan DNR',
+      description:'Historical south-side campground. Current sources identify a boat access on the south shore, not an operating campground. Do not plan to camp at this marker.',
+      website:south,sourceUrl:south,sourceName:'DNR campground roster and current DNR-based boating inventory',sourceUrls:[table,north,south],
+      access:'Use the south access only for its listed purpose. For camping use the separate North State Forest Campground.',
+      cost:'No overnight camping verified.',costDisplay:'Not an overnight listing. Vehicle entry at the boat access requires a Recreation Passport.',
+      costSourceName:'Michigan DNR campground roster and regional boating reference',costSourceUrl:table,costNeedsReview:false,
+      amenities:'Public boat access only verified.',showers:'No campground facilities verified.',
+      trailheads:'Switchback Ridge Pathway access is described at the North campground.',
+      season:'This listing does not establish any overnight season at the South access.',
+      reviewSummary:'Reference only. Historical camping directories are not proof this facility reopened for camping.',
+      exactCampsiteLocation:false,locationPrecision:'Historical south-side area reference; not a campsite or exact ramp position.',
+      verificationStatus:'historical-campground-not-in-current-roster'
+    }
+  };
+  for(const [id, fields] of Object.entries(lookup)){
+    const s=list.find(x=>x.id===id);
+    if(s) Object.assign(s,checked,fields);
+  }
+})();
