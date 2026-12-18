@@ -8,12 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.247 adds J.W. Wells and Coyote campgrounds in Menominee. Parent `6305944f189c0479dbc159e68f44d60849a2f554`, v23.1.246. **820 active Michigan runtime rows**, 6 pending, 2,043 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.248 adds the privately operated Island Resort & Casino RV Park in Harris. Parent `60c22e9f6214fdbcd683a7a97448e27602d1734b`, v23.1.247. **821 active Michigan runtime rows**, 6 pending, 2,041 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN; Delta and Alger remain OPEN for specific new evidence.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** Added the 150-site Wells state park campground to Modern and Coyote RV Park to Private, and retired two duplicate Wells leads. Neither is boondocking.
-**Latest research check:** Official listings and aerial-confirmed campground areas, not adjacent roads, lodges or day-use features.
-**Next safe action:** Reconcile Menominee dispersed/water/overnight corridors and remaining named leads with actual runtime inventory before closure.
+**Latest integration:** Verified exact RV campground area east of the Harris resort, not its parking lot. Resolved two Michigan leads.
+**Latest research check:** Current operator plan, named campground locator and aerial agree on the two RV loops. The Menominee River Michigan follow-up resolved as a reference; Wisconsin canoe-site geometry lead retained outside Michigan count.
+**Next safe action:** Reconcile remaining Menominee dispersed/access candidates and inventory coverage before county closure; rotate off already rejected sites.
+
+### December 18 — Island Resort RV Park campground coordinate rescued
+
+- [Operator](https://www.islandresortandcasino.com/hotel/rv-park) lists 42 RV-only sites, paid reservation by phone, May 1–November 30, water and electric hookups and dump station. [Operator site plan](https://www.islandresortandcasino.com/wordpress/wp-content/uploads/2024/04/RV-Park-Map-080818.pdf) shows the two loop shapes and shower building. [Named RV park locator](https://www.goodsam.com/campgrounds-rv-parks/michigan/harris/island-resort-and-casino-rv-park/cgid-210000674) at 45.70127, −87.33539 is within the east campground loop on aerial imagery. Rejected western casino/parking coordinates as campsite locators, without asserting parking policy.
+- Added one Private campground, not boondocking, with ID matching the prior retired alias. Retired the primary coordinate rescue lead and the already resolved Michigan river-reference follow-up; kept the Wisconsin canoe geometry lead. No individual campsite, Michigan canoe campsite or county closure asserted.
 
 ### December 18 — Wells and Coyote campground additions
 

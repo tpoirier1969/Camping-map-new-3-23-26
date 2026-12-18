@@ -13610,3 +13610,47 @@ window.CAMPING_STATE_DATA.MI.push(
   ]
 }
 );
+
+// Harris Township campground coordinate rescue, v23.1.248.
+window.CAMPING_STATE_DATA.MI.push(
+{
+  "id": "mi-private-island-resort-casino-rv-park",
+  "name": "Island Resort & Casino RV Park",
+  "lat": 45.70127,
+  "lng": -87.33539,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Menominee County / Harris Township",
+  "layer": "private",
+  "subtype": "privately operated RV-only campground",
+  "siteForm": "designated paid drive-in RV campground",
+  "rawCategory": "Private Campgrounds",
+  "categoryLabel": "Private Campgrounds",
+  "layerLabel": "Private Campgrounds",
+  "owner": "Island Resort & Casino",
+  "description": "42 designated paid RV sites, with water and electricity. Tents are not allowed. This is the RV park east of the resort, not the casino parking lot and not free overnight parking.",
+  "website": "https://www.islandresortandcasino.com/hotel/rv-park",
+  "sourceName": "Resort operator, campground plan, named RV park locator and aerial",
+  "sourceUrl": "https://www.islandresortandcasino.com/hotel/rv-park",
+  "sourceEvidenceUrls": [
+    "https://www.islandresortandcasino.com/hotel/rv-park",
+    "https://www.islandresortandcasino.com/wordpress/wp-content/uploads/2024/04/RV-Park-Map-080818.pdf",
+    "https://www.goodsam.com/campgrounds-rv-parks/michigan/harris/island-resort-and-casino-rv-park/cgid-210000674"
+  ],
+  "coordinateSourceUrl": "https://www.goodsam.com/campgrounds-rv-parks/michigan/harris/island-resort-and-casino-rv-park/cgid-210000674",
+  "coordinateConfidence": "Named campground point matches the east RV loops shown by the operator and aerial imagery.",
+  "exactCampsiteLocation": false,
+  "locationPrecision": "Designated RV campground area, not an individual pad.",
+  "address": "W399 US 2 & 41, Harris, MI 49845",
+  "cost": "$35 per night listed by the operator; verify current rate.",
+  "costNeedsReview": false,
+  "amenities": "Water and electric hookups, dump station, picnic tables, fire rings, bathrooms and showers shown on operator map. No tents.",
+  "access": "Register at the hotel front desk before driving to the RV park. Reservations required by phone at 877-475-7375; no online RV booking.",
+  "season": "Operator lists May 1–November 30; closed December 1–April 30.",
+  "verificationStatus": "verified-operator-campground-map-and-aerial",
+  "verificationDate": "2026-12-18",
+  "dataCorrectionFile": "data/states/MI2.js",
+  "dataCorrectionVersion": "v23.1.248",
+  "dataCorrectionDate": "2026-12-18"
+}
+);
