@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.331";
-window.CAMPING_APP_BUILD = "mi-alger-grand-island-booking";
-window.CAMPING_DATA_VERSION = "v23.1.331";
-window.CAMPING_DATA_BUILD = "mi-alger-grand-island-booking";
-window.CAMPING_VERSION = "v23.1.331";
+window.CAMPING_APP_VERSION = "v23.1.332";
+window.CAMPING_APP_BUILD = "mi-alger-grand-island-popup-booking";
+window.CAMPING_DATA_VERSION = "v23.1.332";
+window.CAMPING_DATA_BUILD = "mi-alger-grand-island-popup-booking";
+window.CAMPING_VERSION = "v23.1.332";
 window.CAMPING_BUILD = {
-  version: "v23.1.331",
-  build: "mi-alger-grand-island-booking",
-  dataVersion: "v23.1.331",
-  dataBuild: "mi-alger-grand-island-booking",
+  version: "v23.1.332",
+  build: "mi-alger-grand-island-popup-booking",
+  dataVersion: "v23.1.332",
+  dataBuild: "mi-alger-grand-island-popup-booking",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

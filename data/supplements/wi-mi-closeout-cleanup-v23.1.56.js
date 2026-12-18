@@ -3465,5 +3465,16 @@
     "costNeedsReview": true
   }
 };
-  for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
+  for(const row of rows)if(Object.hasOwn(patch,row.id)){
+    const update=patch[row.id];
+    const originalSite=row.website;
+    Object.assign(row,update);
+    if(update.bookingUrl){
+      if(originalSite && originalSite!==update.bookingUrl){
+        row.sourceUrl=row.sourceUrl || originalSite;
+        row.sourceUrls=[...new Set([...(row.sourceUrls || []),originalSite])];
+      }
+      row.website=update.bookingUrl;
+    }
+  }
 })();
