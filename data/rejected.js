@@ -14812,6 +14812,20 @@ window.CAMPING_REJECTED = [
     "legacyLat": 46.2024167,
     "legacyLng": -86.42781518,
     "historicWebsite": "https://thedyrt.com/camping/michigan/crooked-lake-dispersed-campsite"
+  },
+  {
+    "id": "mi-v231263-iron-blockhouse-boat-access-not-campground",
+    "state": "MI",
+    "name": "Blockhouse Canoe Access / legacy campground listing",
+    "countyRegion": "Iron County",
+    "rejectedAsLayer": "Rustic campground or free vehicle campsite",
+    "rejectionType": "REJECT / DO NOT IMPORT",
+    "currentDecision": "Do not add a campground or free overnight site at the canoe access. The area may be revisited for distinct, current campground evidence.",
+    "sourceSummary": "US Forest Service Ottawa record 5108197 is Blockhouse Canoe Access, a boating site, with no campsite activity. Older legacy campground directories do not independently authorize camping at this mapped access.",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5108197",
+    "lastCheckedVersion": "v23.1.263",
+    "relatedActiveOrPendingRecord": "—",
+    "notes": "Not the Wisconsin Blockhouse Lake or the Paint River Forks Campground. Do not pin the launch as an overnight location."
   }
 ];
 

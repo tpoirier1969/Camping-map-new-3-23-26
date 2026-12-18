@@ -8,11 +8,20 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.262 adds the 43.56-acre North Country Trail backpack-camping guide east of Muskallonge. Parent `f9e19303ff0e0ccd25560754e5ac4d0f76771333`, v23.1.261. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete. One new area only.
-**Current geographic lock:** Rotate to Iron's public forest camping audit; Luce remains OPEN for remaining bounded sources. Earlier counties also remain OPEN.
-**Binding NEXT geographic queue:** **Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with Luce and earlier county work resumed for specific new evidence.
-**Latest integration:** Official NCT-adjacent public forest hike-in camping guide, without shoreline or road access promises.
-**Next safe action:** Compare Iron County Ottawa and local inventories to map, starting with Paint River/Blockhouse and existing Iron County rule-area guides. Luce Tank Lake s905 is a verified firsthand overnight record; the absence of another indexed report is not a reason to remove it.
+**Last integrated:** v23.1.263 corrects Paint River Forks and adds Runkle, Klint Safford and Ottawa Perch Lake in Iron. Parent `12447a75bd76c6d2fa426aaafe552e586f44c80a`, v23.1.262. **831 Michigan runtime rows**, 6 pending, 2,039 leads, 833 rejected, 0/83 counties complete.
+**Current geographic lock:** Iron official, nonmodern and geographical accuracy audit; counties previously worked remain OPEN.
+**Binding NEXT geographic queue:** **Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Return to earlier counties for distinct outstanding proof.
+**Latest integration:** One free federal campground restored to the correct location; three source-backed paid campgrounds; one legacy boating access ruled out as camping.
+**Next safe action:** Bates Township Sunset Lake public $20 campground confirmed; approximate campground locators disagree with the launch locator and both aerial endpoint requests timed out. Use township site plan or a defensible visible campground pin. Check Bewabic/Bewabik pair and Iron Ottawa nonmodern scope.
+
+### December 18 — Iron: corrected Paint River Forks and three paid campground gaps
+
+- [US Forest Service Paint River Forks](https://www.fs.usda.gov/r09/ottawa/recreation/paint-river-forks-campground) and [agency recreation GIS 5095030](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5095030) agree at 46.23240559, −88.71756443. Legacy s1035 was about 6.1 km off. Aerial shows the confluence and campground access separate from the bridge. Corrected in place, preserving the ID. Free, drive-up, single vault toilet, no water, no routine winter access claim. This is the existing established campground, not a new boondocking site.
+- [Runkle Lake operator](https://runklelakecamping.com/) confirms full hookups, electric and tent camping at the [municipal property](https://crystalfalls.org/wp-content/uploads/2026/11/SCOE4337C3026110911330.pdf). Interior guide at 46.10008, −88.30668 uses visible camping rows, separate from the shoreline launch and other park facilities. Closed its exact-name coordinate lead only.
+- [Klint Safford Memorial RV Park](https://www.iron.org/member/klint-safford-memorial-rv-park/) offers 32 sites with hookup options and a linked booking product. Interior point 46.09011, −88.63655 is in the visible RV loop, not the downtown visitor center.
+- [Ottawa Perch Lake Campground](https://www.fs.usda.gov/r09/ottawa/recreation/perch-lake-campground) and [booking](https://www.recreation.gov/camping/campgrounds/10174772) confirm 20 drive-in sites. Used agency campground location 46.364325, −88.674424, spatially in Iron; not same-name Luce state forest campground. Seasonal day-use marina fees do not describe the paid overnight campsite.
+- [Blockhouse](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5108197) is a boating site in the current Ottawa inventory. Older campground directory language does not verify this mapped launch for overnight stays. No campground imported from it; distinct supported camping evidence could reopen.
+- Reverse by restoring the original s1035 record/position, removing the three new points, restoring the Runkle lead and removing this batch's Blockhouse disposition. No county closure.
 
 ### December 18 — Luce: North Country Trail backpack camping east of Muskallonge
 
