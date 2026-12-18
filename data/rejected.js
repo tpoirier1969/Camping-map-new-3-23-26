@@ -14797,3 +14797,28 @@ window.CAMPING_REJECTED.push(
   "sourceUrl": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=5"
 }
 );
+
+/* v23.1.351: Bay City Lake former campground closure. */
+if(Array.isArray(window.CAMPING_REJECTED)&&!window.CAMPING_REJECTED.some(x=>x.id==="mi-mackinac-reject-bay-city-lake-closed-campground"))window.CAMPING_REJECTED.push({
+  "id": "mi-mackinac-reject-bay-city-lake-closed-campground",
+  "state": "MI",
+  "name": "Bay City Lake — Former State Forest Campground",
+  "countyRegion": "Mackinac County / Clark Township",
+  "rejectedAsLayer": "Camping / Overnight",
+  "rejectionType": "official_closed_and_camping_prohibited",
+  "rejectionStrength": "official_reopenable_only_if_changed",
+  "canReopen": true,
+  "reopenIf": [
+    "DNR removes the §4.3(7)(a) prohibition or confirms a different eligible footprint outside the historic campground and boating access."
+  ],
+  "sourceSummary": "DNR Order 4.3(7)(a) prohibits camping at the former Bay City campground in Section 16, T42N R1W. Current DNR boating facility record explicitly says the former campground is closed, while the public carry-down boat launch is operational. A planning map and local guides mention prior rustic use, not superseding permission.",
+  "sourceUrl": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=6",
+  "sourceUrls": [
+    "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=6",
+    "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/641",
+    "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Sault_Ste_Marie/2023/sau032_comp_info.pdf#page=2"
+  ],
+  "lastCheckedVersion": "v23.1.351",
+  "lastCheckedDate": "2026-12-18",
+  "currentDecision": "KEEP REJECTED"
+});

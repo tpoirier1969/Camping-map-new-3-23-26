@@ -13876,3 +13876,52 @@ window.CAMPING_STATE_DATA.MI.push(
 };
   if(!rows.some(x=>x.id===row.id)) rows.push(row);
 })();
+
+/* v23.1.351: separate Kewadin Shores visitor RV facility. */
+(function(){
+  const a=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(a))return;
+  const x={
+  "id": "mi-v231351-kewadin-st-ignace-rv-park",
+  "name": "Kewadin Shores RV Park — St. Ignace",
+  "lat": 45.9268525,
+  "lng": -84.735125,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Mackinac",
+  "layer": "private",
+  "rawCategory": "private campground",
+  "subtype": "private campground",
+  "categoryLabel": "Private Campgrounds",
+  "layerLabel": "Private Campgrounds",
+  "owner": "Kewadin Casinos / Sault Ste. Marie Tribe of Chippewa Indians",
+  "siteForm": "designated tribal-operator RV campground",
+  "description": "Paid developed RV area at the casino entrance, separate from the hotel and public car parking. Independent 2023–2025 travelers report dry overnight parking with site permission; the operator does not publish a standing free parking policy. Ask the casino exactly where, or use a paid RV site.",
+  "access": "Use the signed casino entrance from Mackinac Trail, then follow designated RV signs. RV park is closed during outdoor concerts and events. No unrelated parking or off-lot camping implied.",
+  "amenities": "21 RV sites (8 pull-through), 30/50-amp electric, water hookups, dump and potable water station per operator.",
+  "cost": "$30/night for a serviced RV site.",
+  "costDisplay": "Operator publishes $30/night for RV sites. Separate free dry overnight stays are community reported only, subject to site-specific casino permission.",
+  "costNeedsReview": false,
+  "costCheckedYear": 2026,
+  "costCheckedDate": "2026-12-18",
+  "costSourceName": "Kewadin official St. Ignace RV rates",
+  "costSourceUrl": "https://kewadin.com/accommodations/rv-parks/#st-ignace",
+  "website": "https://kewadin.com/accommodations/rv-parks/#st-ignace",
+  "sourceName": "Kewadin RV park, independent stays and georeferenced RV area",
+  "sourceUrl": "https://kewadin.com/accommodations/rv-parks/#st-ignace",
+  "sourceUrls": [
+    "https://kewadin.com/accommodations/rv-parks/#st-ignace",
+    "https://maps.campendium.com/us/mi/entertainment/kewadin-casino-rv-park-mi--3",
+    "https://maps.campendium.com/us/mi/services/kewadin-casino-st-ignace-mi--3",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.738,45.9238,-84.7306,45.9313&bboxSR=4326&imageSR=4326&size=1200,1000&format=jpg&f=image"
+  ],
+  "season": "Check current availability with the casino, especially on event dates; winter service not verified.",
+  "locationPrecision": "Representative designated RV area near entrance, not an individual pad, dump or the casino building.",
+  "coordinateConfidence": "Firsthand parking area directions and aerial identify the developed lot; not a specific stay position.",
+  "exactCampsiteLocation": false,
+  "verificationDate": "2026-12-18",
+  "verificationStatus": "verified-operator-and-aerial",
+  "dataCorrectionVersion": "v23.1.351"
+};
+  if(!a.some(y=>y.id===x.id))a.push(x);
+})();

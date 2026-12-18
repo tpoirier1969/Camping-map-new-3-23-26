@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.350";
-window.CAMPING_APP_BUILD = "mi-keweenaw-registered-camp-offtrail";
-window.CAMPING_DATA_VERSION = "v23.1.350";
-window.CAMPING_DATA_BUILD = "mi-keweenaw-registered-camp-offtrail";
-window.CAMPING_VERSION = "v23.1.350";
+window.CAMPING_APP_VERSION = "v23.1.351";
+window.CAMPING_APP_BUILD = "mi-st-ignace-rv-bay-city-closure";
+window.CAMPING_DATA_VERSION = "v23.1.351";
+window.CAMPING_DATA_BUILD = "mi-st-ignace-rv-bay-city-closure";
+window.CAMPING_VERSION = "v23.1.351";
 window.CAMPING_BUILD = {
-  version: "v23.1.350",
-  build: "mi-keweenaw-registered-camp-offtrail",
-  dataVersion: "v23.1.350",
-  dataBuild: "mi-keweenaw-registered-camp-offtrail",
+  version: "v23.1.351",
+  build: "mi-st-ignace-rv-bay-city-closure",
+  dataVersion: "v23.1.351",
+  dataBuild: "mi-st-ignace-rv-bay-city-closure",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

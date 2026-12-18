@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.350 adds reserved-program tent and trailer camping and closes the Keweenaw source pass. **895 Michigan point records and 59 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **11 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.351 adds Kewadin Shores RV park and records Bay City Lake closure. **896 Michigan point records and 59 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **11 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** One reserved Keweenaw retreat-camping guide and two NPS permit referrals, not new campground pins.
+**Latest integration:** One tribal RV park and one official closure recorded in Mackinac.
 **Next safe action:** Keweenaw documented-source pass closed. Continue immediately to Mackinac.
+
+### December 18 — Mackinac: Kewadin Shores RV park and Bay City Lake camping prohibition
+
+- [Kewadin](https://kewadin.com/accommodations/rv-parks/#st-ignace) gives St. Ignace at the main entrance, $30/night, 21 serviced RV sites including eight pull-through, water, 30/50-amp power and an outdoor-event closure. [Independent guest photos/stays](https://maps.campendium.com/us/mi/entertainment/kewadin-casino-rv-park-mi--3) and [aerial match](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.738,45.9238,-84.7306,45.9313&bboxSR=4326&imageSR=4326&size=1200,1000&format=jpg&f=image) establish the RV area at 45.9268525, -84.7351250, away from the casino, general car park and dump. [Several actual dry-overnight stays](https://maps.campendium.com/us/mi/services/kewadin-casino-st-ignace-mi--3) are independently reported; the most recent confirmed camper received staff permission before moving to a specific row in August 2025. Record that as community reported, subject to casino approval, not public permission or a second duplicate campground.
+- **Bay City Lake:** [DNR Order 4.3(7)(a)](https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=6) explicitly prohibits camping at Bay City former campground in Section 16 T42N R1W. [DNR boating record 641](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/641) is public carry-down launch only and says campground closed. State surface, open mapped trail, [past compartment use](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Sault_Ste_Marie/2023/sau032_comp_info.pdf#page=2) and conservation brochure do not overrule the specific closure. No campground or boondocking area created within or beyond the former facility absent a separately verified approach/footprint. Bounded rejection, reopen for new authority or proved different eligible area only.
+- One visitor RV park, one closure ledger entry, no other runtime shifts. Mackinac scope pass continues.
 
 ### December 18 — Keweenaw documented-source closeout
 
