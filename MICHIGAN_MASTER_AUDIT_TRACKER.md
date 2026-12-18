@@ -8,11 +8,24 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.352 adds the Bois Blanc township camping guide and updates mainland park details. **896 Michigan point records and 60 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **11 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.352 adds the Bois Blanc township camping guide and updates mainland park details. **896 Michigan point records and 60 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **12 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
+**Binding NEXT geographic queue:** **Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
 **Latest integration:** One designated township airport-side ground camping guide; five mainland campground records corrected.
-**Next safe action:** Keweenaw documented-source pass closed. Continue immediately to Mackinac.
+**Next safe action:** Mackinac documented-source pass closed. Continue immediately to Chippewa.
+
+### December 18 — Mackinac documented-source closeout
+
+Reviewed 11 townships and two cities in the [Eastern U.P. community roster](https://www.eup-planning.org/individual-communities-counties/), [county planning file](https://www.eup-planning.org/communities/mackinac-county/), local recreational inventories, all 24 state campground licenses, statewide camping orders, Hiawatha and NCT camping systems, island access and current operators. Geographic results: 39 points and distinct airport-side camping guide; includes legacy leads and one former campground notice, not 39 separately available campgrounds.
+
+| Geography | Mapped dispositions |
+|---|---|
+| Bois Blanc, Mackinac Island and Round Island | Existing Lake Mary and Bible Beach, newly shown first-come airport camping restricted to the designated grass, and Round Island boat-in wilderness are different opportunities. No general camping on Mackinac Island or old lighthouse/boat access substitutes; conditional ferry/air travel not assured. |
+| City and Township of St. Ignace, Moran and Brevort | Straits upper and lower sites distinguish the two locations for three loops under one license; KOA, Tiki, Lakeshore, Island View, Castle Rock and Kewadin adult visitor RV area independent. Long-standing castle ponds / spur listings stay qualified. Brevort Lake federal and Little Brevort North are active distinct locations; Little Brevort South remains historical launch only. |
+| Clark, Marquette, Les Cheneaux and M-134 | Hessel's tribal campground, Loon’s Point and Cedarville mapped. Government Island, Search Bay, Rock Rapids, Horseshoe Bay, Mackinac Wilderness and later federal waters/assembly areas retain their use-specific restrictions. Bay City Lake formerly closed to camping by DNR order, open for boat access; reject after resolving incompatible local brochure language. Old Mill Point remains a program facility exception: same operator’s 20-site campground is expressly on the other property in Chippewa, not evidenced for drop-in at Old Mill. |
+| Garfield, Hendricks, Hudson, Newton and Portage | Big Knob, Hog Island, Black River, Milakokia, Garnet, South Manistique, Byce’s and Log Cabin remain distinct. Historic Duel Lake group-use reference is not a prescribed present-day exact campsite. Existing legacy coordinates are not promoted to confirmed overnight locations. No use inferred on golf, launch, park day areas or fair facilities lacking proof. |
+
+State license crosswalk remains 18 matched to map facilities, with six named exceptions: Barefoot’s seasonal only, Chick A Ga Mi public admission unproven, Old Mill event/program site with uncertain independent camping, Hiawatha Sportsmen’s membership only, Michigan Vacation Village current transient offering not verified, and Moose 999 member/lodge-only terms unverified for the public. Avoid repeatedly treating published license status as evidence of public transient availability. This is a documented-source sign-off with specific reopen conditions, not an all-roads survey.
 
 ### December 18 — Mackinac: Bois Blanc campground and Straits loop reconciliation
 
@@ -1398,7 +1411,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Lenawee | LP | — | — | — | — | — | OPEN |  |
 | Livingston | LP | — | — | — | — | — | OPEN |  |
 | Luce | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.340: four townships and Newberry, 21 licenses, 23 active geographic points plus four area guides. |
-| Mackinac | UP | — | P | P | P | P | OPEN | Dec. 18: Round Island, Search Bay and Little Brevort audited; Bay City Lake and local roster still open. |
+| Mackinac | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.352: 39 points and airport-side guide; 24 state license dispositions including six named exceptions. |
 | Macomb | LP | — | — | — | — | — | OPEN |  |
 | Manistee | LP | — | — | — | — | — | OPEN |  |
 | Marquette | UP | P | P | — | — | — | OPEN | Huron, Van Riper, Pinnacle, Craig and Boney Falls audited; countywide stages incomplete. |
