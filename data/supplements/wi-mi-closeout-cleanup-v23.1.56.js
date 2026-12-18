@@ -1857,3 +1857,46 @@
     reviewSummary:'County confirms the free fee status, tent-only use and overnight limit. No vehicle camping inferred.',
     verificationStatus:'verified-current-county-tent-only-camping',...checked});
 })();
+
+/* v23.1.311: three named visitor campgrounds from Baraga and Keweenaw. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  if(!Array.isArray(list))return;
+  const common={stateCode:'MI',stateName:'Michigan',layer:'private',rawCategory:'Private',categoryLabel:'Private Campgrounds',layerLabel:'Private Campgrounds',
+    subtype:'private paid campground',owner:'Private operator',siteForm:'campground',costIsFree:false,exactCampsiteLocation:false,
+    verificationStatus:'verified-license-paid-public-visitor-campground',verificationDate:'2026-12-18',dataCorrectionDate:'2026-12-18',dataCorrectionVersion:'v23.1.311'};
+  const rows=[
+    {id:'mi-v231311-witz-marina-campground',name:'Witz Marina Campground',lat:46.886687,lng:-88.210481,
+      description:'Paid campground at Witz Marina near Skanee. The camping area is distinct from the marina basin, ramp and any township strips.',
+      access:'12793 Witz Road, Skanee. Follow designated campground access around the basin; confirm site, vehicle fit and seasonal conditions.',
+      amenities:'County lists 50 campsites; waterways guide notes tent camping and restrooms. Check current hookups and services independently.',
+      cost:'Paid; confirm current fees and availability. No winter access implied.',costNeedsReview:true,
+      website:'https://www.michiganwatertrails.org/location.asp?aid=310&ait=av',sourceUrl:'https://www.baragacountytourism.org/attractions',
+      sourceName:'Arvon Township, Baraga visitor inventory, aerial and EGLE CG-1096',
+      sourceUrls:['https://arvontownship.org/township-businesses/','https://www.baragacountytourism.org/attractions','https://www.michiganwatertrails.org/location.asp?aid=310&ait=av'],
+      locationPrecision:'Representative point in the visible campground row, not a boat launch or individual pad.'},
+    {id:'mi-v231311-dockside-resort-gay-campground',name:'Dockside Resort Campground — Gay',lat:47.232175,lng:-88.144650,
+      description:'Small paid waterfront campground at the west end of Dockside Resort near Gay, Michigan. Not the nearby public park or a free marina overnight lot.',
+      access:'1180 Gay Lac La Belle Road, Lake Linden mailing address. Contact the operator for exact campground space, winter availability and reservations.',
+      amenities:'Operator lists five full hookup sites, tent camping, restrooms and showers. It advertises winter camping by arrangement with electrical service.',
+      cost:'Operator lists $10/person for tents or winter camping, and $45–$55 for summer hookups; confirm current rate.',
+      costDisplay:'Published: $10/person tents or winter; $45–$55 hookup sites.',costNeedsReview:false,costCheckedDate:'2026-12-18',
+      website:'https://www.docksideresortofmi.com/camp',sourceUrl:'https://www.docksideresortofmi.com/camp',costSourceUrl:'https://www.docksideresortofmi.com/camp',
+      sourceName:'Operator campground details, aerial and EGLE CG-1618',
+      sourceUrls:['https://www.docksideresortofmi.com/camp','https://www.docksideresortofmi.com/about','https://mapcarta.com/W1163037104'],
+      locationPrecision:'Representative of the west-end campground, not harbor office, boat ramp or exact hookup site.'},
+    {id:'mi-v231311-mount-bohemia-winter-campground',name:'Mount Bohemia Winter Campground',lat:47.388008,lng:-88.023964,
+      subtype:'private winter-only reserved camping',
+      description:'Paid winter-only campground at Mount Bohemia. The operator marks specific camping spaces around the edges of the base parking area; general parking is not permission to camp.',
+      access:'6532 Lac La Belle Road. Reserve a numbered camping space and use the operator plan. Confirm vehicle dimensions and check-in rules; no pets.',
+      amenities:'Operator lists a portable toilet and water spigot; check seasonal services before travel.',
+      season:'Winter only. Reserve and confirm dates with operator.',
+      cost:'$25 per space as published; reserve. Do not use unassigned parking or the unloading zone.',
+      costDisplay:'$25, reserved winter camping only.',costNeedsReview:false,costCheckedDate:'2026-12-18',
+      website:'https://www.mtbohemia.com/camping/',sourceUrl:'https://www.mtbohemia.com/camping/',costSourceUrl:'https://www.mtbohemia.com/camping/',
+      sourceName:'Operator camping rules and site plan, aerial and EGLE CG-1617',
+      sourceUrls:['https://www.mtbohemia.com/camping/','https://www.mtbohemia.com/wp-content/uploads/2023/01/BOHEMIA-Campground-map-010623.png'],
+      locationPrecision:'Designated winter campground area on operator plan; not an assigned space, summit or office.'}
+  ];
+  for(const r of rows)if(!list.some(x=>x.id===r.id))list.push({...common,...r});
+})();

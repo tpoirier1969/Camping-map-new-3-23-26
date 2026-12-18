@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.310";
-window.CAMPING_APP_BUILD = "mi-gogebic-lake-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.310";
-window.CAMPING_DATA_BUILD = "mi-gogebic-lake-campgrounds";
-window.CAMPING_VERSION = "v23.1.310";
+window.CAMPING_APP_VERSION = "v23.1.311";
+window.CAMPING_APP_BUILD = "mi-baraga-keweenaw-license-crosswalk";
+window.CAMPING_DATA_VERSION = "v23.1.311";
+window.CAMPING_DATA_BUILD = "mi-baraga-keweenaw-license-crosswalk";
+window.CAMPING_VERSION = "v23.1.311";
 window.CAMPING_BUILD = {
-  version: "v23.1.310",
-  build: "mi-gogebic-lake-campgrounds",
-  dataVersion: "v23.1.310",
-  dataBuild: "mi-gogebic-lake-campgrounds",
+  version: "v23.1.311",
+  build: "mi-baraga-keweenaw-license-crosswalk",
+  dataVersion: "v23.1.311",
+  dataBuild: "mi-baraga-keweenaw-license-crosswalk",
   released: "2026-12-18",
-  label: "Verify McDonald Lake and map Timbers camping"
+  label: "Reconcile Baraga and Keweenaw campground licenses"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

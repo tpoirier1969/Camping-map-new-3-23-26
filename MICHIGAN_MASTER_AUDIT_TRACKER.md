@@ -8,11 +8,41 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.310 adds Timbers, fixes free tent-only McDonald Lake and records the Gogebic Lodge coordinate rescue; parent `a906c3a8aa07a0f9a4f3f12b9b82fe9b239a4279`. **873 Michigan runtime rows and 35 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.311 reconciles 18 Baraga/Keweenaw licenses with three new paid campgrounds including winter options; parent `3a0945ed425e4438528d3b70776bef597657876d`. **876 Michigan runtime rows and 35 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
 **Latest integration:** McDonald Lake now correctly shows free designated tent camping; Timbers paid waterfront camping is mapped, and Gogebic Lodge's actual camping-area position remains unresolved.
-**Next safe action:** Continue the western U.P. place anchors and remaining state-license source matrices. Return to Gogebic Lodge only with an official campsite plan or reproducible camper position.
+**Next safe action:** Continue with Houghton and remaining U.P. licensing/source matrices and grounded boondocking checks; rotate away from stalled duplicate leads.
+
+### December 18 — Baraga and Keweenaw: 18 licenses, three paid campground additions
+
+The [December 17 EGLE public roster](https://app.powerbigov.us/view?r=eyJrIjoiZjQ1MTFlYjAtNzQ0My00ODgxLTk4MWMtYzM1ODA4OWMzNjdiIiwidCI6ImQ1ZmI3MDg3LTM3NzctNDJhZC05NjZhLTg5MmVmNDcyMjVkMSJ9) displays **eight Baraga and ten Keweenaw licenses**. All eight Baraga and nine Keweenaw licenses match visitor camping map entries after this release. The remaining Keweenaw license is a retreat/program camp, held separately.
+
+| County | License and facility | Map disposition |
+|---|---|---|
+| Baraga | 1095 L’Anse Township Park | s1061 |
+| Baraga | 1096 Witz Marina | mi-v231311-witz-marina-campground |
+| Baraga | 2283 Baraga State Park | s47 |
+| Baraga | 2284 Craig Lake State Park | s1053 and verified paddle-in sites mi-v231279-craig-lake-paddle-in-3 and mi-v231279-craig-lake-paddle-in-4 |
+| Baraga | 2370 Beaufort Lake | s63 |
+| Baraga | 2371 Big Eric’s Bridge | s86 |
+| Baraga | 2372 Big Lake | s88 |
+| Baraga | 2373 King Lake | s465 |
+| Keweenaw | 1616 Lake Fanny Hooe | s1065 |
+| Keweenaw | 1617 Mount Bohemia | mi-v231311-mount-bohemia-winter-campground; winter reserved sites only |
+| Keweenaw | 1618 Dockside Resort | mi-v231311-dockside-resort-gay-campground; this campground near Gay is not the Marquette marina |
+| Keweenaw | 1619 Gitche Gumee Bible Camp | [Program lodging page](https://www.gitche.net/cabin-tours) confirms trailer and tent amenities, but registration is for camp programs, family camp or retreats. No ordinary transient campground offer verified; not Marquette’s similarly named RV park s335. |
+| Keweenaw | 1620 Sunset Bay | s1069 |
+| Keweenaw | 1621 Trails End | s931 |
+| Keweenaw | 1624 Wilderness Resort | mi-wilderness-resort-llc-lac-la-belle-campground-v23115 |
+| Keweenaw | 2315 Fort Wilkins | s310/s1009 East and West, plus distinct s355 group area under one park license |
+| Keweenaw | 3016 Ahmeek Copper Mine Camp | s1068 |
+| Keweenaw | 3029 East Bluff | mi-v231271-east-bluff-bike-park-campground |
+
+- **Witz Marina Campground:** Current license CG-1096, [Arvon business listing](https://arvontownship.org/township-businesses/), [township plan](https://arvontownship.org/wp-content/uploads/2022/10/Arvon-Township-Master-Plan-2022-2026.pdf#page=26), and [county visitor inventory](https://www.baragacountytourism.org/attractions) corroborate paid public camping at 12793 Witz Road. The [state water-trail source](https://www.michiganwatertrails.org/location.asp?aid=310&ait=av) corroborates separate camping/boat use. [Michigan aerial](https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer/exportImage?bbox=-88.213,46.883,-88.202,46.890&bboxSR=4326&imageSR=4326&size=1000,700&format=jpgpng&f=image) identifies the RV camping row west of the basin, 46.886687, −88.210481. Avoid the ramp and office coordinates. Direct operator site returned its automation challenge; it was not bypassed, and alternate local sources supported inclusion. No claimed current rate or winter access.
+- **Dockside near Gay:** [Operator campground page](https://www.docksideresortofmi.com/camp) specifies five full-hookup sites on the west end, tents and winter camping by arrangement; operator rate page lists $10 per person for tents and for winter camping, and $45/$55 for hookups. [Aerial](https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer/exportImage?bbox=-88.1505,47.2301,-88.138,47.2363&bboxSR=4326&imageSR=4326&size=1000,700&format=jpgpng&f=image) and [address map](https://mapcarta.com/W1163037104) place the campsite area near 47.232175, −88.144650, west of the separately named resort building and north of the breakwater. No rates guaranteed; campsites not on the ATV trail or in the marina.
+- **Mount Bohemia winter camping:** [The operator](https://www.mtbohemia.com/camping/) explicitly charges $25, requires reservation, calls it winter-only and states a no-pets policy for camping. [Site plan](https://www.mtbohemia.com/wp-content/uploads/2023/01/BOHEMIA-Campground-map-010623.png) marks twenty numbered spaces along the edges at the west end of the base lot. [Georeferenced aerial](https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer/exportImage?bbox=-88.0249,47.3856,-88.0177,47.3902&bboxSR=4326&imageSR=4326&size=1000,700&format=jpgpng&f=image) shows the plan’s road, cabin row, parking edges and yurt cluster. Use 47.388008, −88.023964 for the designated camping area, not the office yurts, unloading zone, undifferentiated parking lot or summit. Check exact approved camping vehicle size with the operator.
+- Census geometry and all active/pending/lead/reject name and proximity checks support these three distinct campground records. This is a license-source batch, not a whole-county closure. No new boondocking, event-only, exact pad, marina or free overnight parking claim.
 
 ### December 18 — Lake Gogebic operators and McDonald Lake no-fee camping
 
