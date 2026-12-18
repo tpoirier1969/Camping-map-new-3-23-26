@@ -57,6 +57,250 @@
 };
   const ADDITIONS = [
 {
+  "id": "mi-dickinson-calumet-mine-road-dispersed-area",
+  "name": "Calumet Mine Road Uplands — Dispersed Camping Area",
+  "stateCode": "MI",
+  "county": "Dickinson",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-dispersed-camping-rule-area",
+  "status": "available",
+  "sourceName": "Michigan DNR Crystal Falls Compartment 12077 and state surface/road GIS",
+  "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Crystal_Falls/2025/cry077_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+  "sourceUrls": [
+    "https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Crystal_Falls/2025/cry077_comp_info.pdf#page=2",
+    "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+    "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/136044",
+    "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/591392",
+    "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-87.905,45.944,-87.889,45.9545&bboxSR=4326&imageSR=4326&size=1050,880&format=jpg&f=image"
+  ],
+  "boundaryRepresents": "Approximately 25 acres of mapped state-forest upland near the seasonal public county road, after excluding road, water, wetland and conservation margins. Conservative guide, not the legal camping boundary.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "DNR documents current dispersed camping in the forest compartment. Camp only on eligible state forest land under current rules and postings.",
+  "caution": "Seasonal Calumet Mine Road is the public approach. Scout the upland on foot from legal parking; no verified overnight pullout, roadside parking, trailer clearance or winter access. Do not assume private side roads are open.",
+  "rulesDetails": [
+    "Foot-scouting area, not a campsite, trailhead, mine site or parking area. Do not park on or obstruct roadways, gates or fire access.",
+    "Follow Michigan dispersed camping rules and any local signs; post the free registration and respect the required distance from a state forest campground.",
+    "Wetlands, conservation areas and roadside space were excluded for this guide. Check all posted boundaries and current restrictions on the ground."
+  ],
+  "lastChecked": "2026-12-18",
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Conservative state-forest upland guide (MiFI stand 15)"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -87.895618,
+                45.949189
+              ],
+              [
+                -87.89593,
+                45.949368
+              ],
+              [
+                -87.896595,
+                45.949346
+              ],
+              [
+                -87.896927,
+                45.949159
+              ],
+              [
+                -87.897142,
+                45.949144
+              ],
+              [
+                -87.897303,
+                45.949264
+              ],
+              [
+                -87.897593,
+                45.949331
+              ],
+              [
+                -87.897656,
+                45.949314
+              ],
+              [
+                -87.897743,
+                45.949388
+              ],
+              [
+                -87.89787,
+                45.94942
+              ],
+              [
+                -87.898851,
+                45.949383
+              ],
+              [
+                -87.899361,
+                45.949465
+              ],
+              [
+                -87.900612,
+                45.949457
+              ],
+              [
+                -87.902238,
+                45.949516
+              ],
+              [
+                -87.902074,
+                45.949684
+              ],
+              [
+                -87.901703,
+                45.950234
+              ],
+              [
+                -87.901507,
+                45.9506
+              ],
+              [
+                -87.901573,
+                45.950741
+              ],
+              [
+                -87.90126,
+                45.950763
+              ],
+              [
+                -87.901052,
+                45.950872
+              ],
+              [
+                -87.900826,
+                45.951065
+              ],
+              [
+                -87.900735,
+                45.951065
+              ],
+              [
+                -87.900043,
+                45.950909
+              ],
+              [
+                -87.899796,
+                45.950767
+              ],
+              [
+                -87.899592,
+                45.950715
+              ],
+              [
+                -87.89942,
+                45.950715
+              ],
+              [
+                -87.89927,
+                45.9508
+              ],
+              [
+                -87.89919,
+                45.95114
+              ],
+              [
+                -87.899136,
+                45.951199
+              ],
+              [
+                -87.898986,
+                45.951274
+              ],
+              [
+                -87.898522,
+                45.951411
+              ],
+              [
+                -87.898317,
+                45.951359
+              ],
+              [
+                -87.898066,
+                45.95116
+              ],
+              [
+                -87.897722,
+                45.951063
+              ],
+              [
+                -87.897188,
+                45.951123
+              ],
+              [
+                -87.896989,
+                45.951177
+              ],
+              [
+                -87.896768,
+                45.951052
+              ],
+              [
+                -87.895854,
+                45.950872
+              ],
+              [
+                -87.895289,
+                45.950697
+              ],
+              [
+                -87.895119,
+                45.950693
+              ],
+              [
+                -87.894655,
+                45.950488
+              ],
+              [
+                -87.894753,
+                45.950005
+              ],
+              [
+                -87.894729,
+                45.949911
+              ],
+              [
+                -87.894481,
+                45.949563
+              ],
+              [
+                -87.893801,
+                45.949178
+              ],
+              [
+                -87.893709,
+                45.949095
+              ],
+              [
+                -87.895159,
+                45.949011
+              ],
+              [
+                -87.895211,
+                45.949107
+              ],
+              [
+                -87.895618,
+                45.949189
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+},
+{
   "id": "mi-big-island-lake-wilderness-canoe-hike-camping-area",
   "name": "Big Island Lake Wilderness — Canoe and Hike-In Camping",
   "stateCode": "MI",

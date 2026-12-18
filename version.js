@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.257";
-window.CAMPING_APP_BUILD = "mi-schoolcraft-big-island-lake-wilderness";
-window.CAMPING_DATA_VERSION = "v23.1.257";
-window.CAMPING_DATA_BUILD = "mi-schoolcraft-big-island-lake-wilderness";
-window.CAMPING_VERSION = "v23.1.257";
+window.CAMPING_APP_VERSION = "v23.1.258";
+window.CAMPING_APP_BUILD = "mi-dickinson-calumet-mine-road-upland-guide";
+window.CAMPING_DATA_VERSION = "v23.1.258";
+window.CAMPING_DATA_BUILD = "mi-dickinson-calumet-mine-road-upland-guide";
+window.CAMPING_VERSION = "v23.1.258";
 window.CAMPING_BUILD = {
-  version: "v23.1.257",
-  build: "mi-schoolcraft-big-island-lake-wilderness",
-  dataVersion: "v23.1.257",
-  dataBuild: "mi-schoolcraft-big-island-lake-wilderness",
+  version: "v23.1.258",
+  build: "mi-dickinson-calumet-mine-road-upland-guide",
+  dataVersion: "v23.1.258",
+  dataBuild: "mi-dickinson-calumet-mine-road-upland-guide",
   released: "2026-12-18",
-  label: "Map Big Island Lake Wilderness designated canoe and hike-in camping area"
+  label: "Map Calumet Mine Road dispersed camping uplands"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.257 maps Big Island Lake Wilderness as a designated backcountry camping guide. Parent `70179cf2af28d6e656c957a33157677e37953ab3`, v23.1.256. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete. One area outline added; no individual campsite marker.
-**Current geographic lock:** Schoolcraft nonmodern opportunities remain OPEN, as do Dickinson and Menominee for exact route checks. Delta and Alger OPEN for specific evidence.
+**Last integrated:** v23.1.258 maps a 25.12-acre Calumet Mine Road upland guide. Parent `f2a26000b42354cb7f7af1a5265c2302d09720f2`, v23.1.257. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete; one more area outline, no campsite marker.
+**Current geographic lock:** Dickinson and Schoolcraft have active nonmodern work; Menominee OPEN for specific access leads. Delta and Alger OPEN for specific evidence.
 **Binding NEXT geographic queue:** **Remaining Dickinson and Schoolcraft checks → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** Big Island Lake Wilderness outline under Federal Areas with Boat / Backpack context. Preserve individual coordinate lead until confirmed.
-**Next safe action:** Use the successful DNR 12077 data slice if complete; otherwise pursue the next Schoolcraft corridor or Luce. No need to repeat Big Island boundary download.
+**Latest integration:** Calumet Mine Road guide in Dickinson, 25.12 acres. No free drive-in site verified.
+**Next safe action:** Check Dickinson 12031 Buckler Road legal state uplands or Schoolcraft nonmodern candidates then rotate to Luce. Stromberg data conflict and Menominee Area 1 location remain documented open; no repeat of spent requests without new evidence.
+
+### December 18 — Dickinson: Calumet Mine Road upland camping guide
+
+- [Michigan DNR compartment 12077](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Crystal_Falls/2025/cry077_comp_info.pdf#page=2) explicitly documents dispersed camping and public seasonal access via Calumet Mine Road and Merriman Truck Trail. Retained one 25.12-acre component of MiFI stand 15 (7038) near 45.95012, −87.89827. Clipped to active state surface plus 5 m inset; avoided wetlands/mapped water by 300 ft, listed conservation features by 100 ft, and mapped roads by 20 m as guide margins. The land and guide are not a campground or an eligibility assertion for the surrounding compartment.
+- [Road 136044](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/136044) and [road 591392](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/591392) are county public, mapped open without a listed closure and fully overlap mapped state surface in these two sections; zero mapped wetland overlap on those two sections. Aerial checked for visible road tread (not current on-site condition). The point is over 7 km from Carney Lake SFCG; adjacent inventory has no DNR park, state forest campground or active trail closure in the query envelope. No separate camping guide overlap. Road is seasonal and no safe parking was verified.
+- Reverse only the new outline and release metadata. No individual campsite or county closure.
 
 ### December 18 — Schoolcraft: Big Island Lake Wilderness designated camping system
 
