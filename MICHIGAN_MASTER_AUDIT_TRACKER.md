@@ -8,12 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.239 adds one South Fox Road State / Local Areas outline. Parent `2bc1b0ffea4bf991ce11d9dca98463376eabcecd`, v23.1.238. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.240 adds one County Road 366 State / Local Areas outline. Parent `4f517bc544d40fe26d5176641c5f6958154fdcac`, v23.1.239. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** About 26 acres of South Fox Road uplands, one dispersed camping guide outline and no campsite pin.
+**Latest integration:** About 7 acres of County Road 366 aspen uplands, one dispersed camping guide outline and no campsite pin.
 **Latest research check:** Big Island Lake Wilderness order R910-16-04 sets 200 ft shoreline/campsite and 100 ft trail/portage setbacks, with a designated lakeshore site exception. It does not impose a blanket designated-sites-only rule. Schoolcraft publication stays queued.
-**Next safe action:** Continue a distinct Menominee corridor. Do not repeat South Fox, Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
+**Next safe action:** Continue a distinct Menominee corridor. Do not repeat County Road 366, South Fox, Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
+
+
+### December 17 — County Road 366 aspen uplands
+
+- [DNR Compartment 33042 review, pp. 1–2](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2027/esc042_comp_info.pdf#page=2) documents camping and County Road 366 access. MDOT PR1323301 legal system 2 (feature 777869) connects to County Road 551 and touches the open DNR access route 32031 near 45.5234275, -87.4149114. All 955 m of that route intersect mapped active state surface rights. Aerial imagery shows the actual continuation, but no parking, turnaround or hitch clearance is verified.
+- One 7.42-acre guide near 45.5222172, -87.4124677, in MiFI stand 64 (136922). Active state surface land only; remove NWI water/wetlands and conservation geometry with 100 ft margin, inset 5 m, subtract the two road corridors and simplify 2 m. At least 2.39 km from the DNR campground reference; over 1 km from the mapped Cedar River Pathway and no overlap with the separately listed backpack area. DNR trail closure features are over 945 m away. The forest road and its junction are not overnight sites.
+- No change to campsite inventory or county closure state; revert the outline, tracker block and unified version together.
 
 
 ### December 17 — South Fox Road uplands

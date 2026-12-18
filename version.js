@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.239";
-window.CAMPING_APP_BUILD = "mi-south-fox-road-uplands-dispersed-area";
-window.CAMPING_DATA_VERSION = "v23.1.239";
-window.CAMPING_DATA_BUILD = "mi-south-fox-road-uplands-dispersed-area";
-window.CAMPING_VERSION = "v23.1.239";
+window.CAMPING_APP_VERSION = "v23.1.240";
+window.CAMPING_APP_BUILD = "mi-cr366-aspen-uplands-dispersed-area";
+window.CAMPING_DATA_VERSION = "v23.1.240";
+window.CAMPING_DATA_BUILD = "mi-cr366-aspen-uplands-dispersed-area";
+window.CAMPING_VERSION = "v23.1.240";
 window.CAMPING_BUILD = {
-  version: "v23.1.239",
-  build: "mi-south-fox-road-uplands-dispersed-area",
-  dataVersion: "v23.1.239",
-  dataBuild: "mi-south-fox-road-uplands-dispersed-area",
+  version: "v23.1.240",
+  build: "mi-cr366-aspen-uplands-dispersed-area",
+  dataVersion: "v23.1.240",
+  dataBuild: "mi-cr366-aspen-uplands-dispersed-area",
   released: "2026-12-17",
-  label: "Map South Fox Road uplands dispersed camping area"
+  label: "Map County Road 366 aspen uplands dispersed camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

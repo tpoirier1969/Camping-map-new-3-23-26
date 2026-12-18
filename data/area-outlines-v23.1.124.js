@@ -3515,6 +3515,179 @@
   },
   "lastChecked": "2026-12-17"
 },
+{
+  "id": "mi-cr366-aspen-uplands-dispersed-area",
+  "name": "County Road 366 Aspen Uplands — Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-boondocking-rule-area-outline",
+  "status": "available",
+  "sourceName": "Michigan DNR Compartment 33042 and mapped state surface rights",
+  "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2027/esc042_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest",
+  "boundaryRepresents": "A guide to about 7 acres of mapped state forest uplands. The county road, forest track and mapped wetlands are excluded. Not a campsite, parking area, or property survey.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Michigan DNR reports camping in this compartment. Dispersed camping is allowed only on eligible state forest land under current state rules and postings.",
+  "caution": "Use County Road 366 and the mapped open DNR forest access route. Check surface, signs and gates on arrival. No turnaround, overnight vehicle spot, parking or trailer access is verified. This is separate from Cedar River Pathway and Cedar River North State Forest Campground.",
+  "rulesSummary": "Free dispersed camping where permitted; post a Michigan DNR camp registration card. No developed facilities.",
+  "rulesDetails": [
+    "Camp more than one mile from a state forest campground; obey current postings and closures.",
+    "Stay away from road shoulders, wetlands, adjoining private land and the forest track.",
+    "Use the outline for scouting only. Do not block the road or camp at the junction."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Dispersed camping guide area, not a campsite"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -87.4147998,
+                45.5233209
+              ],
+              [
+                -87.4146557,
+                45.5233226
+              ],
+              [
+                -87.4146514,
+                45.5229331
+              ],
+              [
+                -87.4146019,
+                45.5225829
+              ],
+              [
+                -87.4145506,
+                45.5224772
+              ],
+              [
+                -87.4144114,
+                45.5223689
+              ],
+              [
+                -87.4140774,
+                45.5222082
+              ],
+              [
+                -87.4139289,
+                45.5221675
+              ],
+              [
+                -87.4133253,
+                45.5221629
+              ],
+              [
+                -87.4131438,
+                45.5221978
+              ],
+              [
+                -87.4129836,
+                45.5222947
+              ],
+              [
+                -87.4128147,
+                45.5225188
+              ],
+              [
+                -87.4127073,
+                45.5225801
+              ],
+              [
+                -87.4122631,
+                45.5226692
+              ],
+              [
+                -87.4118811,
+                45.5229455
+              ],
+              [
+                -87.411804,
+                45.5221644
+              ],
+              [
+                -87.4118458,
+                45.5218131
+              ],
+              [
+                -87.4119791,
+                45.5215796
+              ],
+              [
+                -87.4123104,
+                45.521447
+              ],
+              [
+                -87.4126535,
+                45.5212646
+              ],
+              [
+                -87.4132594,
+                45.5211489
+              ],
+              [
+                -87.4134017,
+                45.5211948
+              ],
+              [
+                -87.4136895,
+                45.5211189
+              ],
+              [
+                -87.4140606,
+                45.5210847
+              ],
+              [
+                -87.414203,
+                45.5211739
+              ],
+              [
+                -87.4141568,
+                45.5212416
+              ],
+              [
+                -87.414213,
+                45.5214933
+              ],
+              [
+                -87.4147621,
+                45.5216424
+              ],
+              [
+                -87.4149295,
+                45.5219097
+              ],
+              [
+                -87.4148129,
+                45.5221759
+              ],
+              [
+                -87.414808,
+                45.5224206
+              ],
+              [
+                -87.4149758,
+                45.5229331
+              ],
+              [
+                -87.4147998,
+                45.5233209
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-17"
+},
   {
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",
