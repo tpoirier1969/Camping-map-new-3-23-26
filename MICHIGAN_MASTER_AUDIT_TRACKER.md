@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.348 adds the verified Northern Waters RV Park. **895 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **10 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.349 adds two Keweenaw county primitive island systems. **895 Michigan point records and 58 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **10 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Keweenaw → Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** Northern Waters paid RV loop mapped separately from casino parking.
+**Latest integration:** Two paddle-in Keweenaw island camping area guides, no beach or parking pin.
 **Next safe action:** Gogebic documented-source pass closed. Continue immediately to Keweenaw.
+
+### December 18 — Keweenaw: Lake Bailey and Lake Medora paddle-in camping
+
+- [Current county recreation plan](https://keweenawcountyonline.org/docs/RecreationPlan.pdf#page=17) expressly lists primitive camping on the county-owned Lake Bailey and Lake Medora islands. [Public MTU-hosted county parcels](https://portal1-geo.sabu.mtu.edu/server/rest/services/Hosted/Keweenaw_MI_Parcels/FeatureServer/0) identify Bailey parcel 203-03-650-000, feature 564, and Medora parcel 202-10-350-001, feature 1734. Current [DNR Lake Bailey launch](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/540) and [DNR Lake Medora launch](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/PRDBASPublicView/FeatureServer/0/538) records list public access and Recreation Passport. The launches are not themselves camping.
+- **Bailey:** matched the single wooded county island on the aerial. The town tourism page describes day use without explicitly declaring camping prohibited; the owner’s current adopted plan specifically includes camping. Use a 6.37-acre inset inside the county island, no pad or landing assumption; obey any newer posting.
+- **Medora:** matched three visibly detached parts of the county island parcel, 2.11 acres total after insetting. Excluded the northern piece by a visible shore connection; do not route across that causeway or imply the public can cross other mainland property. A county island outline does not authorize camping on the other islands.
+- Two non-routing area guides; zero point or ledger deltas. No invented nightly fee, individual campsites or winter island access. No county sign-off yet.
 
 ### December 18 — Gogebic documented-source closeout
 

@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.348";
-window.CAMPING_APP_BUILD = "mi-gogebic-northern-waters-rv";
-window.CAMPING_DATA_VERSION = "v23.1.348";
-window.CAMPING_DATA_BUILD = "mi-gogebic-northern-waters-rv";
-window.CAMPING_VERSION = "v23.1.348";
+window.CAMPING_APP_VERSION = "v23.1.349";
+window.CAMPING_APP_BUILD = "mi-keweenaw-primitive-camping-islands";
+window.CAMPING_DATA_VERSION = "v23.1.349";
+window.CAMPING_DATA_BUILD = "mi-keweenaw-primitive-camping-islands";
+window.CAMPING_VERSION = "v23.1.349";
 window.CAMPING_BUILD = {
-  version: "v23.1.348",
-  build: "mi-gogebic-northern-waters-rv",
-  dataVersion: "v23.1.348",
-  dataBuild: "mi-gogebic-northern-waters-rv",
+  version: "v23.1.349",
+  build: "mi-keweenaw-primitive-camping-islands",
+  dataVersion: "v23.1.349",
+  dataBuild: "mi-keweenaw-primitive-camping-islands",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };
