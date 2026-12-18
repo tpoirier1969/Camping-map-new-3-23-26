@@ -5076,6 +5076,135 @@
   "lastChecked": "2026-12-18"
 },
   {
+  "id": "mi-d4-road-uplands-dispersed-area",
+  "name": "County Road D-4 Uplands — Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-boondocking-rule-area-outline",
+  "status": "available",
+  "sourceName": "Michigan DNR Compartment 33042 and mapped state surface rights",
+  "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2027/esc042_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest",
+  "boundaryRepresents": "About 16 acres of mapped state forest uplands east of the existing County Road 366 guide, excluding mapped wetlands and roads. Not a campsite, parking area, or property survey.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Michigan DNR reports camping in this compartment. Dispersed camping is allowed only on eligible state forest land under current state rules and postings.",
+  "caution": "Approach from County Road 366 to County Road D-4. Scout on foot from a legal parking location; parking, turnarounds, trailer access and overnight vehicle spots have not been verified. Check current gates and postings.",
+  "rulesSummary": "Free dispersed camping where permitted; post a Michigan DNR camp registration card. No developed facilities.",
+  "rulesDetails": [
+    "Camp more than one mile from a state forest campground; obey current postings and closures.",
+    "Stay away from road shoulders, wetlands, adjoining private land and the forest track.",
+    "Use the outline for scouting only. Do not block the road or camp at the junction."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Dispersed camping guide area, not a campsite"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -87.4061218,
+                45.5292678
+              ],
+              [
+                -87.4063915,
+                45.528849
+              ],
+              [
+                -87.4063989,
+                45.5285042
+              ],
+              [
+                -87.4064739,
+                45.5280818
+              ],
+              [
+                -87.406827,
+                45.5275512
+              ],
+              [
+                -87.406961,
+                45.5264689
+              ],
+              [
+                -87.4070974,
+                45.5260413
+              ],
+              [
+                -87.4079127,
+                45.5252555
+              ],
+              [
+                -87.4090833,
+                45.5244246
+              ],
+              [
+                -87.4094725,
+                45.5239088
+              ],
+              [
+                -87.4097209,
+                45.5236584
+              ],
+              [
+                -87.4104796,
+                45.5236563
+              ],
+              [
+                -87.4089341,
+                45.5257433
+              ],
+              [
+                -87.4080761,
+                45.5270666
+              ],
+              [
+                -87.4079065,
+                45.527692
+              ],
+              [
+                -87.4072224,
+                45.528783
+              ],
+              [
+                -87.4072128,
+                45.5288611
+              ],
+              [
+                -87.4073793,
+                45.5297317
+              ],
+              [
+                -87.4075402,
+                45.5300447
+              ],
+              [
+                -87.4065326,
+                45.5301453
+              ],
+              [
+                -87.4064165,
+                45.5299738
+              ],
+              [
+                -87.4061218,
+                45.5292678
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-18"
+},
+{
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",
     "stateCode": "WI",
