@@ -1413,3 +1413,59 @@
   ];
   for(const row of rows)if(!list.some(x=>x.id===row.id))list.push({...checked,...row});
 })();
+
+/* v23.1.294: five licensed Chippewa facilities, each with public overnight use. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const lic='https://www.arcgis.com/sharing/rest/content/items/6a45898df8a040cf9e6a85b7ad6bd326?f=json';
+  const kin='https://www.kinrosstownship-mi.gov/recreation/rv_parks.php';
+  const kp='https://www.kinrosstownship-mi.gov/documents/Kinross%20Charter%20Township%202019-2023%20Recreation%20Plan.pdf#page=14';
+  const gg='https://pickfordtwp.org/parks';
+  const dr='https://www.dans-resort.com/';
+  const cost='https://www.dans-resort.com/rates.html';
+  const cl='https://www.michigan.org/property/clear-lake-campground';
+  const checked={stateCode:'MI',stateName:'Michigan',sourceFolder:'Chippewa licensed public-visitor campgrounds',siteForm:'campground',costIsFree:false,exactCampsiteLocation:false,
+    verificationStatus:'verified-current-license-and-public-visitor-use',verificationDate:'2026-12-18',dataCorrectionDate:'2026-12-18',dataCorrectionVersion:'v23.1.294'};
+  const local={layer:'local',rawCategory:'Local / Municipal',categoryLabel:'Local / Municipal',layerLabel:'Local / Municipal'};
+  const priv={layer:'private',rawCategory:'Private',categoryLabel:'Private',layerLabel:'Private',owner:'Private operator'};
+  const rows=[
+    {...local,id:'mi-v231294-kinross-rv-park-east',name:'Kinross RV Park East',lat:46.261978,lng:-84.460778,subtype:'modern campground',owner:'Kinross Charter Township',
+      sourceName:'Township operator and recreation plan; current EGLE CG-1290',sourceUrl:kin,website:kin,sourceUrls:[kin,kp,lic],
+      description:'Township-operated RV campground at the eastern property, separate from RV Park West and the county fairgrounds.',
+      access:'16768 South Armstrong Loop, Kincheloe. Confirm that your site fits before travel.',
+      amenities:'64 back-in sites, 20/30-amp service, paved internal roads, flush toilets, showers and clubhouse.',
+      cost:'Township lists $30/day full hookup; $27/day senior rate. Confirm current rates.',costSourceUrl:kin,
+      locationPrecision:'Campground property point from the township’s recreation plan.'},
+    {...local,id:'mi-v231294-kinross-rv-park-west',name:'Kinross RV Park West & Rustic Tent Camping',lat:46.268732,lng:-84.492239,subtype:'municipal RV and rustic tent campground',owner:'Kinross Charter Township',
+      sourceName:'Township operator and recreation plan; current EGLE CG-1291',sourceUrl:kin,website:kin,sourceUrls:[kin,kp,lic,'https://www.kinrosstownship-mi.gov/recreation/kinross_community_park___fairgrounds/index.php'],
+      description:'Township campground at the rear of Kinross Community Park. RV and paid primitive tent options; no separate fairgrounds or boat-access camping pin.',
+      access:'43 Wood Lake Road, Kinross, near I-75 exit 378. Internal roads are dirt; confirm site access around fair dates.',
+      amenities:'Township lists 52 water-and-electric sites, separate rustic tent sites and a bathhouse.',
+      cost:'Township lists $30/day for hookup sites, $27/day senior and $25/day primitive. Confirm current rates.',costSourceUrl:kin,
+      locationPrecision:'Separate campground property point from the township, not the fairgrounds center.'},
+    {...local,id:'mi-v231294-glen-gough-township-campground',name:'Glen Gough Memorial Park Campground',lat:46.16102,lng:-84.3556,subtype:'township campground',owner:'Pickford Township',
+      sourceName:'Township park and reservations notice; current EGLE CG-1287',sourceUrl:gg,website:gg,sourceUrls:[gg,lic,'https://outdoormichigan.org/feature/13594','https://maps.roadtrippers.com/us/pickford-mi/nature/glen-gough-memorial-park-campground'],
+      description:'Public overnight camping at the Pickford township park. Separate from Munuscong River State Forest Campground.',
+      access:'420 Manila Street, Pickford. Make camping arrangements with the township; the pin is for the park campground, not a pad.',
+      amenities:'Township park camping and restrooms; check site-specific hookups and availability.',
+      cost:'Paid; confirm current rates with the township.',costSourceUrl:gg,
+      locationPrecision:'Representative township park/camping property near two agreeing mapped locators.'},
+    {...priv,id:'mi-v231294-dans-resort-campground',name:'Dan’s Resort Campground',lat:46.164425,lng:-84.227366,subtype:'private rustic RV and tent campground',
+      sourceName:'Operator exact coordinates, rates and camping description; current EGLE CG-1283',sourceUrl:dr,website:dr,sourceUrls:[dr,cost,lic,'https://www.dans-resort.com/contact.html'],
+      description:'Private public-visitor campground with seasonal hookups on a resort property near Pickford. The marina and cabins are not separate campground pins.',
+      access:'23477 South Bay Road, Pickford. The operator supplies these property coordinates. Check site openings before travel.',
+      amenities:'Electricity and water at campsites per operator; confirm applicable season and site type.',
+      cost:'Paid; see the operator’s current camping rates.',costSourceUrl:cost,
+      locationPrecision:'Operator campground property coordinates.'},
+    {...priv,id:'mi-v231294-clear-lake-dafter-campground',name:'Clear Lake Campground — Dafter',lat:46.311070,lng:-84.465900,subtype:'private RV and tent campground',
+      sourceName:'State tourism, Chippewa license CG-1282, and matching campground property locators',sourceUrl:cl,website:cl,sourceUrls:[cl,lic,'https://saultstemarie.com/places/clear-lake-campground/','https://www.jetcamp.com/en-us/united-states-of-america/clear-lake-campground-2/','https://www.hipcamp.com/en-US/land/michigan-clear-lake-campground-5-j29hy7el'],
+      description:'Public-visitor private campground along South Mackinac Trail in Dafter. Not Clear Lake in Hiawatha’s inland camping area or Clear Lake State Park.',
+      access:'South Mackinac Trail, Dafter. Listings use different street numbers for the same campground area; confirm entrance with the operator.',
+      amenities:'RV and tent camping; public sources report partial hookups. Confirm amenities and rig limits for your site.',
+      cost:'Paid; current rate not verified.',
+      locationPrecision:'Mapped campground property, not a precise street entrance or individual site.'}
+  ];
+  for(const row of rows)if(!list.some(x=>x.id===row.id))list.push({...checked,...row});
+})();

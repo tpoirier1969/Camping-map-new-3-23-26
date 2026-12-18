@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.293";
-window.CAMPING_APP_BUILD = "mi-mackinac-licensed-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.293";
-window.CAMPING_DATA_BUILD = "mi-mackinac-licensed-campgrounds";
-window.CAMPING_VERSION = "v23.1.293";
+window.CAMPING_APP_VERSION = "v23.1.294";
+window.CAMPING_APP_BUILD = "mi-chippewa-licensed-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.294";
+window.CAMPING_DATA_BUILD = "mi-chippewa-licensed-campgrounds";
+window.CAMPING_VERSION = "v23.1.294";
 window.CAMPING_BUILD = {
-  version: "v23.1.293",
-  build: "mi-mackinac-licensed-campgrounds",
-  dataVersion: "v23.1.293",
-  dataBuild: "mi-mackinac-licensed-campgrounds",
+  version: "v23.1.294",
+  build: "mi-chippewa-licensed-campgrounds",
+  dataVersion: "v23.1.294",
+  dataBuild: "mi-chippewa-licensed-campgrounds",
   released: "2026-12-18",
-  label: "Restore four licensed Mackinac visitor campgrounds"
+  label: "Restore five licensed Chippewa visitor campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

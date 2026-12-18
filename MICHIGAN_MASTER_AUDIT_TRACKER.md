@@ -8,11 +8,19 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.293 restores four licensed Mackinac visitor campgrounds; parent `3c2da2aaa8b7d88d77eb77262801eac6d154809a`. **854 Michigan runtime rows**, 6 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.294 restores five licensed Chippewa visitor campgrounds; parent `709314ea772cae872d1f4c1fdedd832e6be8d4f5`. **859 Michigan runtime rows**, 6 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, especially omitted camping and access.
 **Binding NEXT geographic queue:** **Mackinac/Chippewa licensed exceptions and Hiawatha/Ottawa federal mismatches → county closeout evidence**.
-**Latest integration:** Four named paid visitor facilities; two historical rejections superseded by current evidence.
-**Next safe action:** Reconcile 48 identified EGLE rows against the map, targeting smaller Chippewa operators and remaining Mackinac aliases. Validate federal camping permission/access separately.
+**Latest integration:** Five named paid Chippewa destinations (three municipal, two private); no duplicates or unsupported access claims.
+**Next safe action:** Resolve Glens Cove, Raber Bay Landing, Drummond Trailhead, Paradise Point and Waters Edge against the visited map and available public overnight evidence; finish the 48-license crosswalk and continue federal/named boondocking geography.
+
+### December 18 — Chippewa: five verified licensed visitor campgrounds
+
+- **Kinross RV Park East CG-1290 and West CG-1291:** [Kinross public camping listings and current rates](https://www.kinrosstownship-mi.gov/recreation/rv_parks.php), [township plan p. 14](https://www.kinrosstownship-mi.gov/documents/Kinross%20Charter%20Township%202019-2023%20Recreation%20Plan.pdf#page=14) supply distinct properties 46.261978, −84.460778 and 46.268732, −84.492239. Retain the current operator’s 52 water/electric West sites plus separate rustic options, not the old broad number in the plan. Do not separately map fairground camping as another property.
+- **Glen Gough CG-1287:** [Pickford Township](https://pickfordtwp.org/parks) publishes its campground and reservation process at 420 Manila Street. [Outdoor Michigan](https://outdoormichigan.org/feature/13594) and [independent mapped area](https://maps.roadtrippers.com/us/pickford-mi/nature/glen-gough-memorial-park-campground) concur at about 46.16102, −84.35560. Not the Munuscong site.
+- **Dan’s Resort CG-1283:** [operator](https://www.dans-resort.com/) describes public campsites and its [contact page](https://www.dans-resort.com/contact.html) gives exact property coordinates 46.164425, −84.227366 and road address. Keep a single record for the campground; the resort marina/cabins are not additional campsites.
+- **Clear Lake Dafter CG-1282:** [state tourism](https://www.michigan.org/property/clear-lake-campground) and [local CVB](https://saultstemarie.com/places/clear-lake-campground/) corroborate the mapped [campground property](https://www.jetcamp.com/en-us/united-states-of-america/clear-lake-campground-2/) at 46.311070, −84.465900 and distinct geographic identity. Address number differs between campground guides, so show the road and property, not a claimed exact entrance. Do not conflate with the Hiawatha or Lower Peninsula namesakes.
+- Five new rows, all within Census Chippewa County and farther than 6 km from any prior active point (the two new Kinross properties are about 2.54 km apart). No duplicate leads or rejected rows altered. Reverse the five added rows and release metadata only. All paid, not counted as new boondocking. Private campground exclusions and source-specific closeout are still in progress.
 
 ### December 18 — Mackinac and Chippewa: public EGLE license-source crosswalk begun
 
