@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.313";
-window.CAMPING_APP_BUILD = "mi-houghton-iron-campground-license-pass";
-window.CAMPING_DATA_VERSION = "v23.1.313";
-window.CAMPING_DATA_BUILD = "mi-houghton-iron-campground-license-pass";
-window.CAMPING_VERSION = "v23.1.313";
+window.CAMPING_APP_VERSION = "v23.1.314";
+window.CAMPING_APP_BUILD = "mi-block-house-dispersed-and-holmes-park";
+window.CAMPING_DATA_VERSION = "v23.1.314";
+window.CAMPING_DATA_BUILD = "mi-block-house-dispersed-and-holmes-park";
+window.CAMPING_VERSION = "v23.1.314";
 window.CAMPING_BUILD = {
-  version: "v23.1.313",
-  build: "mi-houghton-iron-campground-license-pass",
-  dataVersion: "v23.1.313",
-  dataBuild: "mi-houghton-iron-campground-license-pass",
+  version: "v23.1.314",
+  build: "mi-block-house-dispersed-and-holmes-park",
+  dataVersion: "v23.1.314",
+  dataBuild: "mi-block-house-dispersed-and-holmes-park",
   released: "2026-12-18",
-  label: "Cross-check Houghton and Iron camping licenses"
+  label: "Map Paint River dispersed area and Holmes Park campground"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

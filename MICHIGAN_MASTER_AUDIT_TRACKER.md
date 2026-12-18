@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.313 cross-checks 11 Houghton and 13 Iron licenses and adds four actual Iron County campgrounds; parent `430e2349380c1acde0428b78f8f52d2420294627`. **880 Michigan runtime points and 36 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.314 adds the former Block House’s dispersed camping context on the Paint River and separately maps Holmes Park on Little Smokey Lake; parent `73bb14b7aed056c51f5350ee357bfb686ee14164`. **881 Michigan point records and 37 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Three licensed Iron campgrounds and Gibson Lake added; $60 nightly Houghton City RV rules updated on existing record; six named Michigan license rows still require separate placement or visitor access decisions.
-**Next safe action:** Use We Energies individual North Area source and FERC/Township maps for Iron’s three shoreline facilities, then current Block House federal decision and remaining county matrices. Check other counties during sustained GIS requests.
+**Latest integration:** Area record does not revive the closed Block House campground or display the canoe launch as a place to camp. Holmes Park verified against owner site plan, no duplicate ramp/park pin.
+**Next safe action:** Reconcile captured last five EGLE lists with live map and locate auditable missing facilities and accessible no-fee areas. We Energies Area 19, 20, Mountain Lake and Camp Christine remain live threads.
+
+### December 18 — formerly withheld Iron County options
+
+- **Block House on the Paint River:** [Forest Service environmental assessment](https://bridgemi.com/wp-content/uploads/2026/02/Silver-Branch-Environmental-Assessment.pdf#page=17) explicitly describes extant, welcome dispersed camping at the former campground and possible parking/boat-access reconfiguration. [Agency surface polygon 64747](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/64747) verifies the inland reference position. Current signed-map GIS identifies FDR 2180 and FDR 2189 as yearlong highway-legal routes, but does not establish driveway/pad legality or winter conditions. [Forest alerts](https://www.fs.usda.gov/r09/ottawa/alerts) showed no Block House-specific closure at check time. Published in Federal Areas as a non-routing dispersed camping guide. Canoe access 5108197 and historical campground rejection remain intact; no invented campsite or reopened campground.
+- **Holmes Park on Little Smokey Lake:** [Current township page](https://stambaughtownship.org/parks-and-recreation/) confirms public overnight use. The old township site plan and aerial distinguish the campsite lane from the unimproved ramp, nearby beach and two similarly named regional lakes. Published one representative paid local rustic campground point; current price and open nights not confirmed.
+- **EGLE coverage handoff:** All 15 U.P. county rosters obtained. Previously reconciled 130 license rows across ten counties. Dec. 17 public list supplied 87 more rows (Dickinson 10, Alger 12, Luce 21, Schoolcraft 21, Marquette 23); map crosswalk still ongoing. Do not read this source milestone as a county closure or a comprehensive dispersed-camping count.
 
 ### December 18 — Houghton and Iron licenses and campground omissions
 

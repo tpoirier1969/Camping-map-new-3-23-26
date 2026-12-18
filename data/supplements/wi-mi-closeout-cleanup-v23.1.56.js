@@ -2077,3 +2077,48 @@
       verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.313',dataCorrectionDate:'2026-12-18'});
   }
 })();
+
+/* v23.1.314: distinguish Stambaugh Township campground from launch and namesake. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  if(!Array.isArray(list))return;
+  const site={
+  "id": "mi-v231314-iron-holmes-little-smokey-campground",
+  "name": "Holmes Park Campground — Little Smokey Lake",
+  "lat": 46.08776,
+  "lng": -88.92914,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "county": "Iron",
+  "layer": "local",
+  "rawCategory": "local rustic",
+  "categoryLabel": "Local Campgrounds",
+  "layerLabel": "Local campgrounds",
+  "owner": "Stambaugh Township",
+  "siteForm": "campground",
+  "exactCampsiteLocation": false,
+  "subtype": "designated rustic campground",
+  "description": "Small public rustic campground on the northwest shore of Little Smokey Lake. Not the separately named Holmes Lake Park in Mastodon Township or the larger Smoky Lake on the state line.",
+  "access": "Township park on Little Smokey Lake. Use signed park access and the gravel campground drives, not the boat launch. Verify current road conditions, space and campground availability.",
+  "amenities": "Historic township site plan depicts four numbered rustic sites, including a host site, plus fire rings, picnic tables, pit toilet and a nearby small unimproved launch. Confirm currently available sites before travel.",
+  "cost": "Fee campground; township plan shows a payment station. Current fee amount not confirmed.",
+  "costIsFree": false,
+  "costNeedsReview": true,
+  "season": "Confirm current dates with the township. No promise of snow clearing or winter camping.",
+  "locationPrecision": "Representative part of campground loop confirmed by township plan and Michigan aerial, not the launch or a pad.",
+  "website": "https://stambaughtownship.org/parks-and-recreation/",
+  "sourceUrl": "https://stambaughtownship.org/parks-and-recreation/",
+  "sourceUrls": [
+    "https://stambaughtownship.org/parks-and-recreation/",
+    "https://stambaughtownship.org/PDF/1702677-Stambaugh_5-Year_Rec_Plan_DRAFT_010518.pdf#page=17",
+    "https://openboatlaunch.org/launch/little-smoky-lake-boat-launch-mi/",
+    "https://imagery.michigan.gov/server/rest/services/Michigan_NAIP_2022/ImageServer"
+  ],
+  "sourceName": "Stambaugh Township current park page, historic campground site plan and Michigan aerial",
+  "verificationStatus": "verified-current-township-campground-and-location",
+  "verificationDate": "2026-12-18",
+  "dataCorrectionVersion": "v23.1.314",
+  "dataCorrectionDate": "2026-12-18"
+};
+  if(!list.some(row=>row.id===site.id))list.push(site);
+})();

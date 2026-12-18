@@ -8743,3 +8743,59 @@
 };
   if(!window.CAMPING_AREA_OUTLINES.some(row=>row.id===area.id))window.CAMPING_AREA_OUTLINES.push(area);
 })();
+
+/* v23.1.314: reviewed official forest dispersed camping context (not a launch). */
+(function(){
+  if(!Array.isArray(window.CAMPING_AREA_OUTLINES))return;
+  const area={
+  "id": "mi-iron-block-house-dispersed-camping-area",
+  "name": "Block House — Paint River Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "Federal Areas · Dispersed camping",
+  "campingLayer": "boat-backpack",
+  "opportunityKind": "official-dispersed-camping-area-reference",
+  "status": "available",
+  "sourceName": "Ottawa National Forest environmental assessment, agency-owned surface and motor vehicle use map",
+  "sourceUrl": "https://bridgemi.com/wp-content/uploads/2026/02/Silver-Branch-Environmental-Assessment.pdf#page=17",
+  "rulesSourceUrl": "https://www.fs.usda.gov/r09/ottawa/alerts",
+  "sourceUrls": [
+    "https://bridgemi.com/wp-content/uploads/2026/02/Silver-Branch-Environmental-Assessment.pdf#page=17",
+    "https://www.fs.usda.gov/r09/ottawa/alerts",
+    "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/22400136",
+    "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/64747",
+    "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5108197"
+  ],
+  "boundaryRepresents": "Inland planning reference on verified Forest Service land next to the old campground, not an individual campsite, overnight parking place, boat launch, route or legal boundary.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "The Forest Service describes ongoing and welcome dispersed camping around the former Block House Campground. Its facility inventory separately lists the nearby canoe access, not a reopened campground. Current forest orders and signs apply.",
+  "caution": "Do not camp or park at the canoe launch or at this reference dot. The Forest Service has planned work to separate parking from dispersed recreation; posted construction or closures may change access. No specific drive-in pad, direct shoreline access or winter maintenance has been verified.",
+  "recommendedUse": "context-only",
+  "rulesSummary": "Ordinary no-fee dispersed tent camping on eligible national forest ground; no designated campsite or overnight parking privileges implied.",
+  "rulesDetails": [
+    "Published current MVUM classifies FDR 2180 and 2189 as open to highway-legal vehicles yearlong. That is not evidence of plowing, a legally usable spur or a camp pad on the route. Observe current signs and restrictions.",
+    "Use lawful existing parking and established low-impact camping areas away from the carry-in access and follow forest orders. Do not assume the designated river corridor allows camping everywhere."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Approximate dispersed camping vicinity; no navigation"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -88.6327,
+            46.24245
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "dataCorrectionVersion": "v23.1.314",
+  "dataCorrectionFile": "data/area-outlines-v23.1.124.js"
+};
+  if(!window.CAMPING_AREA_OUTLINES.some(row=>row.id===area.id))window.CAMPING_AREA_OUTLINES.push(area);
+})();
