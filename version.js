@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.319";
-window.CAMPING_APP_BUILD = "mi-iron-wilderness-shores-areas-19-20";
-window.CAMPING_DATA_VERSION = "v23.1.319";
-window.CAMPING_DATA_BUILD = "mi-iron-wilderness-shores-areas-19-20";
-window.CAMPING_VERSION = "v23.1.319";
+window.CAMPING_APP_VERSION = "v23.1.320";
+window.CAMPING_APP_BUILD = "mi-alger-hickey-mosquito-uplands";
+window.CAMPING_DATA_VERSION = "v23.1.320";
+window.CAMPING_DATA_BUILD = "mi-alger-hickey-mosquito-uplands";
+window.CAMPING_VERSION = "v23.1.320";
 window.CAMPING_BUILD = {
-  version: "v23.1.319",
-  build: "mi-iron-wilderness-shores-areas-19-20",
-  dataVersion: "v23.1.319",
-  dataBuild: "mi-iron-wilderness-shores-areas-19-20",
+  version: "v23.1.320",
+  build: "mi-alger-hickey-mosquito-uplands",
+  dataVersion: "v23.1.320",
+  dataBuild: "mi-alger-hickey-mosquito-uplands",
   released: "2026-12-18",
-  label: "Map Michigamme Reservoir Wilderness Shores camps"
+  label: "Map Hickey Creek and Mosquito Pond dispersed uplands"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

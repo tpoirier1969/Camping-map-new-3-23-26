@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.320: Add one Hiawatha dispersed guide with two Hickey/Mosquito uplands; 898 Michigan point records unchanged.",
       "v23.1.319: Two designated paid Michigamme Reservoir campground points; 898 Michigan point records.",
       "v23.1.318: Added six paid Schoolcraft/Marquette campgrounds and completed all 15 U.P. license crosswalks; 896 Michigan points.",
       "v23.1.317: Add three Luce/Schoolcraft points and a museum camping area; 890 Michigan points.",

@@ -39372,8 +39372,10 @@ window.CAMPING_LEADS = [
     "coordinateConfidence": "Published audit locator 46.37130006,-86.51585841 is near a mapped fork, not a campsite or navigation point.",
     "blocker": "TinyFish Fetch returned directory description but no attributable overnight account. USFS parcel 114312; Mapped year-round FR 2509A and FR 2509 are 10.9 m and 12.2 m away, each high clearance/native. Census local road geometry is about 1.6 m away and imagery shows multiple connecting tracks, not a separate verified camp pad. Existing Hickey Marsh s385 is a corridor guide 2.08 km away; its reviews do not transfer. Simons Bluff rejected turnaround is about 747 m away and This is far enough is about 500 m away.",
     "nextAction": "Require independent same-pad overnight evidence and proof of a separate lawful camping footprint, water setback and designated vehicle route. Current gates or posted conditions not verified; no rig-fit recommendation.",
-    "lastCheckedDate": "2026-12-07",
-    "lastCheckedVersion": "v23.1.193"
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.320",
+    "relatedAreaGuide": "mi-alger-hickey-creek-mosquito-pond-uplands",
+    "reviewSummary": "Separate screened uplands are mapped as non-routing guidance. This directory coordinate is not a campsite or direction waypoint. No independent same-pad stay or overnight parking permission was confirmed."
   },
   {
     "id": "mi-20261207-alger-mosquito-pond-m38c",
@@ -39397,8 +39399,10 @@ window.CAMPING_LEADS = [
     "coordinateConfidence": "Published audit locator 46.3737337,-86.5103535 is not a surveyed campsite or navigation point.",
     "blocker": "TinyFish Fetch returned a directory shore description without an attributable overnight stay. Locator is on USFS parcel 115487, about 6.4 m from distinct year-round high-clearance/native Spur M38C and 40.1 m from FR 2509. Imagery shows nearby openings and a variable vegetated/wet shoreline. USGS mapped pond polygon 488773 is about 32 m from the guide point, not from an identified camp pad; flags neither compliance nor a closure. Approximately 502 m from the separately named Hickey fork; not independently corroborated by that listing.",
     "nextAction": "Require two independent stays at one defensibly located pad, check actual shoreline/setback and any posted exception or restriction, and confirm a continuous authorized approach beyond route-map proximity. Do not publish a shoreside proxy.",
-    "lastCheckedDate": "2026-12-07",
-    "lastCheckedVersion": "v23.1.193"
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.320",
+    "relatedAreaGuide": "mi-alger-hickey-creek-mosquito-pond-uplands",
+    "reviewSummary": "Separate screened uplands are mapped as non-routing guidance. This directory coordinate is not a campsite or direction waypoint. No independent same-pad stay or overnight parking permission was confirmed."
   },
   {
     "id": "mi-20261207-seney-high-swamp-private-host-location-withheld",

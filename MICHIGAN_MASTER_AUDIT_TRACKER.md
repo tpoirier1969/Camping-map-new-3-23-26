@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.319 maps Wilderness Shores Areas 19 and 20 on Michigamme Reservoir; parent `3756950ada9f707309d8dab043ae2a046cd2b465`. **898 Michigan point records and 40 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete. 217 U.P. EGLE rows already source-reconciled.
+**Last integrated:** v23.1.320 adds one Alger-area guide with two Hiawatha dispersed polygons; parent `f05e11603d5d320f7dae1562a97fc899cab5c068`. **898 Michigan point records and 41 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Placements and named public approaches distinguish two paid reservoir camping groups from their launches; no free camping or extra facilities inferred.
-**Next safe action:** Treat Mountain Lake as a held specific reservation-area lead, investigate more free paddling/forest camping and county closeout (Menominee/Baraga/Alger), not more permit-only records without a location.
+**Latest integration:** New no-fee walk-in guide for verified uplands near Hickey Creek/Mosquito Pond; old fork and shore directory coordinates remain unpromoted.
+**Next safe action:** Check identified Menominee Chalk Hill Area 1 route and footprint against operator map; then complete scoped Baraga source/alias QA and restore further omitted camping systems without requiring exact pads.
+
+### December 18 — Hickey Creek / Mosquito Pond dispersed uplands (Alger)
+
+[Hiawatha occupancy order](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest) and December Forest Service GIS confirm ordinary dispersed rules near FR 2509/2509A/M38C. Two separate verified surface-owned components (8.03 and 4.61 acres) in Forest Service surface objects 65032 and 61191 were inset from the tract boundary and cut away from mapped wetlands/water and roads with 30 m buffers, without treating the corridor or power line as a campsite. The result is **one non-routing area guide**. Its screened grounds are about 2.1 km from existing Hickey Marsh s385, not a duplicate. FR 2509A has a seasonal segment; no recommendation to drive in, park overnight or use an unmapped trail.
+
+Both [Hickey Creek directory locator](https://thedyrt.com/camping/michigan/hickey-creek-dispersed-hiawatha-nf) and [Mosquito Pond directory locator](https://thedyrt.com/camping/michigan/mosquito-pond-dispersed-hiawatha-nf) still have no attributable firsthand stay for their exact place. Do not publish those as campsites, move existing community proof between names, or apply this guide at a shore/road fork. Locator-specific leads remain in place with the area-guide pointer. Search near Baraga found mouth of Huron, Perrault and Sturgeon groups already mapped, Robinson is in Wisconsin and the uncorroborated Nestoria/Old M-28 generic mentions lack a target; no speculative new Baraga pin.
 
 ### December 18 — Michigamme Reservoir Areas 19 and 20 located
 
