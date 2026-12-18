@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.287";
-window.CAMPING_APP_BUILD = "mi-little-garlic-nct-campsite";
-window.CAMPING_DATA_VERSION = "v23.1.287";
-window.CAMPING_DATA_BUILD = "mi-little-garlic-nct-campsite";
-window.CAMPING_VERSION = "v23.1.287";
+window.CAMPING_APP_VERSION = "v23.1.288";
+window.CAMPING_APP_BUILD = "mi-hamiltons-ontonagon-campground";
+window.CAMPING_DATA_VERSION = "v23.1.288";
+window.CAMPING_DATA_BUILD = "mi-hamiltons-ontonagon-campground";
+window.CAMPING_VERSION = "v23.1.288";
 window.CAMPING_BUILD = {
-  version: "v23.1.287",
-  build: "mi-little-garlic-nct-campsite",
-  dataVersion: "v23.1.287",
-  dataBuild: "mi-little-garlic-nct-campsite",
+  version: "v23.1.288",
+  build: "mi-hamiltons-ontonagon-campground",
+  dataVersion: "v23.1.288",
+  dataBuild: "mi-hamiltons-ontonagon-campground",
   released: "2026-12-18",
-  label: "Map the verified Little Garlic River hike-in campsite"
+  label: "Map Hamilton’s North Coast campground in Ontonagon County"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

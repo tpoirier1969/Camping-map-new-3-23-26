@@ -1134,7 +1134,7 @@
       cost:'$15 reservation fee plus $5 per person per night.',
       costDisplay:'NPS published backcountry rate: $15 per reservation plus $5 per person per night. The park entrance pass is separate.',
       costSourceName:'National Park Service backcountry camping fees',costSourceUrl:fee,costNeedsReview:false,costCheckedYear:2026,costCheckedDate:'2026-12-18',costIsFree:false,
-      access:(r.access||'Use the official backcountry camping map and the route shown on your reservation.')+hints,
+      access:(r.access||'Use the official backcountry camping map and the route shown on your reservation.').trim().replace(/([^.!?])$/,'$1.')+hints,
       season:'Permitted backcountry camping is available year-round by reservation. Check the particular site, winter road restrictions, approach and current NPS alerts before travel.',
       sourceUrls:[...new Set([...(r.sourceUrls||[]),r.sourceUrl,back,fee,plan,book,winter].filter(Boolean))],
       verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.286',dataCorrectionDate:'2026-12-18'
@@ -1166,5 +1166,34 @@
     reviewSummary:'Hike-in site near the falls, separate from the road bridge and unverified downstream map locations.',
     verificationStatus:'verified-state-and-trail-steward-backpack-campsite',
     verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.287',dataCorrectionDate:'2026-12-18'
+  });
+})();
+
+/* v23.1.288: one omitted Ontonagon private campground. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const id='mi-v231288-hamiltons-north-coast-campground';
+  if(list.some(x=>x.id===id))return;
+  const owner='https://www.hamiltonsnorthcoast.com/campground';
+  const pin='https://maps.campendium.com/us/ontonagon-mi/camping-rv/hamiltons-north-coast-adventure-campground';
+  const local='https://ironwoodchamber.org/business/hamiltons-north-coast-adventures/';
+  list.push({id,name:'Hamilton’s North Coast Adventure Campground',stateCode:'MI',stateName:'Michigan',lat:46.747488,lng:-89.469828,
+    layer:'private',subtype:'private electric tent and RV campground',siteForm:'operator-designated campground',
+    rawCategory:'Private Campgrounds',categoryLabel:'Private Campgrounds',layerLabel:'Private Campgrounds',sourceFolder:'Ontonagon campgrounds',
+    owner:'Hamilton’s North Coast Adventures',website:owner,sourceUrl:owner,sourceName:'Campground operator, property map and visitor listing',
+    sourceUrls:[owner,pin,local,'https://www.hamiltonsnorthcoast.com/contact'],
+    description:'Private 44-site paid campground at 28905 L P Walsh Road in Ontonagon County. Reservations required before setting up, including same-day arrivals.',
+    access:'Use the campground map on the operator page for approach and parking. Confirm reservation, rig dimensions and road conditions before arrival.',
+    amenities:'Operator lists electric up to 50 amp, Wi-Fi, shared water spigots, fire rings and toilet facilities. Check current tank service and individual site details.',
+    showers:'Current shower service not verified.',
+    season:'Verify operating dates and winter conditions directly with the operator; a winter rental is not proof the campground is open.',
+    cost:'Paid; price varies by date and site.',costDisplay:'Paid; use the operator booking page for your dates.',
+    costSourceName:'Hamilton’s North Coast Adventures booking page',costSourceUrl:owner,costNeedsReview:true,costIsFree:false,
+    exactCampsiteLocation:false,locationPrecision:'Representative campground point for operator’s verified address, not a numbered campsite or rental shop entrance.',
+    reviewSummary:'Developed private campsite option west of Ontonagon; not dispersed, not a state park, and not the rental activity itself.',
+    verificationStatus:'verified-current-operator-campground',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.288',dataCorrectionDate:'2026-12-18'
   });
 })();

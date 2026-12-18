@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.287 adds Little Garlic River NCT hike-in campsite; parent `e22c1a08010d20f678521925b71af9645e0a839f`. **845 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. final county-by-county proof and unresolved cases only.
-**Binding NEXT geographic queue:** **Marquette exact source follow-up → other named U.P. gaps and closure checks**.
-**Latest integration:** Converted a misleading roadside directory lead into a separately proven hike-in destination by the falls; no roadside pin.
-**Next safe action:** Check the alleged downstream campsite and the Thayer Lake user report only with documented state surface rights and exact site/posted access evidence. Continue a distinct U.P. discovery batch instead of repeating access-layer timeouts.
+**Last integrated:** v23.1.288 adds Hamilton’s North Coast Adventure Campground; parent `2c5788c192e880faab183d218117eadf422f71ae`. **846 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. final county-by-county proof and named unresolved cases only.
+**Binding NEXT geographic queue:** **U.P. authority/access checks and unreviewed source inventories; don't repeat failed parcel reads without a fresh source**.
+**Latest integration:** One paid Ontonagon campground added; Pictured Rocks permit language punctuation refined after live popup check.
+**Next safe action:** Complete named source and geographic coverage matrices, prioritizing strong free-area candidates and actionable authority gaps, not repeated broad camping directory searches.
+
+### December 18 — Ontonagon: Hamilton’s North Coast Adventure Campground
+
+- [Current operator](https://www.hamiltonsnorthcoast.com/campground) and [Ironwood Chamber](https://ironwoodchamber.org/business/hamiltons-north-coast-adventures/) identify a 44-site campground distinct from its rental tours or cabins. [Campendium's campsite listing](https://maps.campendium.com/us/ontonagon-mi/camping-rv/hamiltons-north-coast-adventure-campground) at 46.747488, −89.469828 matches the campground address on the property page (28905 L P Walsh Road). Census geography puts the coordinate in Ontonagon; nearest currently mapped MI camping reference was more than 10 km away. One private campground addition. Paid, electric, reservations required; no unverified public showers, current nightly rate or winter opening claim.
+- [Older regional travel guide](https://lakegogebicarea.com/wp-content/uploads/2026/01/2026-Lake-Gogebic-Times.pdf#page=23) describes the adventure outfit as nontraditional; the current operator and 2026 camper reports verify the newer designated campground. Do not map the rental shop as an extra campground.
+- Live map v23.1.286 Boney Falls and Potato Patch search, marker layer and popup verified by ordinary public UI. Added sentence punctuation to the existing rendered Pictured Rocks access notes only; no route, fee or location changes. Existing active listings and all non-active ledgers preserved. Revert release to undo this addition and punctuation polish. No county sign-off.
 
 ### December 18 — Marquette: Little Garlic River and Keweenaw: Thayer Lake
 
