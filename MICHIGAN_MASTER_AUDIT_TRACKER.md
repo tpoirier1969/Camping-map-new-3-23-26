@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.296 maps three North Country Trail overnight shelters; parent `913aa43c5e8ed01b8f967a751b1509596fe91c6c`. **865 Michigan runtime rows**, 6 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. final county-by-county proof, alongside deliberate coverage of permitted nonmotor camping.
-**Binding NEXT geographic queue:** **NCT/USFS Ottawa designated camping and Mackinac/Chippewa licensed exceptions → county closeout evidence**.
-**Latest integration:** Three walk-in overnight shelters in Ontonagon and Baraga under Boat / Backpack. No road camping or exact pad added.
-**Next safe action:** Cross-check other maintaining NCT chapters for omitted overnight shelters or signed camping areas, then finish remaining identified license exceptions and federal approaches. Raber Bay and Waters Edge remain distinct pending checks.
+**Last integrated:** v23.1.297 corrects two Schoolcraft campground records and removes two stale pending aliases; parent `bb9aef742a6c78081f2ee502702beceab3233a0d`. **865 Michigan runtime rows**, 4 pending, 2,039 leads, 828 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
+**Binding NEXT geographic queue:** **Schoolcraft duplicate/fee corrections → Ottawa/NCT overnight options and Mackinac/Chippewa license exceptions**.
+**Latest integration:** Clear Lake moved out of boondocking; Indian River fees, location and potable water corrected. No new active marker.
+**Next safe action:** Assess designated federal closures identified in the Ottawa roster, review likely vehicle access at the remaining Hiawatha candidates, and document remaining licensed public-versus-member restrictions.
+
+### December 18 — Schoolcraft: two duplicated federal records and one false-free map label
+
+- **Clear Lake s195** active and `pending-mi-006` were about 16 m apart and were one campsite, not the launch or separate free camping. [Booking facility 273363](https://www.recreation.gov/camping/campgrounds/273363) describes FR 2246 to 2246J; [site 001](https://www.recreation.gov/camping/campsites/104095) gives 20 ft vehicle limit, advance booking/no walk-ins and Dec. 1–Apr. 30 closed. USFS inventory feature 5116205 indicates no site fee but reservation fee required. Remove misleading fee-free boondocking label and stale pending alias; retain s195's booking position.
+- **Indian River** active and `pending-mi-008` used the same historical coordinate. [Current Forest Service page](https://www.fs.usda.gov/r09/hiawatha/recreation/indian-river-campground) at 46.154556, −86.402067 agrees with USFS feature 5115693 within about 2 m and updates the old published fees to $26 single / $50 double, first come with potable water and a pit toilet. Changed the stable record only; no new campsite or operating-date inference.
+- **Further passes:** Big Spring Road FR 3032 gains a [firsthand trailer overnight report](https://www.trailjournals.com/journal/entry/593137) near a no-fee inventory point labeled High Banks Lake. [DNR’s separate High Banks Lake location](https://www.michigandnr.com/publications/pdfs/DNRFishLibrary/StatusoftheFisheryResourceReports/0429_2024_Highbanks_Lake.pdf) is more than 20 km away; no launch or campsite data transferred from it. Open exact approach and legal footprint lead only. Lakenenland’s maintained hiker shelter is likewise a lead, not verified current overnight permission or overnight parking. [The Nature Conservancy](https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/wilderness-lakes-reserve/) explicitly prohibits camping in the Wilderness Lakes Reserve; its NCT crossing is not a new overnight point.
+- **Baseline after work:** 428 map points in all 15 U.P. counties by Census county geometry at v296. Per county: Alger 73, Baraga 22, Chippewa 35, Delta 29, Dickinson 8, Gogebic 26, Houghton 14, Iron 13, Keweenaw 47, Luce 22, Mackinac 38, Marquette 31, Menominee 13, Ontonagon 22, Schoolcraft 35. Points include guides and are not individual campsites. Area boundaries counted separately. Remaining two U.P. pending points are the existing Alger Sucker River options; the two Lower Peninsula pending records untouched. No county closeout claimed.
 
 ### December 18 — Ontonagon and Baraga: Peter Wolfe Chapter overnight shelter roster
 

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.296";
-window.CAMPING_APP_BUILD = "mi-nct-peter-wolfe-hiker-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.296";
-window.CAMPING_DATA_BUILD = "mi-nct-peter-wolfe-hiker-shelters";
-window.CAMPING_VERSION = "v23.1.296";
+window.CAMPING_APP_VERSION = "v23.1.297";
+window.CAMPING_APP_BUILD = "mi-schoolcraft-pending-duplicates";
+window.CAMPING_DATA_VERSION = "v23.1.297";
+window.CAMPING_DATA_BUILD = "mi-schoolcraft-pending-duplicates";
+window.CAMPING_VERSION = "v23.1.297";
 window.CAMPING_BUILD = {
-  version: "v23.1.296",
-  build: "mi-nct-peter-wolfe-hiker-shelters",
-  dataVersion: "v23.1.296",
-  dataBuild: "mi-nct-peter-wolfe-hiker-shelters",
+  version: "v23.1.297",
+  build: "mi-schoolcraft-pending-duplicates",
+  dataVersion: "v23.1.297",
+  dataBuild: "mi-schoolcraft-pending-duplicates",
   released: "2026-12-18",
-  label: "Map three North Country Trail hiker shelters"
+  label: "Correct two Schoolcraft campground listings and drop stale pending aliases"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

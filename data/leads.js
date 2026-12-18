@@ -39625,5 +39625,48 @@ window.CAMPING_LEADS = [
     "notes": "Two separately dated reported stays: May 17–19, 2022 (small loop and Class B) and Oct 24–25, 2024 (wide turn-around, narrow approach). Not the Flowing Well developed campground, the Bay de Noc trailhead, or the FR 2412 road-directory point.",
     "lastCheckedDate": "2026-12-12",
     "lastCheckedVersion": "v23.1.225"
+  },
+  {
+    "id": "mi-20261218-chippewa-big-spring-fr3032-camping-proof",
+    "state": "MI",
+    "name": "Big Spring / Forest Road 3032 camping-area proof",
+    "countyRegion": "Chippewa County / Sault Ste. Marie Ranger District",
+    "leadType": "official_inventory_label_conflict_and_overnight_report",
+    "likelyLayer": "Boondocking / Dispersed area if resolved",
+    "status": "area_name_and_exact_legal_footprint_unresolved",
+    "sourceUrl": "https://www.trailjournals.com/journal/entry/593137",
+    "sourceUrls": [
+      "https://www.trailjournals.com/journal/entry/593137",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0",
+      "https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha3_MVUM_e_size_Front_SaultSteMarie_20250603_signed.pdf",
+      "https://www.michigandnr.com/publications/pdfs/Mi-HUNT/CoverType_PDF/MiHUNT_AO43.pdf",
+      "https://www.michigandnr.com/publications/pdfs/DNRFishLibrary/StatusoftheFisheryResourceReports/0429_2024_Highbanks_Lake.pdf"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Agency area locator 46.189072, -84.785214, about 30 m from the named Big Spring water feature. Never a routing or parking point.",
+    "blocker": "Camper reports one overnight on a two-track near Big Spring. USFS feature 5101610 lists no-fee Camping Area but names High Banks Lake; the different DNR High Banks Lake is over 20 km away. No second independent stay or current verified dry camping footprint, boundary, and continuous public access. Trout Brook Pond picnic ground is not the campground.",
+    "nextAction": "Use the signed motor-use map and current Forest Service site/rules, parcel/ownership GIS, and aerial or posted evidence for the exact dry established area off FR 3032. Resolve the inventory-name conflict before adding; do not move a camp to the lake, spring or picnic parking.",
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.297"
+  },
+  {
+    "id": "mi-20261218-marquette-lakenenland-hiker-shelter-permission",
+    "state": "MI",
+    "name": "Lakenenland North Country Trail shelter — current overnight permission",
+    "countyRegion": "Marquette County / Chocolay Township",
+    "leadType": "existing_hiker_shelter_current_overnight_policy",
+    "likelyLayer": "Boat / Backpack if current hiker overnight permission verified",
+    "status": "current_overnight_permission_unverified",
+    "sourceUrl": "https://lakenenland.com/",
+    "sourceUrls": [
+      "https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=11",
+      "https://waymarking.com/waymarks/WMFWG3_Lakenenland_Shelter_Marquette_Michigan"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Maintaining chapter identifies shelter near 46.489320, -87.151588; not an authorized overnight or vehicle marker yet.",
+    "blocker": "Owner says sculpture park is open 24 hours but does not explicitly authorize overnight camping. Old waymark says shelter use overnight was allowed; recent chapter guide identifies shelter and separately says not to camp on adjacent private land. No inference from park operating hours.",
+    "nextAction": "Find current written owner or maintaining chapter notice explicitly approving overnight sleeping in this shelter. Separately confirm approach and never use parking as a campground.",
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.297"
   }
 ];

@@ -1541,3 +1541,43 @@
   ];
   for(const row of rows)if(!list.some(x=>x.id===row.id))list.push({...checked,...row});
 })();
+
+/* v23.1.297: two active Schoolcraft records supersede stale pending aliases. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.297',dataCorrectionDate:'2026-12-18'};
+  const clear='https://www.recreation.gov/camping/campgrounds/273363';
+  const csite='https://www.recreation.gov/camping/campsites/104095';
+  const edw='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0';
+  const old=list.find(x=>x.id==='s195');
+  if(old)Object.assign(old,checked,{
+    layer:'federal',subtype:'reservable primitive campsite',rawCategory:'official USDA rustic campground',
+    categoryLabel:'Rustic Campgrounds',layerLabel:'Rustic Campgrounds',sourceFolder:'Federal Campgrounds',
+    siteForm:'single designated reservable campsite',owner:'USDA Forest Service — Hiawatha National Forest',
+    sourceName:'Official booking facility 273363, site 001, and USFS recreation feature 5116205',
+    sourceUrl:csite,website:clear,sourceUrls:[clear,csite,edw],
+    description:'One designated primitive campsite on the east side of Clear Lake. It is a reservable site, not an unrestricted pull-off or a boat-launch overnight.',
+    access:'From M-94, take Forest Road 2246 to 2246J. Booking record: up to two vehicles and a 20-foot vehicle limit. Public users may pass near the campsite going to the boat launch.',
+    amenities:'No potable water, toilets or trash service. Bring water and pack out waste.',showers:'No.',
+    trailheads:'The boat launch is a separate day-use access, not an overnight site.',
+    season:'Site 001 is closed December 1–April 30 and inaccessible in snow season. The booking page requires advance reservations and says no walk-ins. Do not count on shoulder-season walk-in access.',
+    cost:'Forest Service lists no site fee but a reservation fee applies.',costDisplay:'No site fee listed; reservation fee applies.',costSourceUrl:csite,
+    costIsFree:false,costNeedsReview:false,costCheckedDate:'2026-12-18',
+    costSourceName:'USFS recreation inventory and Recreation.gov site 001',
+    locationPrecision:'Named booking facility locator; no separate launch pin.',exactCampsiteLocation:false,
+    reviewSummary:'Reclassified from boondocking after matching the one official reservable campsite.',verificationStatus:'verified-federal-reservable-campsite'});
+  const ir='https://www.fs.usda.gov/r09/hiawatha/recreation/indian-river-campground';
+  const river=list.find(x=>x.id==='mi-indian-river-campground-hiawatha-v23084');
+  if(river)Object.assign(river,checked,{
+    lat:46.154556,lng:-86.402067,siteForm:'developed rustic campground',sourceName:'Current Forest Service operator and recreation feature 5115693',
+    sourceUrl:ir,website:ir,sourceUrls:[ir,edw,'https://www.michigan.org/property/indian-river-campground'],
+    cost:'$26 single / $50 double per night per Forest Service.',costDisplay:'$26 single / $50 double per night per Forest Service.',
+    costSourceUrl:ir,costIsFree:false,costNeedsReview:false,costCheckedDate:'2026-12-18',
+    water:'Potable water available per Forest Service.',toilets:'Pit toilet.',amenities:'Potable water, pit toilet, tables and fire rings. No electrical hookups.',
+    access:'Drive in from M-94. First come, first served. Short trail down to the river; this is not the free Fish Lake Island paddle-in camping area.',
+    season:'Forest Service lists May 17–September 5 and shows the campground closed in winter.',
+    locationPrecision:'Current Forest Service campground property position, not an individual pad or boat launch.',
+    exactCampsiteLocation:false,reviewSummary:'Updated operator charges, facilities and property position; historical pending duplicate removed.'});
+})();
