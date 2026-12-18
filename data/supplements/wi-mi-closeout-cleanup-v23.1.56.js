@@ -1712,3 +1712,22 @@
     sourceUrl:chamber,sourceUrls:[row.website,chamber],
     dataCorrectionVersion:'v23.1.302',dataCorrectionDate:'2026-12-18'});
 })();
+
+/* v23.1.303: license CG-1294; confirmed current transient camping and campground-area locator. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  const id='mi-v231303-raber-bay-landing-campground';
+  if(!Array.isArray(list)||list.some(r=>r.id===id))return;
+  const operator='https://www.raberbaylanding.com/lodging';
+  const visitor='https://www.michigan.org/property/raber-bay-landing';
+  const parcels='https://storage.googleapis.com/rabertwp-map/qgis2web_2024_05_24-10_19_26_770482/index.html#18/46.11805/-84.05444';
+  list.push({id,name:'Raber Bay Landing Campground',stateCode:'MI',stateName:'Michigan',lat:46.118054,lng:-84.054437,
+    layer:'private',rawCategory:'Private',categoryLabel:'Private Campgrounds',layerLabel:'Private Campgrounds',subtype:'private waterfront campground',
+    owner:'Private operator',siteForm:'campground',website:operator,sourceUrl:operator,sourceName:'Campground operator, state visitor listing, township parcels and EGLE CG-1294',sourceUrls:[operator,visitor,parcels],
+    description:'Paid waterfront campground for tents and RVs on the St. Marys River near Goetzville. This marks the camping area, not the resort cabins, office or boat ramp.',
+    access:'26816 South Raber Bay Drive, Goetzville. Check current site availability and rig fit with the operator.',
+    amenities:'Operator lists 26.5 × 40 ft campsites, 30 amp, water, shower house, restrooms and dock slips.',
+    cost:'Operator lists $55 nightly, $175 weekly, $300 monthly; confirm rate and booking before travel.',costDisplay:'$55/night as published; confirm with operator.',costSourceUrl:operator,costCheckedDate:'2026-12-18',costIsFree:false,costNeedsReview:false,
+    locationPrecision:'Township parcel and aerial-verified campground area, not an individual pad or entrance.',exactCampsiteLocation:false,
+    verificationStatus:'verified-current-license-and-public-visitor-campground',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.303',dataCorrectionDate:'2026-12-18'});
+})();

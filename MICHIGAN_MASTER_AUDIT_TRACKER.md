@@ -8,15 +8,21 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.302 cross-checks all 48 current Mackinac/Chippewa EGLE licenses and updates the existing D&K alias; parent `15b64b9a20a60fb00b07a8b1c5d9a1355617efd5`. **866 Michigan runtime rows**, 4 pending, 2,041 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.303 adds one licensed paid visitor campground after parcel and aerial verification; parent `dc8c6eee966d763a1760598b3e6eb6d9df4e0680`. **867 Michigan runtime rows**, 4 pending, 2,041 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** 48 license rows accounted for; 39 match existing map components, nine remain special-access or unresolved. One name/source update, no new pin.
-**Next safe action:** Verify Raber Bay Landing’s campground position using official parcel or operator map evidence, move on to the next U.P. county source or legal dispersed upland if the position is unavailable. Do not repeatedly probe the Delta route without new evidence.
+**Latest integration:** Raber Bay Landing campground position verified and added. 40 of the 48 licenses now map to active campground entries; eight have special eligibility or unresolved current access.
+**Next safe action:** Continue with Menominee licensed-campground crosswalk and dispersed area review; keep eastern access exceptions and exact Delta route in their current states until distinct evidence arrives.
+
+### December 18 — Chippewa: Raber Bay Landing actual campground locator
+
+- [Private operator](https://www.raberbaylanding.com/lodging), [state visitor listing](https://www.michigan.org/property/raber-bay-landing) and current EGLE CG-1294 agree on the Goetzville camping business, 26816 S Raber Bay Drive. The operator publishes nightly, weekly and monthly stays and 26.5 × 40 ft sites. Tent visitors are listed by the state visitor site. Neither cabins nor the separately visible private launch are used to position the camping marker.
+- [Raber Township parcel map](https://storage.googleapis.com/rabertwp-map/qgis2web_2024_05_24-10_19_26_770482/index.html#18/46.11805/-84.05444) corroborates 010-350-007-00 for the visitor address (an unrelated RD text near 46.07 is not it). The same campground owner is shown for adjacent 010-350-017-00, which contains the visible trailer/camping ground west of the cabins and marina. [Georeferenced aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.0553,46.1170,-84.05265,46.1191&bboxSR=4326&imageSR=4326&size=880,700&format=jpg&f=image) confirms the physical setting. Use 46.118054, −84.054437 as a representative campground point, not a reserved pad or marked turn.
+- Census geometry is Chippewa. Nearest prior active campground Glen’s Cove is over 4.6 km away. No unresolved Raber alias to retire; v302’s source crosswalk is updated. Water’s Edge remains unresolved. One paid Private campground added, not a boondocking addition. Revert only this release to remove it. No county closure.
 
 ### December 18 — Mackinac and Chippewa: two complete EGLE license crosswalks
 
-The [official Michigan EGLE campground roster](https://app.powerbigov.us/view?r=eyJrIjoiZjQ1MTFlYjAtNzQ0My00ODgxLTk4MWMtYzM1ODA4OWMzNjdiIiwidCI6ImQ1ZmI3MDg3LTM3NzctNDJhZC05NjZhLTg5MmVmNDcyMjVkMSJ9), refreshed December 17 per its interface, returned **24 Mackinac and 24 Chippewa licenses**. Licenses are not evidence of ordinary public admissions; several license holders are seasonal, members-only, or operate by retreat/event registration. Reconciled **39 license rows to existing map components (18 Mackinac, 21 Chippewa)**. Remaining nine are accounted for below; neither county is closed. Numbers omit the CG- prefix.
+The [official Michigan EGLE campground roster](https://app.powerbigov.us/view?r=eyJrIjoiZjQ1MTFlYjAtNzQ0My00ODgxLTk4MWMtYzM1ODA4OWMzNjdiIiwidCI6ImQ1ZmI3MDg3LTM3NzctNDJhZC05NjZhLTg5MmVmNDcyMjVkMSJ9), refreshed December 17 per its interface, returned **24 Mackinac and 24 Chippewa licenses**. Licenses are not evidence of ordinary public admissions; several license holders are seasonal, members-only, or operate by retreat/event registration. Reconciled **39 license rows to existing map components (18 Mackinac, 21 Chippewa)**. Raber Bay was subsequently integrated in v303, bringing this to 40. Remaining eight are accounted for below; neither county is closed. Numbers omit the CG- prefix.
 
 | County | EGLE license and campground | Map disposition |
 |---|---|---|
@@ -54,7 +60,7 @@ The [official Michigan EGLE campground roster](https://app.powerbigov.us/view?r=
 | Chippewa | 1290 Kinross East | mi-v231294-kinross-rv-park-east |
 | Chippewa | 1291 Kinross West | mi-v231294-kinross-rv-park-west |
 | Chippewa | 1292 Glen’s Cove | mi-v231295-glens-cove-campground |
-| Chippewa | 1294 Raber Bay Landing | [Current operator](https://www.raberbaylanding.com/lodging) explicitly offers paid visitor camping at 26816 S Raber Bay Drive. Current state visitor listing agrees. Verify entrance or campground centroid in cadastral/aerial map before publishing. Nearby cabin/launch locator is not adequate. |
+| Chippewa | 1294 Raber Bay Landing | mi-v231303-raber-bay-landing-campground; township parcel map plus aerial and operator (v303). |
 | Chippewa | 1295 Drummond Trailhead | mi-v231295-drummond-trailhead-campground |
 | Chippewa | 1297 Paradise Point | mi-v231295-paradise-point-rv-park |
 | Chippewa | 1298 Sherman Park | mi-v231276-sherman-park-campground |

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.302";
-window.CAMPING_APP_BUILD = "mi-mackinac-chippewa-license-crosswalk";
-window.CAMPING_DATA_VERSION = "v23.1.302";
-window.CAMPING_DATA_BUILD = "mi-mackinac-chippewa-license-crosswalk";
-window.CAMPING_VERSION = "v23.1.302";
+window.CAMPING_APP_VERSION = "v23.1.303";
+window.CAMPING_APP_BUILD = "mi-raber-bay-landing-campground";
+window.CAMPING_DATA_VERSION = "v23.1.303";
+window.CAMPING_DATA_BUILD = "mi-raber-bay-landing-campground";
+window.CAMPING_VERSION = "v23.1.303";
 window.CAMPING_BUILD = {
-  version: "v23.1.302",
-  build: "mi-mackinac-chippewa-license-crosswalk",
-  dataVersion: "v23.1.302",
-  dataBuild: "mi-mackinac-chippewa-license-crosswalk",
+  version: "v23.1.303",
+  build: "mi-raber-bay-landing-campground",
+  dataVersion: "v23.1.303",
+  dataBuild: "mi-raber-bay-landing-campground",
   released: "2026-12-18",
-  label: "Reconcile Mackinac and Chippewa campground licenses"
+  label: "Add Raber Bay Landing campground"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
