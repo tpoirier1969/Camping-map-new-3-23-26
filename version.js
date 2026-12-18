@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.306";
-window.CAMPING_APP_BUILD = "mi-alger-three-federal-area-guides";
-window.CAMPING_DATA_VERSION = "v23.1.306";
-window.CAMPING_DATA_BUILD = "mi-alger-three-federal-area-guides";
-window.CAMPING_VERSION = "v23.1.306";
+window.CAMPING_APP_VERSION = "v23.1.307";
+window.CAMPING_APP_BUILD = "mi-camping-area-search";
+window.CAMPING_DATA_VERSION = "v23.1.307";
+window.CAMPING_DATA_BUILD = "mi-camping-area-search";
+window.CAMPING_VERSION = "v23.1.307";
 window.CAMPING_BUILD = {
-  version: "v23.1.306",
-  build: "mi-alger-three-federal-area-guides",
-  dataVersion: "v23.1.306",
-  dataBuild: "mi-alger-three-federal-area-guides",
+  version: "v23.1.307",
+  build: "mi-camping-area-search",
+  dataVersion: "v23.1.307",
+  dataBuild: "mi-camping-area-search",
   released: "2026-12-18",
-  label: "Map three Alger no-fee camping areas"
+  label: "Find published camping area guides by name"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.306 adds three Forest Service no-fee camping-area guides in Alger, without claiming drive-in access; parent `1eccfbab8f97a975301bc6243d5d6f5e4f52ff9d`. **869 Michigan runtime rows and 33 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.307 fixes lookup for the area guides added in v306; parent `d59a14c83f15ff0a9f8c1782f02c98f46d05b8ac`. **869 Michigan runtime rows and 33 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Added named Halfmoon, Rock and Hike Lake guide references. Three obsolete access-hold leads retired; no trail, campsite or vehicle route fabricated.
+**Latest integration:** Area-guide lookup works by name under the existing “Search loaded sites/areas” control, without treating an area like a directions-enabled campsite.
 **Next safe action:** Test the same federal-land and wetland check on the next distinct no-fee Hiawatha area set, then rotate counties. Do not conflate fee-required Council Lake with nearby open no-fee inventory.
+
+### December 18 — Restore name lookup for published camping area guides
+
+- In the live v306 browser check, “Search loaded sites/areas” returned no match for Halfmoon Lake because the existing search scanned only campsite records. It also selected a generic place instead of showing the agency's area rules. Without a fix, people could miss the area guides that this pass is intended to restore.
+- Keep the existing search, result styling, site records and filters. Search named static area guides in already selected states, using both point-area and polygon records, and show a clearly labeled area-only result. Selecting it opens its existing rules/source popup without creating a campsite marker, offering driving directions, enabling a whole hidden layer, or changing the saved layer selection. Ordinary campground matches, hidden-layer campsite reveal and map-place fallback are unchanged.
+- No data count change. Reverse the narrowly scoped app change and the unified version adjustment to undo. No new area, pad, routing or county closeout implied by this fix.
 
 ### December 18 — Alger: Halfmoon, Rock and Hike Lake no-fee area guides
 

@@ -3905,13 +3905,46 @@ function showSearchResult(site){
     app.searchRevealMarker=L.marker([lat,lng],{icon:markerIcon(site),zIndexOffset:4000}).addTo(app.map).bindPopup(notice+popup(site)).openPopup();
   }
 }
-function renderSearchResults(hits,q){
+function searchNamedAreaGuides(query){
+  const words=String(query||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if(!words.length)return [];
+  return (app.areaOutline.standalone||[]).filter(site=>{
+    const outline=areaOutlineCandidate(site);
+    const geometry=outline&&(outline.geojson||outline.featureCollection);
+    const name=String(site.name||'').toLowerCase();
+    return !!geometry&&outlineStateMatches(site)&&areaOutlineIsAvailable(outline)&&words.every(word=>name.includes(word));
+  }).map(site=>({site,outline:areaOutlineCandidate(site)}));
+}
+function showAreaGuideSearchResult(result){
+  if(!app.map||!result)return;
+  clearSearchRevealMarker();
+  const {site,outline}=result;
+  const geo=outline.geojson||outline.featureCollection;
+  const geometry=geo.type==='Feature'?geo.geometry:
+    (geo.type==='FeatureCollection'&&geo.features.length===1?geo.features[0].geometry:null);
+  if(geometry&&geometry.type==='Point'){
+    const [lng,lat]=geometry.coordinates;
+    if(!Number.isFinite(lng)||!Number.isFinite(lat))return;
+    app.map.setView([lat,lng],13);
+    L.popup({maxWidth:390}).setLatLng([lat,lng]).setContent(areaRulesHtml(site,outline)).openOn(app.map);
+    return;
+  }
+  const bounds=L.geoJSON(geo).getBounds();
+  if(!bounds.isValid())return;
+  app.map.fitBounds(bounds,{padding:[26,26],maxZoom:14});
+  L.popup({maxWidth:390}).setLatLng(bounds.getCenter()).setContent(areaRulesHtml(site,outline)).openOn(app.map);
+}
+function renderSearchResults(hits,q,areas=[]){
   const out=$('searchResults');
   if(!out)return;
   const shown=hits.slice(0,20);
+  const displayedAreas=areas.slice(0,12);
   const placeButton=`<div class="mini-note"><button class="secondary" type="button" data-search-place="1">Use “${esc(q)}” as a map place / Nearby center</button></div>`;
-  out.innerHTML=shown.length?shown.map((s,i)=>{const key=layerKey(s);const hidden=searchResultHiddenByLayer(s);return `<button class="search-result" type="button" data-result-index="${i}"><strong>${esc(s.name)}</strong><br><span class="muted">${esc(s.stateName||s.stateCode||'')} · ${esc(layerDef(key).label)}${hidden?' · Hidden layer currently off':''}</span>${hidden?'<br><span class="mini-note">Selecting this result temporarily reveals it.</span>':''}</button>`}).join('')+placeButton:`<div class="mini-note">No loaded sites matched “${esc(q)}”. Searching as a map place…</div>`;
-  $$('.search-result',out).forEach(b=>b.onclick=()=>showSearchResult(shown[Number(b.dataset.resultIndex)]));
+  const matchingSites=shown.map((s,i)=>{const key=layerKey(s);const hidden=searchResultHiddenByLayer(s);return `<button class="search-result" type="button" data-result-index="${i}"><strong>${esc(s.name)}</strong><br><span class="muted">${esc(s.stateName||s.stateCode||'')} · ${esc(layerDef(key).label)}${hidden?' · Hidden layer currently off':''}</span>${hidden?'<br><span class="mini-note">Selecting this result temporarily reveals it.</span>':''}</button>`;}).join('');
+  const matchingAreas=displayedAreas.map(({site},i)=>`<button class="search-result" type="button" data-area-result-index="${i}"><strong>${esc(site.name)}</strong><br><span class="muted">${esc(site.category||'Camping area')} · Area guide, not a campsite pin</span></button>`).join('');
+  out.innerHTML=(matchingSites||matchingAreas)?matchingSites+matchingAreas+placeButton:`<div class="mini-note">No loaded sites matched “${esc(q)}”. Searching as a map place…</div>`;
+  $$('[data-result-index]',out).forEach(b=>b.onclick=()=>showSearchResult(shown[Number(b.dataset.resultIndex)]));
+  $$('[data-area-result-index]',out).forEach(b=>b.onclick=()=>showAreaGuideSearchResult(displayedAreas[Number(b.dataset.areaResultIndex)]));
   const placeBtn=out.querySelector('[data-search-place]');
   if(placeBtn)placeBtn.onclick=()=>runPlaceSearch(q);
 }
@@ -3945,10 +3978,14 @@ async function runSearch(){
   }
   app.search={active:true,query:q.toLowerCase()};
   const hits=app.sites.filter(s=>Number.isFinite(Number(s.lat))&&Number.isFinite(Number(s.lng))&&siteVisibleToCurrentUser(s)&&siteWithinTextSearch(s));
-  renderSearchResults(hits,q);
-  if(!hits.length){await runPlaceSearch(q);return;}
-  await renderMarkers(true);
-  notify(`Search active: found ${hits.length} loaded matching site${hits.length===1?'':'s'}. Use the map-place button to center Nearby search on “${q}” instead.`);
+  const areas=searchNamedAreaGuides(q);
+  renderSearchResults(hits,q,areas);
+  if(!hits.length&&!areas.length){await runPlaceSearch(q);return;}
+  await renderMarkers(hits.length>0);
+  const labels=[];
+  if(hits.length)labels.push(`${hits.length} site${hits.length===1?'':'s'}`);
+  if(areas.length)labels.push(`${areas.length} area guide${areas.length===1?'':'s'}`);
+  notify(`Found ${labels.join(' and ')}. Use the map-place button to center Nearby search on “${q}” instead.`);
 }
 
 const DEFAULT_NEAR_RADIUS_MILES=180;
