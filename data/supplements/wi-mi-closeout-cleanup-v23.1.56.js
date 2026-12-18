@@ -1365,3 +1365,51 @@
     reviewSummary:'Forest Service canoe guide and independent trail photos corroborate vehicle-access primitive camping. Confirm current fee and posted restrictions.',
     verificationStatus:'verified-named-vehicle-access-camping-area-fee-unresolved',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.292',dataCorrectionDate:'2026-12-18'});
 })();
+
+/* v23.1.293: licensed Mackinac County private campgrounds with visitor use. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const lic='https://www.arcgis.com/sharing/rest/content/items/6a45898df8a040cf9e6a85b7ad6bd326?f=json';
+  const checked={stateCode:'MI',stateName:'Michigan',layer:'private',rawCategory:'Private',categoryLabel:'Private',layerLabel:'Private',
+    sourceFolder:'Mackinac licensed public-visitor campgrounds',owner:'Private operator',siteForm:'campground',costIsFree:false,exactCampsiteLocation:false,
+    verificationStatus:'verified-current-license-and-public-visitor-use',verificationDate:'2026-12-18',dataCorrectionDate:'2026-12-18',dataCorrectionVersion:'v23.1.293'};
+  const ced='https://www.michigan.org/property/cedarville-rv-park-campground';
+  const hip='https://www.hipcamp.com/en-US/land/michigan-cedarville-rv-park-1xmhdrjp';
+  const by='https://www.michihistrigan.com/';
+  const br='https://www.michihistrigan.com/pricing';
+  const rr='https://gopackandpaddle.com/reddmanns-sleepy-hollow-campground/';
+  const iv='https://app.fireflyreservations.com/reserve/property/IslandViewCampandRVPark';
+  const rows=[
+    {id:'mi-v231293-cedarville-rv-park',name:'Cedarville RV Park & Campground',lat:45.99616,lng:-84.34936,subtype:'private RV campground',
+      website:ced,sourceUrl:ced,sourceName:'Michigan tourism, licensed campground CG-1717, and public campground listings',
+      sourceUrls:[ced,lic,hip,'https://mapcarta.com/W1258821180','https://www.michigancamper.com/15576.html'],
+      description:'Private campground on the Les Cheneaux waterfront. Separate from Loons Point and the marina berths.',
+      access:'634 East Grove Street, Cedarville. Confirm visitor-site availability and rig fit with the park.',
+      amenities:'Full-service RV sites with 30/50-amp service listed in the state campground association directory.',
+      cost:'Paid; current overnight rates vary.',locationPrecision:'Campground property location, not an assigned RV site.'},
+    {id:'mi-v231293-byces-michihistrigan-campground',name:'Byce’s Michihistrigan Campground',lat:46.102808,lng:-85.771865,subtype:'private RV and primitive campground',
+      website:by,sourceUrl:br,sourceName:'Operator accommodation/pricing pages and licensed campground CG-1728',
+      sourceUrls:[by,br,lic,'https://www.jetcamp.com/en/united-states-of-america/byces-michihistrigan-bar-campground-cabins/'],
+      description:'Public overnight RV and tent camping at a private campground west of Engadine in the Gould City area. Cabins and bar are on the same property and are not separate campground records.',
+      access:'W17838 US Highway 2, Gould City. Confirm site and vehicle limits before booking.',
+      amenities:'Operator offers full-hookup RV sites and separate rustic tent camping.',
+      cost:'Paid. Operator lists $35/night for full hookup; confirm current rates by category.',costSourceUrl:br,locationPrecision:'Campground property location at the verified operator address.'},
+    {id:'mi-v231293-reddmanns-sleepy-hollow',name:'Reddmann’s Sleepy Hollow Campground',lat:46.014607,lng:-84.692558,subtype:'private rustic campground',
+      website:rr,sourceUrl:rr,sourceName:'Licensed campground CG-1730 and independent firsthand camper records',
+      sourceUrls:[lic,rr,'https://thedyrt.com/camping/michigan/reddmanns-sleepy-hollow','https://www.hipcamp.com/en-US/land/michigan-reddmann-s-sleepy-hollow-kk9hq78l'],
+      description:'Private rustic tent and RV camping on Saint Martin Bay. Separate from similarly named Sleepy Hollow State Park in the Lower Peninsula.',
+      access:'E806 Charles Road, St. Ignace. Check current RV limits and availability; no guaranteed waterfront site.',
+      amenities:'Camper reports describe vault toilets and limited electrical hookups; verify by site.',
+      cost:'Paid; current rates not independently verified.',locationPrecision:'Named campground property in two independent sources, not an assigned pad.'},
+    {id:'mi-v231293-island-view-camp-rv-park',name:'Island View Camp & RV Park',lat:45.892563,lng:-84.728188,subtype:'private RV and tent campground',
+      website:iv,sourceUrl:iv,sourceName:'Direct campground booking, licensed campground CG-3007, and U.P. travel association',
+      sourceUrls:[iv,lic,'https://www.uptravel.com/listing/island-view-camp-%26-rv-park/5645/','https://www.google.com/maps?q=1192+N+State+St+St.+Ignace+MI'],
+      description:'Public tent and RV reservations at a private campground on the north side of St. Ignace. Separate from Tiki and Castle Rock campgrounds.',
+      access:'1192 North State Street, St. Ignace. Use the booking map to confirm the correct site type and rig fit.',
+      amenities:'Direct booking offers RV sites and separate drive-in and walk-in tent sites.',
+      cost:'Paid; see direct reservation rates.',costSourceUrl:iv,locationPrecision:'Address location in operator and regional listings; not a pad.'}
+  ];
+  for(const row of rows)if(!list.some(x=>x.id===row.id))list.push({...checked,...row});
+})();

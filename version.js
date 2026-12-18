@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.292";
-window.CAMPING_APP_BUILD = "mi-rock-rapids-primitive-camping";
-window.CAMPING_DATA_VERSION = "v23.1.292";
-window.CAMPING_DATA_BUILD = "mi-rock-rapids-primitive-camping";
-window.CAMPING_VERSION = "v23.1.292";
+window.CAMPING_APP_VERSION = "v23.1.293";
+window.CAMPING_APP_BUILD = "mi-mackinac-licensed-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.293";
+window.CAMPING_DATA_BUILD = "mi-mackinac-licensed-campgrounds";
+window.CAMPING_VERSION = "v23.1.293";
 window.CAMPING_BUILD = {
-  version: "v23.1.292",
-  build: "mi-rock-rapids-primitive-camping",
-  dataVersion: "v23.1.292",
-  dataBuild: "mi-rock-rapids-primitive-camping",
+  version: "v23.1.293",
+  build: "mi-mackinac-licensed-campgrounds",
+  dataVersion: "v23.1.293",
+  dataBuild: "mi-mackinac-licensed-campgrounds",
   released: "2026-12-18",
-  label: "Add Rock Rapids primitive camping area"
+  label: "Restore four licensed Mackinac visitor campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

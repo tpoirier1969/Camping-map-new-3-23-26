@@ -8,11 +8,20 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.292 adds Rock Rapids primitive camping area; parent `9e50e1d4ee1f4b9078e1eb1f362d84f3166cd9b2`. **850 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. final county-by-county proof, especially omitted places and access.
-**Binding NEXT geographic queue:** **Hiawatha and Ottawa federal roster named mismatches → county closeout evidence**.
-**Latest integration:** One documented vehicle-access primitive camping area. Fee not verified; not listed as free.
-**Next safe action:** Check Salt Lake, Little Soldier Lake and High Banks exact approaches, then reconcile the other federal and county source-system gates.
+**Last integrated:** v23.1.293 restores four licensed Mackinac visitor campgrounds; parent `3c2da2aaa8b7d88d77eb77262801eac6d154809a`. **854 Michigan runtime rows**, 6 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. final county-by-county proof, especially omitted camping and access.
+**Binding NEXT geographic queue:** **Mackinac/Chippewa licensed exceptions and Hiawatha/Ottawa federal mismatches → county closeout evidence**.
+**Latest integration:** Four named paid visitor facilities; two historical rejections superseded by current evidence.
+**Next safe action:** Reconcile 48 identified EGLE rows against the map, targeting smaller Chippewa operators and remaining Mackinac aliases. Validate federal camping permission/access separately.
+
+### December 18 — Mackinac and Chippewa: public EGLE license-source crosswalk begun
+
+- Recovered actual [EGLE active campground-license report](https://www.arcgis.com/sharing/rest/content/items/6a45898df8a040cf9e6a85b7ad6bd326?f=json), a public Power BI report, not an ArcGIS dashboard. It displayed a refresh time of December 17, 2026 at 7:05 p.m. (zone unstated). County filters and first/last table rows checked: Mackinac 24 active licenses, Chippewa 24. This is an inventory of licenses, not a list of public places; several licensees are seasonal, private members or organized groups. Use operator proof separately and do not equate source coverage with county closure.
+- **Cedarville RV Park CG-1717:** [state tourism and operator listing](https://www.michigan.org/property/cedarville-rv-park-campground), [current visitor listing](https://www.hipcamp.com/en-US/land/michigan-cedarville-rv-park-1xmhdrjp), [fixed campground property](https://mapcarta.com/W1258821180) at 45.99616, −84.34936. Separate from Loons Point about 1.07 km away. Retired prior reject `mi-v231116-retired-mi-v23192-lead-cedarville-rv-park`, which lacked current operator proof.
+- **Byce’s CG-1728:** [operator nightly rates](https://www.michihistrigan.com/pricing) and [matching W17838 US-2 property](https://www.jetcamp.com/en/united-states-of-america/byces-michihistrigan-bar-campground-cabins/) 46.102808, −85.771865. Superseded `mi-v231116-retired-mi-v23192-lead-byce-s-michihistrigan-campground-bar-and-cabins`, which assumed no public camping product. No second cabin or RV park pin.
+- **Reddmann’s CG-1730:** two independent sources ([firsthand stay](https://gopackandpaddle.com/reddmanns-sleepy-hollow-campground/), [camp coordinates and separate camper accounts](https://thedyrt.com/camping/michigan/reddmanns-sleepy-hollow)) agree with the license and E806 Charles Road; 46.014607, −84.692558. Current rates and capacity not confirmed.
+- **Island View CG-3007:** [public operator checkout listing](https://app.fireflyreservations.com/reserve/property/IslandViewCampandRVPark) with RV, drive-in tent and walk-in tent options; [regional listing](https://www.uptravel.com/listing/island-view-camp-%26-rv-park/5645/) and [address/plus code locator](https://www.google.com/maps?q=1192+N+State+St+St.+Ignace+MI) match 1192 North State Street. Plus-code cell center 45.892563, −84.728188 is the campground address, not an individual pad. All four point-in-polygon results match Census Mackinac County.
+- No broad camp-area count, new free site, private club access or county closure claimed. `CG-1712` Barefoot's is [advertised seasonal only](https://www.barefootsresort.com/); `CG-1719` is a [member-only club](https://www.hiawathaclub.com/Membership), not reopened. Continue with unresolved Chippewa CG-1282, 1283, 1287, 1290, 1291, 1292, 1294, 1295, 1297, 1303 and Mackinac CG-1714, 1716, 1720, 1727, 1729. Reverse four new entries, restoring only the two older rejection rows and companion metadata.
 
 ### December 18 — Mackinac: Rock Rapids primitive camping area
 

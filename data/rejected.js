@@ -12850,19 +12850,6 @@ window.CAMPING_REJECTED = [
     "sourceUrl": ""
   },
   {
-    "id": "mi-v231116-retired-mi-v23192-lead-byce-s-michihistrigan-campground-bar-and-cabins",
-    "state": "MI",
-    "name": "Byce’s Michihistrigan Campground Bar and Cabins",
-    "countyRegion": "",
-    "rejectedAsLayer": "Lead ledger candidate",
-    "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "Current operator/business, booking, map/POI and public transient-camping searches. No current public campground product was proved; bar/cabins wording alone is insufficient.",
-    "relatedActiveOrPendingRecord": "—",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Treat as stale/defunct unless a current operator publishes public campsites.",
-    "sourceUrl": ""
-  },
-  {
     "id": "mi-v231116-retired-mi-v23192-lead-evans-cut-river-store-cabins-and-campground",
     "state": "MI",
     "name": "Evans Cut River Store, Cabins and Campground",
@@ -13152,19 +13139,6 @@ window.CAMPING_REJECTED = [
     "id": "mi-v231116-retired-mi-v23192-lead-island-view-camp-and-rv-park",
     "state": "MI",
     "name": "mi-v23192-lead-island-view-camp-and-rv-park",
-    "countyRegion": "",
-    "rejectedAsLayer": "Lead ledger candidate",
-    "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "No current operator URL/source recovered.",
-    "relatedActiveOrPendingRecord": "None",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. ",
-    "sourceUrl": ""
-  },
-  {
-    "id": "mi-v231116-retired-mi-v23192-lead-cedarville-rv-park",
-    "state": "MI",
-    "name": "mi-v23192-lead-cedarville-rv-park",
     "countyRegion": "",
     "rejectedAsLayer": "Lead ledger candidate",
     "rejectionType": "REJECT / DO NOT IMPORT",
