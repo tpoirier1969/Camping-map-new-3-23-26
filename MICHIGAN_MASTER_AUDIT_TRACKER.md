@@ -8,11 +8,16 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.356 adds Ojibwa Marquette and Chocolay township platforms. **898 Michigan point records and 65 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **14 U.P. counties signed off for the documented-source pass**.
-**Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Marquette last; Delta field/road research stays open for specific new evidence**.
-**Latest integration:** Paid Ojibwa RV park, two designated paddle-in platforms in one guide, and five local listing updates.
-**Next safe action:** Delta documented-source pass closed; keep named field leads open. Continue immediately to Marquette.
+**Last integrated:** v23.1.357. **15 of 15 U.P. counties signed off for the documented-source pass**; 898 Michigan point records, 65 Michigan area guides, 4 pending, 2,039 leads, 829 rejected.
+**Current geographic lock:** No remaining county in the timed U.P. pass. Delta stays open for specific new field/access evidence only.
+**Next safe action:** Resume only targeted evidence checks rather than repeating a broad county search. No automatic research on another region.
+
+### December 18 — Marquette and Upper Peninsula documented-source closeout
+
+- [County approved Forest Management Plan](https://cms4files.revize.com/marquettemi/Forest%20Management%20Plan_Approved%202.7.24.pdf#page=30) confirms free registration and at most 15 days per location. The forest is near K.I. Sawyer in Sands and Forsyth, not downtown. The existing rule reference retains its ID, uses the approved plan and has no popup routing or coordinate-copy controls. No boundary or campsite was invented; exact eligible county parcels and approaches still require authoritative identification.
+- Geographic matrix checked city jurisdictions and all 19 townships, including the US-41 western corridor, CR-550/Lake Superior shoreline and the southern forest/reservoir corridor. All 23 state license labels accounted for: 20 mapped; AMVETS Lake Unky program-only, fairgrounds exhibitor/event-only, and Black River Homestead location supplied after booking are bounded exceptions. Ojibwa is a separately verified public RV facility, not old casino parking or part of the 23-label tally.
+- [Niessen water-trail listing](https://hiawathawatertrail.org/campsites.html) reports two pads, but current private-land permission and approach remain unverified; no pin. [NCT guidance](https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=21) does not support blanket overnight permission at Little Presque Isle/Harlow Creek. Lake/forest roads, river landings and public recreation acreage were not promoted solely for looking usable.
+- **U.P. closeout:** all 15 county source passes, 217 known U.P. state campground license dispositions, and 461 published geographic point records in the U.P. (not individual pads; some are rule, status or other reference entries). Michigan map total vs. starting v23.1.245: 818 → 898 point records; 4 → 65 camping-area guides. Sign-off records the documented-source pass, not physical inspection or exhaustive knowledge of dispersed pull-offs. Delta remains open for named evidence, including lawful approach to Peninsula Point and NF-13.
 
 ### December 18 — Marquette: Ojibwa, Chocolay township tent platforms, and current local operators
 
@@ -1458,7 +1463,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Mackinac | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.352: 39 points and airport-side guide; 24 state license dispositions including six named exceptions. |
 | Macomb | LP | — | — | — | — | — | OPEN |  |
 | Manistee | LP | — | — | — | — | — | OPEN |  |
-| Marquette | UP | P | P | — | — | — | OPEN | Huron, Van Riper, Pinnacle, Craig and Boney Falls audited; countywide stages incomplete. |
+| Marquette | UP | Y | Y | Y | Y | Y | DONE (documented sources) | District, county and local coverage complete; exact County Forest boundary and Niessen private permission tracked exceptions. |
 | Mason | LP | — | — | — | — | — | OPEN |  |
 | Mecosta | LP | P | P | P | P | — | OPEN | v23.1.128 integrated Tubbs Lake Mainland, Tubbs Lake Island, Haymarsh Lake; county directory also has 4 preexisting campgrounds. Wider private, township, and remote camping sweep NOT closed. Oct 14 continuation: partial operator-discovery and TinyFish QA; see log below. |
 | Menominee | UP | ✓ (public-source workflow; no TinyFish) | ✓ | ✓ | ✓ | ✓ | COMPLETE | [December 18 county closeout](#december-18--menominee-documented-source-county-closeout-14-facility-points--17-area-guides): 10/10 licenses, 14 facility points, 17 guides; named access exceptions retained. |

@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.357: Document Marquette County Forest free permit and complete all fifteen U.P. county source passes.",
       "v23.1.356: Add Ojibwa Marquette RV park and Chocolay paddle-in platforms; 898 Michigan points.",
       "v23.1.355: Map Days River Pathway backpack camping and verify Delta County park booking and permit rules.",
       "v23.1.354: Map two specifically documented Drummond Island primitive camping areas, no vehicle pins.",
