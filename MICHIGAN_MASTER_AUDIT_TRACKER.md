@@ -8,11 +8,30 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.315 adds four Dickinson campgrounds plus two Republic campgrounds and a local tenting area; parent `46ce8e742ab3cef608a2b740407d2779bef61874`. **887 Michigan point records and 38 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.316 adds a no-fee state-forest dispersed planning outline at Groveland and completes Alger license reconciliation; parent `4bd574f64d0abbaf12461eafa01180b0ac8ff6d0`. **887 Michigan point records and 39 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Moose Rapids (voluntary donation), Northern Lights, and Republic Township Beach are three different facilities. Dickinson roster’s four omissions are now mapped.
-**Next safe action:** Check the free Groveland Mine Ponds rules and exact eligible land/approach, then finish Alger, Luce, Schoolcraft, Marquette license crosswalks using captured rosters; unresolved Iron reservation areas remain queued.
+**Latest integration:** Mapped 6.8 acres by Groveland outside the wildlife management area, not as a drive-in site; 12 Alger EGLE rows all match existing sites.
+**Next safe action:** Confirm and map known newly found Luce and Schoolcraft licensed omissions, reconcile Marquette unmatched facilities, then finish Iron reservoir route distinctions and county closeout prerequisites.
+
+### December 18 — Groveland east uplands and the Alger license crosswalk
+
+[Felch Township](https://felchtownship.gov/recreation/) says eligible lands around Groveland’s ponds support no-fee camping; DNR Crystal Falls [Compartment 113](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Crystal_Falls/2025/cry113_comp_info.pdf#page=1) independently lists camping use and identifies mine/private lands. DNR [state forest rules](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack) and [current wildlife boundary 103](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRWILDLandsOPENDATA/FeatureServer/2/103) control the mapped scope. Selected roughly 6.8 acres (27,492 m²), east of South Pond, on DNR surface rights 1114201/37581/1114199 and upland stand 50; excluded wildlife property (nearest 202 m), wetland with a 50 m buffer and road footprint. The reference is 65 m from a secondary public forest corridor connected in DNR road GIS; no legal turnout, continuous safe footway or drivability verified. Do not use West Pond Road washout history to infer current reopening. The polygon is a planning aid, not a campsite or permission for the larger mine tract. The dated Norway Lake fee card is titled 2016; its historic $12 rate is not treated as current.
+
+| Alger EGLE | Existing map record |
+|---|---|
+| 1007 Au Train Beach | s31; not Au Train Lake USFS campground |
+| 1008 Catchin Crickets | s171 |
+| 1009 Otter Lake | s671 |
+| 1010 Pictured Rocks RV & Campground | mi-v231159-alger-christmas-pictured-rocks-rv-park |
+| 1011 Joeida | mi-v231166-alger-h58-joeida-rustic-campground |
+| 1012 Superior Times | mi-v231161-alger-au-train-superior-times-campground |
+| 1013 Munising Tourist Park | s624 |
+| 1014 Uncle Ducky Outdoor | mi-v231193-alger-paddlers-village-cg1014 [operator Paddler’s Village](https://www.paddlingmichigan.com/lodging/paddlers-village/); distinct from Au Train Beach under common ownership |
+| 1015 Pictured Rocks KOA | mi-private-munising-pictured-rocks-koa-journey |
+| 1016 Woodland Park | s1021 |
+| 2362 Kingston Lake | s466 |
+| 3005 Fort Superior | mi-v231161-alger-munising-fort-superior-campground |
 
 ### December 18 — four licensed Dickinson omissions and three Republic options
 

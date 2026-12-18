@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.315";
-window.CAMPING_APP_BUILD = "mi-dickinson-republic-camping-coverage";
-window.CAMPING_DATA_VERSION = "v23.1.315";
-window.CAMPING_DATA_BUILD = "mi-dickinson-republic-camping-coverage";
-window.CAMPING_VERSION = "v23.1.315";
+window.CAMPING_APP_VERSION = "v23.1.316";
+window.CAMPING_APP_BUILD = "mi-groveland-state-forest-dispersed";
+window.CAMPING_DATA_VERSION = "v23.1.316";
+window.CAMPING_DATA_BUILD = "mi-groveland-state-forest-dispersed";
+window.CAMPING_VERSION = "v23.1.316";
 window.CAMPING_BUILD = {
-  version: "v23.1.315",
-  build: "mi-dickinson-republic-camping-coverage",
-  dataVersion: "v23.1.315",
-  dataBuild: "mi-dickinson-republic-camping-coverage",
+  version: "v23.1.316",
+  build: "mi-groveland-state-forest-dispersed",
+  dataVersion: "v23.1.316",
+  dataBuild: "mi-groveland-state-forest-dispersed",
   released: "2026-12-18",
-  label: "Map omitted Dickinson and Republic campgrounds"
+  label: "Map eligible uplands near Groveland Mine Ponds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
