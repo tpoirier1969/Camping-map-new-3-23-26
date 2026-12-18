@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.339";
-window.CAMPING_APP_BUILD = "mi-luce-muskallonge-headquarters";
-window.CAMPING_DATA_VERSION = "v23.1.339";
-window.CAMPING_DATA_BUILD = "mi-luce-muskallonge-headquarters";
-window.CAMPING_VERSION = "v23.1.339";
+window.CAMPING_APP_VERSION = "v23.1.340";
+window.CAMPING_APP_BUILD = "mi-luce-county-tahquamenon-details";
+window.CAMPING_DATA_VERSION = "v23.1.340";
+window.CAMPING_DATA_BUILD = "mi-luce-county-tahquamenon-details";
+window.CAMPING_VERSION = "v23.1.340";
 window.CAMPING_BUILD = {
-  version: "v23.1.339",
-  build: "mi-luce-muskallonge-headquarters",
-  dataVersion: "v23.1.339",
-  dataBuild: "mi-luce-muskallonge-headquarters",
+  version: "v23.1.340",
+  build: "mi-luce-county-tahquamenon-details",
+  dataVersion: "v23.1.340",
+  dataBuild: "mi-luce-county-tahquamenon-details",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

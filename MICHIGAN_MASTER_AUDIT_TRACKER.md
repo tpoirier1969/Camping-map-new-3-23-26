@@ -8,11 +8,25 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.339 checks Muskallonge and Headquarters Lake current DNR listings; parent `e59c9e02b0fb4e81d0f19891e73885f662064cad`. **895 Michigan point records and 52 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **5 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.340 refreshes Luce County and Tahquamenon camping details and closes Luce documented-source review; parent `8696206ee17cc026fa98369ed3970a5a88121206`. **895 Michigan point records and 52 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **6 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Luce → Iron → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Current Muskallonge reservation pause and Headquarters Lake equestrian availability corrected.
-**Next safe action:** Schoolcraft documented-source review closed below. Continue immediately to Luce.
+**Binding NEXT geographic queue:** **Iron → Houghton → remaining U.P. county matrices; Delta stays open for specific new evidence**.
+**Latest integration:** Replaced stale Luce County booking guidance and verified the three Tahquamenon backcountry sites.
+**Next safe action:** Luce documented-source review closed below. Continue immediately to Iron.
+
+### December 18 — Luce documented-source county closeout
+
+Reviewed the four townships (Columbus, Lakefield, McMillan and Pentland) and the Village of Newberry via [Luce County’s township directory](https://www.lucecountymi.com/township-contact-list), all 21 EGLE licenses previously matched to the 20 point records plus the Logging Museum area, DNR forest and NCTA system inventory, owner pages, and Census county geometry. Two edits types at closeout: published stable booking links and clarified the uncertain or prohibited examples; did not promote generic short roads to camps.
+
+| Geography / operators | Disposition |
+|---|---|
+| Lakefield/McMillan south and west, M-28, CR 478, Big Manistique Lake and county park | [County park](https://www.lucecountymi.com/parks-recreation) documents 45 back-in electric/water sites (30/50A) and links the authorized reservation site. Use that current county source instead of the old URL, and do not quote a day permit as overnight. The separate private Big Lake Campground, Bass Lake DNR, county-owned park and Lakefield day recreation were not conflated. Danaher Plains North remains a legal forest area rather than a specific vehicle pad. |
+| Pentland/Newberry, M-123, eastern and southern Tahquamenon and Natalie | Newberry, Kritter’s, Natalie, and paid overnight property at the Logging Museum distinct; not Route 123 day-use parking. [State park and trail](https://www.michigan.gov/recsearch/parks/TahquamenonFalls) and [2027 rate table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) verify three park backcountry sites, $20 year-round on a reservation. Two sites are in Luce; named Old Stove falls in Chippewa and shares the same park operation; also updated without moving it. |
+| McMillan/Deer Park, Lake Superior shore, CR 407/410 and state forest lakes | Both Blind Sucker numbered grounds, Lake Superior forest campground, Muskallonge (temporary reservation pause), Holland, Pretty, Perch, Headquarters Equestrian and the separate NCT walk-in guide distinguished. No permission for Blind Sucker mouth parking. Tank Lake is a distinct owner-confirmed firsthand stay and remains active; no unproved mud, road or general river camp permission. |
+| Columbus/Tahquamenon and eastern lake/river access, Luce shoreline to Crisp Point, CR 412 | Pike, Bodi and Culhane locations remain distinct; Mouth of Two Hearted/Reed & Green/High Bridge recorded separately. [Crisp Point’s operator](https://www.crisppointlighthouse.org/) prohibits public camping (volunteer lighthouse keeper exception only). Follow 400 ft protections and the exact state land-use closures in the adjacent entry. Tahquamenon Falls core campgrounds mostly lie in Chippewa; no duplicate based on mailing place or the shared park system. |
+| Inland Pine Stump, Two Hearted headwaters and branch areas | [DNR Newberry compartment 42010](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Newberry/2021/new010_comp_info.pdf#page=2) confirms dispersed use. Current GIS identified disconnected dedicated Forestry and about 191 acres of screened inland upland, but no public through-route or continuous dry state-land walk from the confirmed CR 418 segments to the selected ground. Owner code 4 identifies private CCI segments, and one connection carries lack-of-easement closure; do not infer an overnight route from general snowmobile use. Chris Brown inland and other published areas remain independent. Borgstrom also remains access-unverified as previously scoped. |
+
+**QA:** 23 active point records inside county geography (includes the two Tahquamenon park backcountry sites and Tank Lake; the paid museum is an area guide, not a point); four Luce-specific non-routing guides (NCT east of Muskallonge, Chris Brown, Danaher Plains and Logging Museum). The state-campground canoe closure location verified by legal named section rather than producing an unverified pinpoint or counting it open. Reopen for fresh evidence about CCI/Borgstrom lawful connected access, a named new facility, or state Muskallonge reservation resumption. No count, coordinate or official boundary changed by this batch other than the App's recorded audit status.
 
 ### December 18 — Luce: current Muskallonge and Headquarters Lake camping instructions
 
@@ -1257,7 +1271,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Leelanau | LP | — | — | — | — | — | OPEN |  |
 | Lenawee | LP | — | — | — | — | — | OPEN |  |
 | Livingston | LP | — | — | — | — | — | OPEN |  |
-| Luce | UP | — | P | P | P | P | OPEN | Dec. 18: DNR forest compartments and NCT access guides integrated; Borgstrom access remains unresolved. |
+| Luce | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.340: four townships and Newberry, 21 licenses, 23 active geographic points plus four area guides. |
 | Mackinac | UP | — | P | P | P | P | OPEN | Dec. 18: Round Island, Search Bay and Little Brevort audited; Bay City Lake and local roster still open. |
 | Macomb | LP | — | — | — | — | — | OPEN |  |
 | Manistee | LP | — | — | — | — | — | OPEN |  |

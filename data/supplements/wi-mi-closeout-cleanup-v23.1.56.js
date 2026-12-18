@@ -3666,3 +3666,89 @@
 };
   for(const row of rows)if(Object.hasOwn(a,row.id))Object.assign(row,a[row.id]);
 })();
+
+/* v23.1.340: county reservation source and the three Tahquamenon backcountry sites. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const facts={
+  "s570": {
+    "website": "https://www.lucecountymi.com/parks-recreation",
+    "sourceUrl": "https://www.lucecountymi.com/parks-recreation",
+    "sourceUrls": [
+      "https://www.lucecountymi.com/parks-recreation",
+      "https://www.lucecountyparkandcampground.com/"
+    ],
+    "sourceName": "Luce County park agency and linked reservation site",
+    "cost": "Paid county campground; verify overnight rate through the county’s linked reservation site.",
+    "costDisplay": "County day-use permits, dump fees and shower charges are separate from camping. Current nightly rate not independently posted on the county page.",
+    "costSourceName": "County park visitor information",
+    "costSourceUrl": "https://www.lucecountymi.com/parks-recreation",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true,
+    "season": "County advertises Memorial Day into October, weather permitting. Use its current booking link for individual dates.",
+    "description": "County-operated 45-site back-in campground with 30/50A and water at 3266 County Road 478, McMillan. Distinct from nearby private Big Lake Campground.",
+    "access": "Use the camping entrance at 3266 County Road 478. The county’s park page links the current reservation service.",
+    "amenities": "45 back-in sites; county lists water and 30/50-amp power. Dump station and showers available with county charges as applicable."
+  },
+  "mi-tahquamenon-clark-lake-backcountry-campsite": {
+    "website": "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "sourceName": "DNR Tahquamenon Falls backcountry camping and 2027 rate schedule",
+    "cost": "$20/night per DNR’s 2027 backcountry campsite list. Reservation required.",
+    "costDisplay": "DNR’s 2027 table lists $20 per backcountry campsite per night; park entrance and vehicle Recreation Passport are separate.",
+    "costSourceName": "DNR 2027 camping and lodging rates and operating dates",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "season": "DNR 2027 table lists reservations year-round. Confirm current trail gates, weather and access before arrival.",
+    "access": "Hike in to this named reservable backcountry site. Park lists a 1–5 mile hike for the three backcountry sites depending on site and trailhead; no drive-in access.",
+    "amenities": "Picnic table, fire ring and primitive latrine. No modern restrooms, showers or hookups."
+  },
+  "mi-tahquamenon-wilderness-backcountry-campsite": {
+    "website": "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "sourceName": "DNR Tahquamenon Falls backcountry camping and 2027 rate schedule",
+    "cost": "$20/night per DNR’s 2027 backcountry campsite list. Reservation required.",
+    "costDisplay": "DNR’s 2027 table lists $20 per backcountry campsite per night; park entrance and vehicle Recreation Passport are separate.",
+    "costSourceName": "DNR 2027 camping and lodging rates and operating dates",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "season": "DNR 2027 table lists reservations year-round. Confirm current trail gates, weather and access before arrival.",
+    "access": "Hike in to this named reservable backcountry site. Park lists a 1–5 mile hike for the three backcountry sites depending on site and trailhead; no drive-in access.",
+    "amenities": "Picnic table, fire ring and primitive latrine. No modern restrooms, showers or hookups."
+  },
+  "mi-tahquamenon-old-stove-backcountry-campsite": {
+    "website": "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+    "sourceUrl": "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/parks/TahquamenonFalls",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates"
+    ],
+    "sourceName": "DNR Tahquamenon Falls backcountry camping and 2027 rate schedule",
+    "cost": "$20/night per DNR’s 2027 backcountry campsite list. Reservation required.",
+    "costDisplay": "DNR’s 2027 table lists $20 per backcountry campsite per night; park entrance and vehicle Recreation Passport are separate.",
+    "costSourceName": "DNR 2027 camping and lodging rates and operating dates",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false,
+    "season": "DNR 2027 table lists reservations year-round. Confirm current trail gates, weather and access before arrival.",
+    "access": "Hike in to this named reservable backcountry site. Park lists a 1–5 mile hike for the three backcountry sites depending on site and trailhead; no drive-in access.",
+    "amenities": "Picnic table, fire ring and primitive latrine. No modern restrooms, showers or hookups."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
+})();
