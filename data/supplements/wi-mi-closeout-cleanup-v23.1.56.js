@@ -1766,3 +1766,24 @@
       verificationStatus:'verified-current-operator-and-license',...verified});
   }
 })();
+
+/* v23.1.305: individually verified Wilderness Shores Area 4 on the Michigan bank. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  const id='mi-v231305-menominee-wilderness-shores-area-4';
+  if(!Array.isArray(list)||list.some(r=>r.id===id))return;
+  const site='https://www.we-energies.com/environment/wilderness-shores';
+  const map='https://www.we-energies.com/environment/pdf/wilderness-shores-se-area-map.pdf';
+  list.push({id,name:'Wilderness Shores Recreation Area 4 (Chalk Hill)',lat:45.53936,lng:-87.80201,
+    stateCode:'MI',stateName:'Michigan',layer:'private',rawCategory:'Private Campgrounds',categoryLabel:'Private Campgrounds',layerLabel:'Private Campgrounds',
+    subtype:'utility-operated rustic campground',owner:'We Energies',siteForm:'campground',exactCampsiteLocation:false,
+    website:site,sourceUrl:map,sourceName:'We Energies designated campground map and rules; mapped campsite footprint',sourceUrls:[map,site,'https://www.openstreetmap.org/way/1065874737'],
+    description:'Four designated paid rustic campsites near Goodman Brook on the Michigan shore of the Menominee River. Distinct from Area 3 and the private Chalk Hills Campground.',
+    access:'Use the operator’s southeast-area map and posted Michigan-side access. Do not route across a dam. Verify seasonal road conditions and vehicle fit; this is not an individual pad or boat ramp.',
+    amenities:'Operator lists a toilet and nearby launch; no drinking water or hookups listed.',
+    season:'Generally Memorial Day weekend through September 30; opening varies with conditions.',
+    cost:'Operator publishes $15 per night for standard sites, with on-site registration. No dispersed overnight camping outside marked sites.',
+    costDisplay:'$15/night standard site, pay and register on site.',costIsFree:false,costNeedsReview:false,costSourceUrl:site,costCheckedDate:'2026-12-18',
+    locationPrecision:'Representative location inside named campground footprint, distinct from Goodman Brook launch.',
+    verificationStatus:'verified-operator-and-mapped-camping-footprint',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.305',dataCorrectionDate:'2026-12-18'});
+})();

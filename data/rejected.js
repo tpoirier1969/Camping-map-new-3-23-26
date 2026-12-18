@@ -12805,9 +12805,9 @@ window.CAMPING_REJECTED = [
     "rejectedAsLayer": "Lead ledger candidate",
     "rejectionType": "REJECT / DO NOT IMPORT",
     "sourceSummary": "Generic utility land is not a statewide campground record. Current operator maps confirm specific designated camping units and must be evaluated individually.",
-    "relatedActiveOrPendingRecord": "mi-v231253-menominee-wilderness-shores-area-3",
-    "lastCheckedVersion": "v23.1.253",
-    "notes": "Keep the umbrella-only rejection. Area 3 is mapped individually; Area 1 has confirmed camping but its exact group location needs corroboration. Other units require county, position and rules checks.",
+    "relatedActiveOrPendingRecord": "mi-v231253-menominee-wilderness-shores-area-3; mi-v231305-menominee-wilderness-shores-area-4",
+    "lastCheckedVersion": "v23.1.305",
+    "notes": "Keep the umbrella-only rejection. Areas 3 and 4 are mapped individually in Michigan; Area 1 has confirmed camping but its group location needs corroboration. The similarly named Wisconsin-side dam-area point is not Area 1 location proof. Other units require county, position and rules checks.",
     "sourceUrl": "https://www.we-energies.com/environment/wilderness-shores"
   },
   {

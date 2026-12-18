@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.304";
-window.CAMPING_APP_BUILD = "mi-menominee-delta-license-crosswalk";
-window.CAMPING_DATA_VERSION = "v23.1.304";
-window.CAMPING_DATA_BUILD = "mi-menominee-delta-license-crosswalk";
-window.CAMPING_VERSION = "v23.1.304";
+window.CAMPING_APP_VERSION = "v23.1.305";
+window.CAMPING_APP_BUILD = "mi-chalk-hill-area-four";
+window.CAMPING_DATA_VERSION = "v23.1.305";
+window.CAMPING_DATA_BUILD = "mi-chalk-hill-area-four";
+window.CAMPING_VERSION = "v23.1.305";
 window.CAMPING_BUILD = {
-  version: "v23.1.304",
-  build: "mi-menominee-delta-license-crosswalk",
-  dataVersion: "v23.1.304",
-  dataBuild: "mi-menominee-delta-license-crosswalk",
+  version: "v23.1.305",
+  build: "mi-chalk-hill-area-four",
+  dataVersion: "v23.1.305",
+  dataBuild: "mi-chalk-hill-area-four",
   released: "2026-12-18",
-  label: "Reconcile Menominee and Delta campground licenses"
+  label: "Map Chalk Hill Area 4 in Michigan"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
