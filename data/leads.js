@@ -39691,5 +39691,28 @@ window.CAMPING_LEADS = [
     "nextAction": "Reopen only if Ottawa National Forest republishes overnight campground operations. Do not add a boat ramp or shoreline proxy.",
     "lastCheckedDate": "2026-12-18",
     "lastCheckedVersion": "v23.1.298"
+  },
+  {
+    "id": "mi-20261218-delta-nf13-ott-public-forest-access-proof",
+    "state": "MI",
+    "name": "NF-13 vicinity — July 2025 Hiawatha van camp",
+    "countyRegion": "Delta County / Hiawatha National Forest / Black Creek North area",
+    "leadType": "firsthand_geolocated_vehicle_overnight_access_unresolved",
+    "likelyLayer": "Boondocking area only after lawful approach verified",
+    "status": "federal_land_and_overnight_verified_motor_approach_unverified",
+    "sourceUrl": "https://www.ottwheels.com/blog2/tucked-away-in-hiawatha-national-forest",
+    "sourceUrls": [
+      "https://www.google.com/maps/d/viewer?mid=1d-Zd73yuORkJNp2goGi-eVr_LfJ_98s&ll=46.090639%2C-86.744804&z=18",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/49975",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22361151",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/686912",
+      "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Author’s public exploratory point 46.090639, −86.744804, not a routing destination or verified pad.",
+    "blocker": "Same traveler documents July 7–10 around one named map feature; this is one independent camper. Confirmed Census Delta and Forest Service ownership, but the exact report point has no verified public road. Nearest authorized MVUM segment is FR 2350 at 1,358 m; nearest county-mapped road DD Road/FR 2235 at 1,904 m. Aerial shows vegetation rather than a documented continuous approach.",
+    "nextAction": "Use current signed Forest Service or county motor-road geometry and posted permission for a continuous approach or obtain an independently mapped, legally accessible nearby occupied clearing. Otherwise keep out of the active and pending map, and do not offer motor directions.",
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.301"
   }
 ];

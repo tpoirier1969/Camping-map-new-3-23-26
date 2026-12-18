@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.300 corrects the FR 3536 community camping-area guide and prior duplicate language; parent `2f7e60f20ef307c5adc5b874a7f5dbac34eec575`. **866 Michigan runtime rows**, 4 pending, 2,040 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.301 corrects Leg Lake and records a named Delta lead; parent `038d9054a86c529b5a41b4715255d38e7bb179d2`. **866 Michigan runtime rows**, 4 pending, 2,041 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Hiawatha named/no-fee areas and remaining Mackinac/Chippewa licenses → county closeout evidence**.
-**Latest integration:** Improved evidence and access caveats for one existing community boondocking guide; no new campsite inferred.
-**Next safe action:** Match the published NF-13 firsthand van stay to the original trip-map location and legal access. Complete the remaining county licensing exceptions in the next independent slice.
+**Latest integration:** One two-site reservation record clarified; Delta reported van stay held due to no verified legal approach.
+**Next safe action:** Check Mackinac and Chippewa remaining licensed exceptions, the Sand Lake approach, or additional legal dispersed state uplands with independent road/ownership confirmation. Do not repeatedly probe the Delta route without new evidence.
+
+### December 18 — Leg Lake reservation proof and a Delta firsthand overnight lead
+
+- Schoolcraft [Leg Lake booking facility](https://www.recreation.gov/camping/campgrounds/273355) explicitly directs Site 1 to FR 2438, with the fire ring, table and outhouse documented by [the trail guide](https://www.onxmaps.com/offroad/trails/us/michigan/fs-2438-e3l6ojjpvzw4). This does not establish a distinct free Arrowhead Lake camp. [Site 001](https://www.recreation.gov/camping/campsites/103951) allows 32 ft, and [Site 002](https://www.recreation.gov/camping/campsites/103977), accessed from FR 2697, allows 20 ft. Both December 1–April 30 closed and no walk-ins in the booking text. The boat launch by Site 2 is day use. Stable s1072 revised in place; no free roadside pin inferred.
+- **Delta NF-13 vicinity:** the [author's report](https://www.ottwheels.com/blog2/tucked-away-in-hiawatha-national-forest) and [public original trip map](https://www.google.com/maps/d/viewer?mid=1d-Zd73yuORkJNp2goGi-eVr_LfJ_98s&ll=46.090639%2C-86.744804&z=18) confirm an exact shared July 7–10, 2025 marker in Delta County. Same camper on multiple nights counts once. Current [federal surface feature 49975](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/49975) intersects the location. Of 24 sampled signed motor-use segments the closest was [FR 2350](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22361151), 1,358 m away; closest sampled county road was [DD Road](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/686912), 1,904 m. Current [orthophoto](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.748,46.0877,-86.7415,46.0940&bboxSR=4326&imageSR=4326&size=850,850&format=jpg&f=image) has forest cover and older clearings, not a documented continuous public approach. Preserve the exact ground-check path in a lead, no campsite icon or routing.
+- **Camp One state road scope:** [current DNR Order 4.23(3)](https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=15) requires written permit to enter/use the specified road portion in S½ NE¼ Sec. 9 T45N R31W. A driving-tour page that says surrounding state forest permits dispersed camping cannot authorize an approach through that segment or private land. No broad closure asserted beyond the order and no road midpoint used. Continue only on a distinct parcel and verified open approach.
 
 ### December 18 — Chippewa: FR 3536 corridor and airfield distinction
 

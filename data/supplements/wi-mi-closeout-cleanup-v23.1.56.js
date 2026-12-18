@@ -1676,3 +1676,27 @@
     reviewSummary:'Two dated stays in the corridor, no pinpoint pad repeated. Roads, old airfield and pull-outs must not be conflated.',
     verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.300',dataCorrectionDate:'2026-12-18'});
 })();
+
+/* v23.1.301: exact Leg Lake restrictions; distinguish the two paid sites from roadside claims. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const r=list.find(z=>z.id==='s1072');
+  if(!r)return;
+  const rec='https://www.recreation.gov/camping/campgrounds/273355';
+  const f='https://www.fs.usda.gov/r09/hiawatha/recreation/leg-lake-campsites';
+  const a='https://www.recreation.gov/camping/campsites/103951';
+  const b='https://www.recreation.gov/camping/campsites/103977';
+  Object.assign(r,{
+    website:rec,sourceUrl:rec,sourceName:'Recreation.gov facility and both individual site records',sourceUrls:[rec,a,b,f],
+    description:'Two designated drive-in sites on Leg Lake. Reserve the specific site. The picnic table, fire ring and primitive toilet seen along Forest Road 2438 are consistent with Site 1, not a confirmed separate free campsite.',
+    access:'From County Road 437, take FR 2438 for Site 1 (32-foot vehicle limit) or FR 2697 for Site 2 (20-foot limit). The launch by Site 2 is day use only.',
+    amenities:'Primitive toilet at Site 1 only. No potable water or electric hookups. Pack out all trash.',
+    season:'Both booking entries list December 1–April 30 closed, no walk-ins, and reservations at least a day in advance. Check current road conditions before travel.',
+    cost:'Camping fee $8/night per Forest Service; advance booking may add fees.',
+    costDisplay:'$8/night camping fee; see reservation terms.',costIsFree:false,costNeedsReview:false,costSourceUrl:rec,costCheckedDate:'2026-12-18',
+    locationPrecision:'Existing Leg Lake camping-area reference, not a location for both individual sites or the boat launch.',exactCampsiteLocation:false,
+    reviewSummary:'Two separate road approaches, capacities and winter restrictions verified. Do not treat the FR 2438 facilities as free dispersed camping.',
+    verificationStatus:'verified-current-two-federal-reservation-sites',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.301',dataCorrectionDate:'2026-12-18'});
+})();
