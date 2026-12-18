@@ -57,6 +57,236 @@
 };
   const ADDITIONS = [
 {
+  "id": "mi-luce-danaher-plains-north-dispersed-area",
+  "name": "Danaher Plains North — Dispersed Camping Area",
+  "stateCode": "MI",
+  "county": "Luce",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-dispersed-camping-rule-area",
+  "status": "available",
+  "sourceName": "Michigan DNR Newberry Compartment 42097 and public land/road GIS",
+  "sourceUrl": "https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Newberry/2026/new097_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+  "sourceUrls": [
+    "https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Newberry/2026/new097_comp_info.pdf#page=2",
+    "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+    "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Fisheries/NaturalRivers/Archive/Plan_FoxRiver.pdf#page=40",
+    "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/703668",
+    "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0/33532",
+    "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0/24869",
+    "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-85.832,46.4085,-85.810,46.4225&bboxSR=4326&imageSR=4326&size=1150,960&format=jpg&f=image"
+  ],
+  "boundaryRepresents": "Approximately 32 inland acres of mapped state-forest ground. Water, wetlands, conservation features and road margins are excluded. The outline is an area guide, not the legal boundary or an individual site.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Michigan DNR documents dispersed camping in this forest compartment. General state forest dispersed camping rules and posted conditions apply.",
+  "caution": "Use County Road 421 North and mapped state forest approach toward Danaher Plains. Look for legal parking and explore on foot; no public overnight pull-off, winter maintenance or RV access verified. Do not follow private routes east of the compartment.",
+  "rulesDetails": [
+    "No vehicle camping or parking on the highlighted ground is implied. Respect posted signs, vehicle restrictions and gates.",
+    "Follow Michigan DNR state forest camping rules, including posting the registration and avoiding the Fox River natural vegetation strip.",
+    "Neither a trailhead nor river access point is designated as a campsite."
+  ],
+  "lastChecked": "2026-12-18",
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Conservative state-forest upland guide (MiFI stand 1)"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -85.817173,
+                46.418097
+              ],
+              [
+                -85.816858,
+                46.41771
+              ],
+              [
+                -85.816646,
+                46.417342
+              ],
+              [
+                -85.816577,
+                46.417024
+              ],
+              [
+                -85.816702,
+                46.416619
+              ],
+              [
+                -85.816915,
+                46.416411
+              ],
+              [
+                -85.817075,
+                46.416412
+              ],
+              [
+                -85.817251,
+                46.416596
+              ],
+              [
+                -85.817253,
+                46.416253
+              ],
+              [
+                -85.817342,
+                46.415897
+              ],
+              [
+                -85.817574,
+                46.415628
+              ],
+              [
+                -85.817839,
+                46.415714
+              ],
+              [
+                -85.817607,
+                46.416229
+              ],
+              [
+                -85.817677,
+                46.416474
+              ],
+              [
+                -85.817847,
+                46.416609
+              ],
+              [
+                -85.818071,
+                46.416157
+              ],
+              [
+                -85.818708,
+                46.415845
+              ],
+              [
+                -85.819387,
+                46.415794
+              ],
+              [
+                -85.819874,
+                46.415503
+              ],
+              [
+                -85.819734,
+                46.41522
+              ],
+              [
+                -85.819487,
+                46.415011
+              ],
+              [
+                -85.819931,
+                46.414609
+              ],
+              [
+                -85.820341,
+                46.414415
+              ],
+              [
+                -85.820879,
+                46.414707
+              ],
+              [
+                -85.821082,
+                46.415297
+              ],
+              [
+                -85.821092,
+                46.415587
+              ],
+              [
+                -85.821582,
+                46.415969
+              ],
+              [
+                -85.82164,
+                46.416163
+              ],
+              [
+                -85.821823,
+                46.416163
+              ],
+              [
+                -85.821964,
+                46.416111
+              ],
+              [
+                -85.821986,
+                46.415924
+              ],
+              [
+                -85.821938,
+                46.415828
+              ],
+              [
+                -85.822052,
+                46.415626
+              ],
+              [
+                -85.822467,
+                46.415655
+              ],
+              [
+                -85.822719,
+                46.416
+              ],
+              [
+                -85.822728,
+                46.416403
+              ],
+              [
+                -85.822663,
+                46.416597
+              ],
+              [
+                -85.822921,
+                46.416918
+              ],
+              [
+                -85.823018,
+                46.41697
+              ],
+              [
+                -85.823236,
+                46.417004
+              ],
+              [
+                -85.823172,
+                46.417349
+              ],
+              [
+                -85.823292,
+                46.418029
+              ],
+              [
+                -85.822234,
+                46.418028
+              ],
+              [
+                -85.817184,
+                46.418169
+              ],
+              [
+                -85.817173,
+                46.418097
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+},
+{
   "id": "mi-dickinson-buckler-road-uplands-dispersed-area",
   "name": "Buckler Road Uplands — Dispersed Camping Area",
   "stateCode": "MI",

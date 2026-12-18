@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.259 maps a 104.20-acre Buckler Road upland guide. Parent `d0f14ec71a4a778a84612acaf821b55c94dcf31d`, v23.1.258. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete. One new area outline only.
-**Current geographic lock:** Next distinct county survey is Luce. Dickinson, Schoolcraft, Menominee, Delta and Alger remain OPEN with source and access checks not treated as closed.
-**Binding NEXT geographic queue:** **Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with distinct outstanding Dickinson and Schoolcraft checks as evidence becomes available.
-**Latest integration:** Buckler Road guide added beside county-mapped public access. No individual campsite, overnight parking or winter access.
-**Next safe action:** Luce systematic public camping roster, nonmodern and area layers first. For Schoolcraft, Seney NWR allows only permitted rifle-season hunters within ten yards of authorized roads west of Driggs River outside wilderness/natural areas; do not publish its whole refuge as open. The Refuge's current rules and August 2026 hunting map provide the next restricted-area proof route.
+**Last integrated:** v23.1.260 maps a 31.96-acre Danaher Plains North guide. Parent `fc3e51b9a2f1009490bf6b8d5a492e663651373b`, v23.1.259. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete; one new area outline only.
+**Current geographic lock:** Luce public area and nonmodern inventory. Dickinson, Schoolcraft, Menominee, Delta and Alger remain OPEN despite released improvements.
+**Binding NEXT geographic queue:** **Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
+**Latest integration:** Danaher Plains North guide in a documented Luce state forest compartment.
+**Next safe action:** Luce Newberry compartment 42127 Borgstrom Road inland corridor or 42023 Rabbit Patch marine/backpacking corridor. Do not treat The Nature Conservancy's Two Hearted River Forest Reserve as camping land; operator prohibits camping. Within other natural-river corridors, exclude posted restrictions and sensitive shore segments, do not infer drive-in overnight.
+
+### December 18 — Luce: Danaher Plains North
+
+- [Michigan DNR Newberry compartment 42097](https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Newberry/2026/new097_comp_info.pdf#page=2) documents dispersed camping, no maintained recreational facilities, access by summer-maintained CR 421 and the Danaher Plains road, and private land east of the compartment. Retained one 31.96-acre component of MiFI stand 1 (41916) near 46.41633, −85.82036, wholly Luce and without other embedded-guide overlap. Surface inset 5 m; road margins 20 m; wetlands and water excluded by 400 ft, exceeding the [Fox Natural River Plan's public vegetation-strip distance](https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Fisheries/NaturalRivers/Archive/Plan_FoxRiver.pdf#page=40). No park, campground or trail closure in the query envelope; nearest mapped conservation feature nearly 6 km away.
+- Approach graph connects eligible land to state forest segments 24869 and 33532, then [public county road 703668](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/703668); these approach segments are mapped entirely on state surface and without wetland intersection, visible as a forest-road corridor on current imagery. No safe parking/pad located or winter access confirmed. Not the broader Danaher Plains area or a marked RV spot.
+- Other new Luce evidence: DNR reports dispersed camping in 42127/Borgstrom, 42023/Rabbit Patch/NCT shoreline, 42035/CR 414 near the river, and 42010/Pine Stump Junction region. Exact GIS extents were retrieved for 42127, 42023 and 42035. No locations added from those other compartments until public ownership, no-camping offsets and usable access are checked.
+- Reversal removes only this outline and restores tracker and version. No county completion.
 
 ### December 18 — Dickinson: Buckler Road upland camping guide
 
