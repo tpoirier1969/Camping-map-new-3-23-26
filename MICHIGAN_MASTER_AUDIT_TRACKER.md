@@ -8,11 +8,25 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.342 adds Ponozzo Road forest uplands plus campground corrections; parent `f1bb11d59fc533c4cd03aa9abbc2f39b6fe5091b`. **894 Michigan point records and 53 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **6 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.343 adds Camp Christine call-ahead campsite guidance and closes Iron documented-source review; parent `68ba15341369a450543c70abfbcd4642e71d7f4a`. **894 Michigan point records and 54 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **7 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Iron → Houghton → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** New Iron non-routing dispersed guide for Ponozzo Road and verified Deer Lake/Lake Ottawa facilities.
-**Next safe action:** Luce documented-source review closed below. Continue immediately to Iron.
+**Binding NEXT geographic queue:** **Houghton → Ontonagon → Gogebic → remaining U.P. county matrices; Delta stays open for specific new evidence**.
+**Latest integration:** Added the licensed Camp Christine call-ahead property guide, not a generic launch or dispersed pin.
+**Next safe action:** Iron documented-source review closed below. Continue immediately to Houghton.
+
+### December 18 — Iron documented-source county closeout
+
+Crosschecked all [seven townships, four cities and Alpha village](https://ironmi.com/townships-cities), county and regional campground guides, all 13 EGLE license records, Ottawa’s Iron River/Kenton inventories and actual parcel/point geography. Campground, named forest areas, and camping program sites kept distinct. The DNR closure at the old Lake Ellen campground (T44N R31W section 35) remains explicit; the name is not permission to camp at the lake or boat ramp.
+
+| Scope | Disposition |
+|---|---|
+| Iron River city/township, Stambaugh, Caspian, Gaastra, US-2 and M-73, Brule/Hagerman/Smokey lakes | Klint Safford RV, Lake Ottawa, Golden and Holmes Park on Little Smokey are present, each under its verified owner. Checked county lakes, access and youth/educational listings; no duplicate municipal RV record, public boat launch substitute or unexplained overnight access at private properties. |
+| Bates and central Iron, Sunset Lake, Crystal Falls city/township, Runkle, Gibson and Fortune Lakes | Separate Sunset Lake, Gibson Lake, Runkle and Paint River Hills campgrounds. Bewabic spelling/position alias consolidated into the real modern/walk-in complex. The county fairgrounds page has no verified current public campground; county reservation inventory publishes Pentoga. |
+| Mastodon/Alpha, Mansfield, M-69 and county-road corridors, Lake Mary and Michigamme Reservoir | Glidden, Dawson, Pentoga, We Energies Areas 19/20 and licensed Camp Christine accounted for separately. Camp Christine is by arrangement, not a launch or county facility. The [state/local recreation and license sources](https://didhd.org/campgrounds) and [2026 visitor guide](https://www.iron.org/wp-content/uploads/2026/01/2026-Iron-County-Visitors-Guide.pdf#page=22) establish its name and current call-to-register instruction. [Address guide](https://skibrule.com/wp-content/uploads/2013/09/Trip3.pdf#page=7) and Census match 423 Lake Mary Road; aerial context corroborates the developed west shore property. Geometry is non-routing orientation only. |
+| Hematite/Amasa, US-141, northern state forest and reservoir branches | Deer Lake designated state campground verified. No youth or hunting/fishing parking grounds added as ordinary camps. Keep Camp Batawagama a dedicated youth/band program instead of implying public transient campsites. |
+| Iron River and Stambaugh west forest, northern Gibbs City/Ponozzo and Ottawa | Lake Ste. Kathryn and Norway are separate, federal Perch Lake is not the Luce location, and Paint River Forks uses the official active map record. Block House current boating-facility data and historical camping evidence separate from the existing general dispersed outline; one 2025 stay review supports use but not an operating developed campground. The new Ponozzo Road area supports ordinary dispersed walk-in camping without claiming a pad. |
+
+**Final source counts:** 19 geographic point records after Bewabic alias consolidation (no lost campground) and three local camping area guides: Block House, Ponozzo and Camp Christine. 12 Iron license rows now represented, including Camp Christine as a non-routing property guide; the thirteenth, Mountain Lake, is already documented by the reservoir operator as reservation-only but no distinct camp footprint, current general reservation terms or public route is verified. No site was invented from schematic dots, launch locations, or a different Mountain Lake. Keep that specific exception accessible in this tracker; closure means the document-based pass was completed, not all sites are guaranteed open.
 
 ### December 18 — Iron: Ponozzo Forest Road dispersed opportunity and paid campground details
 
@@ -1271,7 +1285,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Ingham | LP | — | — | — | — | — | OPEN |  |
 | Ionia | LP | — | — | — | — | — | OPEN |  |
 | Iosco | LP | — | — | — | — | — | OPEN |  |
-| Iron | UP | — | P | P | P | P | OPEN | Dec. 18: Paint River Forks, official Ottawa inventory and paid campground checks; utility groups remain. |
+| Iron | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.343: 19 active geographic points, three local area guides, all 13 license rows classified; one specific Mountain Lake booking/footprint exception. |
 | Isabella | LP | — | — | — | — | — | OPEN |  |
 | Jackson | LP | — | — | — | — | — | OPEN |  |
 | Kalamazoo | LP | — | — | — | — | — | OPEN |  |
