@@ -8600,3 +8600,97 @@
       lastChecked:'2026-12-18',dataCorrectionVersion:'v23.1.306',dataCorrectionFile:'data/area-outlines-v23.1.124.js'});
   }
 })();
+
+/* v23.1.308: two named Chippewa federal area references, not routing pins. */
+(function(){
+  if(!Array.isArray(window.CAMPING_AREA_OUTLINES))return;
+  const additions=[
+  {
+    "id": "mi-chippewa-little-soldier-lake-nofee-camping-area",
+    "name": "Little Soldier Lake — No-fee Camping Area",
+    "stateCode": "MI",
+    "category": "Federal Areas · Backpack camping",
+    "campingLayer": "boat-backpack",
+    "opportunityKind": "official-no-fee-camping-area-reference",
+    "status": "available",
+    "sourceName": "US Forest Service recreation inventory, surface ownership, MVUM and National Wetlands Inventory",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5098855",
+    "rulesSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest",
+    "boundaryRepresents": "Agency inventory-area reference, not a campsite pad, parking location, legal boundary or route.",
+    "exactCampingBoundary": false,
+    "officialCampingLegality": "Agency lists this named camping area as open and no fee. Use eligible federal land and obey posted closures.",
+    "caution": "The inventory dot is next to the roadside and mapped wetland; never camp or park on it. Verify legal parking and a suitable inland route. No confirmed site-specific summer foot trail or vehicle pad.",
+    "recommendedUse": "context-only",
+    "rulesSummary": "No fee listed; obey the 50-foot water setback unless a signed exception applies.",
+    "rulesDetails": [
+      "FR 3600 East Soldiers is a high-clearance road mapped for year-round use; no winter plowing, vehicle fit or open gate is established. The named paid Soldier Lake Campground is a different place.",
+      "Check actual access, closures, wet ground and posted fire restrictions. Do not use this dot as a camping or turn-by-turn destination."
+    ],
+    "geojson": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "label": "Camping-area planning reference only"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.8567424,
+              46.34799174
+            ]
+          }
+        }
+      ]
+    },
+    "lastChecked": "2026-12-18",
+    "dataCorrectionVersion": "v23.1.308",
+    "dataCorrectionFile": "data/area-outlines-v23.1.124.js"
+  },
+  {
+    "id": "mi-chippewa-salt-lake-nofee-camping-area",
+    "name": "Salt Lake — No-fee Camping Area",
+    "stateCode": "MI",
+    "category": "Federal Areas · Backpack camping",
+    "campingLayer": "boat-backpack",
+    "opportunityKind": "official-no-fee-camping-area-reference",
+    "status": "available",
+    "sourceName": "US Forest Service recreation inventory, surface ownership, MVUM and National Wetlands Inventory",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5093213",
+    "rulesSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest",
+    "boundaryRepresents": "Agency inventory-area reference, not a campsite pad, parking location, legal boundary or route.",
+    "exactCampingBoundary": false,
+    "officialCampingLegality": "Agency lists this named camping area as open and no fee. Use eligible federal land and obey posted closures.",
+    "caution": "Nearest public road is 58 m away across federal ground, not an authorized drive-up connection. No confirmed marked foot trail or legal parking at the dot.",
+    "recommendedUse": "context-only",
+    "rulesSummary": "No fee listed; obey the 50-foot water setback unless a signed exception applies.",
+    "rulesDetails": [
+      "FR 3566 is a high-clearance road mapped for passenger vehicle use April 1–November 30 only. Check signs and conditions. Three Lakes Campground is a different fee campground.",
+      "Check actual access, closures, wet ground and posted fire restrictions. Do not use this dot as a camping or turn-by-turn destination."
+    ],
+    "geojson": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "label": "Camping-area planning reference only"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.99210944,
+              46.33280773
+            ]
+          }
+        }
+      ]
+    },
+    "lastChecked": "2026-12-18",
+    "dataCorrectionVersion": "v23.1.308",
+    "dataCorrectionFile": "data/area-outlines-v23.1.124.js"
+  }
+];
+  for(const r of additions)if(!window.CAMPING_AREA_OUTLINES.some(x=>x.id===r.id))window.CAMPING_AREA_OUTLINES.push(r);
+})();
