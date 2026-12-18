@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.264 fixes two Ottawa National Forest campground coordinates. Parent `46b0ae81f49e0db4190e6d6087c7527bad2b8e58`, v23.1.263. **831 Michigan runtime rows**, 6 pending, 2,039 leads, 833 rejected, 0/83 counties complete. No new campsite rows.
-**Current geographic lock:** Iron and Ottawa map-reference errors checked; county remains OPEN. Begin Baraga nonmodern after the verified correction, then Houghton. Outstanding source-backed Iron leads are tracked for exact access.
-**Binding NEXT geographic queue:** **Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; resume exact Iron/Luce and other open county blockers where new proof is available.
-**Latest integration:** Courtney Lake no longer drops viewers at Norway Lake in Iron County; Moosehead Lake uses its true Gogebic campground position.
-**Next safe action:** Baraga nonmodern/Sturgeon Gorge system and community sources. For Iron, pick up We Energies exact campground-group geometry from [official Northwest maps](https://www.we-energies.com/environment/pdf/wilderness-shores-nwarea-map.pdf) (Areas 9, 10, 13, 14, 19, 20, 22 and 27 in the relevant Iron map area). Sunset Lake still needs defensible campground coordinates. Do not substitute launch or dam markers.
+**Last integrated:** v23.1.265 adds free Finlander Bay tent camping and confirms Point Abbaye informal camping. Parent `677a433483214ebb5496ed91475d7a1d85ae5c18`, v23.1.264. **832 Michigan runtime rows**, 6 pending, 2,039 leads, 831 rejected, 0/83 counties complete.
+**Current geographic lock:** Baraga public camping and Sturgeon River corridor; Iron and earlier counties remain OPEN.
+**Binding NEXT geographic queue:** **Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Recheck earlier counties only at their outstanding specific acquisition paths.
+**Latest integration:** One established, free tent camping destination, and one corrected existing informal area, both Boat / Backpack; no drive-in overnight promise.
+**Next safe action:** Sturgeon River named campground and bridge claims; review local permits and matching authority. Baraga Point Abbaye construction acceptance remains an exact open lead, not reason to remove existing informal coverage.
+
+### December 18 — Baraga: Finlander Bay and Point Abbaye
+
+- [Keweenaw Land Trust](https://keweenawlandtrust.org/protected-lands/finlander-bay-nature-area) explicitly allows free, first-come camping at its Finlander Bay property. The [operator’s directions, lines near the bottom](https://keweenawlandtrust.org/sites/default/files/2019-11/FinlanderBayNatureAreaDirections.pdf) give the established camping area itself at 46.953, −88.147, separate from its driveway at −88.152. The [operator brochure](https://keweenawlandtrust.org/sites/default/files/2019-11/FinlanderBayBrochure.pdf) confirms tents only. Mapped Boat / Backpack for paddle or short walking access; no beyond-driveway motorized use or RV overnight claimed. Restored one audited campground area from the legacy evidence-gap reject.
+- [Adopted 2023–27 County plan, page 12](https://keweenawbay.org/wp-content/uploads/BaragaRecPlan2023-27.pdf#page=12) explicitly allows informal camping at Point Abbaye's tip. Recent [dated field footage](https://thedyrt.com/camping/michigan/point-abbaye-county-park/media/2342908) references rustic camping with a walk to parking. Clarified the existing s727 position in place, not a second pin, and moved it to Boat / Backpack because a legal drive-in overnight position was not verified. Formal construction phase and updated rules remain a lead; bid dates are not opening proof. No launch or winter driving claim. Retired inconsistent rejection citing no camping proof.
+- Reverse by removing the single Finlander Bay point, restoring original s727, two rejected rows and the previous Point Abbaye lead wording, and restoring manifest/version/tracker. No county closure.
 
 ### December 18 — Ottawa campground location corrections revealed by Iron preflight
 

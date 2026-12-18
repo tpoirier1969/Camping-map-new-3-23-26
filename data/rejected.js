@@ -9550,22 +9550,6 @@ window.CAMPING_REJECTED = [
     ]
   },
   {
-    "id": "mi-v23192-reject-point-abbaye-boondocking",
-    "state": "MI",
-    "name": "Point Abbaye / Point Abbeye boondocking active pin",
-    "countyRegion": "Baraga / Point Abbaye",
-    "rejectedAsLayer": "Boondocking / Dispersed",
-    "rejectionType": "v23.1.92_worker_guardrail",
-    "rejectionStrength": "confirmed_or_high_risk_reject",
-    "currentDecision": "KEEP REJECTED / DO NOT IMPORT AS ACTIVE",
-    "canReopen": true,
-    "reopenIf": "Current official/operator source or qualifying community evidence proves overnight camping at the exact feature and provides an honest coordinate.",
-    "sourceSummary": "Worker 1 public-discovery return.",
-    "relatedActiveOrPendingRecord": "s727",
-    "lastCheckedVersion": "v23.1.92",
-    "notes": "Worker 1 captured scenic/day-trip source but no camping proof; active boondocking row removed to lead. "
-  },
-  {
     "id": "mi-v23192-reject-sturgeon-river-bridge-boondocking",
     "state": "MI",
     "name": "Sturgeon River bridge boondocking active pin",
@@ -12714,19 +12698,6 @@ window.CAMPING_REJECTED = [
     "relatedActiveOrPendingRecord": "—",
     "lastCheckedVersion": "v23.1.116",
     "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Motel/cabin or historical chamber wording is insufficient to create a campground record.",
-    "sourceUrl": ""
-  },
-  {
-    "id": "mi-v231116-retired-mi-v23192-lead-finlander-bay-nature-area-camping-area",
-    "state": "MI",
-    "name": "Finlander Bay Nature Area camping area",
-    "countyRegion": "",
-    "rejectedAsLayer": "Lead ledger candidate",
-    "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "Nature-area, Point Abbaye, township/county and map searches; overnight-policy check. No official designated camping area or qualifying community same-spot evidence.",
-    "relatedActiveOrPendingRecord": "—",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Nature area/shoreline access is not camping permission; reject park, bay and road-center proxy pins.",
     "sourceUrl": ""
   },
   {
