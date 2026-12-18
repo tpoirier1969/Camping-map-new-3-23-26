@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.248";
-window.CAMPING_APP_BUILD = "mi-menominee-island-resort-rv-park";
-window.CAMPING_DATA_VERSION = "v23.1.248";
-window.CAMPING_DATA_BUILD = "mi-menominee-island-resort-rv-park";
-window.CAMPING_VERSION = "v23.1.248";
+window.CAMPING_APP_VERSION = "v23.1.249";
+window.CAMPING_APP_BUILD = "mi-menominee-cedar-river-north-equestrian-proof";
+window.CAMPING_DATA_VERSION = "v23.1.249";
+window.CAMPING_DATA_BUILD = "mi-menominee-cedar-river-north-equestrian-proof";
+window.CAMPING_VERSION = "v23.1.249";
 window.CAMPING_BUILD = {
-  version: "v23.1.248",
-  build: "mi-menominee-island-resort-rv-park",
-  dataVersion: "v23.1.248",
-  dataBuild: "mi-menominee-island-resort-rv-park",
+  version: "v23.1.249",
+  build: "mi-menominee-cedar-river-north-equestrian-proof",
+  dataVersion: "v23.1.249",
+  dataBuild: "mi-menominee-cedar-river-north-equestrian-proof",
   released: "2026-12-18",
-  label: "Add the verified Island Resort RV campground near Harris"
+  label: "Verify Cedar River North rustic and equestrian campsite types"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
