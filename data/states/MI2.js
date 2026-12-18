@@ -13826,3 +13826,53 @@ window.CAMPING_STATE_DATA.MI.push(
   "reservationUrl": "https://app.fireflyreservations.com/reserve/property/RiversBendRVResortCampground"
 }
 );
+
+/* v23.1.348: Northern Waters visitor RV area, separate from resort parking. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const row={
+  "id": "mi-v231348-northern-waters-rv-park",
+  "name": "Northern Waters RV Park — Watersmeet",
+  "lat": 46.2915057,
+  "lng": -89.1771994,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Gogebic",
+  "layer": "private",
+  "subtype": "private campground",
+  "categoryLabel": "Private Campgrounds",
+  "layerLabel": "Private Campgrounds",
+  "rawCategory": "private campground",
+  "siteForm": "designated tribal-operator RV campground",
+  "owner": "Lac Vieux Desert Band of Lake Superior Chippewa Indians / Northern Waters Casino Resort",
+  "description": "The tribal resort’s separate paid 14-site RV area north of the hotel. Not free parking or dispersed camping.",
+  "access": "Use the signed Northern Waters resort entrance at N5384 US-45. Check in at the hotel desk first; RV sites are first come, first served. Do not use the general parking lot as an overnight site.",
+  "amenities": "50-amp electric; no water hookups. Operator identifies a separate paid dump station at LVD Plaza. Pets permitted.",
+  "season": "Operator advertises summer operation; confirm current precise opening and closing dates with the hotel before travel.",
+  "cost": "$30 plus tax per night; first come.",
+  "costDisplay": "Current operator rate: $30 plus tax per night. The separate LVD Plaza dump station is listed at $10.",
+  "costNeedsReview": false,
+  "costCheckedYear": 2026,
+  "costCheckedDate": "2026-12-18",
+  "costSourceName": "Northern Waters Casino Resort RV park",
+  "costSourceUrl": "https://www.northernwaterscasino.com/Content/RV-Sites.cfm",
+  "website": "https://www.northernwaterscasino.com/Content/RV-Sites.cfm",
+  "sourceUrl": "https://www.northernwaterscasino.com/Content/RV-Sites.cfm",
+  "sourceName": "Tribal operator RV park and matched visitor stays/imaged campground loop",
+  "sourceUrls": [
+    "https://www.northernwaterscasino.com/Content/RV-Sites.cfm",
+    "https://maps.campendium.com/us/watersmeet-mi/accommodation/northern-waters-casino-resort",
+    "https://www.casinocamper.com/lac-vieux-desert-casino/",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-89.1794,46.2890,-89.1755,46.29215&bboxSR=4326&imageSR=4326&size=1100,880&format=jpg&f=image"
+  ],
+  "locationPrecision": "Representative developed north RV area; not the hotel, public lot or a numbered pad.",
+  "coordinateConfidence": "Independent named stays and aerial of developed loop agree; older report supplies an actual pad position nearby.",
+  "exactCampsiteLocation": false,
+  "verificationStatus": "verified-operator-overnight-rv-area-and-aerial",
+  "verificationDate": "2026-12-18",
+  "dataCorrectionDate": "2026-12-18",
+  "dataCorrectionVersion": "v23.1.348"
+};
+  if(!rows.some(x=>x.id===row.id)) rows.push(row);
+})();

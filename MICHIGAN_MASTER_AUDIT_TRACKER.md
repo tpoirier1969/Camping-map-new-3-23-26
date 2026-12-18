@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.347 verifies Gogebic local rates, access and county permit rules. **894 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **9 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.348 adds the verified Northern Waters RV Park. **895 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **9 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Gogebic → Keweenaw → Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** Updated six Gogebic area listings; all coordinates, points, outlines and research registers unchanged.
+**Latest integration:** Northern Waters paid RV loop mapped separately from casino parking.
 **Next safe action:** Ontonagon documented-source pass closed. Continue immediately to Gogebic.
+
+### December 18 — Gogebic: Northern Waters tribal RV park located and added
+
+- [Current tribal operator](https://www.northernwaterscasino.com/Content/RV-Sites.cfm) specifies 14 first-come sites, $30 plus tax, 50-amp electric but no water hookup, and hotel desk check-in. LVD Plaza dump is distinct. No free lot stays claimed; older water and rate claims superseded.
+- [Campendium firsthand stays](https://maps.campendium.com/us/watersmeet-mi/accommodation/northern-waters-casino-resort) match the operator and RV park, but its pin is near the parking approach. A [visitor’s actual north-loop pad location](https://www.casinocamper.com/lac-vieux-desert-casino/) and [georeferenced aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-89.1794,46.2890,-89.1755,46.29215&bboxSR=4326&imageSR=4326&size=1100,880&format=jpg&f=image) distinguish the RV loop north of the resort from the main building, southern visitor parking and golf area. Placed 46.2915057, -89.1771994 inside the developed RV area, not on a numbered pad. Exact season remains unverified; not boondocking.
+- One paid campground added, separate from North Shore at Lac Vieux Desert and the Sylvania or Marion Lake systems. All earlier locations and ledgers unchanged.
 
 ### December 18 — Gogebic: 2027 municipal rates, tent-camping exception and county permit rule
 

@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.347";
-window.CAMPING_APP_BUILD = "mi-gogebic-county-campground-rules";
-window.CAMPING_DATA_VERSION = "v23.1.347";
-window.CAMPING_DATA_BUILD = "mi-gogebic-county-campground-rules";
-window.CAMPING_VERSION = "v23.1.347";
+window.CAMPING_APP_VERSION = "v23.1.348";
+window.CAMPING_APP_BUILD = "mi-gogebic-northern-waters-rv";
+window.CAMPING_DATA_VERSION = "v23.1.348";
+window.CAMPING_DATA_BUILD = "mi-gogebic-northern-waters-rv";
+window.CAMPING_VERSION = "v23.1.348";
 window.CAMPING_BUILD = {
-  version: "v23.1.347",
-  build: "mi-gogebic-county-campground-rules",
-  dataVersion: "v23.1.347",
-  dataBuild: "mi-gogebic-county-campground-rules",
+  version: "v23.1.348",
+  build: "mi-gogebic-northern-waters-rv",
+  dataVersion: "v23.1.348",
+  dataBuild: "mi-gogebic-northern-waters-rv",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };
