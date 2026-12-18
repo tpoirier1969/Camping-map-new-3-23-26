@@ -8,11 +8,25 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.334 verifies two Dickinson campgrounds and records one distinct Rock Lake lead; parent `727423d4e56f774a12553508a00f4110794e4873`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **3 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.334 verifies two Dickinson campgrounds and records one distinct Rock Lake lead; parent `727423d4e56f774a12553508a00f4110794e4873`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **4 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Dickinson → Schoolcraft → remaining U.P. county matrices; Delta stays open for specific new evidence**.
+**Binding NEXT geographic queue:** **Schoolcraft → Luce → remaining U.P. county matrices; Delta stays open for specific new evidence**.
 **Latest integration:** Updated Gene’s Pond and Dickinson County Fairgrounds; new Rock Lake camping report remains unverified.
-**Next safe action:** Continue immediately to Dickinson and Schoolcraft county matrices; check out-of-county listings by coordinates.
+**Next safe action:** Dickinson documented-source review closed below. Continue immediately to Schoolcraft and Luce.
+
+### December 18 — Dickinson documented-source county closeout
+
+Screened all seven townships and three cities in the [adopted county master plan](https://cms9files.revize.com/dickinsonmi/Documents%20Center/Residents/PC%20Adopted_Dickinson%20County%20Master%20Plan_12-6-24%20%28002%29.pdf#page=5), the most recent [Breitung recreation inventory](https://static1.squarespace.com/static/6776e32eba93ec4c29e24351/t/697cf3fe6d3e0f50653aaffd/1769796606923/Breitung%2BTwp%2BParks%2BRec%2BPlan%2B-%2BFINAL%2B01262026.pdf), and county geometry and old locator aliases. Closed and historic records were not counted as operating sites. A documented-source pass cannot establish field conditions or every privately hosted campsite.
+
+| Geographic scope | Verified disposition |
+|---|---|
+| Iron Mountain, Kingsford, Breitung, US-2/141, US-2 and M-95 junction, paved river/lake access and tourist strips | Lake Antoine county campground, Rivers Bend RV Resort and Summer Breeze are independent, active properties. Twin Falls, Fumee Falls and day-use ramps are not campsite substitutions; [Fumee natural area rules](https://fumeelakes.weebly.com/uploads/2/3/1/0/23107810/trail_map.pdf#page=1) prohibit camping and fires, including for horseback visitors. No verified routine public city-lot overnight camp. |
+| Norway city and township, Vulcan and Waucedah, Lake Mary/Hamilton and south US-2, Menominee River border | Norway Fairgrounds and Carney Lake are distinct and active. [Waucedah](https://www.waucedahtownship.com/recreation/) confirms picnic, beach, and boating at Lake Mary, not a campground. [Michigan](https://www.michigan.gov/recsearch/parks/Menominee) and [Wisconsin](https://dnr.wisconsin.gov/topic/parks/menominee/recreation/camping) distinguish Piers Gorge day use and actual Wisconsin-side reservation camping from Michigan-side management proposals. Rock Lake historic camp remains unconfirmed; statute/parking places not conflated. |
+| Felch, Breen, Foster City, Hardwood and eastern M-69/CR 581/422 | Gene’s Pond and Felch’s Norway Lake each mapped, not Iron County’s Norway Lake. Separate licensed Stromberg Park campground on the Hardwood Impoundment, currently no verified amenities/rate beyond corroborated campground use. Retained known Calumet Mine and Buckler Road legal area guides without promising exact vehicle pull-offs. |
+| Sagola, Channing and West Branch, M-95/CR 601, Sawyer/Silver and reservoir corridors | Sawyer Lake Newberg and the Channing Silver Lake Resort remain active. Do not substitute the Lower Peninsula Silver Lake Resort or Wisconsin shore facilities. Lower Dam and West Branch are closed to camping, retained as two information markers. Camp Nine Road and Groveland’s east Forest Resources uplands processed as non-routing guides; no safe permission inferred for mining parcels or impoundment shore elsewhere. |
+| Rock Lake targeted state GIS recheck | [Current DNR PRD launch A-22-013, object 321](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/PRDBASPublicView/FeatureServer/0/321) documents two trailer and two car spaces, not overnight camps. Separate nearby [DNR Forestry parcels](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/2) were checked against 2026 forest-stand inventory, named road access, dry land, wetlands, trout water, special features and conservative separation from the whole Carney Lake campground vicinity. No defensible area within 950 m of the ramp survived; this does not mean all Rock Lake shore is closed. Historic camping spaces need current operator confirmation and a footprint. |
+
+**Runtime QA:** Ten EGLE license links all match active points, with no other private youth/group/equestrian campground verified. Runtime county geometry has 10 camp listings and two informational closures, plus four local dispersed outlines. No duplicate Rock Lake listing in the county; the three established records in other counties were left alone. No changes to camp counts or more sites registered by this signed-off matrix.
 
 ### December 18 — Dickinson: Gene’s Pond, Norway Fairgrounds and a historical Rock Lake lead
 
@@ -1180,7 +1194,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Clinton | LP | — | — | — | — | — | OPEN |  |
 | Crawford | LP | — | — | — | — | — | OPEN |  |
 | Delta | UP | — | P | P | P | P | OPEN | Dec. 17–18: specific source checks and trail-system update; exact boondocking leads remain open. |
-| Dickinson | UP | — | P | P | P | P | OPEN | Dec. 18: four campground checks, legal forest areas and closure corrections; whole-county review remains. |
+| Dickinson | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.334: seven townships, three cities, 10 licenses, 10 active camping points / two closed info markers / four area guides. |
 | Eaton | LP | — | — | — | — | — | OPEN |  |
 | Emmet | LP | — | — | — | — | — | OPEN |  |
 | Genesee | LP | — | — | — | — | — | OPEN |  |
