@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.323";
-window.CAMPING_APP_BUILD = "mi-up-dnr-rustic-and-cabin-records";
-window.CAMPING_DATA_VERSION = "v23.1.323";
-window.CAMPING_DATA_BUILD = "mi-up-dnr-rustic-and-cabin-records";
-window.CAMPING_VERSION = "v23.1.323";
+window.CAMPING_APP_VERSION = "v23.1.324";
+window.CAMPING_APP_BUILD = "mi-marquette-nct-levasseur-mangum-uplands";
+window.CAMPING_DATA_VERSION = "v23.1.324";
+window.CAMPING_DATA_BUILD = "mi-marquette-nct-levasseur-mangum-uplands";
+window.CAMPING_VERSION = "v23.1.324";
 window.CAMPING_BUILD = {
-  version: "v23.1.323",
-  build: "mi-up-dnr-rustic-and-cabin-records",
-  dataVersion: "v23.1.323",
-  dataBuild: "mi-up-dnr-rustic-and-cabin-records",
+  version: "v23.1.324",
+  build: "mi-marquette-nct-levasseur-mangum-uplands",
+  dataVersion: "v23.1.324",
+  dataBuild: "mi-marquette-nct-levasseur-mangum-uplands",
   released: "2026-12-18",
-  label: "Correct six U.P. DNR campground and cabin records"
+  label: "Map two no-fee North Country Trail upland guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

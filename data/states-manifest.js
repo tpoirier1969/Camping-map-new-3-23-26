@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.324: Map two no-fee Marquette North Country Trail upland area guides; 898 Michigan points unchanged.",
       "v23.1.323: Correct six U.P. DNR campground/lodging records; unchanged 898 Michigan points.",
       "v23.1.322: Add DNR Wells north rustic camping vicinity; unchanged 898 Michigan points.",
       "v23.1.321: Add paid Wilderness Shores Area 1 camping guide; unchanged 898 Michigan points.",
