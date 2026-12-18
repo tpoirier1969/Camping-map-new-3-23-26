@@ -983,3 +983,40 @@
   ];
   for(const r of rows)if(!list.some(x=>x.id===r.id))list.push(r);
 })();
+
+/* v23.1.283: complete two Menominee campground operator checks without duplicate pins. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.283',dataCorrectionDate:'2026-12-18'};
+  const ch='https://www.chalkhillscampground.com/';
+  const chalk=list.find(x=>x.id==='s183');
+  if(chalk)Object.assign(chalk,checked,{
+    owner:'Chalk Hills Campground, LLC',subtype:'private electric campground with rustic facilities',
+    website:ch,sourceUrl:ch,sourceName:'Chalk Hills Campground current operator listing',sourceUrls:[ch],
+    description:'Paid private tent and RV campground close to the Menominee River. Separate from We Energies Wilderness Shores Area 3 to the north.',
+    access:'Approach via State Road W-2 off Chalk Hill Road. Some pull-throughs; confirm capacity. The proprietor takes cash or checks, not cards.',
+    amenities:'30- and 50-amp options, drinking water at registration, privy-style restrooms, fire rings and picnic tables. No dump station or swimming at the campground.',
+    showers:'Only privy-style restrooms listed by the operator; no shower service advertised.',
+    cost:'$20/night.',costDisplay:'$20/night; no reservation fee. Operator lists the sixth consecutive night free after five paid nights.',
+    costSourceName:'Chalk Hills Campground operator rates',costSourceUrl:ch,costCheckedYear:2026,costCheckedDate:'2026-12-18',costNeedsReview:false,
+    season:'Operator says early May through October 2027; exact dates not posted.',
+    reviewSummary:'Electric sites with rustic facilities. This is not the nearby $15 utility campground.',
+    verificationStatus:'verified-current-operator-rate-and-access'
+  });
+  const dnr='https://www.michigan.gov/recsearch/parks/JWWells';
+  const sched='https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates';
+  const map='https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/wells_camp_map.pdf?rev=8c0db525da1749a9a2cd9420bae09bb2';
+  const wells=list.find(x=>x.id==='mi-menominee-wells-modern-campground');
+  if(wells)Object.assign(wells,checked,{
+    sourceName:'Michigan DNR park listing, campground map and 2027 rates',sourceUrl:dnr,sourceUrls:[dnr,sched,map],
+    description:'Michigan DNR lists 150 modern electric sites across north and south loops. DNR also shows three separate rustic campsites to the north near the cabins; ask at booking about availability and exact location. The map pin marks the modern campground only.',
+    season:'2027 reservable dates: May 1–October 31. Modern toilet and shower building scheduled May 15–October 31. Recreation Passport required for vehicle entry.',
+    cost:'2027 modern rates: $30 (20/30A) or $35 (50A).',
+    costDisplay:'DNR 2027 modern: $30/night (20/30A) or $35 (50A). DNR also lists lower semi-modern and rustic rates; confirm your specific site and dates.',
+    costSourceName:'Michigan DNR rates and operating dates',costSourceUrl:sched,costCheckedYear:2027,costCheckedDate:'2026-12-18',costNeedsReview:false,
+    showers:'Yes in season; check schedule.',reviewSummary:'Paid state-park camping, not boondocking. Separate rustic option documented but no numbered site or route inferred.',
+    verificationStatus:'verified-current-dnr-site-mix-and-2027-rates'
+  });
+})();

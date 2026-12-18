@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.282 adds Horseshoe Bay and Mackinac Wilderness backpack camping areas; parent `962fa5017a417ff4143c0e8b48792d6506c95a45`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. cross-county omissions and closure review. Exact unresolved access leads stay open.
-**Binding NEXT geographic queue:** **Upper Peninsula county-by-county source and QA closure review**, not Lower Peninsula.
-**Latest integration:** Mapped two documented Mackinac County backpack camping areas; no campsite pads, parking-lot camping or motor access asserted.
-**Next safe action:** Screen Delirium's actual camping and access, not the neighboring state forest as a proxy. Verify exact Van Riper group location only with better source. Prioritize repeatable closure checks for nearest-to-complete Alger and next Menominee.
+**Last integrated:** v23.1.283 updates Chalk Hills and Wells campground details; parent `98be1790988001ed8683bf394bcc2089502d3d06`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. county-by-county source reconciliation. Menominee local inventory checked, not closed; reopen only specific leads.
+**Binding NEXT geographic queue:** **Alger high-value exception and closeout review → Menominee licensing and operator dispositions**, while remaining U.P. counties stay in scope.
+**Latest integration:** Two Menominee paid campground records now give current fees and accurate facilities. No new generic pins.
+**Next safe action:** Match the exact site cluster for Wells rustic, not the cabin or modern centroid; find original authority and scope for Alger Tyoga and compare the current drive-in pending points to mapped public roads/land if source endpoints return.
+
+### December 18 — Menominee local and operator source reconciliation
+
+- **Chalk Hills s183:** [Private operator](https://www.chalkhillscampground.com/) now shows $20/night, no reservation fee, early May to October 2027, 30/50 amp, water at registration, privies and no dump station. Removed misleading modern subtype; Private layer and location retained. Adjacent $15 We Energies Area 3 is a separate four-site camping area, not this operator. No licensed capacity claim from aggregate listings.
+- **Wells:** [DNR park page](https://www.michigan.gov/recsearch/parks/JWWells) and [rates](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) support 150 modern sites, 2027 modern rates $30/$35, reservable May 1–October 31, modern toilets/showers starting May 15. The [DNR map](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/wells_camp_map.pdf?rev=8c0db525da1749a9a2cd9420bae09bb2) and [a firsthand stay](https://thedyrt.com/camping/michigan/michigan-j-w-wells-state-park) substantiate three separate rustic camp sites north of the modern grounds, near cabins. Surfaced the option in the existing park record while keeping the marker explicitly modern; no second misleading entrance/cabin/centroid pin. Recover detached rustic site location from primary reservation data or a distinct georeferenced site plan.
+- The current complete MI runtime intersects Census Menominee County in 13 point records (not 13 campsites; area overlays are separate). All four [county reservation campgrounds](https://www.menomineecountyparks.com/parks/camping/) match active records. [County Fair camping](https://www.menomineecountymi.gov/departments/county-fair/camping-during-the-fair/) uses Shakey Lakes, not a separate fairgrounds destination. [State rec-area listing](https://www.michigan.gov/recsearch/parks/Menominee) points to already mapped Faithorn/Sturgeon Bend; designated Wisconsin island sites are on the Wisconsin side. Sturgeon Landing Uplands was already completed as a distinct inland outline; the former riverside campground and current day-access boat ramp remain separate, not new overnight pins. Cedar River North and its separate pathway coverage remain correct.
+- Menominee's licensing subset, smaller private/public operators, fair-independent camping and exact dispersed points are not exhaustively reconciled; don't sign off. No active count, leads or rejects changed. Revert release to restore both operator-detail records.
 
 ### December 18 — Mackinac: two wilderness systems and Foley Creek distinction
 
