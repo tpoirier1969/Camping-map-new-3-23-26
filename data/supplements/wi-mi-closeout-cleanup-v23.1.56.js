@@ -1062,3 +1062,48 @@
     });
   }
 })();
+
+/* v23.1.285: verify mainland Keweenaw operator details and winter-service differences. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.285',dataCorrectionDate:'2026-12-18'};
+  const trails='https://campcopperharbor.com/';
+  const r=list.find(x=>x.id==='s931');
+  if(r)Object.assign(r,checked,{
+    website:trails,sourceUrl:trails,sourceName:'Trails End Campground operator site and rates',
+    sourceUrls:[trails,'https://copperharbor.org/places-to-stay/'],
+    description:'Private rustic wooded campsites and camper cabins near Copper Harbor with a bike connection into town.',
+    access:'Check the current operator booking page for campsite and cabin availability and verify current snow or access conditions. Do not rely on older first-come-only directory text.',
+    amenities:'Water spigots by privies, vault toilets and a ride-in/ride-out bike trail. No modern bathhouse or hookup promise.',
+    season:'Operator advertises year-round operation; verify the availability and winter servicing of your specific campsite or cabin before departure.',
+    cost:'$25/night campsites; $95/night cabins.',costDisplay:'Operator advertises $25/night campsites and $95/night cabins; confirm the chosen dates and unit.',
+    costSourceName:'Trails End Campground',costSourceUrl:trails,costCheckedDate:'2026-12-18',costCheckedYear:2026,costNeedsReview:false
+  });
+  const hooe='https://new.fannyhooe.com/campground.php';
+  const h=list.find(x=>x.id==='s1065');
+  if(h)Object.assign(h,checked,{
+    website:hooe,sourceUrl:hooe,sourceName:'Lake Fanny Hooe Resort official campground listing',sourceUrls:[hooe],
+    season:'Operator reports May 15 through October 15 annually.',
+    amenities:'Rustic and full-service sites; the latter have sewer and 30- or 50-amp electric. Hot showers, bathrooms and dump station. Confirm the particular site before assuming water or hookups.',
+    showers:'Hot showers available in season.',
+    costDisplay:'Operator prices through its reservation calendar; confirm your dates and hookup type.',costSourceName:'Lake Fanny Hooe Resort booking link',costSourceUrl:hooe,costNeedsReview:true
+  });
+  const wl='https://www.wildernessresortllc.com/camping';
+  const policy='https://www.wildernessresortllc.com/policies';
+  const w=list.find(x=>x.id==='mi-wilderness-resort-llc-lac-la-belle-campground-v23115');
+  if(w)Object.assign(w,checked,{
+    website:wl,sourceUrl:wl,sourceName:'Wilderness Resort current campsite rates and policy',sourceUrls:[wl,policy],
+    description:'Private reservable paid tent and camper sites at Lac La Belle. Winter sites are available; no winter full hookups.',
+    cost:'Site-specific; published 30A camper example $42/night summer and $62/night winter.',
+    costDisplay:'Example: a 30A camper site is $42 summer or $62 winter before tax. The table has different prices for site and amperage; published 30A/50A summer full-hookup examples are $55/$65.',
+    costSourceName:'Wilderness Resort published campground rates',costSourceUrl:wl,costCheckedYear:2026,costCheckedDate:'2026-12-18',costNeedsReview:false,
+    amenities:'Electric options, summer full hookups at designated sites, dump station and showers/bathrooms. Operator lists fresh water and heated showers/restrooms at the office in winter.',
+    showers:'Heated shower room at the office in winter per operator.',
+    access:'Reserve through the operator and verify vehicle or tent fit and road conditions. The campsite policy limits vehicles and explains site-specific arrangements.',
+    season:'Operator rates: summer May 1–October 15, winter October 16–April 30, with no winter full hookups.',
+    reviewSummary:'Paid private campground with a documented winter option, not the adjacent boat launch or free dispersed camping.',
+    verificationStatus:'verified-current-operator-rates-and-winter-services'
+  });
+})();

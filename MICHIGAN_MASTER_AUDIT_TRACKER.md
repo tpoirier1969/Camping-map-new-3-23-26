@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.284 reconciles camping access and permits across all 36 Isle Royale campground records; parent `082170fae342676836a72f8a2b189a15cf7c5683`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.285 refreshes three mainland Keweenaw private campground records; parent `fe4b9915ce686da3b42df1cadbd7d0b17d5e00cf`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. county and source-system closure review; no Lower Peninsula.
-**Binding NEXT geographic queue:** **Alger and Menominee exact exceptions → Keweenaw mainland/county closure standards**, preserving earlier specific blockers.
-**Latest integration:** Isle Royale campground roster complete against NPS; all 36 active records now distinguish access, fees and seasonal limits.
-**Next safe action:** Scope Isle Royale off-trail zones separately from the marked campgrounds; preserve NPS closed and private areas. Alger Tyoga's latest December board minutes do not clear the agreement/footprint blocker; move to a new specific Alger candidate rather than rereading.
+**Binding NEXT geographic queue:** **U.P. unresolved authorities and practical access checks, focusing on named leads rather than repeated broad searches**.
+**Latest integration:** Verified winter-service and fee differences at Wilderness Resort, Trails End and Fanny Hooe.
+**Next safe action:** Reconcile Keweenaw mainland local ordinances and area boundaries, Alger precise pending access and remaining Menominee source gaps. Preserve no-camping and unverified conditions; don't claim sign-off from good campsite coverage alone.
+
+### December 18 — Keweenaw: mainland operator type and seasonal comparison
+
+- **Trails End s931:** [Current operator](https://campcopperharbor.com/) advertises $25/night campsite, $95/night cabins and year-round operation, with vault toilets and water spigots. Existing price correct; improved operator link and winter wording. Current booking link and older [destination directory](https://copperharbor.org/places-to-stay/) differ on rate and reservation presentation; use current operator, don't promise individual winter pads.
+- **Lake Fanny Hooe s1065:** [Operator](https://new.fannyhooe.com/campground.php) confirms May 15–October 15, rustic and full-service sites, hot showers/restrooms and dump station, with rate through booking. Keep existing position separate from Fort Wilkins.
+- **Lac La Belle Wilderness Resort:** [Operator campground table](https://www.wildernessresortllc.com/camping) lists summer full hookups, winter rates and winter office water/heated restrooms/showers. [Policy](https://www.wildernessresortllc.com/policies) confirms reservations and tax. Preserve stable record/position; use $42 summer/$62 winter as a published 30A camper example, not minimum all-site pricing. No winter full hookups.
+- [Keweenaw Natural Areas](https://keweenawnaturalareas.org/KNA/Gratiot_River_County_Park.html) says county no longer allows camping at Gratiot River Natural Park. Do not import legacy camping reviews. This is distinct from confirmed current camping at High Rock Bay only on eligible state forest land, not the Parks-acquisition tract. Local campground tourism/operator checks and Isle Royale inventory strengthen Keweenaw source coverage; no county sign-off. No additions or ledger deltas. Revert release to undo three metadata corrections.
 
 ### December 18 — Keweenaw: present-day Isle Royale NPS campground inventory
 

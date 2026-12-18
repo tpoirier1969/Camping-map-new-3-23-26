@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.284";
-window.CAMPING_APP_BUILD = "mi-isle-royale-camp-access-review";
-window.CAMPING_DATA_VERSION = "v23.1.284";
-window.CAMPING_DATA_BUILD = "mi-isle-royale-camp-access-review";
-window.CAMPING_VERSION = "v23.1.284";
+window.CAMPING_APP_VERSION = "v23.1.285";
+window.CAMPING_APP_BUILD = "mi-keweenaw-mainland-operators";
+window.CAMPING_DATA_VERSION = "v23.1.285";
+window.CAMPING_DATA_BUILD = "mi-keweenaw-mainland-operators";
+window.CAMPING_VERSION = "v23.1.285";
 window.CAMPING_BUILD = {
-  version: "v23.1.284",
-  build: "mi-isle-royale-camp-access-review",
-  dataVersion: "v23.1.284",
-  dataBuild: "mi-isle-royale-camp-access-review",
+  version: "v23.1.285",
+  build: "mi-keweenaw-mainland-operators",
+  dataVersion: "v23.1.285",
+  dataBuild: "mi-keweenaw-mainland-operators",
   released: "2026-12-18",
-  label: "Correct access and season for all 36 Isle Royale campgrounds"
+  label: "Verify mainland Keweenaw campground seasons and operator details"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
