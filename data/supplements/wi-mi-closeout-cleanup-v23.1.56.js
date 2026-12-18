@@ -1469,3 +1469,39 @@
   ];
   for(const row of rows)if(!list.some(x=>x.id===row.id))list.push({...checked,...row});
 })();
+
+/* v23.1.295: three confirmed licensed eastern Chippewa resorts. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const lic='https://www.arcgis.com/sharing/rest/content/items/6a45898df8a040cf9e6a85b7ad6bd326?f=json';
+  const trail='https://trailheaddrummond.com/';
+  const res='https://www.campspot.com/park/trailhead-bar-restaurant-campground';
+  const glen='https://www.pitchup.com/campsites/usa/midwest/michigan/goetzville/glens_cove/';
+  const para='https://www.paradisepointrvpark.com/contact-us/';
+  const checked={stateCode:'MI',stateName:'Michigan',layer:'private',rawCategory:'Private',categoryLabel:'Private',layerLabel:'Private',
+    sourceFolder:'Chippewa licensed public-visitor campgrounds',owner:'Private operator',siteForm:'campground',costIsFree:false,exactCampsiteLocation:false,
+    verificationStatus:'verified-current-license-and-public-visitor-use',verificationDate:'2026-12-18',dataCorrectionDate:'2026-12-18',dataCorrectionVersion:'v23.1.295'};
+  const rows=[
+    {id:'mi-v231295-drummond-trailhead-campground',name:'Trailhead Campground — Drummond Island',lat:45.98618,lng:-83.69243,subtype:'private RV and tent campground',
+      sourceName:'Operator, public campsite booking and EGLE CG-1295',sourceUrl:trail,website:res,sourceUrls:[trail,res,lic,'https://visitdrummondisland.com/places/trailhead-restaurant-bar-and-campground/','https://mapcarta.com/W1193640941'],
+      description:'Private campground with public bookings on Drummond Island. Distinct from the township park, Wa-Wen and the Drummond Island Yacht Haven.',
+      access:'32316 East Johnswood Road, Drummond Island. Check ferry schedules and campsite size for your rig.',
+      amenities:'Tent and RV choices depend on availability; see operator reservation map for hookups.',
+      cost:'Paid; use the live booking page for rates.',costSourceUrl:res,locationPrecision:'Mapped campground property and operator address, not an individual pad.'},
+    {id:'mi-v231295-glens-cove-campground',name:'Glen’s Cove Campground',lat:46.14699,lng:-84.09748,subtype:'private waterfront campground',
+      sourceName:'Public campground booking locator and EGLE CG-1292',sourceUrl:glen,website:glen,sourceUrls:[glen,lic,'https://thedyrt.com/camping/michigan/glens-cove','https://passportamerica.com/campgrounds/type/tents'],
+      description:'Private visitor campground near Goetzville on the St. Marys River. Preserves its own campground record rather than combining it with neighboring Water’s Edge or Raber Bay Landing.',
+      access:'24649 South Blind Creek Road, Goetzville. Follow the campground’s published road approach; some GPS routes are unreliable.',
+      amenities:'Tent and RV sites, with available hookups by site; check ahead for availability.',
+      cost:'Paid; confirm current rate with the campground.',locationPrecision:'Booking listing’s campground address locator; not an assigned site.'},
+    {id:'mi-v231295-paradise-point-rv-park',name:'Paradise Point RV Park',lat:46.024666,lng:-83.941168,subtype:'private gated RV campground',
+      sourceName:'Current operator, camper map and EGLE CG-1297',sourceUrl:para,website:para,sourceUrls:[para,lic,'https://www.paradisepointrvpark.com/park-amenities/','https://www.michigan.org/property/paradise-point-rv-park','https://thedyrt.com/camping/michigan/paradise-point-rv-park'],
+      description:'Private waterfront RV campground near DeTour Village. This is an approximate campground property point, not the gate or turn-by-turn routing.',
+      access:'20085 East Paradise Point Road. Reserve before driving in: the operator says the private approach is gated and has no turnaround. Use the operator’s directions.',
+      amenities:'RV hookups; confirm exact setup and trailer length when booking.',
+      cost:'Paid; contact the operator for exact rates.',locationPrecision:'Campground property locator; confirm actual gated approach with operator.'}
+  ];
+  for(const row of rows)if(!list.some(x=>x.id===row.id))list.push({...checked,...row});
+})();

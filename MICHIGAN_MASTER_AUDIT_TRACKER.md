@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.294 restores five licensed Chippewa visitor campgrounds; parent `709314ea772cae872d1f4c1fdedd832e6be8d4f5`. **859 Michigan runtime rows**, 6 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.295 restores three eastern Chippewa private campgrounds; parent `6868ac04077c3d9f3196ca934217d86959e91feb`. **862 Michigan runtime rows**, 6 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, especially omitted camping and access.
 **Binding NEXT geographic queue:** **Mackinac/Chippewa licensed exceptions and Hiawatha/Ottawa federal mismatches → county closeout evidence**.
-**Latest integration:** Five named paid Chippewa destinations (three municipal, two private); no duplicates or unsupported access claims.
-**Next safe action:** Resolve Glens Cove, Raber Bay Landing, Drummond Trailhead, Paradise Point and Waters Edge against the visited map and available public overnight evidence; finish the 48-license crosswalk and continue federal/named boondocking geography.
+**Latest integration:** Three paid private campgrounds, no inferred unrestricted access. Retired one now-resolved coordinate lead.
+**Next safe action:** Raber Bay Landing exact developed campground parcel, Water’s Edge current transient policy, separate Cedar Bay camp eligibility, and remaining Mackinac license exceptions. Continue verified boondocking areas independently.
+
+### December 18 — Chippewa: three eastern visitor campgrounds
+
+- **Trailhead CG-1295:** [current operator](https://trailheaddrummond.com/) and [public booking inventory](https://www.campspot.com/park/trailhead-bar-restaurant-campground) verify overnight camping at the mapped [campground property](https://mapcarta.com/W1193640941) at 45.98618, −83.69243. Not the campground at the ferry or the other three existing Drummond facilities.
+- **Glen’s Cove CG-1292:** [campsite booking listing at 24649 South Blind Creek Road](https://www.pitchup.com/campsites/usa/midwest/michigan/goetzville/glens_cove/) supplies 46.14699, −84.09748. A [second camper map](https://thedyrt.com/camping/michigan/glens-cove) locates the same property about 138 m east. Use the campground’s directions and list the first property point, not a pad or marina route. Water’s Edge is a separately licensed property.
+- **Paradise Point CG-1297:** [operator directions](https://www.paradisepointrvpark.com/contact-us/), [state tourism](https://www.michigan.org/property/paradise-point-rv-park) and [campground property map](https://thedyrt.com/camping/michigan/paradise-point-rv-park), 46.024666, −83.941168. The operator prohibits unreserved access to the gated private road and notes no turnaround; retain that prominently. Use property point, do not suggest it as a driving route. Resolved and removed exact prior lead `mi-v23192-lead-paradise-point-rv-park`.
+- Raber Bay Landing CG-1294 remains a genuine campground, confirmed by [operator](https://www.raberbaylanding.com/lodging) and [state tourism](https://www.michigan.org/property/raber-bay-landing), but the rough cabin/marina geocode is not the camping property evidence. [Township parcel reference](https://img1.wsimg.com/blobby/go/f21617c0-f22b-494d-abe8-9d37b4d26852/downloads/2024%20MBOR%20Reference%20and%20Value%20Information-comb.pdf?ver=1733786777030#page=40) gives 010-350-007-00 at 26816 South Raber Bay Drive; match to actual surveyed or parcel campsite property. Water’s Edge CG-1303 has a current active license but historical use plus an unreviewed directory do not establish present transient use; verify current operator before any pin. No county sign-off.
 
 ### December 18 — Chippewa: five verified licensed visitor campgrounds
 

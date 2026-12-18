@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.294";
-window.CAMPING_APP_BUILD = "mi-chippewa-licensed-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.294";
-window.CAMPING_DATA_BUILD = "mi-chippewa-licensed-campgrounds";
-window.CAMPING_VERSION = "v23.1.294";
+window.CAMPING_APP_VERSION = "v23.1.295";
+window.CAMPING_APP_BUILD = "mi-eastern-chippewa-camping-resorts";
+window.CAMPING_DATA_VERSION = "v23.1.295";
+window.CAMPING_DATA_BUILD = "mi-eastern-chippewa-camping-resorts";
+window.CAMPING_VERSION = "v23.1.295";
 window.CAMPING_BUILD = {
-  version: "v23.1.294",
-  build: "mi-chippewa-licensed-campgrounds",
-  dataVersion: "v23.1.294",
-  dataBuild: "mi-chippewa-licensed-campgrounds",
+  version: "v23.1.295",
+  build: "mi-eastern-chippewa-camping-resorts",
+  dataVersion: "v23.1.295",
+  dataBuild: "mi-eastern-chippewa-camping-resorts",
   released: "2026-12-18",
-  label: "Restore five licensed Chippewa visitor campgrounds"
+  label: "Restore three eastern Chippewa camping resorts"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
