@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.289";
-window.CAMPING_APP_BUILD = "mi-up-state-forest-winter-status";
-window.CAMPING_DATA_VERSION = "v23.1.289";
-window.CAMPING_DATA_BUILD = "mi-up-state-forest-winter-status";
-window.CAMPING_VERSION = "v23.1.289";
+window.CAMPING_APP_VERSION = "v23.1.290";
+window.CAMPING_APP_BUILD = "mi-government-brevoort-and-marion";
+window.CAMPING_DATA_VERSION = "v23.1.290";
+window.CAMPING_DATA_BUILD = "mi-government-brevoort-and-marion";
+window.CAMPING_VERSION = "v23.1.290";
 window.CAMPING_BUILD = {
-  version: "v23.1.289",
-  build: "mi-up-state-forest-winter-status",
-  dataVersion: "v23.1.289",
-  dataBuild: "mi-up-state-forest-winter-status",
+  version: "v23.1.290",
+  build: "mi-government-brevoort-and-marion",
+  dataVersion: "v23.1.290",
+  dataBuild: "mi-government-brevoort-and-marion",
   released: "2026-12-18",
-  label: "Audit U.P. state forest campground winter status and source conflicts"
+  label: "Correct Government Island and Marion Lake, add walk-in and group camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

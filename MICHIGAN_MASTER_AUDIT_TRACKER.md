@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.289 reconciles the U.P. DNR state forest campground roster and flags 13 seasonal schedules; parent `920559b89f1435810d66c5d2260845f1891f29ad`. **846 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. final county-by-county proof, especially omitted places, access and regional source checks.
-**Binding NEXT geographic queue:** **Remaining U.P. federal and local operator rosters, named authority and access gaps, and county closeout evidence**.
-**Latest integration:** State forest campground table crosswalk complete against map; winter schedules highlighted on 13 map entries, six with contradictory official wording.
-**Next safe action:** Verify current controlling winter operation in the six discrepancies when the managing agency makes it available. Continue to remaining U.P. source gaps rather than waiting on seasonal clarification.
+**Last integrated:** v23.1.290 corrects Government Island and Marion Lake regular loops; adds Brevoort Dam walk-in and Marion group camping; parent `d60d70ed6fd17fe5fa508d601e62eb79fa21640d`. **848 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. final county-by-county proof, especially omitted places and access.
+**Binding NEXT geographic queue:** **Hiawatha and Ottawa federal roster named mismatches → county closeout evidence**.
+**Latest integration:** Two new camping entries and two stable coordinate corrections. No extra pins for several unproven facility approaches.
+**Next safe action:** Check Salt Lake, Little Soldier and High Banks exact federal approaches; designated Noquet and Skeels area proof remains labeled unresolved because no latest physical access or camping authorization was verified at the reported locators.
+
+### December 18 — Mackinac and Gogebic: agency camping-area positions and scopes
+
+- **Government Island:** Hiawatha [rec inventory 5092004](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5092004), [Watershed Council](https://lescheneauxwatershed.org/projects/government-island-trails) and [Little Traverse Conservancy map](https://landtrust.org/wp-content/uploads/2021/06/LTC-Les-Cheneaux-Region-Map-2021.pdf#page=2) distinguish the public camp island from nearby private ones. The inherited point at 45.996127, −84.361843 was about 4.97 km from the official 45.969343, −84.310184 camping-area point. Moved the stable ID, not a new site. Individual overnight use is without fees per inventory; group requirements and landing conditions are separate. Not Government Landing in the western U.P. or the inland Government Island namesake.
+- **Brevoort Dam:** Federal inventory [5092046](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5092046) gives named area, no fee and open status, though not enabled as a public booking display. [USFS planning record](https://www.fs.usda.gov/emc/nepa/revisions/includes/docs/restoration/proposedces/shores-ea.pdf#page=106) explicitly corroborates dispersed camping near the dam, and [published agency-derived site guidance](https://motocamp.org/us/camp/mi/brevoort-dam) says walk-in only. No separate permit, pad, parking or driving claim; example seasonal direction in old report not used as current road permission. Current official area locator 45.987220, −84.935935, 3.58 km from established Brevoort Lake campground. Keep in Boat / Backpack.
+- **Marion Lake:** Unique agency [regular record 5115731](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5115731) at 46.267144, −89.083011 and [group record 5090978](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5090978) at 46.269145, −89.086591 about 0.35 km apart. Stable s1037 previously pointed at group area; moved to the regular camping area. Added separately bookable [Marion group site](https://www.recreation.gov/camping/campgrounds/233207), whose FR3980–3985 approach and group status are explicit. Inventory indicative fees $22 regular and $100 group; other directories quote $25 regular, so do not promise unchanged price. Do not add a third boat-launch marker.
+- Two new map rows, two existing pins corrected; exact stable IDs, runtime and ledgers checked. Revert release to undo. No county sign-off.
 
 ### December 18 — U.P. DNR state forest campground table: complete source crosswalk
 

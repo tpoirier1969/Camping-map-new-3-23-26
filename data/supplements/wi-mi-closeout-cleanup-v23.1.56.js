@@ -1237,3 +1237,76 @@
     });
   }
 })();
+
+/* v23.1.290: restore three-way forest facility distinctions and correct one island. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.290',dataCorrectionDate:'2026-12-18'};
+  const edw='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/';
+  const gov='https://lescheneauxwatershed.org/projects/government-island-trails';
+  const govmap='https://landtrust.org/wp-content/uploads/2021/06/LTC-Les-Cheneaux-Region-Map-2021.pdf#page=2';
+  const g=list.find(z=>z.id==='mi-government-island-les-cheneaux-boat-in-camping-v23115');
+  if(g)Object.assign(g,checked,{
+    lat:45.969343,lng:-84.310184,owner:'USDA Forest Service — Hiawatha National Forest',
+    website:gov,sourceUrl:edw+'5092004',sourceName:'Forest Service camping-area inventory, Watershed Council and Little Traverse Conservancy',
+    sourceUrls:[edw+'5092004',gov,govmap,'https://www.michiganwatertrails.org/location.asp?aid=813&ait=av'],
+    description:'Free boat-in camping on Government Island in the Les Cheneaux Islands. Use established sites on this public island, not nearby private islands. The point shows the Forest Service camping area, not a campsite pad or landing.',
+    access:'Boat, kayak or canoe from a lawful mainland access such as Cedarville. Use current water and landing information and only land where permitted. No drive-in access.',
+    cost:'No camping fee listed for individual use.',costDisplay:'Forest Service lists no fee; confirm group or commercial permit requirements separately.',
+    costSourceName:'Forest Service inventory and local trail steward',costSourceUrl:gov,costIsFree:true,costNeedsReview:false,costCheckedDate:'2026-12-18',
+    amenities:'Two vault toilets on the east side of the island; established campsites may have fire rings and picnic tables. Pack out waste; bring or treat water.',
+    locationPrecision:'Agency camping area point on Government Island; neither a dock nor an exact campsite.',
+    exactCampsiteLocation:false,reviewSummary:'Boat-only campground area. Corrected earlier position several kilometres away from Government Island.',
+    verificationStatus:'verified-federal-and-local-island-camping-area'
+  });
+  const map='https://www.fs.usda.gov/emc/nepa/revisions/includes/docs/restoration/proposedces/shores-ea.pdf#page=106';
+  const guide='https://motocamp.org/us/camp/mi/brevoort-dam';
+  const bh='https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest';
+  const b='mi-v231290-brevoort-dam-walk-in-camping';
+  if(!list.some(x=>x.id===b))list.push({...checked,id:b,name:'Brevoort Dam — walk-in dispersed camping area',lat:45.987220,lng:-84.935935,stateCode:'MI',stateName:'Michigan',
+    layer:'boat-backpack',subtype:'walk-in dispersed tent camping area',siteForm:'named federal camping area',
+    rawCategory:'Boat / Backpack',categoryLabel:'Boat / Backpack',layerLabel:'Boat / Backpack',sourceFolder:'Mackinac Hiawatha recreation',
+    owner:'USDA Forest Service — Hiawatha National Forest',website:bh,sourceUrl:edw+'5092046',sourceName:'Forest Service recreation inventory and site-specific environmental assessment',
+    sourceUrls:[edw+'5092046',map,guide,bh],
+    description:'Free walk-in camping area beside the North Country Trail in the Brevoort Lake dam area. This is separate from the paid Brevoort Lake Campground and Little Brevort Lake.',
+    access:'Walk in via the North Country Trail. The point is for the camping area, not a route to a drive-in pad. Use a lawful signed trailhead; no overnight parking, current wheeled approach or winter road access verified.',
+    amenities:'Primitive site; published site description indicates a fire ring and picnic table. Verify conditions and treat water.',
+    showers:'No.',season:'Check current USDA postings, closures and trail conditions. No winter vehicle access stated.',
+    cost:'No fee in Forest Service inventory.',costDisplay:'No fee listed for this area.',costIsFree:true,costSourceUrl:bh,costNeedsReview:false,
+    exactCampsiteLocation:false,locationPrecision:'Named federal area locator, not a mapped individual pad or parking location.',
+    reviewSummary:'Walk-in only; historic camping inventory and current Forest Service site data corroborate the option. Follow any stricter current postings.',
+    verificationStatus:'verified-forest-service-camping-area-walk-in'});
+  const m='https://www.michigan.org/property/marion-lake-campground';
+  const grp='https://www.recreation.gov/camping/campgrounds/233207';
+  const old=list.find(z=>z.id==='s1037');
+  if(old)Object.assign(old,checked,{
+    name:'Marion Lake Campground — regular loops',lat:46.267144,lng:-89.083011,
+    website:m,sourceUrl:edw+'5115731',sourceName:'Forest Service regular campground record and state tourism listing',
+    sourceUrls:[edw+'5115731',m,'https://www.uptravel.com/listing/marion-lake-ottawa-national-forest/2592/'],
+    description:'The regular paid Marion Lake campground loops are distinct from the nearby advance-reservation group camp.',
+    cost:'Paid regular sites; confirm at the operator or posted kiosk.',
+    costDisplay:'Agency inventory lists $22/night for regular sites; verify current price and availability before travel.',
+    costSourceName:'Forest Service regular campground inventory',costSourceUrl:edw+'5115731',costNeedsReview:true,
+    season:'Seasonal service levels, fees, and opening vary; verify current campground availability.',
+    exactCampsiteLocation:false,locationPrecision:'Official regular campground area position, not a single pad or the group site.',
+    reviewSummary:'Regular loops at their own federal site position; separate group reservation and location.'
+  });
+  const group='mi-v231290-marion-lake-group-campground';
+  if(!list.some(x=>x.id===group))list.push({...checked,id:group,name:'Marion Lake — reservable group campsite',lat:46.269145,lng:-89.086591,stateCode:'MI',stateName:'Michigan',
+    layer:'rustic',subtype:'federal designated group campground',siteForm:'reservable group campsite',
+    rawCategory:'Rustic / Primitive',categoryLabel:'Rustic / Primitive',layerLabel:'Rustic / Primitive',sourceFolder:'Gogebic Ottawa National Forest group camping',
+    owner:'USDA Forest Service — Ottawa National Forest',website:grp,sourceUrl:edw+'5090978',sourceName:'Forest Service group campsite inventory and official booking',
+    sourceUrls:[edw+'5090978',grp,'https://www.recreation.gov/camping/campsites/90338',m],
+    description:'Separate drive-in group camping at Marion Lake near Watersmeet, with its own reservation and capacity rules. Not the regular campground loops.',
+    access:'From US-2 follow Forest Road 3980 to Forest Road 3985. At the Y follow the operator’s group-site layout. Reserve the group site through Recreation.gov.',
+    amenities:'Rustic group camping near the lake, with vault toilets. No hookup or shower service asserted.',
+    showers:'No showers documented.',season:'Seasonal; consult Recreation.gov availability for this specific group site.',
+    cost:'Agency inventory lists $100/night; verify the reservation total.',
+    costDisplay:'Agency inventory lists $100/night for the group site; confirm current booking total.',
+    costSourceName:'Forest Service group campsite inventory',costSourceUrl:edw+'5090978',costNeedsReview:true,
+    exactCampsiteLocation:false,locationPrecision:'Agency group campground location, not an individual tent pad.',
+    reviewSummary:'Separate paid group permit, not a second marker for the regular loops.',
+    verificationStatus:'verified-federal-operator-bookable-group-campsite'});
+})();

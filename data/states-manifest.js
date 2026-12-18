@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 846,
+    "count": 848,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.290: Correct Government Island and Marion regular loops, add Brevoort Dam walk-in and Marion group camping; 848 Michigan runtime rows.",
       "v23.1.289: Reconcile the U.P. DNR state forest roster and annotate 13 winter schedules; 846 Michigan runtime rows.",
       "v23.1.288: Add Hamilton’s North Coast campground; polish Pictured Rocks access descriptions; 846 Michigan runtime rows.",
       "v23.1.287: Add verified Little Garlic River hike-in campsite; 845 Michigan runtime rows.",
