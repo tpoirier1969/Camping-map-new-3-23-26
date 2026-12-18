@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.299";
-window.CAMPING_APP_BUILD = "mi-blue-joe-lake-primitive-area";
-window.CAMPING_DATA_VERSION = "v23.1.299";
-window.CAMPING_DATA_BUILD = "mi-blue-joe-lake-primitive-area";
-window.CAMPING_VERSION = "v23.1.299";
+window.CAMPING_APP_VERSION = "v23.1.300";
+window.CAMPING_APP_BUILD = "mi-fr3536-dispersed-camping-guide";
+window.CAMPING_DATA_VERSION = "v23.1.300";
+window.CAMPING_DATA_BUILD = "mi-fr3536-dispersed-camping-guide";
+window.CAMPING_VERSION = "v23.1.300";
 window.CAMPING_BUILD = {
-  version: "v23.1.299",
-  build: "mi-blue-joe-lake-primitive-area",
-  dataVersion: "v23.1.299",
-  dataBuild: "mi-blue-joe-lake-primitive-area",
+  version: "v23.1.300",
+  build: "mi-fr3536-dispersed-camping-guide",
+  dataVersion: "v23.1.300",
+  dataBuild: "mi-fr3536-dispersed-camping-guide",
   released: "2026-12-18",
-  label: "Add Blue Joe Lake primitive camping area"
+  label: "Improve Forest Road 3536 community camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

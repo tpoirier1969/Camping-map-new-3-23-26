@@ -1649,3 +1649,30 @@
     reviewSummary:'Federal camping inventory matched to documented road corridor and named lake; exact last-mile vehicle access not established.',
     verificationStatus:'verified-named-federal-camping-area-vehicle-approach-unverified',verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.299',dataCorrectionDate:'2026-12-18'});
 })();
+
+/* v23.1.300: tighten the existing FR 3536 community camping-area guide. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const r=list.find(z=>z.id==='s955');
+  if(!r)return;
+  const camp='https://thedyrt.com/camping/michigan/usfs-3536';
+  const mv='https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha3_MVUM_e_size_Front_SaultSteMarie_20250603_signed.pdf';
+  const county='https://www2.census.gov/geo/pvs/bas/bas24maps/st26_mi/cou/c26033_chippewa/BAS24C22603300000.pdf#page=13';
+  const order='https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest';
+  Object.assign(r,{name:'Forest Road 3536 — community-reported dispersed camping',subtype:'community-reported dispersed camping area',
+    website:camp,sourceUrl:camp,sourceName:'Independent 2023 and 2025 camper reports, Forest Service motor vehicle map and occupancy order',
+    sourceUrls:[camp,mv,county,order],siteForm:'approximate community camping-area guide',
+    description:'Multiple campers have reported overnight stays along this forest-road area near M-28. The marker refers to the general corridor, not any particular pad or a designated public campground.',
+    access:'Use only an open, posted Forest Service route and an existing eligible site. Visitors report deep sand; do not count on low-clearance or trailer access. Do not cross rock barriers, enter the old airfield or assume any concrete pad is open for overnight use.',
+    amenities:'No services. Bring everything you need and pack out your waste.',showers:'No.',
+    trailheads:'Not an airfield campsite, parking-area permit, or access guarantee.',
+    season:'Verify current posted road restrictions and surface conditions. No winter route or plowing claim.',
+    cost:'No campground fee reported for lawful dispersed camping in the area.',costDisplay:'Community reports no campground fee; restrictions and site eligibility still apply.',
+    costSourceName:'Camper reports and Forest Service occupancy guidance',costSourceUrl:order,costIsFree:true,costNeedsReview:false,costCheckedDate:'2026-12-18',
+    locationPrecision:'Community reference location for FR 3536; reports describe different pull-outs, not a shared GPS-verified camp pad.',
+    exactCampsiteLocation:false,verificationStatus:'community-corroborated-corridor-posted-eligibility-required',
+    reviewSummary:'Two dated stays in the corridor, no pinpoint pad repeated. Roads, old airfield and pull-outs must not be conflated.',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.300',dataCorrectionDate:'2026-12-18'});
+})();

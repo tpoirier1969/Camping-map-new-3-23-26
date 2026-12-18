@@ -12053,15 +12053,15 @@ window.CAMPING_REJECTED = [
   {
     "id": "mi-v231116-retired-mi-v231115-w3-d-usfs-3536-dispersed-site",
     "state": "MI",
-    "name": "mi-v231115-w3-d-usfs-3536-dispersed-site",
-    "countyRegion": "",
+    "name": "USFS 3536 old discovery alias",
+    "countyRegion": "Chippewa / Hiawatha National Forest",
     "rejectedAsLayer": "Lead ledger candidate",
     "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "Forest-road label without official site or community report ledger",
-    "relatedActiveOrPendingRecord": "N/A",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. ",
-    "sourceUrl": ""
+    "sourceSummary": "Alias only. Independent 2023 and 2025 camper reports substantiate the existing corridor; no separately identified pad or authorization to camp at the airfield.",
+    "relatedActiveOrPendingRecord": "s955",
+    "lastCheckedVersion": "v23.1.300",
+    "notes": "Retain this rejection only to prevent importing a second point for the existing community guide, not as a closure ruling.",
+    "sourceUrl": "https://thedyrt.com/camping/michigan/usfs-3536"
   },
   {
     "id": "mi-v231116-retired-mi-v231115-w3-d-government-island",

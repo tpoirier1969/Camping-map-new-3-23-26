@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.299 adds Blue Joe Lake primitive camping area; parent `f8cba77b38d77216cf3247f91c635203b53e0836`. **866 Michigan runtime rows**, 4 pending, 2,040 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.300 corrects the FR 3536 community camping-area guide and prior duplicate language; parent `2f7e60f20ef307c5adc5b874a7f5dbac34eec575`. **866 Michigan runtime rows**, 4 pending, 2,040 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Hiawatha named/no-fee area roster and remaining Mackinac/Chippewa licenses → county closeout evidence**.
-**Latest integration:** One confirmed no-fee camping area; last-mile motor access not verified.
-**Next safe action:** Verify independent area access for Sand Lake or other named Hiawatha sites from current official docs. Reconcile remaining license and public-land source-system gates.
+**Binding NEXT geographic queue:** **Hiawatha named/no-fee areas and remaining Mackinac/Chippewa licenses → county closeout evidence**.
+**Latest integration:** Improved evidence and access caveats for one existing community boondocking guide; no new campsite inferred.
+**Next safe action:** Match the published NF-13 firsthand van stay to the original trip-map location and legal access. Complete the remaining county licensing exceptions in the next independent slice.
+
+### December 18 — Chippewa: FR 3536 corridor and airfield distinction
+
+- The [original camper reports](https://thedyrt.com/camping/michigan/usfs-3536) include an October 2023 account of staying outside the rock-blocked former airfield area and an August 2025 account of camping off a closer-to-M-28 spur. Another May 2025 visitor left without claiming an overnight. These are independent firsthand corridor stays, not two reports of one exact pad or license to camp on the airfield.
+- [Signed Motor Vehicle Use Map](https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha3_MVUM_e_size_Front_SaultSteMarie_20250603_signed.pdf) and [Census 3536 reference](https://www2.census.gov/geo/pvs/bas/bas24maps/st26_mi/cou/c26033_chippewa/BAS24C22603300000.pdf#page=13) corroborate the corridor. Retain s955's existing community guide coordinate, not a routing pin. Sandy access, no bypassing barriers, no airfield or concrete-pad permission; [Forest Service order](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest) controls.
+- Updated the historical duplicate rejection to point unambiguously to s955; it no longer claims no community proof exists. The [NF-13 original account](https://www.ottwheels.com/blog2/tucked-away-in-hiawatha-national-forest) documents a separate van overnight, but public embedded trip-map data did not expose the point in web search and the public export timed out. Recover the author-labeled placemark before checking its road and land; do not substitute Hovey or copy the already-mapped FR 2251/Hickey Marsh alias. No county closure.
 
 ### December 18 — Schoolcraft: Blue Joe Lake named no-fee camping area
 
