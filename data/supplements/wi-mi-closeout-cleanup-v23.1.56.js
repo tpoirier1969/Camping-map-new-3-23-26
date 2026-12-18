@@ -3234,3 +3234,236 @@
   });
   window.CAMPING_STATE_DATA.MI=rows.filter(x=>x.id!=='s887');
 })();
+
+/* v23.1.331: Grand Island current named booking links and approach distinctions. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const patch={
+  "s1087": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288343",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ."
+  },
+  "mi-v231173-alger-grand-island-shelter-ridge-historic-ridb": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10290671",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "layer": "boat-backpack",
+    "layerLabel": "Boat / Backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "hike-bike-in",
+    "access": "Reach Grand Island by passenger ferry or suitable private watercraft, then follow the signed trail from William’s Landing. Not a boat landing or drive-in campsite.",
+    "sourceUrls": [
+      "https://www.recreation.gov/camping/campsites/10290671",
+      "https://cdn.recreation.gov/webphotos/facilitymaps/93068_C068.pdf"
+    ]
+  },
+  "s783": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288337",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ."
+  },
+  "mi-v231173-alger-grand-island-gull-point-historic-ridb": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288334",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "layer": "boat-backpack",
+    "layerLabel": "Boat / Backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "hike-bike-in",
+    "access": "Reach Grand Island by passenger ferry or suitable private watercraft, then follow the signed trail from William’s Landing. Not a boat landing or drive-in campsite.",
+    "sourceUrls": [
+      "https://www.recreation.gov/camping/campsites/10288334",
+      "https://cdn.recreation.gov/webphotos/facilitymaps/93068_C068.pdf"
+    ],
+    "verificationNotes": "Forest Service site map and original site-specific booking records agree on this named campsite. The operator’s current list reverses the coordinate pair with the other point; use the official map to navigate and the named reservation link to book."
+  },
+  "s1086": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288342",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ."
+  },
+  "s543": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288339",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ."
+  },
+  "s325": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288333",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "cost": "Forest Service posts $10/night; check live booking total.",
+    "costDisplay": "Forest Service site-specific fee lists $10 per night. Rec.gov fee metadata differs; confirm final price at booking. Island access/transport is separate.",
+    "costSourceName": "Forest Service facility fee and current reservation inventory",
+    "costSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/gamefence-campsite-grand-island",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true
+  },
+  "mi-v231153-alger-grand-island-juniper-flats-group": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288345",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "cost": "Forest Service posts $35/night; confirm at booking.",
+    "costDisplay": "Forest Service lists $35 a night for the group campsite; confirm booking and separate island access/transport fees.",
+    "costSourceName": "Forest Service group site fee",
+    "costSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/juniper-flats-group-campsite-grand-island",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false
+  },
+  "mi-v231173-alger-grand-island-preservation-point-historic-ridb": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288335",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "layer": "boat-backpack",
+    "layerLabel": "Boat / Backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "hike-bike-in",
+    "access": "Reach Grand Island by passenger ferry or suitable private watercraft, then follow the signed trail from William’s Landing. Not a boat landing or drive-in campsite.",
+    "sourceUrls": [
+      "https://www.recreation.gov/camping/campsites/10288335",
+      "https://cdn.recreation.gov/webphotos/facilitymaps/93068_C068.pdf"
+    ],
+    "verificationNotes": "Forest Service site map and original site-specific booking records agree on this named campsite. The operator’s current list reverses the coordinate pair with the other point; use the official map to navigate and the named reservation link to book."
+  },
+  "mi-v231154-alger-grand-island-little-dune-2": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288341",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ."
+  },
+  "s544": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288340",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ."
+  },
+  "s1085": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288338",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ."
+  },
+  "mi-hemlock-campsite-grand-island-v23084": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288332",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "cost": "Forest Service posts $10/night; check live booking total.",
+    "costDisplay": "Forest Service site-specific fee lists $10 per night. Rec.gov fee metadata differs; confirm final price at booking. Island access/transport is separate.",
+    "costSourceName": "Forest Service facility fee and current reservation inventory",
+    "costSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/hemlock-campsite-grand-island",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true
+  },
+  "mi-v231152-alger-grand-island-hardwood": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288331",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "cost": "Forest Service posts $10/night; check live booking total.",
+    "costDisplay": "Forest Service site-specific fee lists $10 per night. Rec.gov fee metadata differs; confirm final price at booking. Island access/transport is separate.",
+    "costSourceName": "Forest Service facility fee and current reservation inventory",
+    "costSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/hardwood-campsite-grand-island",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true
+  },
+  "s1084": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288344",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ."
+  },
+  "mi-v231152-alger-grand-island-channel-marker": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288330",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "cost": "Forest Service posts $10/night; check live booking total.",
+    "costDisplay": "Forest Service site-specific fee lists $10 per night. Rec.gov fee metadata differs; confirm final price at booking. Island access/transport is separate.",
+    "costSourceName": "Forest Service facility fee and current reservation inventory",
+    "costSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/channel-marker-campsite-grand-island",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true
+  },
+  "s318": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288336",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "layer": "boat-backpack",
+    "layerLabel": "Boat / Backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "hike-bike-in",
+    "access": "Reach Grand Island by passenger ferry or suitable private watercraft, then follow the signed trail from William’s Landing. Not a boat landing or drive-in campsite.",
+    "sourceUrls": [
+      "https://www.recreation.gov/camping/campsites/10288336",
+      "https://cdn.recreation.gov/webphotos/facilitymaps/93068_C068.pdf"
+    ]
+  },
+  "s626": {
+    "bookingUrl": "https://www.recreation.gov/camping/campsites/10288346",
+    "bookingSourceName": "Current Grand Island reservation inventory",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "Reservations required Memorial Day through Columbus Day. Check actual availability and transportation before travel; off-season logistics and conditions differ.",
+    "cost": "Forest Service posts $35/night; confirm at booking.",
+    "costDisplay": "Forest Service lists $35 a night for the group campsite; confirm booking and separate island access/transport fees.",
+    "costSourceName": "Forest Service group site fee",
+    "costSourceUrl": "https://www.fs.usda.gov/r09/hiawatha/recreation/murray-bay-group-campsite-grand-island",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": false
+  },
+  "s302": {
+    "bookingUrl": "",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "One of three designated first-come, first-served exceptions to the Memorial Day–Columbus Day reservation requirement. Check ferry/boat schedule and local conditions.",
+    "cost": "No separate nightly rate confirmed. Island access fee applies.",
+    "costDisplay": "The current official listing details $5 per person per trip for island access, included in the passenger ferry fare; any separate site fee remains unverified.",
+    "costSourceName": "Recreation.gov Grand Island reservation rules",
+    "costSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true
+  },
+  "mi-v231154-alger-grand-island-cobble-cove-coordinate-rescue": {
+    "bookingUrl": "",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "One of three designated first-come, first-served exceptions to the Memorial Day–Columbus Day reservation requirement. Check ferry/boat schedule and local conditions.",
+    "cost": "No separate nightly rate confirmed. Island access fee applies.",
+    "costDisplay": "The current official listing details $5 per person per trip for island access, included in the passenger ferry fare; any separate site fee remains unverified.",
+    "costSourceName": "Recreation.gov Grand Island reservation rules",
+    "costSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true
+  },
+  "mi-v231154-alger-grand-island-muskrat-point-coordinate-rescue": {
+    "bookingUrl": "",
+    "bookingSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "season": "One of three designated first-come, first-served exceptions to the Memorial Day–Columbus Day reservation requirement. Check ferry/boat schedule and local conditions.",
+    "cost": "No separate nightly rate confirmed. Island access fee applies.",
+    "costDisplay": "The current official listing details $5 per person per trip for island access, included in the passenger ferry fare; any separate site fee remains unverified.",
+    "costSourceName": "Recreation.gov Grand Island reservation rules",
+    "costSourceUrl": "https://www.recreation.gov/camping/campgrounds/10288329",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true
+  }
+};
+  for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
+})();

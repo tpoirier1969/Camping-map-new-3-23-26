@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.330 replaces a Sturgeon River legacy point with a non-routing area guide; parent `929188396a64dd6e013d3cd71076981cf21ee5d0`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **2 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.331 verifies the complete Grand Island camping inventory and updates current links/fees; parent `df2d01114c79216ce2d3a728fa39b75acba4429c`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **2 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Alger independent source closeout → remaining U.P. county matrices; Delta open for specific evidence**.
-**Latest integration:** Converted misleading exact-looking Sturgeon boondocking pin to an actual forest camping area and verified the separately paid campground.
+**Latest integration:** Reconciled all Grand Island camps and separated the exceptions, island access fees, and hike-only cliff approaches.
 **Next safe action:** Baraga documented-source matrix closed below. Begin Alger source completion and lost-area checks.
+
+### December 18 — Alger: all 21 Grand Island camps audited; correct reservation destination
+
+- The [current island reservation hub](https://www.recreation.gov/camping/campgrounds/10288329), its [18 current named booking records](https://www.recreation.gov/api/camps/campgrounds/10288329/campsites), and the [USFS island site map](https://cdn.recreation.gov/webphotos/facilitymaps/93068_C068.pdf) reconcile 19 individual plus two group sites. All 21 already appear on the map. Link the 18 reservable cases individually to current consolidated booking IDs; retain direct official site/coordinate evidence separately. Three first-come exceptions are Cobble Cove, Flat Rock and Muskrat Point. Peak rules run from Memorial Day through Columbus Day; use current hub, not dates printed on the historical site map. Verify $5 island access separately, included if arriving by ferry, not proof of a free bed.
+- The USDA map and earlier individual coordinates place Gull Point southwest of Preservation Point. The consolidated booking API reverses the coordinate pair: preserve the two verified marker positions and link by named booking record, not by the erroneous coordinates. [Freighter View](https://www.recreation.gov/camping/campsites/10288336) is hike-in from William’s Landing, not a paddle landing. Keep cliff access wording and no assumed landing at Gull, Shelter or Preservation. No marker moved.
+- Current site-specific USFS fee pages show $35 for both groups, $10 at Gamefence, Hemlock, Hardwood and Channel Marker while the booking dataset labels those $8. Show the official posted price with a booking-total caveat; do not state that the less expensive template is a guaranteed current quote. Older unchecked advertised rates stay marked unconfirmed. No entries added or removed, just 21 amended. Reverse this block to restore prior links; no statewide count change.
 
 ### December 18 — Baraga documented-source county closeout
 
