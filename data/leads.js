@@ -34979,12 +34979,13 @@ window.CAMPING_LEADS = [
     "sourceType": "UP public-discovery worker return",
     "coordinate": null,
     "coordinateConfidence": "NO HONEST ACTIVE-MAP COORDINATE ACCEPTED",
-    "blocker": "Official designated-site system; exact individual site coordinates not recovered.",
-    "nextAction": "Acquire official/operator map, reservation map, Google/Apple/Bing map POI, OSM/Overpass point, DNR/USFS GIS, aerial-confirmed campground loop, or direct agency/operator confirmation. Do not use lake centers, park centroids, offices, boat launches, ferry docks, beaches, trailheads, or broad property centers.",
-    "relatedActiveOrPendingRecord": null,
-    "lastCheckedVersion": "v23.1.92",
+    "blocker": "System is mapped as an official boundary guide; individual sites still lack independently verified positions.",
+    "nextAction": "Use the linked Forest Service campground map or named agency site coordinates to verify any future individual point; do not pin lake centers or trailheads as campsites.",
+    "relatedActiveOrPendingRecord": "mi-big-island-lake-wilderness-canoe-hike-camping-area",
+    "lastCheckedVersion": "v23.1.257",
     "leadRejectedFileResult": "Added/retained as durable lead from U.P. public-discovery workers because the active import gate would not accept missing/weak/ambiguous coordinates or unresolved proof.",
-    "notes": ""
+    "notes": "There are 12 designated campsites on the July 2025 agency publication. The area outline is not campground-pad geometry.",
+    "sourceUrl": "https://store.avenza.com/products/hiawatha-nf-big-island-lake-wilderness-us-forest-service-r9-map"
   },
   {
     "id": "mi-v23192-lead-indian-lake-state-park-south-modern-west-semi-modern-component-split",

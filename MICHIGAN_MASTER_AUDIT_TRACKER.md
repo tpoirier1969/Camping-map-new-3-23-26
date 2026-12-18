@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.256 clarifies two designated Schoolcraft camping groups and retires two misleading free markers. Parent `dd08c3f6d75e0fa1895c66e6172e2a03c3759f86`, v23.1.255. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Schoolcraft OPEN for nonmodern and area opportunities; Dickinson and Menominee OPEN with named access checks. Delta and Alger OPEN for specific evidence.
+**Last integrated:** v23.1.257 maps Big Island Lake Wilderness as a designated backcountry camping guide. Parent `70179cf2af28d6e656c957a33157677e37953ab3`, v23.1.256. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete. One area outline added; no individual campsite marker.
+**Current geographic lock:** Schoolcraft nonmodern opportunities remain OPEN, as do Dickinson and Menominee for exact route checks. Delta and Alger OPEN for specific evidence.
 **Binding NEXT geographic queue:** **Remaining Dickinson and Schoolcraft checks → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** Two official campground descriptions and approaches corrected. Removed two misleading free map markers, preserving exact legacy positions in the verification ledger.
-**Next safe action:** Big Island area geometry remains a known download issue; pursue separate Schoolcraft nonmodern opportunities without repeated retries. Recheck the DNR's newly public Shingleton tracts using exact legal future access and polygons. Move on from spent lines rather than waiting.
+**Latest integration:** Big Island Lake Wilderness outline under Federal Areas with Boat / Backpack context. Preserve individual coordinate lead until confirmed.
+**Next safe action:** Use the successful DNR 12077 data slice if complete; otherwise pursue the next Schoolcraft corridor or Luce. No need to repeat Big Island boundary download.
+
+### December 18 — Schoolcraft: Big Island Lake Wilderness designated camping system
+
+- The [USFS July 2025 map publication](https://store.avenza.com/products/hiawatha-nf-big-island-lake-wilderness-us-forest-service-r9-map) documents 12 primitive designated sites. [Agency-distributed map](https://content.govdelivery.com/attachments/MIDNR/2019/09/23/file_attachments/1290731/big-island-lake-wilderness.pdf) shows campsites, portages and legal approach references. The [USFS regional guide](https://apnmedia.com/wp-content/uploads/2025/07/amnf.pdf#page=17) supports canoe camping and no routine reservation or permit. Use the current map and orders for access; no drive-in camping, campsite pins or blanket rules inferred.
+- [USFS GIS feature 40](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_Wilderness_01/MapServer/0/40) and [Wilderness Connect shapefile](https://wilderness.net/GIS/Big_Island_Lake.zip) both recovered. Their geographic intersection covers more than 99.99% of the agency boundary; it is wholly in Schoolcraft by Census. Simplification within about eight metres retains valid polygon and changed less than 0.2% of the raw area. Outline represents general wilderness geography; not actual camping boundaries or individual tent pads. Agency and program acreage display fields disagree, so the map does not quote a legal acreage.
+- Retained individual-site coordination lead with the new outline pointer. To reverse, remove only this outline and restore the earlier lead wording, tracker and version. No county closure.
 
 ### December 18 — Schoolcraft: Triangle and Steuben booking and access
 
