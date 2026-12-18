@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.311";
-window.CAMPING_APP_BUILD = "mi-baraga-keweenaw-license-crosswalk";
-window.CAMPING_DATA_VERSION = "v23.1.311";
-window.CAMPING_DATA_BUILD = "mi-baraga-keweenaw-license-crosswalk";
-window.CAMPING_VERSION = "v23.1.311";
+window.CAMPING_APP_VERSION = "v23.1.312";
+window.CAMPING_APP_BUILD = "mi-lightfoot-bay-reserved-tent-area";
+window.CAMPING_DATA_VERSION = "v23.1.312";
+window.CAMPING_DATA_BUILD = "mi-lightfoot-bay-reserved-tent-area";
+window.CAMPING_VERSION = "v23.1.312";
 window.CAMPING_BUILD = {
-  version: "v23.1.311",
-  build: "mi-baraga-keweenaw-license-crosswalk",
-  dataVersion: "v23.1.311",
-  dataBuild: "mi-baraga-keweenaw-license-crosswalk",
+  version: "v23.1.312",
+  build: "mi-lightfoot-bay-reserved-tent-area",
+  dataVersion: "v23.1.312",
+  dataBuild: "mi-lightfoot-bay-reserved-tent-area",
   released: "2026-12-18",
-  label: "Reconcile Baraga and Keweenaw campground licenses"
+  label: "Add Lightfoot Bay reserved tent camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

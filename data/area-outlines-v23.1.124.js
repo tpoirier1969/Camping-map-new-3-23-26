@@ -8694,3 +8694,52 @@
 ];
   for(const r of additions)if(!window.CAMPING_AREA_OUTLINES.some(x=>x.id===r.id))window.CAMPING_AREA_OUTLINES.push(r);
 })();
+
+/* v23.1.312: a donation-supported reserved tent area, not a vehicle camping pin. */
+(function(){
+  if(!Array.isArray(window.CAMPING_AREA_OUTLINES))return;
+  const area={
+  "id": "mi-baraga-lightfoot-bay-reserved-camping-area",
+  "name": "Lightfoot Bay — Reserved Tent Camping",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Reserved tent camping",
+  "campingLayer": "boat-backpack",
+  "opportunityKind": "land-trust-reserved-camping-area-reference",
+  "status": "available",
+  "sourceName": "Keweenaw Land Trust: property rules, reservable properties and trail map",
+  "sourceUrl": "https://keweenawlandtrust.org/protected-lands/lightfoot-bay-cooperative-coastal-wetlands-nature-area",
+  "rulesSourceUrl": "https://keweenawlandtrust.org/protected-lands/lightfoot-bay-cooperative-coastal-wetlands-nature-area",
+  "boundaryRepresents": "Approximate cabin-area reference estimated from the land trust trail map, not a tent pad, parking waypoint, legal boundary or route.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Keweenaw Land Trust allows tent camping and overnight stays in two rustic cabins by advance reservation only.",
+  "caution": "Ask the land trust where to pitch your tent and where to park. No vehicle camping, open dispersed camping or guaranteed winter road access. Use the current directions on the land trust page.",
+  "recommendedUse": "context-only",
+  "rulesSummary": "Advance reservation required even for tents. The land trust describes reservations as supported by free-will, after-use donations.",
+  "rulesDetails": [
+    "The existing trail map labels cabins and outhouses but does not designate tent pads. Follow the host’s instructions on where to camp. No outside fires under the published cabin-use rules.",
+    "The historic cabin is available in three seasons; the smaller winter cabin is offered year-round. The road may not be plowed past the cemetery; confirm winter arrangements directly. Expect weak or no cell service."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Approximate reserved camping vicinity only"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -88.2011,
+            46.8932
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "dataCorrectionVersion": "v23.1.312",
+  "dataCorrectionFile": "data/area-outlines-v23.1.124.js"
+};
+  if(!window.CAMPING_AREA_OUTLINES.some(row=>row.id===area.id))window.CAMPING_AREA_OUTLINES.push(area);
+})();

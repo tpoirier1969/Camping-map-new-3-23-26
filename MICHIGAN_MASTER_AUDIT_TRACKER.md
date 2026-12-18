@@ -8,11 +8,15 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.311 reconciles 18 Baraga/Keweenaw licenses with three new paid campgrounds including winter options; parent `3a0945ed425e4438528d3b70776bef597657876d`. **876 Michigan runtime rows and 35 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.312 adds Lightfoot Bay for advance-reservation tent camping; parent `a790cbc6a4c6223a8b132774076faac8bc31fbb2`. **876 Michigan runtime rows and 36 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** McDonald Lake now correctly shows free designated tent camping; Timbers paid waterfront camping is mapped, and Gogebic Lodge's actual camping-area position remains unresolved.
+**Latest integration:** Lightfoot Bay’s published tent camping added as an approximate non-routing area, distinct from Witz Marina and Finlander Bay. The Baraga and Keweenaw license crosswalk added three separate paid campgrounds.
 **Next safe action:** Continue with Houghton and remaining U.P. licensing/source matrices and grounded boondocking checks; rotate away from stalled duplicate leads.
+
+### December 18 — Lightfoot Bay reserve (Baraga), tents by advance reservation
+
+[Keweenaw Land Trust](https://keweenawlandtrust.org/protected-lands/lightfoot-bay-cooperative-coastal-wetlands-nature-area) explicitly lists reserved tent stays and two rustic cabins. The [booking overview](https://keweenawlandtrust.org/reservable-properties) says free-will after-use donations. The reference point (46.8932, −88.2011) is an estimate from KLT’s downloadable trail-map scale, parking coordinate and cabin symbols; not a legal boundary, tent pad, parking location or recommended route. Ask the trust for tent placement and parking, especially in winter. Operator driving documents were revised, so use the current property page rather than inherited turn-by-turn directions. No change to the point count; no new public-road ownership assumption and no implication of unrestricted dispersed camping.
 
 ### December 18 — Baraga and Keweenaw: 18 licenses, three paid campground additions
 
