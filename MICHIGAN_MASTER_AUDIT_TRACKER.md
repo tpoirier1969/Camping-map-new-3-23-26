@@ -8,11 +8,27 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.353 splits tribal Bay Mills RV parks and adds Mariners’ Cove. **897 Michigan point records and 61 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **12 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.354 maps documented Drummond camping areas and closes Chippewa. **897 Michigan point records and 63 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **13 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** Riverview identity corrected, Sunrise campground added, Mariners’ Cove reserved camping guide added.
-**Next safe action:** Mackinac documented-source pass closed. Continue immediately to Chippewa.
+**Binding NEXT geographic queue:** **Delta closeout review → Marquette; Delta stays open for specific new evidence**.
+**Latest integration:** Two separate Glen Cove and Pilot Harbor nonmotor camping areas; no new drive-in or parking pin.
+**Next safe action:** Chippewa documented-source pass closed. Continue immediately to the Delta closeout.
+
+### December 18 — Chippewa documented-source closeout and Drummond Glen Cove/Pilot Harbor
+
+- [Drummond Township plan](https://www.drummondislandtownship.org/_files/ugd/e00d0b_7fc6eb8768934113a80e219edc83926f.pdf#page=24) and [local detailed guidance](https://visitdrummondisland.com/places/glen-cove/) confirm Glen Cove tent camping; Pilot Harbor is distinct and locally documented as suitable registered camping by water. [Glen Cove water access](https://www.michiganwatertrails.org/location.asp?aid=4984&ait=av) and [Pilot Harbor water access](https://www.michiganwatertrails.org/location.asp?aid=4985&ait=av) locate them, but neither general-use point is an exact legal campsite. Verified state surface within the named areas ([Glen Cove](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/100888), [Pilot Harbor](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/100876)) and clipped out visible/mapped water, mapped wetlands and Glen Cove roads. The [Glen Cove Road feature](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/531506) supports approach, not road shoulder or overnight vehicle rights. New footprints are 5.15 and 3.81 acres. Current [state camping-card rules](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack) govern. No commercial Glen’s Cove duplicate, no beach driving, no new boat landing or guaranteed access.
+- Campendium’s generic Glen Cove Road coordinates are several miles away from the locally documented shoreline. Do not reuse those as the beach or infer a third campground. Pilot’s historic access inventory lists no developed campground; that does not contradict eligible registered primitive camping. No camping inferred at Marblehead viewpoint, fossil ledges, township launch, wildlife area or sensitive preserve.
+
+County pass used the [regional roster](https://www.eup-planning.org/individual-communities-counties/), local/county and operator facility pages, current federal/state rules, all 24 licensed labels, geographic positions, and all existing statuses. Checked Sault Ste. Marie and DeTour village and all 16 townships (Bay Mills, Bruce, Chippewa, Dafter, DeTour, Drummond, Hulbert, Kinross, Pickford, Raber, Rudyard, Soo, Sugar Island, Superior, Trout Lake and Whitefish).
+
+| Geography | Disposition |
+|---|---|
+| Whitefish/Paradise, Tahquamenon, Bay Mills and Lake Superior shoreline | Separated four Tahquamenon campground areas and Old Stove backcountry. Andrus, Bay View/Monocle, Brimley, Riverview and Sunrise are distinct. Permit and shoreline protections kept. Gumshoes is tribal members only; no tribal/private ground treated as free camping. |
+| Sault and Soo/Bruce/Sugar Island, St. Marys shore | Aune Osborn, Sherman Park, Soo Locks, Kewadin and Neebish resort stay distinct. Island ferry access is not campsite permission. No recurring public campground established at the Sugar Island festival grounds or Chase Osborn preserve. |
+| Dafter, Kinross, Rudyard, Hulbert, Trout Lake and Superior/Chippewa | Dafter Clear Lake, two Kinross RV parks, Soldier/Three Lakes, Pine River and Trout Lake count separately. Salt and Little Soldier are area guides, not fee campgrounds or ponds/launch pins. FR 3536 community stays do not authorize the blocked former airfield. Delirium is remote, largely wet and trailless; no defensible public camping approach or named site verified. |
+| Pickford, Raber, DeTour and Drummond | Munuscong, private camps, municipal Drummond and both tent/paddle additions kept separate. No campsite at Maxton Plains or adjoining preserves added. Lime Island camping is a state paddle/boat option, not the DeTour ramp. Mariners’ Cove mapped separately as program camping, not Old Mill. |
+
+37 geographic points at sign-off plus area overlays. All 24 state licenses accounted for, including the retreat-only Mariners’ Cove guide and the specifically retained Water’s Edge public-transient exception. New island camps mapped as areas only. No active point or research-ledger count changes in this batch.
 
 ### December 18 — Chippewa: two separate Bay Mills RV grounds and Mariners’ Cove
 
@@ -1386,7 +1402,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Cass | LP | — | — | — | — | — | OPEN |  |
 | Charlevoix | LP | — | — | — | — | — | OPEN |  |
 | Cheboygan | LP | — | — | — | — | — | OPEN |  |
-| Chippewa | UP | — | P | P | P | P | OPEN | Dec. 18: Hiawatha, Lower Falls, Drummond and Sault examples integrated; access and whole-county scan remain. |
+| Chippewa | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.354: 37 points, 24 licensed dispositions, two Drummond nonmotor guides. |
 | Clare | LP | — | — | — | — | — | OPEN |  |
 | Clinton | LP | — | — | — | — | — | OPEN |  |
 | Crawford | LP | — | — | — | — | — | OPEN |  |

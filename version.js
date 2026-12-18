@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.353";
-window.CAMPING_APP_BUILD = "mi-chippewa-bay-mills-mariners";
-window.CAMPING_DATA_VERSION = "v23.1.353";
-window.CAMPING_DATA_BUILD = "mi-chippewa-bay-mills-mariners";
-window.CAMPING_VERSION = "v23.1.353";
+window.CAMPING_APP_VERSION = "v23.1.354";
+window.CAMPING_APP_BUILD = "mi-drummond-glen-cove-pilot-harbor";
+window.CAMPING_DATA_VERSION = "v23.1.354";
+window.CAMPING_DATA_BUILD = "mi-drummond-glen-cove-pilot-harbor";
+window.CAMPING_VERSION = "v23.1.354";
 window.CAMPING_BUILD = {
-  version: "v23.1.353",
-  build: "mi-chippewa-bay-mills-mariners",
-  dataVersion: "v23.1.353",
-  dataBuild: "mi-chippewa-bay-mills-mariners",
+  version: "v23.1.354",
+  build: "mi-drummond-glen-cove-pilot-harbor",
+  dataVersion: "v23.1.354",
+  dataBuild: "mi-drummond-glen-cove-pilot-harbor",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };
