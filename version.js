@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.334";
-window.CAMPING_APP_BUILD = "mi-dickinson-genes-pond-and-fairgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.334";
-window.CAMPING_DATA_BUILD = "mi-dickinson-genes-pond-and-fairgrounds";
-window.CAMPING_VERSION = "v23.1.334";
+window.CAMPING_APP_VERSION = "v23.1.335";
+window.CAMPING_APP_BUILD = "mi-schoolcraft-thunspur-national-forest";
+window.CAMPING_DATA_VERSION = "v23.1.335";
+window.CAMPING_DATA_BUILD = "mi-schoolcraft-thunspur-national-forest";
+window.CAMPING_VERSION = "v23.1.335";
 window.CAMPING_BUILD = {
-  version: "v23.1.334",
-  build: "mi-dickinson-genes-pond-and-fairgrounds",
-  dataVersion: "v23.1.334",
-  dataBuild: "mi-dickinson-genes-pond-and-fairgrounds",
+  version: "v23.1.335",
+  build: "mi-schoolcraft-thunspur-national-forest",
+  dataVersion: "v23.1.335",
+  dataBuild: "mi-schoolcraft-thunspur-national-forest",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

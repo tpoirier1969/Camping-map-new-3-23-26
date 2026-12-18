@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.334 verifies two Dickinson campgrounds and records one distinct Rock Lake lead; parent `727423d4e56f774a12553508a00f4110794e4873`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **4 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.335 adds Schoolcraft’s Thunspur dispersed camping area; parent `c0341b9dd8c4650d8c339c28238bda0dcae8aeb6`. **895 Michigan point records and 50 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **4 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Schoolcraft → Luce → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Updated Gene’s Pond and Dickinson County Fairgrounds; new Rock Lake camping report remains unverified.
+**Latest integration:** Added two connected Thunspur upland subsets as one federal dispersed area, not as precise sites.
 **Next safe action:** Dickinson documented-source review closed below. Continue immediately to Schoolcraft and Luce.
+
+### December 18 — Schoolcraft: Thunspur / FR 2613 free dispersed area near CR 437
+
+- Direct [USFS motor-use segment 22344926](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22344926) locates the road and confirms a yearlong legal designation, native material and maintenance level 2 (high clearance); [Michigan CR 437 connection](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/NonDNR_Roads/FeatureServer/0/479292) meets FR 2613. Winter trafficability or a place to leave a vehicle was not verified. The informal directory only suggested the corridor, with no sourced overnight stay; do not publish the locator as a camping dot.
+- Two screened subsets (33.22 and 4.26 acres) in Census Schoolcraft geometry, from the current USDA surface objects 43828, 49937, 63516, 65130, 112165 and directly reachable from the actual forest road without crossing another ownership. Applied parcel inset, 30 m road buffer, 60 m wetland and 65 m stream buffers; the official wilderness search covered the bounding box and produced none. [Hiawatha occupancy order](https://www.fs.usda.gov/r09/hiawatha/alerts/occupancy-and-use-within-hiawatha-national-forest) permits ordinary dispersed use subject to conditions and lists named designated permit sites separately. Road and parking travel rules are not extended to the area itself.
+- One non-routing Federal Areas · Dispersed map overlay, two shapes, zero added or removed point or ledger records. Revert the single outline to restore display. Continue the Schoolcraft documented-source pass, not yet signed off.
 
 ### December 18 — Dickinson documented-source county closeout
 
