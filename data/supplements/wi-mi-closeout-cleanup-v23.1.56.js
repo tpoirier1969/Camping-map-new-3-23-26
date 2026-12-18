@@ -1141,3 +1141,30 @@
     });
   }
 })();
+
+/* v23.1.287: one confirmed Little Garlic River hike-in site, not the roadside proxy. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const id='mi-v231287-little-garlic-nct-backpack-campsite';
+  if(list.some(x=>x.id===id))return;
+  const dnr='https://www.michigandnr.com/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Gwinn/2026/gwi203_comp_info.pdf#page=19';
+  const route='https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=41';
+  const routeMap='https://northcountrytrail.org/maps/mi_map_series_up.pdf#page=40';
+  list.push({id,name:'Little Garlic River — North Country Trail Campsite',stateCode:'MI',stateName:'Michigan',lat:46.66864,lng:-87.57629,
+    layer:'boat-backpack',subtype:'hike-in rustic tent campsite',siteForm:'established hike-in trail campsite',
+    rawCategory:'Boat / Backpack',categoryLabel:'Boat / Backpack',layerLabel:'Boat / Backpack',sourceFolder:'Marquette North Country Trail camping',
+    owner:'Michigan DNR — Gwinn Forest Management Unit',website:route,sourceUrl:dnr,sourceName:'Michigan DNR forest inventory and North Country Trail Association trail guide',
+    sourceUrls:[dnr,route,routeMap,'https://mapcarta.com/N7230941422','https://camphikeexplore.com/2019/11/18/hiking-the-little-garlic/'],
+    description:'Established rustic hike-in campsite on the Little Garlic Falls spur below the falls, with a latrine. The state forest inventory documents the North Country Trail campsite.',
+    access:'Hike the Little Garlic Falls spur about 0.7 miles from Harrison Road / Little Garlic Road. Park only at a lawful trailhead. No campsite vehicle access, parking-lot camping, or pull-off implied.',
+    amenities:'Primitive latrine; treat river water. No hookups or developed vehicle camping.',showers:'No.',
+    season:'Check trail, approaches, stream crossing, postings, permits and current conditions before travel.',
+    cost:'No published campground fee found.',costDisplay:'Confirm the local backcountry permit/registration requirements with Michigan DNR; the trail steward lists a permit for dispersed camping in the tract.',costNeedsReview:true,
+    exactCampsiteLocation:false,locationPrecision:'Published approximate position of the established trail campsite, not a driving waypoint or individual tent pad.',
+    reviewSummary:'Hike-in site near the falls, separate from the road bridge and unverified downstream map locations.',
+    verificationStatus:'verified-state-and-trail-steward-backpack-campsite',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.287',dataCorrectionDate:'2026-12-18'
+  });
+})();

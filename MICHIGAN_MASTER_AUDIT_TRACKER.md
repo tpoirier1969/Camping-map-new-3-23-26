@@ -8,11 +8,16 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.286 reconciles the official Pictured Rocks backcountry system; parent `baec1fbb612c5db1312ed9dd82ed46432b126624`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.287 adds Little Garlic River NCT hike-in campsite; parent `e22c1a08010d20f678521925b71af9645e0a839f`. **845 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof and unresolved cases only.
-**Binding NEXT geographic queue:** **Alger and Menominee reconciliation gates → other named U.P. open gaps**.
-**Latest integration:** Validated the official 13 named Pictured Rocks backcountry campgrounds, eight group sites and the one separate paddle-only site. Corrected booking and operating details without new pins.
-**Next safe action:** Test released layer/popup behavior and record named blocker dispositions. Reopen Tyoga only with a signed footprint/authority or documented amendment, not another general source search.
+**Binding NEXT geographic queue:** **Marquette exact source follow-up → other named U.P. gaps and closure checks**.
+**Latest integration:** Converted a misleading roadside directory lead into a separately proven hike-in destination by the falls; no roadside pin.
+**Next safe action:** Check the alleged downstream campsite and the Thayer Lake user report only with documented state surface rights and exact site/posted access evidence. Continue a distinct U.P. discovery batch instead of repeating access-layer timeouts.
+
+### December 18 — Marquette: Little Garlic River and Keweenaw: Thayer Lake
+
+- **Little Garlic NCT site:** [Gwinn DNR compartment 203 stand inventory](https://www.michigandnr.com/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Gwinn/2026/gwi203_comp_info.pdf#page=19) confirms an NCT campsite. [NCTA official spur guide](https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=41) places the established site about 0.7 miles along the Little Garlic Falls spur and confirms a latrine. [Local NCTA map](https://northcountrytrail.org/maps/mi_map_series_up.pdf#page=40), [photo trip report](https://camphikeexplore.com/2019/11/18/hiking-the-little-garlic/) and [mapped named site](https://mapcarta.com/N7230941422) agree on the site below the falls, 46.66864, −87.57629. No pad-level position claimed, mapped Boat / Backpack. The [directory's 46.66029, −87.56719 no-review entry](https://thedyrt.com/camping/michigan/little-garlic-river-dispersed-gwinn-state-forest) is within about 14 m of the NCTA road crossing, not the site. No new drive-in point and no assumption that the separately mapped downstream label is another approved campsite.
+- **Thayer Lake:** [One Dyrt review](https://thedyrt.com/camping/michigan/thayer-s-lake) describes possible camping near 47.288412, −88.254016. That is about 0.49 km from [the DNR-based public ramp](https://outdoormichigan.org/feature/12269); do not substitute the ramp. [Baraga compartment 074](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Baraga/2025/bar074_comp_info.pdf#page=2) confirms a state parcel reached by easement and boating access, not the camper point or that easement's scope for the approach. No new verified drive-in point; reopen only if exact land, restrictions and overnight use corroborate. One Mi addition, no other runtime/ledger changes, rollback this release to remove. No county sign-off.
 
 ### December 18 — Alger: Pictured Rocks complete named NPS backcountry roster
 

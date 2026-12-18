@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.286";
-window.CAMPING_APP_BUILD = "mi-pictured-rocks-backcountry-permits";
-window.CAMPING_DATA_VERSION = "v23.1.286";
-window.CAMPING_DATA_BUILD = "mi-pictured-rocks-backcountry-permits";
-window.CAMPING_VERSION = "v23.1.286";
+window.CAMPING_APP_VERSION = "v23.1.287";
+window.CAMPING_APP_BUILD = "mi-little-garlic-nct-campsite";
+window.CAMPING_DATA_VERSION = "v23.1.287";
+window.CAMPING_DATA_BUILD = "mi-little-garlic-nct-campsite";
+window.CAMPING_VERSION = "v23.1.287";
 window.CAMPING_BUILD = {
-  version: "v23.1.286",
-  build: "mi-pictured-rocks-backcountry-permits",
-  dataVersion: "v23.1.286",
-  dataBuild: "mi-pictured-rocks-backcountry-permits",
+  version: "v23.1.287",
+  build: "mi-little-garlic-nct-campsite",
+  dataVersion: "v23.1.287",
+  dataBuild: "mi-little-garlic-nct-campsite",
   released: "2026-12-18",
-  label: "Reconcile Pictured Rocks backcountry permits, seasons and access"
+  label: "Map the verified Little Garlic River hike-in campsite"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
