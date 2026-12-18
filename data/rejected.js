@@ -12853,19 +12853,6 @@ window.CAMPING_REJECTED = [
     "sourceUrl": ""
   },
   {
-    "id": "mi-v231116-retired-mi-v23192-lead-rivers-bend-rv-resort-and-campground",
-    "state": "MI",
-    "name": "Rivers Bend RV Resort & Campground",
-    "countyRegion": "",
-    "rejectedAsLayer": "Lead ledger candidate",
-    "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "Business/operator, booking, map/POI and runtime searches in Dickinson/Iron Mountain area. No current public campground operator or reservation product was proved.",
-    "relatedActiveOrPendingRecord": "—",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Treat as stale/directory-only; do not preserve another operator-contact lead.",
-    "sourceUrl": ""
-  },
-  {
     "id": "mi-v231116-retired-mi-v23192-lead-park-place-of-the-north",
     "state": "MI",
     "name": "Park Place of the North",

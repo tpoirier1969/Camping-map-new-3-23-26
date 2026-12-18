@@ -8,12 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.250 adds Gust Newberg and Summer Breeze in Dickinson. Parent `84c2879ed63f3e004978318ceb43a4079a83eef1`, v23.1.249. **823 active Michigan runtime rows**, 6 pending, 2,041 leads, 829 rejected, 0/83 counties complete.
-**Current geographic lock:** Dickinson first named proof batch; Menominee OPEN with specifically documented remaining access conditions. Delta and Alger OPEN for specific new evidence.
+**Last integrated:** v23.1.251 adds Lake Antoine and Rivers Bend in Dickinson. Parent `16bd84c704b4158ad15d6db6cc5bd0aee3b9e5b0`, v23.1.250. **825 active Michigan runtime rows**, 6 pending, 2,041 leads, 828 rejected, 0/83 counties complete.
+**Current geographic lock:** Dickinson named and nonmodern proof; Menominee OPEN with specifically documented remaining access conditions. Delta and Alger OPEN for specific new evidence.
 **Binding NEXT geographic queue:** **Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; pick up outstanding Menominee evidence when available.
-**Latest integration:** Added Newberg as Modern and Summer Breeze as Private. Both paid drive-in campgrounds; no boondocking or individual pad claims.
-**Latest research check:** Full manifest preflight found four Dickinson map points before this batch; two new distinct positions and source links verified. Pinned inside campground rather than at nearby boat access or main roads.
-**Next safe action:** Dickinson Lake Antoine county campground location proof, Stromberg's current camping status and Rivers Bend operator/booking plus exact loop; pursue dispersed state-forest opportunities separately.
+**Latest integration:** Added paid Lake Antoine county campground and private Rivers Bend; retired stale Rivers Bend rejection against verified current operator and booking.
+**Latest research check:** County/operator sites, reservation products, independent locators and aerial-confirmed campground areas checked. No navigation point at a launch, roadway, or individual pad.
+**Next safe action:** Verify Dickinson dispersed camping and the Stromberg/WE Energies nonmodern systems; distinguish dated proposals and authorization.
+
+### December 18 — Dickinson: Lake Antoine and Rivers Bend
+
+- [Dickinson County](https://www.dickinsoncountymi.gov/government/county_departments/parks/index.php) links [the Lake Antoine booking inventory](https://resnexus.com/resnexus/reservations/book/D23997E1-BA14-4432-AE3F-527671B09A6B), which confirms 90 modern sites. The county locator places the park on the east shore; an aerial-confirmed interior pad row at 45.83944, −88.01685 is distinct from the day-use beach and launch. [County ordinance](https://cms9files.revize.com/dickinsonmi/DMBR%20folder/2020%20Lake%20Antoine%20Park%20Ordinance.pdf#page=1) restricts camping to designated sites. Added one Modern campground, not parking or a dispersed area.
+- [Rivers Bend's current operator](https://riversbendrvresort.com/) and [linked reservation product](https://app.fireflyreservations.com/reserve/property/RiversBendRVResortCampground) offer public short-stay RV and tent products. [Named campground locator](https://www.jetcamp.com/en-us/united-states-of-america/rivers-bend-rv-resort-campground/) gives 45.86331856, −88.08174564, within the Michigan campground loops on aerial imagery. Added one Private campground. Superseded old reject `mi-v231116-retired-mi-v23192-lead-rivers-bend-rv-resort-and-campground` (no operator/booking product proved at the earlier check); historical row remains in prior Git revisions, not as a contradictory current rejection. No duplicate active/lead/pending alias.
+- No boondocking claims, exact individual pads or county closure. Roll back together with both owning records, restored rejected row, manifest, ledger block and version.
 
 ### December 18 — Dickinson: Newberg and Summer Breeze
 
