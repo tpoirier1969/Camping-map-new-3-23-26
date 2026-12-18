@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.267 corrects western U.P. state campground locations/availability; parent `f4a8c45fdbafb4031fe8dc25a9fba5bbbee42fe3`. **830 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Ontonagon and Gogebic (state-park closures, local sites and dispersed access). Earlier counties remain OPEN.
+**Last integrated:** v23.1.268 adds two verified Porcupine Mountains rustic destinations; parent `6550a1a98b7b25ed661021d5fcf485e3b324534c`. **832 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Ontonagon and Gogebic (state parks, local sites and dispersed access). Earlier counties remain OPEN.
 **Binding NEXT geographic queue:** **Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with exact earlier blockers preserved.
-**Latest integration:** Union Bay corrected and moved to Info / Reference for its 2027 closure; Presque Isle Rustic details verified; Lake Gogebic closure added and one in-lake proxy removed.
-**Next safe action:** Continue the Ontonagon/Gogebic roster and missed rustic/boondocking sites; check Crowned Creek legal motor approach and remain conservative about winter access.
+**Latest integration:** White Pine Rustic Outpost and the separate Union Bay Rustic Group Camp, two paid campground areas.
+**Next safe action:** Continue the Ontonagon/Gogebic roster and missed rustic/boondocking sites; check Crowned Creek legal motor approach or rotate to Gogebic if sources cannot resolve it.
+
+### December 18 — Ontonagon: two omitted rustic camping options in the Porkies
+
+- **White Pine Rustic Outpost:** [DNR park listing](https://www.michigan.gov/recsearch/parks/porkies) confirms eight sites, reservations and in-person check-in, vault toilet and no running water. The [2027 DNR schedule](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) lists $20/night and May 15–Oct. 31. The [geoPDF](https://www2.dnr.state.mi.us/ftp/forestry/tsreports/Maps/RASNorth/Porkiesavenzadecimaldegrees.pdf) depicts the campground along South Boundary Road; [mapped grounds](https://www.openstreetmap.org/way/1262243262) and corroborating independent visitor locator align. Plotted 46.74264, −89.72703 as a campground area, not a mine or tent pad. No free/boondocking assertion.
+- **Union Bay Rustic Group:** DNR confirms the two adjacent group sites, each for up to 24; youth/civic use first, other groups by availability. The official georeferenced map places the group symbol east of the visitor center near Gitchee Gumee cabin; the [OSM group area](https://www.openstreetmap.org/way/1262180668), the two mapped vault buildings and aerial field resolve the precise campground area, 46.81851, −89.61268. Do not use the inconsistent longitude in a publicly indexed pumping tender (it repeats White Pine’s longitude). Distinct from Union Bay Modern; DNR lists group use separately. 2027 published $20 per group of six and scheduled May 15–Oct. 30; winter status remains date-specific. Do not create another group-camp pin for winter.
+- Active, supplements, pending, lead and rejected data checked by name and location; neither group was mapped as a standalone campground. No new boondocking pin or county sign-off. Revert this release to undo just these two records and checkpoint.
 
 ### December 18 — Ontonagon and Gogebic: state campground closures and two wrong positions
 

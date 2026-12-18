@@ -239,3 +239,54 @@
   const duplicate = rows.findIndex(x => x.id === 's1041');
   if (duplicate >= 0) rows.splice(duplicate, 1); // In-lake legacy proxy; disposition in the audit tracker.
 })();
+
+/* v23.1.268: campground areas omitted from the Porcupine Mountains roster. */
+(function(){
+  'use strict';
+  const list = window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if (!Array.isArray(list)) return;
+  const park = 'https://www.michigan.gov/recsearch/parks/porkies';
+  const map = 'https://www2.dnr.state.mi.us/ftp/forestry/tsreports/Maps/RASNorth/Porkiesavenzadecimaldegrees.pdf';
+  const rates = 'https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates';
+  const shared = {
+    stateCode:'MI', stateName:'Michigan', layer:'rustic', subtype:'rustic campground',
+    rawCategory:'rustic campground', categoryLabel:'Rustic / Primitive', layerLabel:'Rustic / Primitive',
+    owner:'Michigan DNR — Porcupine Mountains Wilderness State Park', website:park, sourceUrl:park,
+    sourceName:'Michigan DNR — official campground listing and georeferenced park map', showers:'No',
+    sourceFolder:'State park rustic campgrounds', costSourceName:'Michigan DNR 2027 rates and dates',
+    costSourceUrl:rates, costCheckedDate:'2026-12-18', costCheckedYear:2026, costNeedsReview:false,
+    exactCampsiteLocation:false, locationPrecision:'Representative campground area; not an individual campsite.',
+    coordinateConfidence:'High for campground area: georeferenced DNR map checked against mapped campground grounds.',
+    verificationStatus:'verified-dnr-campground-and-mapped-area', verificationDate:'2026-12-18',
+    dataCorrectionVersion:'v23.1.268', dataCorrectionDate:'2026-12-18'
+  };
+  const entries = [
+    {
+      id:'mi-v231268-porkies-white-pine-rustic-outpost',
+      name:'White Pine Rustic Outpost Camp — Porcupine Mountains',
+      lat:46.74264, lng:-89.72703,
+      description:'Eight paid rustic campsites near the historic White Pine Extension Mine. Separate from Lost Creek and Union River outposts.',
+      siteForm:'designated rustic campground', sourceUrls:[park,map,'https://www.openstreetmap.org/way/1262243262'],
+      access:'South Boundary Road access; check seasonal gates and road conditions. Sites suit tents, vans and compact campers. In-person check-in required; the online receipt is not your permit.',
+      amenities:'Vault toilet; no running water. Get water at visitor center or park headquarters.',
+      cost:'$20/night (2027 DNR schedule)', costDisplay:'$20/night in the 2027 DNR schedule; vehicles need a Michigan Recreation Passport.',
+      season:'May 15–October 31 in DNR’s 2027 schedule. Confirm road access and reservations.',
+      reviewSummary:'A small paid rustic option for tents and compact rigs, not boondocking.'
+    },
+    {
+      id:'mi-v231268-porkies-union-bay-rustic-group',
+      name:'Porcupine Mountains Rustic Group Camp — Union Bay',
+      lat:46.81851, lng:-89.61268,
+      description:'Two adjacent reserved rustic group sites near the sandy Union Bay shoreline. Up to 24 people per site. Youth and civic groups are the primary users; other groups can rent the sites if available.',
+      siteForm:'designated group campground', sourceUrls:[park,map,'https://www.openstreetmap.org/way/1262180668'],
+      access:'Access from M-107 near the state park visitor center. Reserve and confirm group eligibility through the park; not an overflow campground or individual campsite.',
+      amenities:'Vault toilets, fire pits and trash receptacles.',
+      cost:'$20 per group of 6 (2027 DNR rate table)', costDisplay:'2027 DNR table: $20 per group of 6. Confirm the total for your group with the park.',
+      season:'General 2027 group-camp schedule May 15–October 30. The park lists a separately managed winter camping option; confirm dates and check-in directly.',
+      reviewSummary:'Paid group camping. Independent of the Union Bay Modern Campground’s 2027 closure; confirm group availability before traveling.'
+    }
+  ];
+  for (const candidate of entries) {
+    if (!list.some(row => row.id === candidate.id)) list.push(Object.assign({},shared,candidate));
+  }
+})();

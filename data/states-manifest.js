@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 830,
+    "count": 832,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",
@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.268: Add White Pine Rustic Outpost and Union Bay Rustic Group Camp; 832 Michigan runtime rows.",
       "v23.1.267: Verify Union Bay and Lake Gogebic state campground 2027 closures and correct false locations; confirm Presque Isle Rustic details. 830 Michigan runtime rows.",
       "v23.1.251: Add Lake Antoine and Rivers Bend in Dickinson County; supersede the earlier Rivers Bend stale-directory rejection. 825 Michigan runtime rows.",
       "v23.1.250: Add Gust Newberg and Summer Breeze campgrounds in Dickinson County. 823 active Michigan runtime rows.",
