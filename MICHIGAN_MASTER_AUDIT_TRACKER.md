@@ -8,11 +8,25 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.332 wires the public Grand Island popups to their current individual reservation pages; parent `2c8e47348674074aa15297680515e5257467afd1`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **2 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.333 refreshes Munising Tourist Park and closes Alger documented-source review; parent `e84d151be3fc2b21d9e5dfc5a57b850d1439fde1`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **3 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Alger independent source closeout → remaining U.P. county matrices; Delta open for specific evidence**.
-**Latest integration:** Reconciled all Grand Island camps and separated the exceptions, island access fees, and hike-only cliff approaches.
-**Next safe action:** Baraga documented-source matrix closed below. Begin Alger source completion and lost-area checks.
+**Binding NEXT geographic queue:** **Dickinson → Schoolcraft → remaining U.P. county matrices; Delta stays open for specific new evidence**.
+**Latest integration:** Verified Munising Tourist Park rates/dates and documented Alger sources, retained all unresolved access leads.
+**Next safe action:** Continue immediately to Dickinson and Schoolcraft county matrices; check out-of-county listings by coordinates.
+
+### December 18 — Alger documented-source closeout
+
+Reconciled the [county’s eight named townships and City of Munising](https://algercounty.gov/contact/townships-city-of-munising/), all 12 EGLE rows, county boundaries, the eastern/southern anchor work already logged under v166–167, and current owner and route sources. Considered legal camping areas even when no exact pin can be verified. The 73 county point records include system and rule guides, not 73 separate campgrounds. Counts exclude named facilities across the Schoolcraft boundary where relevant, even if they use a Munising, Grand Marais or Wetmore mailing address.
+
+| Geographic and operating anchors | Final-pass result |
+|---|---|
+| City of Munising, Grand Island Township/mainland staging, Christmas and M-28 | Munising City’s own [2026–27 fee table](https://cityofmunising.org/wp-content/uploads/2026/10/Fee-Schedule-26-27_Final.pdf#page=3) gives $40–$56 base plus $4 equipment; [operator](https://munisingtouristpark.com/) books May 14–October 16, 2027. Corrected s624’s generic listing in place. Bay Furnace, Paddler’s Village, Fort Superior and Pictured Rocks RV operate separately. Grand Island 21 camps reconcile to source and actual map-derived access above; ferry landing/day-use sites are not camps. |
+| Au Train Township, Au Train Bay, lake and river; eastern Rock River township recreation | Au Train Beach, Northwoods, Superior Times and national forest Au Train Lake campground separate. [Rock River Township parks](https://www.rockrivertownship.org/parksandrec.html) and [federal wilderness area](https://www.fs.usda.gov/r09/hiawatha/recreation/rock-river-canyon-wilderness) distinguish municipal playfields/day uses and hike-in Rock River Canyon permitted area. Paddle access alone does not establish an overnight site. |
+| Munising Township/Wetmore, Shingleton, H-13/USFS, Limestone/Mathias toward Trenary and Chatham | [Township recreation plan](https://www.munisingtownship.org/wp-content/uploads/2023/12/FINAL_Munising-Township-Rec-Plan-2024-2028.pdf#page=9) checked against forest/owners and geometry. Hovey, Council, Island, Widewaters, Baldy, McComb, Fish Lake Island and Hickey Marsh handled independently of reference/rule points. Map the separately documented Halfmoon, Rock, Hike Lake and Hickey Creek/Mosquito Pond uplands as areas. Pete’s Lake and other permitted cross-county destinations remain at their actual locations. Wandering Wheels is the former name of the KOA, no second property. Chatham fair event camping is only attached to the [fair rules](https://www.algercountyfair.com/uploads/9/6/0/5/9605141/fairbook_2025f.pdf#page=30); no verified ordinary public campground. |
+| Onota/Deerton, Rock River/Eben, Laughing Whitefish, Rumely Road, Peter White and CR 403 | [NCTA segment 4–5 guidance](https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=8) is a valid scouting lead, not blanket overnight permission. Current official trail vectors plus [DNR dedicated parcels](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/2) and [state park footprint](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/DNRManagementBoundariesOPENDATA/FeatureServer/8) found no forest candidate within 150 m of checked trail; the nearest confirmed dedicated Forestry parcel was over 1 km away. Do not infer a campsite in Laughing Whitefish Falls State Park or on commercial/private timber parcels from the trail chapter’s mixed-ownership text. Exact section at Tyoga remains unresolved, prominently flagged. |
+| Burt Township, Grand Marais/M-77, H-58 Pictured Rocks, Kingston and eastbound shoreline | [Burt’s adopted plan](https://burttownshipacmi.gov/wp-content/uploads/2026/01/Burt-Twp-Rec-Plan-FINAL-1-9-26-comp.pdf#page=30) and operator checked; Woodland, Kingston, JoeIda distinct. NPS 13 individual/8 group, Grand Sable and the three public drive-in grounds already reconciled; no second Hurricane pin. Old Forest Lake remains officially closed. Sucker River two candidate map points remain unverified rather than confirmed invitations to pull in. |
+
+**Evidence gates:** Tyoga requires authoritative confirmation resolving the state closure overlap; Sucker River requires exact legal public approach and permission; Segments 4/5 require positive landowner permission or a genuinely eligible mapped public parcel that can be reached from the trail. Regional Bay de Noc–Grand Island Trail’s two signed camping assemblies already mapped; northern no-agreement section stays unlisted. Fixed Munising City’s data only, no changes to marker locations, leads, pending candidates, or other counties.
 
 ### December 18 — Alger: all 21 Grand Island camps audited; correct reservation destination
 
@@ -1139,7 +1153,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | County | Peninsula | TinyFish discovery | Official-source matrix | Active + ledgers duplicate review | Resolutions integrated | Final QA | County | Notes / evidence |
 |---|---|---|---|---|---|---|---|---|
 | Alcona | LP | — | — | — | — | — | OPEN |  |
-| Alger | UP | P | P | P | P | P | OPEN | v23.1.204 geographic check: 72 active source records, including system/rule and approximate guides; two Sucker River Needs Verification candidates. Prior eight near pairs and 12 EGLE rows reconcile. Named access and authority gates remain. |
+| Alger | UP | Tool intentionally not used for current pass | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.333: all eight townships, 73 map point/guide records and 12 EGLE rows; two Sucker River pending leads, Tyoga camping still unverified. |
 | Allegan | LP | — | — | — | — | — | OPEN |  |
 | Alpena | LP | — | — | — | — | — | OPEN |  |
 | Antrim | LP | — | — | — | — | — | OPEN |  |

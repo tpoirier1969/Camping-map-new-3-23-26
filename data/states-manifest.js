@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.333: Publish Munising Tourist Park official 2027 dates and adopted rates; 895 Michigan points.",
       "v23.1.332: Show each verified Grand Island reservation link in its public popup; 895 Michigan points.",
       "v23.1.331: Refresh Grand Island current booking and access, preserve all locations; 895 Michigan points.",
       "v23.1.330: Convert a Sturgeon River legacy point to a non-routing area; 895 Michigan points.",

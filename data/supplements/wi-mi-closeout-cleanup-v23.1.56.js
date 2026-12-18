@@ -3478,3 +3478,29 @@
     }
   }
 })();
+
+/* v23.1.333: city Tourist Park prices and 2027 booking window. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const site=rows.find(row=>row.id==="s624");
+  if(site)Object.assign(site,{
+  "website": "https://munisingtouristpark.com/",
+  "sourceUrl": "https://munisingtouristpark.com/",
+  "sourceName": "Munising City campground operator and adopted city fee schedule",
+  "sourceUrls": [
+    "https://munisingtouristpark.com/",
+    "https://cityofmunising.org/wp-content/uploads/2026/10/Fee-Schedule-26-27_Final.pdf#page=3"
+  ],
+  "cost": "2026–27 city schedule: $40–$56 campsite base rate, plus $4 equipment fee; confirm booking total.",
+  "costDisplay": "City schedule lists site-category base fees of $40–$56 per night plus $4 equipment surcharge. The campground booking total can vary. No separate fee estimate for local resident discounts.",
+  "costSourceName": "City of Munising 2026–27 adopted fee schedule",
+  "costSourceUrl": "https://cityofmunising.org/wp-content/uploads/2026/10/Fee-Schedule-26-27_Final.pdf#page=3",
+  "costCheckedDate": "2026-12-18",
+  "costCheckedYear": 2026,
+  "costNeedsReview": false,
+  "season": "2027 operator reservations for nights May 14–October 16 (depart October 17). If weather permits other dates, the operator says first come, first served. Fourteen-day maximum stay.",
+  "description": "Municipal drive-in grounds on Lake Superior with several RV hookup types and separate rustic tent sites. Use the campground’s current reservation link; day-of stays must be arranged by phone.",
+  "amenities": "Tent sites, water/electric RV sites and select full hookups; bathrooms and showers. Verify your specific site type during reservation."
+});
+})();
