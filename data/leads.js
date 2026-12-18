@@ -34664,10 +34664,12 @@ window.CAMPING_LEADS = [
     "sourceType": "UP public-discovery worker return",
     "coordinate": null,
     "coordinateConfidence": "NO HONEST ACTIVE-MAP COORDINATE ACCEPTED",
-    "blocker": "USFS supports Sylvania backcountry, but exact campsite coordinates not extracted.",
-    "nextAction": "Acquire official/operator map, reservation map, Google/Apple/Bing map POI, OSM/Overpass point, DNR/USFS GIS, aerial-confirmed campground loop, or direct agency/operator confirmation. Do not use lake centers, park centroids, offices, boat launches, ferry docks, beaches, trailheads, or broad property centers.",
-    "relatedActiveOrPendingRecord": null,
-    "lastCheckedVersion": "v23.1.92",
+    "blocker": "All 50 named booking rows now cross-checked. Three sites already represented by Bobcat and paired Fisher markers; the others have no verified coordinates in the current runtime.",
+    "nextAction": "Inspect the official Sylvania wilderness map linked from the Recreation.gov facility 234526 or coordinate-bearing individual booking records. Do not reuse the system point, lake centers or launch markers for sites.",
+    "relatedActiveOrPendingRecord": "mi-sylvania-wilderness-designated-backcountry-campsite-system-v23115",
+    "sourceUrl": "https://www.recreation.gov/camping/campgrounds/234526",
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.298",
     "leadRejectedFileResult": "Added/retained as durable lead from U.P. public-discovery workers because the active import gate would not accept missing/weak/ambiguous coordinates or unresolved proof.",
     "notes": ""
   },
@@ -39668,5 +39670,26 @@ window.CAMPING_LEADS = [
     "nextAction": "Find current written owner or maintaining chapter notice explicitly approving overnight sleeping in this shelter. Separately confirm approach and never use parking as a campground.",
     "lastCheckedDate": "2026-12-18",
     "lastCheckedVersion": "v23.1.297"
+  },
+  {
+    "id": "mi-20261218-gogebic-langford-closed-campground-operator-confirmation",
+    "state": "MI",
+    "name": "Langford Lake Campground — current closure scope",
+    "countyRegion": "Gogebic County / Ottawa National Forest",
+    "leadType": "closed_inventory_facility_reopen_only_on_authority",
+    "likelyLayer": "Federal campground only if reopened",
+    "status": "agency_inventory_closed_duration_unconfirmed",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0",
+    "sourceUrls": [
+      "https://www.michigandnr.com/publications/pdfs/ifr/ifrlibra/special/Reports/sr46/SR46.pdf#page=186",
+      "https://turnoutoverlanding.com/camping/r09-ottawa",
+      "https://campobserver.com/facilities/ottawa-national-forest-langford-lake-boat-launch?f.cm=t"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Legacy agency campground locator 46.272233, -89.492799. Separate from boat ramp. Not shown as an overnight option.",
+    "blocker": "Forest Service inventory feature 5104349 marks the campground CLOSED, not merely CLOSED FOR SEASON. Historic campground listings and separately listed boat access do not demonstrate present overnight use. No permanent designation or reopening found.",
+    "nextAction": "Reopen only if Ottawa National Forest republishes overnight campground operations. Do not add a boat ramp or shoreline proxy.",
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.298"
   }
 ];

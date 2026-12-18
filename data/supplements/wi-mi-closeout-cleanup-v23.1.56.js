@@ -1581,3 +1581,44 @@
     locationPrecision:'Current Forest Service campground property position, not an individual pad or boat launch.',
     exactCampsiteLocation:false,reviewSummary:'Updated operator charges, facilities and property position; historical pending duplicate removed.'});
 })();
+
+/* v23.1.298: Ottawa developed vs. designated wilderness camping at Sylvania. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const bk='https://www.recreation.gov/camping/campgrounds/234526';
+  const cg='https://www.fs.usda.gov/r09/ottawa/recreation/sylvania-clark-lake-campground';
+  const res='https://www.recreation.gov/camping/campgrounds/272249';
+  const upd={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.298',dataCorrectionDate:'2026-12-18'};
+  const sys=list.find(r=>r.id==='mi-sylvania-wilderness-designated-backcountry-campsite-system-v23115');
+  if(sys)Object.assign(sys,upd,{
+    subtype:'designated paddle-in and hike-in wilderness camping',siteForm:'wilderness camping system guide',
+    website:bk,sourceUrl:bk,sourceName:'Recreation.gov official 50-site backcountry roster and access rules',sourceUrls:[bk,cg],
+    description:'50 designated tent campsites on eight lakes. All can be reached by water, but only some have maintained hiking access; see the booking map. Camping elsewhere in Sylvania Wilderness is not allowed.',
+    access:'Paddle, portage or hike to your reserved campsite. This is a system reference by the entrance, not a campsite, put-in or overnight parking location. No drive-in camping in this system.',
+    season:'Wilderness registration and a permit are required May 15–September 30. Use the booking page and current forest guidance for other dates and winter access.',
+    cost:'$15 per night wilderness permit; separate booking fees may apply. Day-use parking rules differ with and without a campsite reservation.',
+    costDisplay:'$15 per night wilderness permit; see official booking for current terms.',
+    costSourceName:'Recreation.gov Sylvania Wilderness',costSourceUrl:bk,costCheckedDate:'2026-12-18',costNeedsReview:false,costIsFree:false,
+    amenities:'Named sites have a metal fire ring and a wilderness latrine. Six people maximum per site. Bring or treat water.',
+    reviewSummary:'Official roster across eight lakes verified. Distinct from the developed 48-site Clark Lake drive-in campground.',
+    locationPrecision:'System reference near the recreation entrance only; no claimed campsite or launch.',
+    coordinateConfidence:'System reference only; use the official booking map for individual sites.',
+    exactCampsiteLocation:false,verificationStatus:'verified-designated-wilderness-system'});
+  const drive=list.find(r=>r.id==='s1038');
+  if(drive)Object.assign(drive,upd,{
+    website:res,sourceUrl:cg,sourceName:'Forest Service campground operating notice and Recreation.gov booking',sourceUrls:[cg,res],
+    description:'48 drive-in sites in four loops outside the designated wilderness. Select a tent or RV site here for access to day outings; wilderness campsites use their separate permit system.',
+    access:'Use County Road 535 (Thousand Island Lake Road) to the recreation area entrance. Reserve a site where offered; other sites are first come. The canoe launch and day-use beach are not camping.',
+    amenities:'Electric and nonelectric sites. Water faucets in loops 2–4 when in season; two flush toilet facilities and an accessible vault toilet. Check the official opening notice for services.',
+    season:'For late 2026: loops 2–4 closed October 9; loop 1 reduced services beginning October 15 until snow limits access or January 1, whichever comes first. No water or garbage service in reduced season. Confirm before travel.',
+    cost:'$22 nonelectric or $26 electric per night when full services are operating.',
+    costDisplay:'$22 nonelectric / $26 electric per night in the full-service season.',
+    costSourceName:'USDA Forest Service',costSourceUrl:cg,costCheckedDate:'2026-12-18',costCheckedYear:2026,costIsFree:false,costNeedsReview:false,
+    popupNote:'Drive-in campground outside the wilderness. Check operator notices for dates and winter access.',
+    verificationNotes:'2026 loop closures, camp amenities and summer fee confirmed from operator.',
+    reviewSummary:'Separate developed campground; not the no-vehicle wilderness system.',
+    locationPrecision:'Campground property; no individual pad or day-use launch.',
+    exactCampsiteLocation:false,verificationStatus:'verified-current-federal-campground'});
+})();

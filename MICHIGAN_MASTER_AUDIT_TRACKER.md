@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.297 corrects two Schoolcraft campground records and removes two stale pending aliases; parent `bb9aef742a6c78081f2ee502702beceab3233a0d`. **865 Michigan runtime rows**, 4 pending, 2,039 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.298 verifies the complete Sylvania wilderness roster and updates Clark Lake drive-in details; parent `e6cf1237ee308a541cbf5ded52a977a6712d93be`. **865 Michigan runtime rows**, 4 pending, 2,040 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Schoolcraft duplicate/fee corrections → Ottawa/NCT overnight options and Mackinac/Chippewa license exceptions**.
-**Latest integration:** Clear Lake moved out of boondocking; Indian River fees, location and potable water corrected. No new active marker.
-**Next safe action:** Assess designated federal closures identified in the Ottawa roster, review likely vehicle access at the remaining Hiawatha candidates, and document remaining licensed public-versus-member restrictions.
+**Binding NEXT geographic queue:** **Ottawa/NCT designated sites and Mackinac/Chippewa license exceptions → county closeout evidence**.
+**Latest integration:** Corrected two Sylvania records in place; no new active marker. Langford camping is currently listed closed and not mapped as active.
+**Next safe action:** Develop the remaining Mackinac/Chippewa license dispositions and the Blue Joe Lake nonmotor/road campsite proof; pursue other U.P. island and public-land systems.
+
+### December 18 — Gogebic: complete Sylvania backcountry booking roster and Clark Lake distinction
+
+- All 50 unique named [official booking rows](https://www.recreation.gov/camping/campgrounds/234526) checked: High Lake 2, Mountain Lake 8, East Bear Lake 3, Loon Lake 7, Crooked Lake 13, Whitefish Lake 5, Clark Lake 11, West Bear Lake 1. All are water-accessible; only some have maintained hiking routes. Six users per site, designated-site camping only, $15 wilderness permit per night and May 15–September 30 registration/permit. No assumption about winter vehicle access, offseason payment or guaranteed availability. Bobcat and the Fisher pair remain separate verified location references; the main system point is not a tent pad. The 47 other sites were verified by name, not coordinate or individually mapped.
+- [Clark Lake developed campground](https://www.fs.usda.gov/r09/ottawa/recreation/sylvania-clark-lake-campground) and [public booking](https://www.recreation.gov/camping/campgrounds/272249) confirm 48 separate drive-in sites, electric/nonelectric options and full-service amenities. The 2026 notice closed loops 2–4 October 9 and reduced Loop 1 starting October 15 until snow or January 1, whichever first. No claim of an open winter gate. Existing stable commercial-style summary corrected in place; preserve rustic federal layer, not all services year-round.
+- **Langford Lake:** official inventory feature 5104349 is CLOSED, distinct from the separately listed boat launch. [State historical survey table](https://www.michigandnr.com/publications/pdfs/ifr/ifrlibra/special/Reports/sr46/SR46.pdf#page=186) and older listings establish former use but not current operations. No new pin, no permanent closure asserted. A single lead records the exact source and condition for reconsideration. No county closure.
 
 ### December 18 — Schoolcraft: two duplicated federal records and one false-free map label
 
