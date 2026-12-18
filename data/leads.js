@@ -39629,5 +39629,25 @@ window.CAMPING_LEADS = [
     "nextAction": "Use current signed Forest Service or county motor-road geometry and posted permission for a continuous approach or obtain an independently mapped, legally accessible nearby occupied clearing. Otherwise keep out of the active and pending map, and do not offer motor directions.",
     "lastCheckedDate": "2026-12-18",
     "lastCheckedVersion": "v23.1.301"
+  },
+  {
+    "id": "mi-20261218-gogebic-lodge-campground-position",
+    "state": "MI",
+    "name": "Gogebic Lodge — current campground exact position",
+    "countyRegion": "Gogebic County / Marenisco / Lake Gogebic",
+    "leadType": "operator_confirmed_visitor_camping_coordinate_rescue",
+    "likelyLayer": "Private Campgrounds",
+    "status": "operator_verified_campground_footprint_unresolved",
+    "sourceUrl": "https://gogebiclodge.com/lodging/campsites/",
+    "sourceUrls": [
+      "https://mapcarta.com/N7282495082",
+      "https://www.bizquest.com/shared/listings/229/2298729/8ba008b2-c3a7-4230-bbe9-fe49670593bd.pdf"
+    ],
+    "coordinate": null,
+    "coordinateConfidence": "Known address N9600 M-64; 46.44642, -89.55179 is the lodge/resort locator, not verified camping.",
+    "blocker": "First-party campsite booking confirms the offering, but the resort mixes cabins, restaurant, dock, RV storage, and camping. NAIP and public parcel plan do not yet tie the pads to a defensible campground position.",
+    "nextAction": "Obtain a current site plan or geographically reproducible site-specific visitor image. Do not substitute a lodge, slip, storage pad, or campground across the lake.",
+    "lastCheckedDate": "2026-12-18",
+    "lastCheckedVersion": "v23.1.310"
   }
 ];

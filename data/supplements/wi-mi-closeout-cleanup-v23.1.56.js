@@ -1825,3 +1825,35 @@
   ];
   for(const r of rows)if(!list.some(x=>x.id===r.id))list.push({...common,...r});
 })();
+
+/* v23.1.310: one private camping area and one current free tent campground correction. */
+(function(){
+  const list=window.CAMPING_STATE_DATA?.MI;
+  if(!Array.isArray(list))return;
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.310',dataCorrectionDate:'2026-12-18'};
+  const id='mi-v231310-timbers-resort-campground';
+  const operator='https://www.thetimbersresort.com/timbers-resort/cabins/';
+  if(!list.some(r=>r.id===id)) list.push({id,name:'Timbers Resort Waterfront Camping',lat:46.589831,lng:-89.579370,
+    stateCode:'MI',stateName:'Michigan',layer:'private',rawCategory:'Private',categoryLabel:'Private Campgrounds',layerLabel:'Private Campgrounds',
+    owner:'Private operator',siteForm:'campground',subtype:'powered waterfront tent and RV camping',exactCampsiteLocation:false,
+    description:'Small paid, first-come waterfront RV and tent camping area at a private resort near Bergland. This is not Bergland Township Park.',
+    access:'34275 M-28, Bergland. Check waterfront site availability and vehicle fit with resort staff; the campground is at the lake end of the resort, not its highway entrance.',
+    amenities:'The operator identifies four waterfront lots with electric service.',
+    cost:'Paid; confirm current camping rates with the operator.',costIsFree:false,costNeedsReview:true,
+    locationPrecision:'Representative location at the resort waterfront camping area; not a specific power pedestal, cabin, launch or site assignment.',
+    website:operator,sourceUrl:operator,sourceName:'First-party resort camping description, address and aerial corroboration',
+    sourceUrls:[operator,'https://www.thetimbersresort.com/about-us/','https://www.thetimbersresort.com/location/','https://mapcarta.com/N7282495080'],
+    verificationStatus:'verified-operator-and-waterfront-camping-area',...checked});
+  const m=list.find(r=>r.id==='mi-v231116-mcdonald-lake-county-park-rustic-sites');
+  if(!m)return;
+  const county='https://www.gogebicforestryandparks.com/mcdonald-lake-county-park';
+  Object.assign(m,{website:county,sourceUrl:county,sourceName:'Gogebic County Forestry and Parks',
+    description:'Four designated free tent-only campsites, first come. The county describes three shoreline sites with tent pads and fire rings, and a separate island option without pads or rings.',
+    access:'McDonald Dam Road, Ironwood. The map marker represents the campground area. Do not treat any of the tent sites, day-use parking or launch as a place to sleep in a vehicle or RV.',
+    amenities:'County lists a day-use vault toilet, fishing dock, kayak and boat launch options and a picnic area; do not assume campsite facilities.',
+    cost:'Free designated tent camping; first come, first served.',costDisplay:'Free; no reservation required, tents only.',costIsFree:true,costNeedsReview:false,costSourceUrl:county,costCheckedDate:'2026-12-18',
+    season:'At most seven nights per 30-day period during the county-defined operating season. Check current opening before traveling.',
+    locationPrecision:'Existing campground-area point; not a gate or individual tent pad.',
+    reviewSummary:'County confirms the free fee status, tent-only use and overnight limit. No vehicle camping inferred.',
+    verificationStatus:'verified-current-county-tent-only-camping',...checked});
+})();
