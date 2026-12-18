@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.325 shows recorded fee/reservation summaries in distinct area popups; parent `3569ddffab084df55673936a16723fdbcde1d683`. **898 Michigan point records and 45 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.326 adds the Seven Mile Marsh Road / Brill Brook Menominee camping area guide; parent `bfc83129bfadcf2035c85d122bdf9f4a5d0ec74f`. **898 Michigan point records and 46 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Restored separate sourced camping details in area guides (including North Wells $20 and Rosebush $15); no data or routing changes.
-**Next safe action:** Complete the remaining Menominee public-access check for Collard and publish the county’s auditable closeout; targeted new Baraga and Alger evidence remains.
+**Binding NEXT geographic queue:** **Menominee closeout matrix and live QA → next highest-yield Baraga and Alger proof → other U.P. county closeouts**.
+**Latest integration:** Screened two eligible state-forest polygons off Seven Mile Marsh Road, including a portion of an agency-documented fall camping opening, with no vehicle or parking pin.
+**Next safe action:** Consolidate Menominee closeout with current public source decisions; exact unresolved roadway/parking permissions remain separate.
+
+### December 18 — Seven Mile Marsh Road / Brill Brook, Menominee
+
+- [Escanaba compartment 33035](https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2020/esc035_comp_info.pdf#page=2) explicitly says camping on state-owned ground. It distinguishes poor private-side access west of the Cedar River from public-road access east from County Road 551 and Seven Mile Marsh Road. [Stand inventory](https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2020/esc035_comp_info.pdf#page=23) identifies grass opening 406's historic camping use, verified current stand object [20176](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/Michigan_DNR_Public_Forest_Inventory_Data/FeatureServer/3/20176), not a separate fish-program work camp (stand 402) or a designated vehicle pad. Public road [484795](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/ArcGIS/rest/services/NonDNR_Roads/FeatureServer/0/484795) intersects the same state forest surface; 393995, 43430 and 483056 are also open county roads, not a guarantee of conditions.
+- The two planning subsets (3.15 acres on upland stands 20/21, and 0.29 acre from grass opening 406) use active Forestry surface objects 47746, 47740 and 47745. Skin removed at parcel edges and around mapped [wetlands](https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0), [streams](https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6) and roads; wildlife/HCVA queries had no shape in the scanned neighborhood. Aerial and official roads verify the public road context, not parking, an exact site or a route through private property. The nearest known area guide is about 3.8 km away (D-4 Uplands); the Cedar River North state forest campground is over 6 km from these polygons. The marsh itself is not a campsite. No obligation to use a specific opening.
+- **Collard Creek remains separate:** 33036's reported timber access is not campsite access. Current NWI finally returned, but mapped public Mack D1 751954 stops short of the tested ground and the nearby logging spurs do not establish continuous legal access. Do not reopen on the same reports or transfer stand 406 evidence to Collard; would need a confirmed public connection or documented access easement. Closed-route concerns for the Forest Islands also remain independent. No other points, leads or rejects changed. Revert the area and release to undo.
 
 ### December 18 — Make recorded area fees and reservation details visible
 
