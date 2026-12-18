@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.276 restores Sherman Park and corrects Lower Falls and Drummond camp records; parent `47e99b6b1252035c08365d7f9c368ea6822cfe6a`. **836 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** Chippewa; earlier exact Mackinac and western U.P. leads remain open.
-**Binding NEXT geographic queue:** **Chippewa → Marquette**, preserving earlier exact blockers.
-**Latest integration:** Sherman Park paid campground restored; two Lower Falls components identified including winter hike-in limits, Drummond municipal park corrected.
-**Next safe action:** Verify Wide Waters against current land/road rules, then continue Chippewa’s public directory and dispersed opportunities.
+**Last integrated:** v23.1.277 adds Soo Locks and relocates Brimley Modern; parent `5edff4f0f6609bc76d7dc1b43f2d0e1f41626254`. **837 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** Chippewa exact remaining leads; Marquette next. Earlier blocked county leads stay open.
+**Binding NEXT geographic queue:** **Chippewa → Marquette**, preserving earlier precise blockers.
+**Latest integration:** Added a paid campground in the Sault; fixed an inherited misplaced Brimley modern campground pin.
+**Next safe action:** Follow named Chippewa dispersed leads only when exact land/access evidence is obtainable. Start Marquette rather than repeating inaccessible access layers. County-level stages are now marked partial where evidence is documented.
+
+### December 18 — Chippewa: Soo Locks and Brimley
+
+- **Soo Locks Campground:** [Sault visitor bureau](https://saultstemarie.com/places/soo-locks-campground/), [property guest guide and campsite layout](https://media.rvingusa.com/mobilerving/uploads/40947/soo_locks_campground_guest_guide.pdf#page=1) and [current first-hand listing](https://maps.campendium.com/us/sault-ste-marie-mi/camping-rv/soo-locks-campground) agree on the public-to-book, paid property at 1001 East Portage Avenue. Representative campground point 46.49295, −84.32362. Not Aune-Osborn, Sherman Park or the locks visitor center. No unverified rate or winter opening stated; no duplicate active/pending/lead/reject name or physical property.
+- **Brimley Modern s135:** The old point (46.388, −84.555) was about 2.8 km south of the campground. [DNR’s primary listing](https://www.michigan.gov/recsearch/parks/brimley) and [modern campus layout](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/brimley_camp_map.pdf) identify 237 modern sites. [Campground point at 46.41298, −84.55494](https://www.outdoorsy.com/rv-rental/michigan/brimley-campground) is east of the older [published park entrance](https://outdoormichigan.org/feature/10704) locator; placed as the campground area, not a numbered pad or the group use area. The park’s separately reservable rustic group tent area is real but not added yet: confirm the independent mapped group point against the full site map before publication.
+- **Dispersed proof limits:** Wide Waters s998 has multiple dated firsthand stays at its current cluster, but state parcel/road queries timed out, and some accounts describe a staging turnaround, not a campsite. Preserve the existing caution and do not add a duplicate. Suppressed s520 North Shore/Wildcat stays have stronger community evidence, but at least one person explicitly encountered a gate at the listed coordinate. Keep suppressed until the legal route, actual separate clearing and manager are corroborated; don't replace it with a guessed beach coordinate. No county sign-off. Revert this release to undo the two map edits.
 
 ### December 18 — Chippewa: Sherman Park and distinct campground locations
 
@@ -503,7 +509,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Alpena | LP | — | — | — | — | — | OPEN |  |
 | Antrim | LP | — | — | — | — | — | OPEN |  |
 | Arenac | LP | — | — | — | — | — | OPEN |  |
-| Baraga | UP | — | — | — | — | — | OPEN |  |
+| Baraga | UP | — | P | P | P | P | OPEN | Dec. 18: Finlander Bay and Point Abbaye integrated; Huron shore and resort/access follow-up open. |
 | Barry | LP | — | — | — | — | — | OPEN |  |
 | Bay | LP | — | — | — | — | — | OPEN |  |
 | Benzie | LP | — | — | — | — | — | OPEN |  |
@@ -513,45 +519,45 @@ Every county must have all of the following before its closure changes to `COMPL
 | Cass | LP | — | — | — | — | — | OPEN |  |
 | Charlevoix | LP | — | — | — | — | — | OPEN |  |
 | Cheboygan | LP | — | — | — | — | — | OPEN |  |
-| Chippewa | UP | — | — | — | — | — | OPEN |  |
+| Chippewa | UP | — | P | P | P | P | OPEN | Dec. 18: Hiawatha, Lower Falls, Drummond and Sault examples integrated; access and whole-county scan remain. |
 | Clare | LP | — | — | — | — | — | OPEN |  |
 | Clinton | LP | — | — | — | — | — | OPEN |  |
 | Crawford | LP | — | — | — | — | — | OPEN |  |
-| Delta | UP | — | — | — | — | — | OPEN |  |
-| Dickinson | UP | — | — | — | — | — | OPEN |  |
+| Delta | UP | — | P | P | P | P | OPEN | Dec. 17–18: specific source checks and trail-system update; exact boondocking leads remain open. |
+| Dickinson | UP | — | P | P | P | P | OPEN | Dec. 18: four campground checks, legal forest areas and closure corrections; whole-county review remains. |
 | Eaton | LP | — | — | — | — | — | OPEN |  |
 | Emmet | LP | — | — | — | — | — | OPEN |  |
 | Genesee | LP | — | — | — | — | — | OPEN |  |
 | Gladwin | LP | — | — | — | — | — | OPEN |  |
-| Gogebic | UP | — | — | — | — | — | OPEN |  |
+| Gogebic | UP | — | P | P | P | P | OPEN | Dec. 18: Ottawa and state campground reconcile, Sylvania named sites and Eddy Park; further access review remains. |
 | Grand Traverse | LP | — | — | — | — | — | OPEN |  |
 | Gratiot | LP | — | — | — | — | — | OPEN |  |
 | Hillsdale | LP | — | — | — | — | — | OPEN |  |
-| Houghton | UP | — | — | — | — | — | OPEN |  |
+| Houghton | UP | — | P | P | P | P | OPEN | Dec. 18: Lake Perrault ownership and duplicate resolved; broader county checks remain. |
 | Huron | LP | — | — | — | — | — | OPEN |  |
 | Ingham | LP | — | — | — | — | — | OPEN |  |
 | Ionia | LP | — | — | — | — | — | OPEN |  |
 | Iosco | LP | — | — | — | — | — | OPEN |  |
-| Iron | UP | — | — | — | — | — | OPEN |  |
+| Iron | UP | — | P | P | P | P | OPEN | Dec. 18: Paint River Forks, official Ottawa inventory and paid campground checks; utility groups remain. |
 | Isabella | LP | — | — | — | — | — | OPEN |  |
 | Jackson | LP | — | — | — | — | — | OPEN |  |
 | Kalamazoo | LP | — | — | — | — | — | OPEN |  |
 | Kalkaska | LP | — | — | — | — | — | OPEN |  |
 | Kent | LP | — | — | — | — | — | OPEN |  |
-| Keweenaw | UP | P | P | P | P | — | OPEN | v23.1.127 added 35 NPS Isle Royale campgrounds; a campground import does NOT establish county-wide public/private/dispersed closeout. |
+| Keweenaw | UP | P | P | P | P | P | OPEN | Dec. 18: High Rock Bay/Montreal ownership and Fort Wilkins, East Bluff integrated; local inventory remaining. |
 | Lake | LP | — | — | — | — | — | OPEN |  |
 | Lapeer | LP | — | — | — | — | — | OPEN |  |
 | Leelanau | LP | — | — | — | — | — | OPEN |  |
 | Lenawee | LP | — | — | — | — | — | OPEN |  |
 | Livingston | LP | — | — | — | — | — | OPEN |  |
-| Luce | UP | — | — | — | — | — | OPEN |  |
-| Mackinac | UP | — | — | — | — | — | OPEN |  |
+| Luce | UP | — | P | P | P | P | OPEN | Dec. 18: DNR forest compartments and NCT access guides integrated; Borgstrom access remains unresolved. |
+| Mackinac | UP | — | P | P | P | P | OPEN | Dec. 18: Round Island, Search Bay and Little Brevort audited; Bay City Lake and local roster still open. |
 | Macomb | LP | — | — | — | — | — | OPEN |  |
 | Manistee | LP | — | — | — | — | — | OPEN |  |
 | Marquette | UP | — | — | — | — | — | OPEN |  |
 | Mason | LP | — | — | — | — | — | OPEN |  |
 | Mecosta | LP | P | P | P | P | — | OPEN | v23.1.128 integrated Tubbs Lake Mainland, Tubbs Lake Island, Haymarsh Lake; county directory also has 4 preexisting campgrounds. Wider private, township, and remote camping sweep NOT closed. Oct 14 continuation: partial operator-discovery and TinyFish QA; see log below. |
-| Menominee | UP | — | P | P | P | — | OPEN | v23.1.131 resolved distinct River Park campground identities; full county inventory and closure review outstanding. |
+| Menominee | UP | — | P | P | P | P | OPEN | Dec. 17–18: state forest areas, county parks and utility group camping; exact access and whole-county review remain. |
 | Midland | LP | — | — | — | — | — | OPEN |  |
 | Missaukee | LP | — | — | — | — | — | OPEN |  |
 | Monroe | LP | — | — | — | — | — | OPEN |  |
@@ -562,7 +568,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Oakland | LP | — | — | — | — | — | OPEN |  |
 | Oceana | LP | — | — | — | — | — | OPEN |  |
 | Ogemaw | LP | — | — | — | — | — | OPEN |  |
-| Ontonagon | UP | — | — | — | — | — | OPEN |  |
+| Ontonagon | UP | — | P | P | P | P | OPEN | Dec. 18: Ottawa, Porkies, Bond Falls and Crowned Creek checks; site access and wider public directory remain. |
 | Osceola | LP | — | — | — | — | — | OPEN |  |
 | Oscoda | LP | — | — | — | — | — | OPEN |  |
 | Otsego | LP | — | — | — | — | — | OPEN |  |
@@ -571,7 +577,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Roscommon | LP | — | — | — | — | — | OPEN |  |
 | Saginaw | LP | — | — | — | — | — | OPEN |  |
 | Sanilac | LP | — | — | — | — | — | OPEN |  |
-| Schoolcraft | UP | — | — | — | — | — | OPEN |  |
+| Schoolcraft | UP | — | P | P | P | P | OPEN | Dec. 18: campgrounds, Big Island wilderness, Lake Nineteen and Crooked Lake/Steuben cases; broader reconciliation remains. |
 | Shiawassee | LP | — | — | — | — | — | OPEN |  |
 | St. Clair | LP | — | — | — | — | — | OPEN |  |
 | St. Joseph | LP | — | — | — | — | — | OPEN |  |

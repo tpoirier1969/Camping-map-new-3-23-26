@@ -714,3 +714,47 @@
     exactCampsiteLocation:false,verificationStatus:'verified-city-and-current-booking-operator',...checked
   });
 })();
+
+/* v23.1.277: Soo Locks campground and Brimley pin correction. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.277',dataCorrectionDate:'2026-12-18'};
+  const brimley='https://www.michigan.gov/recsearch/parks/brimley';
+  const info='https://saultstemarie.com/places/soo-locks-campground/';
+  const guide='https://media.rvingusa.com/mobilerving/uploads/40947/soo_locks_campground_guest_guide.pdf';
+  const ca=list.find(x=>x.id==='s135');
+  if(ca)Object.assign(ca,checked,{
+    name:'Brimley State Park — Modern Campground',lat:46.41298,lng:-84.55494,
+    layer:'modern',subtype:'modern campground',rawCategory:'Modern Campgrounds',categoryLabel:'Modern Campgrounds',layerLabel:'Modern Campgrounds',
+    owner:'Michigan DNR',website:brimley,sourceUrl:brimley,sourceName:'Michigan DNR campground listing and layout',
+    sourceUrls:[brimley,'https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/brimley_camp_map.pdf','https://www.outdoorsy.com/rv-rental/michigan/brimley-campground'],
+    description:'Paid modern campground with 237 numbered sites on Whitefish Bay. Separate from the park’s rustic group tent area and boat launch.',
+    access:'Use the signed state park campground route from West 6 Mile Road. Book and check size limits by site.',
+    amenities:'Electrical sites, accessible modern showers and restrooms, and a seasonal sanitation station.',
+    showers:'Yes, in season.',season:'Seasonal; confirm dates and site availability with Michigan DNR.',
+    reviewSummary:'Developed state park camping on Whitefish Bay, not a downtown Brimley location.',
+    exactCampsiteLocation:false,locationPrecision:'Representative campground area, not a campsite number or the central day-use lot.',
+    coordinateConfidence:'DNR campground layout and current visitor/campground map locations corroborate the mapped area.',
+    verificationStatus:'verified-current-dnr-campground-area'
+  });
+  const id='mi-v231277-soo-locks-campground';
+  if(!list.some(x=>x.id===id))list.push({
+    id,name:'Soo Locks Campground',lat:46.49295,lng:-84.32362,stateCode:'MI',stateName:'Michigan',
+    layer:'private',subtype:'private campground',categoryLabel:'Private Campgrounds',layerLabel:'Private Campgrounds',rawCategory:'private campground',
+    owner:'Soo Locks Campground',siteForm:'developed campground',sourceFolder:'Chippewa campgrounds',
+    website:info,sourceUrl:info,sourceName:'Sault Ste. Marie visitor bureau and campground guest guide',
+    sourceUrls:[info,guide,'https://maps.campendium.com/us/sault-ste-marie-mi/camping-rv/soo-locks-campground','https://www.michigan.org/property/soo-locks-campground'],
+    description:'Paid waterfront campground at 1001 East Portage Avenue in Sault Ste. Marie. Separate from Aune-Osborn, Sherman Park and the locks visitor facilities.',
+    access:'Use the signed campground entrance on East Portage Avenue; check current site size and availability with the campground.',
+    amenities:'Water/electric sites, restrooms, showers and dump station. Check the particular site before assuming a hookup.',
+    showers:'Yes.',season:'Seasonal; verify this year’s dates with the campground.',cost:'Paid; confirm the current nightly rate.',
+    costDisplay:'Paid campground; check directly for rates and reservations.',
+    costSourceName:'Sault Ste. Marie visitor bureau campground listing',costSourceUrl:info,costNeedsReview:true,
+    reviewSummary:'Paid waterfront campground, not boat launch or public overnight parking.',
+    exactCampsiteLocation:false,locationPrecision:'Campground area at the verified street address, not an individual site.',
+    coordinateConfidence:'Campground guest map and several independent published campground locators match this address.',
+    verificationStatus:'verified-current-campground-and-position',...checked
+  });
+})();
