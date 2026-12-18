@@ -8,11 +8,15 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.320 adds one Alger-area guide with two Hiawatha dispersed polygons; parent `f05e11603d5d320f7dae1562a97fc899cab5c068`. **898 Michigan point records and 41 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.321 represents Wilderness Shores Area 1 at Rosebush Lake, Menominee County; parent `5113264f09721de4a396c68a12026bb6e20f9179`. **898 Michigan point records and 42 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** New no-fee walk-in guide for verified uplands near Hickey Creek/Mosquito Pond; old fork and shore directory coordinates remain unpromoted.
-**Next safe action:** Check identified Menominee Chalk Hill Area 1 route and footprint against operator map; then complete scoped Baraga source/alias QA and restore further omitted camping systems without requiring exact pads.
+**Latest integration:** Added signed Area 1 paid camping as a precise-enough non-routing vicinity, not its boat launch, dam or bridge; four campsites confirmed, not four pins.
+**Next safe action:** Menominee Wells detached rustic campground area placement and countywide source/alias closure proof. Then work credible new sources in Baraga and Alger before repeating searches with no new evidence.
+
+### December 18 — Menominee’s Wilderness Shores Area 1 vicinity recovered
+
+[We Energies map](https://www.we-energies.com/environment/pdf/wilderness-shores-se-area-map.pdf) and [current rules](https://www.we-energies.com/environment/wilderness-shores) independently establish four designated paid rustic camps ($15, pay and register on site). A [firsthand camping post](https://kareninthewoods-kareninthewoods.blogspot.com/2020/08/campground-review-we-energies-rec-site.html) contains campsite photographs, independently observed use, names for four pads, and a map screenshot showing the same river bend, island shapes, north Chalk Hill Road junction and CR 356 alignment as Michigan NAIP and the DNR road network. The matched reach is on the **Michigan bank** southeast of the impounded Rosebush Lake bend, not the Chalk Hill Dam or the historic GNIS locale. Representative context dot is on the inland side of the bank at 45.48516/−87.79143; no campsite positions or exact legal motor approach can be taken from that screenshot. DNR roads dataset marks N and S Rosebush roads public traffic/open but has unassigned ownership; navigate using operator signs, not a dam, gravel crossing or boat access. This is a **separate** facility from Area 3 and 4. No general dispersed permission. Old generic Chalk Hill/dam reference remains excluded; scheduled research should not repeat that mistaken candidate.
 
 ### December 18 — Hickey Creek / Mosquito Pond dispersed uplands (Alger)
 
