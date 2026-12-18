@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.277 adds Soo Locks and relocates Brimley Modern; parent `5edff4f0f6609bc76d7dc1b43f2d0e1f41626254`. **837 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** Chippewa exact remaining leads; Marquette next. Earlier blocked county leads stay open.
-**Binding NEXT geographic queue:** **Chippewa → Marquette**, preserving earlier precise blockers.
-**Latest integration:** Added a paid campground in the Sault; fixed an inherited misplaced Brimley modern campground pin.
-**Next safe action:** Follow named Chippewa dispersed leads only when exact land/access evidence is obtainable. Start Marquette rather than repeating inaccessible access layers. County-level stages are now marked partial where evidence is documented.
+**Last integrated:** v23.1.278 verifies the Huron River mouth camping area and fixes two Van Riper campground records; parent `131612ba16802b2b1da42783e020282716c6ad48`. **837 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** Marquette. Earlier precise U.P. leads stay open.
+**Binding NEXT geographic queue:** **Marquette → U.P. cross-county coverage and closure review**, preserving earlier precise blockers.
+**Latest integration:** Confirmed Huron dispersed camping at area level; two Van Riper paid campground loops corrected without a duplicate pin.
+**Next safe action:** Check exact mapped Van Riper group position, Craig Lake backcountry coverage and overlooked Marquette overnight options. Capture source-by-stage gaps before any county sign-off.
+
+### December 18 — Marquette: Huron shoreline and Van Riper campground loops
+
+- **Mouth of the Huron s621:** [Michigan DNR lists dispersed camping at the mouth](https://www.michigan.gov/dnr/places/state-parks/guided-trips) and [forest compartment 080 documents longstanding camping use](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Baraga/2022/bar080_comp_info.pdf#page=2). [Multiple 2026 campers describe separate stays](https://thedyrt.com/camping/michigan/mouth-of-the-huron-dispersed-camping), with a published area location about 129 m from the inherited marker, and [a local paddling club](https://northernpaddleandtrail.org/2026/07/12/7-15-northern-paddle-and-trail-july-2026-camping-trip-to-lake-superior-shoreline/) independently identifies the public-land area. Census county polygon places the retained representative point in Marquette County, regardless of its Skanee mailing/access references. This proves camping at area scale, not exact pad, legal beach driving, a trailer turnaround or winter access. Parcel, public road and aerial endpoints timed out; keep the recorded location and don't add another pin.
+- **Van Riper s959 and s960:** [DNR operating page](https://www.michigan.gov/recsearch/parks/vanriper), [campground layout](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/VanRiperCampMap.pdf?rev=df71c9bf0bbd4fc1a3c418d78cea4a2a) and [2027 rates](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) distinguish the 143-site modern from the 39-site regular rustic loop. The [published campground locator](https://www.outdoormichigan.org/feature/11196), 46.5219, −87.9906, lies north/east of the [rustic-specific locator](https://vulpecacamping.com/places/mi-van-riper-rustic/), 46.51924, −87.99308, matching the DNR diagram. Reuse s959 for the modern loops and reassign misplaced generic s960, formerly about 19 km away, to the separate regular rustic campground. The separately reserved group campground is documented but specifically located by a different park map; hold until precise area verified. Existing rustic cabin stays separate.
+- No net count change. Revert this release to restore the previous three records. No county sign-off.
 
 ### December 18 — Chippewa: Soo Locks and Brimley
 
@@ -554,7 +560,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Mackinac | UP | — | P | P | P | P | OPEN | Dec. 18: Round Island, Search Bay and Little Brevort audited; Bay City Lake and local roster still open. |
 | Macomb | LP | — | — | — | — | — | OPEN |  |
 | Manistee | LP | — | — | — | — | — | OPEN |  |
-| Marquette | UP | — | — | — | — | — | OPEN |  |
+| Marquette | UP | P | P | — | — | — | OPEN | Huron River and Van Riper verified; countywide stages incomplete. |
 | Mason | LP | — | — | — | — | — | OPEN |  |
 | Mecosta | LP | P | P | P | P | — | OPEN | v23.1.128 integrated Tubbs Lake Mainland, Tubbs Lake Island, Haymarsh Lake; county directory also has 4 preexisting campgrounds. Wider private, township, and remote camping sweep NOT closed. Oct 14 continuation: partial operator-discovery and TinyFish QA; see log below. |
 | Menominee | UP | — | P | P | P | P | OPEN | Dec. 17–18: state forest areas, county parks and utility group camping; exact access and whole-county review remain. |

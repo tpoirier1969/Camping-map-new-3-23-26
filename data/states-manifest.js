@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.278: Verify Huron River dispersed camping and distinguish the Van Riper campground loops; 837 Michigan runtime rows.",
       "v23.1.277: Add Soo Locks and correct Brimley Modern Campground; 837 Michigan runtime rows.",
       "v23.1.276: Restore Sherman Park; correct Lower Falls campgrounds and Drummond Island Township; 836 Michigan runtime rows.",
       "v23.1.275: Add verified Pine River Primitive Campground in Chippewa; 835 Michigan runtime rows.",

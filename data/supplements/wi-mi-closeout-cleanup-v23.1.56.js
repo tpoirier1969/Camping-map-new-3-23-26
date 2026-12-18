@@ -758,3 +758,63 @@
     verificationStatus:'verified-current-campground-and-position',...checked
   });
 })();
+
+/* v23.1.278: substantiate the existing Huron dispersed area; repair Van Riper. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.278',dataCorrectionDate:'2026-12-18'};
+  const policy='https://www.michigan.gov/dnr/places/state-parks/guided-trips';
+  const compartment='https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Baraga/2022/bar080_comp_info.pdf';
+  const stays='https://thedyrt.com/camping/michigan/mouth-of-the-huron-dispersed-camping';
+  const huron=list.find(x=>x.id==='s621');
+  if(huron)Object.assign(huron,checked,{
+    name:'Mouth of the Huron River — dispersed camping area',
+    owner:'Michigan DNR public land; verify exact parcel and posted boundaries at arrival',
+    website:policy,sourceUrl:policy,sourceName:'Michigan DNR dispersed camping listing and state forest compartment review',
+    sourceUrls:[policy,compartment,stays,'https://northernpaddleandtrail.org/2026/07/12/7-15-northern-paddle-and-trail-july-2026-camping-trip-to-lake-superior-shoreline/'],
+    description:'Free, undeveloped camping area near the Huron River mouth on Lake Superior. Michigan DNR names the area for dispersed camping, and multiple visitors report staying overnight there.',
+    access:'Campers report driving in on gravel and sand; use only open public routes and obey signs. Do not assume permission to drive on the beach, public access across private parcels, or that a trailer can turn around.',
+    amenities:'No hookups or reliable services; pack out all trash.',showers:'No.',trailheads:'Lake Superior shoreline and Huron River mouth.',
+    season:'Verify road and sand conditions, closures and postings before relying on this area. Winter vehicle access is unverified.',
+    cost:'Free dispersed camping.',costDisplay:'Free dispersed camping on eligible public land.',costSourceName:'Michigan DNR and community overnight reports',costSourceUrl:policy,
+    costCheckedDate:'2026-12-18',costIsFree:true,exactCampsiteLocation:false,
+    locationPrecision:'Existing representative shoreline area point, not a designated campsite or vehicle approach.',
+    reviewSummary:'Dispersed camping confirmed at area level only. Parcel boundaries and current legal beach-driving limits are not asserted.',
+    verificationStatus:'verified-dnr-dispersed-area; precise-parcel-and-motor-access-unverified'
+  });
+  const park='https://www.michigan.gov/recsearch/parks/vanriper';
+  const map='https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/VanRiperCampMap.pdf?rev=df71c9bf0bbd4fc1a3c418d78cea4a2a';
+  const rates='https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates';
+  const modern='https://www.outdoormichigan.org/feature/11196';
+  const rustic='https://vulpecacamping.com/places/mi-van-riper-rustic/';
+  const common={...checked,owner:'Michigan DNR',website:park,sourceUrl:park,sourceName:'Michigan DNR park listing, campground layout and 2027 schedule',
+    access:'Enter from US-41 via the signed park road (851 County Road AKE). Michigan Recreation Passport required for vehicle entry.',
+    trailheads:'Lake Michigamme.',season:'2027 reservable season: May 15–October 14. Check current DNR alerts and site availability.',
+    costSourceName:'Michigan DNR 2027 camping and lodging rates',costSourceUrl:rates,costCheckedDate:'2026-12-18',costCheckedYear:2027,costNeedsReview:false,
+    exactCampsiteLocation:false,locationPrecision:'Representative campground area, not a numbered site or guaranteed road waypoint.',
+    verificationStatus:'verified-current-dnr-campground-area'};
+  const a=list.find(x=>x.id==='s959');
+  if(a)Object.assign(a,common,{
+    name:'Van Riper State Park — Modern Campground',lat:46.5219,lng:-87.9906,
+    layer:'modern',subtype:'modern campground',rawCategory:'Modern Campgrounds',categoryLabel:'Modern Campgrounds',layerLabel:'Modern Campgrounds',
+    sourceUrls:[park,map,rates,modern],
+    description:'Developed state park camping on Lake Michigamme with 143 sites in two loops, according to the current DNR listing.',
+    amenities:'Electricity; some sites offer 50 amp. Modern toilets/showers and a sanitation station are available in season.',
+    showers:'Yes, in season.',cost:'$34 20/30A; $39 50A (2027).',costDisplay:'2027 published nightly rates: $34 for 20/30 amp or $39 for 50 amp.',
+    reviewSummary:'Paid electric campground; separate from the rustic loop and group campground.',
+    coordinateConfidence:'Published campground locator is north and east of the separate rustic locator, matching the DNR diagram.'
+  });
+  const b=list.find(x=>x.id==='s960');
+  if(b)Object.assign(b,common,{
+    name:'Van Riper State Park — Peshekee River Rustic Campground',lat:46.51924,lng:-87.99308,
+    layer:'rustic',subtype:'rustic campground',rawCategory:'Rustic / Primitive',categoryLabel:'Rustic / Primitive',layerLabel:'Rustic / Primitive',
+    sourceUrls:[park,map,rates,rustic],
+    description:'Separate non-electric camping loop southwest of the modern loops. Michigan DNR currently lists 39 sites.',
+    amenities:'Vault toilets; no hookups or modern showers in the rustic loop.',
+    showers:'No showers in the rustic loop.',cost:'$20/night (2027).',costDisplay:'2027 published nightly rate: $20.',
+    reviewSummary:'Paid drive-in rustic loop; not the separate telephone-reserved group campground.',
+    coordinateConfidence:'Campground-specific published coordinate places it southwest of modern camping, consistent with the DNR campground diagram.'
+  });
+})();
