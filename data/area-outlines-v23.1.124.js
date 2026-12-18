@@ -8799,3 +8799,51 @@
 };
   if(!window.CAMPING_AREA_OUTLINES.some(row=>row.id===area.id))window.CAMPING_AREA_OUTLINES.push(area);
 })();
+
+/* v23.1.315: reserve exact campsites and road directions for verified locations. */
+(function(){
+  if(!Array.isArray(window.CAMPING_AREA_OUTLINES))return;
+  const area={
+  "id": "mi-marquette-republic-beach-tent-area",
+  "name": "Republic Township Beach — Rustic Tent Camping",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Designated tent camping",
+  "campingLayer": "boat-backpack",
+  "opportunityKind": "official-designated-tent-camping-area-reference",
+  "status": "available",
+  "sourceUrl": "https://www.republicmichigan.com/organizations/campgrounds/republic-township-beach-camping/",
+  "rulesSourceUrl": "https://www.republicmichigan.com/organizations/campgrounds/republic-township-beach-camping/",
+  "sourceName": "Republic Township public camping rules and Michigan aerial",
+  "recommendedUse": "context-only",
+  "exactCampingBoundary": false,
+  "boundaryRepresents": "Township beach tenting-area vicinity only; not a campsite, launch, vehicle overnight site or a legal boundary.",
+  "officialCampingLegality": "Republic Township explicitly allows paid rustic tenting behind the beach changing room.",
+  "caution": "Camp only in the township’s signed tent area. Do not sleep at the ramp, beach or in the roadside lot; no RV camping or exact tent pad established here.",
+  "rulesSummary": "$10/night for rustic tents; township gives a 24-hour deposit location at its office, not the beach.",
+  "rulesDetails": [
+    "Follow current Republic Township instructions and posted restrictions. This is separate from Northern Lights Campground. Small fires only in designated fire rings under township rules."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Approximate beach tenting vicinity only"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -87.99306,
+            46.41154
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-18",
+  "dataCorrectionVersion": "v23.1.315",
+  "dataCorrectionFile": "data/area-outlines-v23.1.124.js"
+};
+  if(!window.CAMPING_AREA_OUTLINES.some(row=>row.id===area.id))window.CAMPING_AREA_OUTLINES.push(area);
+})();

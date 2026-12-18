@@ -8,11 +8,28 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.314 adds the former Block House’s dispersed camping context on the Paint River and separately maps Holmes Park on Little Smokey Lake; parent `73bb14b7aed056c51f5350ee357bfb686ee14164`. **881 Michigan point records and 37 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.315 adds four Dickinson campgrounds plus two Republic campgrounds and a local tenting area; parent `46ce8e742ab3cef608a2b740407d2779bef61874`. **887 Michigan point records and 38 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Area record does not revive the closed Block House campground or display the canoe launch as a place to camp. Holmes Park verified against owner site plan, no duplicate ramp/park pin.
-**Next safe action:** Reconcile captured last five EGLE lists with live map and locate auditable missing facilities and accessible no-fee areas. We Energies Area 19, 20, Mountain Lake and Camp Christine remain live threads.
+**Latest integration:** Moose Rapids (voluntary donation), Northern Lights, and Republic Township Beach are three different facilities. Dickinson roster’s four omissions are now mapped.
+**Next safe action:** Check the free Groveland Mine Ponds rules and exact eligible land/approach, then finish Alger, Luce, Schoolcraft, Marquette license crosswalks using captured rosters; unresolved Iron reservation areas remain queued.
+
+### December 18 — four licensed Dickinson omissions and three Republic options
+
+| Dickinson EGLE | Disposition |
+|---|---|
+| 1365 Dickinson County Fair campground | mi-v231315-dickinson-fairgrounds-norway. [Local visitor listing](https://www.norwaymi.com/trailheads/biggest-little-fair-in-the-up-norway-michigan) describes general seasonal camping on the south end; fair-event terms are separate. |
+| 1366 Summer Breeze | mi-dickinson-summer-breeze-campground |
+| 1367 Lake Antoine | mi-dickinson-lake-antoine-county-park-campground |
+| 1368 Norway Lake | mi-v231315-dickinson-norway-lake-felch. Use Felch’s [operator site](https://felchtownship.gov/recreation/) and [east-side plan](https://felchtownship.gov/wp-content/uploads/2025/10/2022-2027-Felch-Township-Recreation-Plan.pdf#page=13), not the similarly named Iron County s1047. Third-party text mixes those campgrounds. |
+| 1369 Rivers Bend | mi-dickinson-rivers-bend-rv-resort |
+| 1370 Newberg | mi-dickinson-newberg-sawyer-lake-campground |
+| 1371 Silver Lake Resort | mi-v231315-dickinson-silver-lake-channing. Channing campground footprint, not Lower Peninsula resorts. |
+| 1372 Stromberg | mi-v231315-dickinson-stromberg. [Tourism directory](https://www.ironmountain.org/stay/places-to-stay/camping/) and 2026 firsthand camper agree that camping occurs, disagree on hookups and site count; not represented as verified hookups/free. |
+| 2407 Carney Lake | s165 |
+| 2408 Genes Pond | s330 |
+
+Separately verified three distinct Republic Township offerings: [Moose Rapids](https://www.republicmichigan.com/organizations/campgrounds/moose-rapids-campground/) is designated camping by suggested donation with official stay limits and independent firsthand corroboration, [Northern Lights](https://www.republicmichigan.com/organizations/campgrounds/northern-lights-campground/) is paid campground (Marquette CG-1775), and [Township Beach](https://www.republicmichigan.com/organizations/campgrounds/republic-township-beach-camping/) is $10 tent camping behind the changing house, represented without motor navigation or a false tent pad. Paid facilities distinct from free camping. The Felch/DNR sources independently flag Groveland Mine Ponds dispersed camping but the SWMA/state-forest rule and mine-site access boundaries require separate verification.
 
 ### December 18 — formerly withheld Iron County options
 

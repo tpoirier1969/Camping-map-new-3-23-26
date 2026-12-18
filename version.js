@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.314";
-window.CAMPING_APP_BUILD = "mi-block-house-dispersed-and-holmes-park";
-window.CAMPING_DATA_VERSION = "v23.1.314";
-window.CAMPING_DATA_BUILD = "mi-block-house-dispersed-and-holmes-park";
-window.CAMPING_VERSION = "v23.1.314";
+window.CAMPING_APP_VERSION = "v23.1.315";
+window.CAMPING_APP_BUILD = "mi-dickinson-republic-camping-coverage";
+window.CAMPING_DATA_VERSION = "v23.1.315";
+window.CAMPING_DATA_BUILD = "mi-dickinson-republic-camping-coverage";
+window.CAMPING_VERSION = "v23.1.315";
 window.CAMPING_BUILD = {
-  version: "v23.1.314",
-  build: "mi-block-house-dispersed-and-holmes-park",
-  dataVersion: "v23.1.314",
-  dataBuild: "mi-block-house-dispersed-and-holmes-park",
+  version: "v23.1.315",
+  build: "mi-dickinson-republic-camping-coverage",
+  dataVersion: "v23.1.315",
+  dataBuild: "mi-dickinson-republic-camping-coverage",
   released: "2026-12-18",
-  label: "Map Paint River dispersed area and Holmes Park campground"
+  label: "Map omitted Dickinson and Republic campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
