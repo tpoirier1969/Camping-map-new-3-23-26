@@ -394,3 +394,44 @@
     if (row) Object.assign(row, fields, {verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.270',dataCorrectionDate:'2026-12-18'});
   }
 })();
+
+/* v23.1.271: East Bluff campground and a targeted Keweenaw Point access warning. */
+(function(){
+  'use strict';
+  const list = window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if (!Array.isArray(list)) return;
+  const operator='https://eastbluffbikepark.com/east-bluff';
+  const notice='https://www.michigan.gov/dnr/about/newsroom/releases/2026/11/06/dnr-tnc-protect-public-access';
+  const boundary='https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsE-H/Fort_Wilkins_KeweenawPointStateLands.pdf';
+  const id='mi-v231271-east-bluff-bike-park-campground';
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.271',dataCorrectionDate:'2026-12-18'};
+  if (!list.some(x=>x.id===id)) list.push({
+    id, name:'East Bluff Bike Park & Campground', lat:47.45835, lng:-87.81065,
+    stateCode:'MI', stateName:'Michigan', layer:'private', subtype:'private rustic campground',
+    categoryLabel:'Private Campgrounds', layerLabel:'Private Campgrounds', rawCategory:'private rustic campground',
+    siteForm:'developed primitive campground', owner:'East Bluff Bike Park & Campground',
+    website:operator, sourceUrl:operator, sourceName:'East Bluff Bike Park & Campground — operating and access information',
+    sourceUrls:[operator,'https://www.openstreetmap.org/node/13282321491','https://eastbluffbikepark.com/booking-page'],
+    description:'Paid, 25-site primitive bike park campground with tent options, some sites for moderately sized RVs and separately bookable rustic cabins.',
+    access:'Drive east from Copper Harbor about 1.4 miles beyond the US-41 pavement onto Mandan Road. Campground is left after the turn-in; do not use the overflow lot or closed East Bluff Road as a campsite.',
+    amenities:'Privy and drinking-water supply at the campground; check site dimensions and current service details with the operator.',
+    showers:'Not listed', cost:'Paid reservation; check operator for dates and rate.',
+    costDisplay:'Paid campground. Use the operator’s reservation page for current site rates.', costSourceName:'East Bluff campground reservations',
+    costSourceUrl:'https://eastbluffbikepark.com/booking-page', costNeedsReview:true,
+    season:'Check availability and road access. Operator says winter cabin access is by ski, snowshoe or snowmobile, not a promise of winter vehicle camping.',
+    reviewSummary:'Paid private campground; free trail access does not make camping free.',
+    locationPrecision:'Representative mapped campground position, separate from the parking and shuttle entrance.',
+    coordinateConfidence:'Operator approach, mapped campground interior and aerial clearings agree; separate from parking.',
+    exactCampsiteLocation:false, verificationStatus:'verified-operator-campground-and-mapped-position', ...checked
+  });
+  const highRock=list.find(x=>x.id==='s391');
+  if (highRock) Object.assign(highRock,{
+    description:'Community-reported dispersed camping near High Rock Bay. The existing marker falls on mapped state-forest surface, not the adjacent 2026 state park acquisition. This is an approximate area locator, not a surveyed or designated campsite.',
+    sourceUrl:notice, sourceName:'Michigan DNR — Keweenaw Point land transfer and camping rules',
+    sourceUrls:[notice,boundary,'https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/47727',highRock.website].filter(Boolean),
+    access:'DNR preserves access on state forest roads toward the bay. Verify the approach, route restrictions and ground conditions before driving. Do not assume trailer or winter access.',
+    userFacingCaution:'Use only eligible state-forest ground and follow required registration, setbacks, fire and posted rules. The forestry parcel ends close to the shoreline marker and the nearby park parcels allow camping only at designated spots.',
+    reviewSummary:'State-forest ownership corroborated; individual pads and vehicle clearance were not verified.',
+    verificationStatus:'community-reported-state-forest-parcel-confirmed', season:'Check current posted restrictions, weather and road access.', trailheads:'High Rock Bay forest-road corridor; not a trailhead overnight designation.', amenities:'No developed services verified; pack out all waste.', ...checked
+  });
+})();

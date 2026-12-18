@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.270 corrects Sylvania wilderness and Bobcat Lake records; parent `93c6ecef359d98fec8a611052b2921425d7af685`. **833 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Gogebic; Ontonagon remains open for exact access and roster follow-up. Earlier counties remain OPEN.
-**Binding NEXT geographic queue:** **Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with specific earlier blockers preserved.
-**Latest integration:** Correct the two Sylvania backcountry markers and distinguish them from paid drive-in Bobcat Lake Campground.
-**Next safe action:** Check other Gogebic official campground points against active locations and direct fees, then rotate to Keweenaw. Do not add Raccoon as a duplicate broad backcountry location; already covered by the Sylvania camping system.
+**Last integrated:** v23.1.271 adds East Bluff Campground and clarifies High Rock Bay; parent `d36dec92e7674b0084861b14d0d52ab793f770f0`. **834 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Keweenaw; Gogebic and Ontonagon remain open for exact source and access follow-up. Earlier counties remain OPEN.
+**Binding NEXT geographic queue:** **Keweenaw → Mackinac → Chippewa → Marquette**, with specific earlier blockers preserved.
+**Latest integration:** One paid Copper Harbor campground added; the existing community High Rock Bay pin is verified on state-forest surface outside the November acquisition.
+**Next safe action:** Verify Montreal River cluster access and surface against the November acquisition map and state parcels. Review Fort Wilkins components and other Keweenaw omissions in parallel with readily available official data, then rotate to Mackinac.
+
+### December 18 — Keweenaw: East Bluff Campground and High Rock Bay restrictions
+
+- [East Bluff’s operator](https://eastbluffbikepark.com/east-bluff) explicitly operates a 25-site primitive campground, separate from winter cabins, bike shuttles and day-use parking. The campground branch described by the operator matches the [mapped interior campground](https://www.openstreetmap.org/node/13282321491) near Mandan Road; the nearby parking locator is separate, and aerial shows matching clearings east of the entrance. Published representative campground at 47.45835, −87.81065, not a summit or shuttle lot. Paid private, [operator’s reservations](https://eastbluffbikepark.com/booking-page), no unsupported rate or RV claims. No matching active, pending, lead or rejected site by name/scope.
+- [Michigan DNR's November 6 notice](https://www.michigan.gov/dnr/about/newsroom/releases/2026/11/06/dnr-tnc-protect-public-access) distinguishes access to High Rock Bay from the right to camp. The [November 11 DNR planning map](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsE-H/Fort_Wilkins_KeweenawPointStateLands.pdf) is georeferenced and the s391 coordinate samples as state forest, not the neighboring Parks-acquisition fill. [Mapped state surface parcel 47727](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/47727) contains the coordinate approximately 21 m inside its boundary. Keep the guide within eligible forest and follow registration, setbacks and postings; no individual pad, motor access into clearings, trailer suitability or winter access verified. No new boondocking marker, unchanged stable ID/location. Existing lead remains open for posted pad/approach verification, not generic aerial proof.
+- Revert this release to restore the previous state. No county sign-off.
 
 ### December 18 — Gogebic: resolve the Bobcat namesake and Fisher fee error
 

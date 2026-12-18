@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.270";
-window.CAMPING_APP_BUILD = "mi-sylvania-bobcat-and-fisher";
-window.CAMPING_DATA_VERSION = "v23.1.270";
-window.CAMPING_DATA_BUILD = "mi-sylvania-bobcat-and-fisher";
-window.CAMPING_VERSION = "v23.1.270";
+window.CAMPING_APP_VERSION = "v23.1.271";
+window.CAMPING_APP_BUILD = "mi-keweenaw-east-bluff-and-high-rock-note";
+window.CAMPING_DATA_VERSION = "v23.1.271";
+window.CAMPING_DATA_BUILD = "mi-keweenaw-east-bluff-and-high-rock-note";
+window.CAMPING_VERSION = "v23.1.271";
 window.CAMPING_BUILD = {
-  version: "v23.1.270",
-  build: "mi-sylvania-bobcat-and-fisher",
-  dataVersion: "v23.1.270",
-  dataBuild: "mi-sylvania-bobcat-and-fisher",
+  version: "v23.1.271",
+  build: "mi-keweenaw-east-bluff-and-high-rock-note",
+  dataVersion: "v23.1.271",
+  dataBuild: "mi-keweenaw-east-bluff-and-high-rock-note",
   released: "2026-12-18",
-  label: "Correct Sylvania Bobcat and Fisher campsite access and location"
+  label: "Map East Bluff Campground and clarify Keweenaw Point camping rules"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
