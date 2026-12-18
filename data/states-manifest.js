@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 599,
+    "count": 600,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",
@@ -641,7 +641,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-forest-himley-lake-v23.1.359.js",
       "data/supplements/wi-forest-robinson-lake-v23.1.360.js",
       "data/supplements/wi-forest-rat-river-bridge-v23.1.361.js",
-      "data/supplements/wi-oconto-old32-mccaslin-v23.1.362.js"
+      "data/supplements/wi-oconto-old32-mccaslin-v23.1.362.js",
+      "data/supplements/wi-burnett-timberland-hills-v23.1.364.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -654,7 +655,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.359: Adds the verified fee-bearing Himley Lake camping area in Forest County as a single non-routing rustic reference; confirms FR 2860 approach, retains the exact-component lead, and leaves the separate launch rejected as a campsite.",
       "v23.1.360: Restores the existing Robinson Lake group to Community Reported Boondocking / Dispersed on three camper accounts, federal parcel and approach checks; no new pins or routing to a pad.",
       "v23.1.361: Reconciles the existing Rat River bridge area with USFS site 56819 in Forest County; removes routing because the spur is motor-closed and parking unverified. No new pin.",
-      "v23.1.362: Reconciles Old 32 with the existing McCaslin Brook area; verifies the fee and retains the district-map-supported western reference rather than creating a duplicate inland pin. No new routing or records."
+      "v23.1.362: Reconciles Old 32 with the existing McCaslin Brook area; verifies the fee and retains the district-map-supported western reference rather than creating a duplicate inland pin. No new routing or records.",
+      "v23.1.364: Adds one nonrouting Timberland Hills group for five designated walk-in or bike-in tent campsites in Burnett County; resolves the corresponding group lead."
     ]
   },
   "WY": {

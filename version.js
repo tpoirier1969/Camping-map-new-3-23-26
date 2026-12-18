@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.363";
-window.CAMPING_APP_BUILD = "wi-bayfield-county-forest-rules";
-window.CAMPING_DATA_VERSION = "v23.1.363";
-window.CAMPING_DATA_BUILD = "wi-bayfield-county-forest-rules";
-window.CAMPING_VERSION = "v23.1.363";
+window.CAMPING_APP_VERSION = "v23.1.364";
+window.CAMPING_APP_BUILD = "wi-burnett-timberland-hills";
+window.CAMPING_DATA_VERSION = "v23.1.364";
+window.CAMPING_DATA_BUILD = "wi-burnett-timberland-hills";
+window.CAMPING_VERSION = "v23.1.364";
 window.CAMPING_BUILD = {
-  version: "v23.1.363",
-  build: "wi-bayfield-county-forest-rules",
-  dataVersion: "v23.1.363",
-  dataBuild: "wi-bayfield-county-forest-rules",
+  version: "v23.1.364",
+  build: "wi-burnett-timberland-hills",
+  dataVersion: "v23.1.364",
+  dataBuild: "wi-burnett-timberland-hills",
   released: "2026-12-18",
-  label: "Add verified rules to the existing Bayfield County Forest outline"
+  label: "Add the Timberland Hills walk-in campsite group"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
