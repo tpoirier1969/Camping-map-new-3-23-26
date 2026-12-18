@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.266 consolidates two Lake Perrault pins, upgrading free boondocking proof and removing a misleading modern duplicate. Parent `1eb4522d5ef166fc039b5787852e78208fc9e21a`, v23.1.265. **831 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Houghton state land and local nonmodern inventory. Baraga remains OPEN for exact river and new-construction access. Iron/Luce and earlier counties remain OPEN.
-**Binding NEXT geographic queue:** **Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with exact earlier blockers preserved.
-**Latest integration:** Lake Perrault boondocking verified from ownership, multiple stays and aerial, not a newly discovered campsite.
-**Next safe action:** Finish bounded Houghton source roster, then advance to Ontonagon. Earlier pending points are not equivalent to complete counties.
+**Last integrated:** v23.1.267 corrects western U.P. state campground locations/availability; parent `f4a8c45fdbafb4031fe8dc25a9fba5bbbee42fe3`. **830 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Ontonagon and Gogebic (state-park closures, local sites and dispersed access). Earlier counties remain OPEN.
+**Binding NEXT geographic queue:** **Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with exact earlier blockers preserved.
+**Latest integration:** Union Bay corrected and moved to Info / Reference for its 2027 closure; Presque Isle Rustic details verified; Lake Gogebic closure added and one in-lake proxy removed.
+**Next safe action:** Continue the Ontonagon/Gogebic roster and missed rustic/boondocking sites; check Crowned Creek legal motor approach and remain conservative about winter access.
+
+### December 18 — Ontonagon and Gogebic: state campground closures and two wrong positions
+
+- [Michigan DNR park notice](https://www.michigan.gov/recsearch/parks/porkies) closes Union Bay Modern, both yurts and Tiny Quill House for 2027. Stable survivor s1030 moved about 8 km east from an unrelated inland point into the verified campground area (46.82381, −89.64095): [DNR campground site plan](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsO-S/PorcupineMtnsUnionBayCampground.pdf), [mapped campground polygon](https://www.openstreetmap.org/way/413730262), and Esri aerial show the same campground loops. Info / Reference only until reopened. The existing s947 duplicate remains suppressed. The generic statewide rates table does not override the site-specific closure.
+- Presque Isle Rustic s748 keeps its campground area and rustic classification. DNR confirms 50 sites, [2027 schedule](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) $20 and May 15–Nov 29. Winter access via CR 519 does not imply that the campground is open in winter.
+- [DNR Lake Gogebic park notice](https://www.michigan.gov/recsearch/parks/lakegogebic) closes the modern campground October 13, 2026 through June 7, 2027. DNR separately lists a semi-modern loop; no promise it is open on a given date. s498 is the retained whole-campground reference at the [official DNR campground office](https://www.michigandnr.com/PUBLICATIONS/pdfs/ArcGISOnline/StoryMaps/fod_facilities/PDFs/84090.pdf), corroborated by [park map](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsI-N/lake_gogebic_camp_map.pdf) and aerial. **Do not restore s1041 at 46.5032, −89.5822:** that legacy duplicate lands in open water (Esri aerial), not a separate overnight loop. This is its written disposition. The existing component research lead is retained only for exact component positions and current availability; separate county campground s497 is unchanged.
+- Roll back by reverting this one release. No new overnight site, no new boondocking claim and no county sign-off.
 
 ### December 18 — Houghton: Lake Perrault source upgrade and duplicate removal
 

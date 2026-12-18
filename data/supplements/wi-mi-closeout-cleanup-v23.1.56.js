@@ -184,3 +184,58 @@
     userFacingCaution: 'Community Reported / user-approved. Verify MVUM road status, current postings, fire restrictions and ground conditions before staying.'
   });
 })();
+
+/* v23.1.267: Western U.P. DNR campground availability and coordinate corrections. */
+(function(){
+  'use strict';
+  const rows = window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if (!Array.isArray(rows)) return;
+  const porkies = 'https://www.michigan.gov/recsearch/parks/porkies';
+  const gogebic = 'https://www.michigan.gov/recsearch/parks/lakegogebic';
+  const rates = 'https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates';
+  const patches = {
+    s1030: {
+      name: 'Union Bay Modern Campground — Closed for 2027',
+      lat: 46.82381, lng: -89.64095, layer: 'info', subtype: 'temporary campground closure',
+      categoryLabel: 'Info / Reference', layerLabel: 'Info / Reference', rawCategory: 'Info / Reference',
+      siteForm: 'temporarily closed campground reference',
+      description: 'Michigan DNR has closed this modern campground, both yurts and the Tiny Quill House for the 2027 season for electrical and campsite upgrades.',
+      website: porkies, sourceUrl: porkies, sourceName: 'Michigan DNR — park closure notice and campground map',
+      access: 'No camping or lodging here in 2027. Check Presque Isle Rustic or the park’s designated backcountry options instead.',
+      cost: 'Not available in 2027.', costDisplay: 'Closed for the 2027 season.', costSourceUrl: porkies, costSourceName: 'Michigan DNR closure notice',
+      showers: 'Campground closed for the 2027 season.', amenities: 'Do not plan on campground services during construction.',
+      season: 'Closed for 2027; confirm reopening with Michigan DNR before planning a later stay.',
+      reviewSummary: 'Temporary closure information, not an overnight option.',
+      locationPrecision: 'Representative campground area aligned with DNR site plan and aerial, not an individual campsite.',
+      coordinateConfidence: 'High for the campground area; representative, not a surveyed campsite.',
+      exactCampsiteLocation: false, verificationStatus: 'verified-temporary-dnr-closure-2027'
+    },
+    s748: {
+      description: 'Michigan DNR’s 50-site rustic campground at the west end of Porcupine Mountains Wilderness State Park. No modern restrooms. This is separate from Union Bay Modern Campground.',
+      website: porkies, sourceUrl: porkies, access: 'Use County Road 519 from US-2 near Wakefield when the park’s South Boundary Road is closed to vehicles. Confirm campground access for your travel dates.',
+      season: 'Michigan DNR lists May 15–November 29 for 2027; seasonal road access and reservations can differ.',
+      cost: '$20/night (2027 DNR schedule)', costDisplay: '$20/night in the 2027 DNR schedule; Michigan Recreation Passport required for vehicles.',
+      costSourceUrl: rates, costSourceName: 'Michigan DNR 2027 camping rates and operating dates',
+      showers: 'No', amenities: 'Rustic sites and vault toilets; no modern restrooms.',
+      trailheads: 'Presque Isle River and Lake Superior shore trails.',
+      reviewSummary: 'Designated paid rustic camping; not dispersed or an alternative with modern hookups.',
+      costNeedsReview: false, verificationStatus: 'verified-dnr-rustic-2027'
+    },
+    s498: {
+      name: 'Lake Gogebic State Park Campground — Check 2027 Closure',
+      description: 'Michigan DNR closed the modern loop October 13, 2026 through June 7, 2027 for removal of ash borer–infested trees. The park separately lists a semi-modern loop; confirm its dates and bookable sites before going.',
+      website: gogebic, sourceUrl: gogebic, sourceName: 'Michigan DNR campground and closure listing',
+      access: 'Campground office on M-64; marker represents the state campground as a whole, not the site of a specific loop.',
+      season: 'Modern loop closed through June 7, 2027. Confirm current availability and reopening with DNR.',
+      reviewSummary: 'State park, not the separate Lake Gogebic County Park. The dated closure notice applies to the modern campground.',
+      locationPrecision: 'DNR campground office serves as the representative campground locator; not a campsite coordinate.',
+      exactCampsiteLocation: false, verificationStatus: 'verified-dnr-campground-office-and-2027-closure'
+    }
+  };
+  for (const [id, fields] of Object.entries(patches)) {
+    const row = rows.find(x => x.id === id);
+    if (row) Object.assign(row, fields, {verificationDate:'2026-12-18', dataCorrectionVersion:'v23.1.267', dataCorrectionDate:'2026-12-18'});
+  }
+  const duplicate = rows.findIndex(x => x.id === 's1041');
+  if (duplicate >= 0) rows.splice(duplicate, 1); // In-lake legacy proxy; disposition in the audit tracker.
+})();

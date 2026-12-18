@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.266";
-window.CAMPING_APP_BUILD = "mi-houghton-lake-perrault-dispersed-consolidation";
-window.CAMPING_DATA_VERSION = "v23.1.266";
-window.CAMPING_DATA_BUILD = "mi-houghton-lake-perrault-dispersed-consolidation";
-window.CAMPING_VERSION = "v23.1.266";
+window.CAMPING_APP_VERSION = "v23.1.267";
+window.CAMPING_APP_BUILD = "mi-west-up-dnr-campground-status-and-coordinates";
+window.CAMPING_DATA_VERSION = "v23.1.267";
+window.CAMPING_DATA_BUILD = "mi-west-up-dnr-campground-status-and-coordinates";
+window.CAMPING_VERSION = "v23.1.267";
 window.CAMPING_BUILD = {
-  version: "v23.1.266",
-  build: "mi-houghton-lake-perrault-dispersed-consolidation",
-  dataVersion: "v23.1.266",
-  dataBuild: "mi-houghton-lake-perrault-dispersed-consolidation",
+  version: "v23.1.267",
+  build: "mi-west-up-dnr-campground-status-and-coordinates",
+  dataVersion: "v23.1.267",
+  dataBuild: "mi-west-up-dnr-campground-status-and-coordinates",
   released: "2026-12-18",
-  label: "Verify Lake Perrault dispersed camping and retire duplicate modern marker"
+  label: "Correct western U.P. DNR campground locations and 2027 closures"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
