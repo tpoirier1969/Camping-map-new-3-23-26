@@ -818,3 +818,67 @@
     coordinateConfidence:'Campground-specific published coordinate places it southwest of modern camping, consistent with the DNR campground diagram.'
   });
 })();
+
+/* v23.1.279: correct the type of camping at Pinnacle Falls and Craig Lake. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const tags={layer:'boat-backpack',rawCategory:'Boat / Backpack',categoryLabel:'Boat / Backpack',layerLabel:'Boat / Backpack',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.279',dataCorrectionDate:'2026-12-18'};
+  const p='https://yellowdogwatershed.org/pinnacle-falls-preserve/';
+  const p2='https://gowaterfalling.com/~gowaterf/waterfalls/pinnacle.shtml';
+  const ca=list.find(x=>x.id==='s713');
+  if(ca)Object.assign(ca,tags,{
+    name:'Pinnacle Falls Preserve — walk-in camping area',owner:'Yellow Dog Watershed Preserve',
+    subtype:'walk-in dispersed camping area',siteForm:'preserve camping area with setbacks',
+    website:p,sourceUrl:p,sourceName:'Yellow Dog Watershed Preserve rules',sourceUrls:[p,p2],
+    description:'The land steward allows camping in eligible parts of the preserve more than 300 feet from waterways, trails and parking. The pin refers to the access area; the parking lot is not an overnight site.',
+    access:'Walk in from the preserve access area. Motorized recreation is not allowed on preserve lands. Follow steward directions and current postings; rough approach and snow may affect access.',
+    amenities:'No developed campsite services.',showers:'No.',trailheads:'Pinnacle Falls trailhead access; trails are not groomed.',
+    season:'Subject to steward notices and road conditions; no winter drive-in claim.',
+    cost:'No camping fee listed; check steward rules.',costDisplay:'No camping fee listed.',costIsFree:false,costSourceName:'Yellow Dog Watershed Preserve',costSourceUrl:p,
+    exactCampsiteLocation:false,locationPrecision:'Access-area reference only; must camp beyond all buffers, never in the lot.',
+    reviewSummary:'Walk-in area camping, not a place to sleep in a vehicle or camp at the falls.',
+    verificationStatus:'verified-steward-walk-in-camping-area'
+  });
+  const c='https://www.michigan.gov/recsearch/parks/CraigLake';
+  const map='https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/craig_lake_map.pdf?rev=c1cdd59da2a34b8fb21787eac870ae14';
+  const rates='https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates';
+  const nct='https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=35';
+  const tnc='https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/wilderness-lakes-reserve/';
+  const shared={...tags,owner:'Michigan DNR',website:c,sourceUrl:c,sourceName:'Michigan DNR park camping and site coordinates',
+    showers:'No.',costIsFree:false,costSourceName:'Michigan DNR 2027 camping rates',costSourceUrl:rates,costCheckedDate:'2026-12-18',costCheckedYear:2027,
+    trailheads:'Craig Lake State Park; park and campsite access route differ by site.'};
+  const old=list.find(x=>x.id==='s1053');
+  if(old)Object.assign(old,shared,{
+    name:'Craig Lake State Park — hike-in backcountry camping',lat:46.599485,lng:-88.189898,
+    subtype:'reservable hike-in tent camping',siteForm:'park backcountry campsite system',
+    sourceUrls:[c,map,rates,nct,tnc],
+    description:'22 designated reservation-only hike-in sites across Craig Lake State Park. Hikes are about 0.2 to 6–7 miles. The two paddle-only sites are mapped separately.',
+    access:'Check in at the Van Riper campground office first. Pin is the main Craig Lake trailhead parking, not a campsite or a place to camp in a vehicle. Seasonal access roads are not maintained during snow season.',
+    amenities:'Numbered sites with fire rings; no hookups. Up to six campers per site. Follow the DNR food-storage and water-treatment rules.',
+    season:'2027 reservable season: May 20–October 14. Verify current park road conditions.',
+    cost:'$20/night (2027).',costDisplay:'DNR 2027 backcountry rate: $20/night.',costNeedsReview:false,
+    exactCampsiteLocation:false,locationPrecision:'Main trailhead access reference verified by NCTA and The Nature Conservancy, not an actual campsite.',
+    reviewSummary:'Reservation-only state park sites, not first-come state forest camping.',
+    verificationStatus:'verified-current-dnr-reservable-hike-in-camping'
+  });
+  for(const x of [
+    {n:3,lat:46+36.5815/60,lng:-(88+10.7189/60),toilet:'Composting toilet at site 5 about 300 yards away.'},
+    {n:4,lat:46+36.53/60,lng:-(88+10.6895/60),toilet:'Composting toilet at site 5 about 150 yards away.'}
+  ]){
+    const id='mi-v231279-craig-lake-paddle-in-'+x.n;
+    if(list.some(z=>z.id===id))continue;
+    list.push({...shared,id,name:'Craig Lake State Park — paddle-in site '+x.n,stateCode:'MI',stateName:'Michigan',lat:x.lat,lng:x.lng,
+      subtype:'reservable paddle-in-only tent site',siteForm:'designated paddle-in-only campsite',sourceFolder:'Craig Lake State Park backcountry',
+      sourceUrls:[c,map,rates],description:'Named DNR paddle-in-only campsite, about 1.75 miles one way from the main trailhead.',
+      access:'Reserve the numbered site through Michigan DNR and check in at Van Riper campground office. Paddle in from the Craig Lake access; no road or vehicle access to the campsite.',
+      amenities:'Rock fire ring; no restroom on site. '+x.toilet+' Treat lake water before drinking.',
+      season:'Seasonal; confirm availability and current road and water conditions with DNR.',
+      cost:'Paid backcountry reservation; check the chosen site.',costDisplay:'Paid; verify at reservation.',costNeedsReview:true,
+      exactCampsiteLocation:true,locationPrecision:'Campsite coordinate published by Michigan DNR and converted from degrees and decimal minutes.',
+      reviewSummary:'Distinct numbered paddle-only destination, not a boat ramp, trailhead, or hike-in campsite.',
+      verificationStatus:'verified-current-dnr-exact-paddle-in-campsite'});
+  }
+})();

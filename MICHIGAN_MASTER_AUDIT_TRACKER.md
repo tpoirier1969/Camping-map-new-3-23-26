@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.278 verifies the Huron River mouth camping area and fixes two Van Riper campground records; parent `131612ba16802b2b1da42783e020282716c6ad48`. **837 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** Marquette. Earlier precise U.P. leads stay open.
-**Binding NEXT geographic queue:** **Marquette → U.P. cross-county coverage and closure review**, preserving earlier precise blockers.
-**Latest integration:** Confirmed Huron dispersed camping at area level; two Van Riper paid campground loops corrected without a duplicate pin.
-**Next safe action:** Check exact mapped Van Riper group position, Craig Lake backcountry coverage and overlooked Marquette overnight options. Capture source-by-stage gaps before any county sign-off.
+**Last integrated:** v23.1.279 corrects camping access at Pinnacle Falls and Craig Lake and adds two designated paddle-only campsites; parent `30b01ba366dfa75fed0d145e791ae114cf5140d6`. **839 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** Marquette and adjacent Baraga public camping systems. Earlier precise U.P. leads stay open.
+**Binding NEXT geographic queue:** **Marquette/Baraga border → U.P. cross-county coverage and closure review**, preserving earlier precise blockers.
+**Latest integration:** Two verified Craig Lake paddle-only sites added. Pinnacle Falls is walk-in and does not allow camping at the parking lot.
+**Next safe action:** Confirm McCormick federal boundary and Van Riper group position. Assess remaining county-specific source and QA gaps.
+
+### December 18 — Marquette/Baraga: Pinnacle Falls and Craig Lake access corrections
+
+- **Pinnacle Falls s713:** [Preserve steward](https://yellowdogwatershed.org/pinnacle-falls-preserve/) permits camping more than 300 feet from waterways, trails and parking, and no motorized recreation. The old [independently documented vicinity](https://gowaterfalling.com/~gowaterf/waterfalls/pinnacle.shtml) is roughly 57 m from the map entry and is an access area, not a lawful parking-lot campsite. Reclassified the same ID from Boondocking to Boat / Backpack, retained existing access-area position, and did not draw an uncertain preserve boundary or pad. No change to nearby separately named Yellow Dog records.
+- **Craig Lake s1053:** [DNR](https://www.michigan.gov/recsearch/parks/CraigLake) confirms 22 reservation-only hike-in sites, not an FCFS state forest campground. [NCTA](https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf#page=35) and [TNC](https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/wilderness-lakes-reserve/) concur on the trailhead parking, 46.599485, −88.189898. The old marker was a highway turn near the entrance road, over 7 km from that trailhead. The new reference is not a campsite or car overnight claim. State park overlaps Baraga and Marquette; the campsite system is not two duplicate campground markers. [DNR 2027 rates](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) list $20 and May 20–October 14 for the backcountry.
+- **Craig Lake paddle-only sites 3 and 4:** [DNR](https://www.michigan.gov/recsearch/parks/CraigLake) publishes exact coordinates and describes each reserved pad separately. Converted to 46.60969167, −88.17864833 and 46.60883333, −88.17815833; approximately 103 m apart. The [park map](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsA-D/craig_lake_map.pdf?rev=c1cdd59da2a34b8fb21787eac870ae14) locates them on the same shoreline, not a second generic camping area. Both separated from hike-in coverage; no drive-in use. Two additions, two corrected records. Revert release to restore prior records. No county sign-off.
 
 ### December 18 — Marquette: Huron shoreline and Van Riper campground loops
 
@@ -560,7 +566,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Mackinac | UP | — | P | P | P | P | OPEN | Dec. 18: Round Island, Search Bay and Little Brevort audited; Bay City Lake and local roster still open. |
 | Macomb | LP | — | — | — | — | — | OPEN |  |
 | Manistee | LP | — | — | — | — | — | OPEN |  |
-| Marquette | UP | P | P | — | — | — | OPEN | Huron River and Van Riper verified; countywide stages incomplete. |
+| Marquette | UP | P | P | — | — | — | OPEN | Huron, Van Riper, Pinnacle and Craig access audited; countywide stages incomplete. |
 | Mason | LP | — | — | — | — | — | OPEN |  |
 | Mecosta | LP | P | P | P | P | — | OPEN | v23.1.128 integrated Tubbs Lake Mainland, Tubbs Lake Island, Haymarsh Lake; county directory also has 4 preexisting campgrounds. Wider private, township, and remote camping sweep NOT closed. Oct 14 continuation: partial operator-discovery and TinyFish QA; see log below. |
 | Menominee | UP | — | P | P | P | P | OPEN | Dec. 17–18: state forest areas, county parks and utility group camping; exact access and whole-county review remain. |
