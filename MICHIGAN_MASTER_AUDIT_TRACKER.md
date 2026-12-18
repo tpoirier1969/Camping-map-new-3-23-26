@@ -8,11 +8,27 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.337 adds an explicitly permitted Fox River Pathway backpack area; parent `94b7fb098cf124f8777a1af8bebcfb263b068a96`. **895 Michigan point records and 51 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **4 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.338 publishes Seney Refuge seasonal permit rules and closes Schoolcraft source review; parent `517ccae2dd0b46489af3febdffd5ba113b1a8ed1`. **895 Michigan point records and 52 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **5 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Schoolcraft → Luce → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Added two screened DNR forest uplands as one free Fox River Pathway walk-in camping guide.
-**Next safe action:** Dickinson documented-source review closed below. Continue immediately to Schoolcraft and Luce.
+**Binding NEXT geographic queue:** **Luce → Iron → remaining U.P. county matrices; Delta stays open for specific new evidence**.
+**Latest integration:** Added a clearly marked permit-only seasonal rule guide in Schoolcraft; no new general Seney camping allowed.
+**Next safe action:** Schoolcraft documented-source review closed below. Continue immediately to Luce.
+
+### December 18 — Schoolcraft documented-source county closeout
+
+Reconciled all eight townships and Manistique against the county’s [recreation inventories](https://www.schoolcraftcounty.net/media/usercontent/master%20plan.pdf#page=87), tourism/operator sources, 21 EGLE licenses, modern state and federal site lists, named boat/backpack opportunities, and county geometry. There are 41 active geographic point records (camps and guides), not necessarily 41 separate campgrounds. The section retains source, legal and access exceptions.
+
+| Geography / named systems | Action / outstanding specific exceptions |
+|---|---|
+| City of Manistique and Manistique Township, US-2/Lake Michigan, public beaches and Trout/Manistique River | Municipal Lakeshore, Campfire Shores and public/roadside access distinguished. [City recreation plan](https://cms3.revize.com/revize/manistique/5%20Year%20Rec%20Plan%202025-2029.pdf#page=29) separates Traders Point day use from the municipal campground. No inferred overnight permission at public beaches/river landings. |
+| Thompson and southern Inwood, M-149, Palms Book/Kitch-iti-Kipi, Indian Lake, Lake Michigan shore | West and South state park units, commercial Indian Lake RV, Gerometta, Elli’s, Sandy Shores and Woodstar all distinguishable across the license work above. Palms Book day-use or scenic water access does not add camps. Thunspur is a separate free general forest guide with no verified drive-in pad. |
+| Hiawatha Township, Steuben, west/north Hiawatha, Haywire Grade, Pine Marten Run and Big Island | Current forest dispersed permit list reconciled to named sites including Bass, Cookson, Crooked, East, Ewing, Ironjaw, Lake Nineteen, Leg, Minerva, Steuben, Swan and Triangle. Duplicate/mislabeled examples already reconciled, including the falsely free listing. Lake Nineteen is hike/boat/horse, not drive-in. Big Island wilderness system and its designated sites covered as an area, not an acreage-wide invitation or motor access. A trail/staging lot alone does not support an overnight pin. |
+| Seney and south across Germfask, M-28/M-77, Fox and Manistique River, east and west branches | Seney township park, Fox River state forest sites and both different Branch names distinguished; Big Cedar and Northland verified separately. All open dry forest along Fox not inferred; only two documented walk-in Fox Pathway areas mapped. Main Seney Refuge rule is no camping or sleeping in parking, with the limited hunting-season exception below. No October or general refuge authorization. |
+| Doyle/Gulliver and Mueller/Blaney Park east US-2, Merwin Creek, Milakokia, South Manistique and Mead Creek approach | Existing rustic and licensed records screened by present owner, DO NOT use boat accesses, logging tracks or cabin-only inventory as camps. Lake-name and postal-name matches are not identities. Rates updated in earlier rounds; no new free camp verified on general quiet roads east of Gulliver. |
+
+**Seney permit-only rule:** [FWS detailed current rules](https://www.fws.gov/locations/seney-national-wildlife-refuge/rules-and-policies) and [2026 map](https://www.fws.gov/sites/default/files/documents/2026-08/seney-hunt26-online.pdf#page=4) explicitly give a narrow deer-season exception west of the Driggs River, within 10 yards of permitted roads, never in Wilderness/Natural Areas, free permit and no muzzleloader camping. The 2026 dates November 13–December 1 are already over. Add one reference outline near the western Walsh Farm Road zone using [refuge-owned land](https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWSInterest_Simplified_Authoritative/FeatureServer/0/5352) and [wilderness exclusion](https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWSWilderness/FeatureServer/0/1), NOT an actual allowable footprint or campground. Red seasonal access does not establish an individual campsite. The permit agency map controls exact eligibility; no general public camping or confirmed 2027 dates. Verify renders as rules/info and non-routing.
+
+**QA / revisit:** 21/21 known licenses; 41 county-geometry map entries, plus separate Fox Pathway, Thunspur, Big Island and the new Seney seasonal reference. Neighboring federal/state grounds reviewed as part of the regional systems, not duplicated across county lines. Reopen for keeper-confirmed refuge permit dates/usable exact road section, legal new Haywire site evidence, or verified newly opened camping. No added point and no lakefront parking included.
 
 ### December 18 — Schoolcraft: Fox River Pathway walk-in camping now visible
 
@@ -1262,7 +1278,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Roscommon | LP | — | — | — | — | — | OPEN |  |
 | Saginaw | LP | — | — | — | — | — | OPEN |  |
 | Sanilac | LP | — | — | — | — | — | OPEN |  |
-| Schoolcraft | UP | — | P | P | P | P | OPEN | Dec. 18: campgrounds, Big Island wilderness, Lake Nineteen and Crooked Lake/Steuben cases; broader reconciliation remains. |
+| Schoolcraft | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.338: eight townships and the city, 21 licenses, 41 geographic records plus permitted area guides. |
 | Shiawassee | LP | — | — | — | — | — | OPEN |  |
 | St. Clair | LP | — | — | — | — | — | OPEN |  |
 | St. Joseph | LP | — | — | — | — | — | OPEN |  |

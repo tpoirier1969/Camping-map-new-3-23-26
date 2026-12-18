@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.337";
-window.CAMPING_APP_BUILD = "mi-schoolcraft-fox-river-pathway-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.337";
-window.CAMPING_DATA_BUILD = "mi-schoolcraft-fox-river-pathway-backpack";
-window.CAMPING_VERSION = "v23.1.337";
+window.CAMPING_APP_VERSION = "v23.1.338";
+window.CAMPING_APP_BUILD = "mi-schoolcraft-seney-seasonal-permit-guide";
+window.CAMPING_DATA_VERSION = "v23.1.338";
+window.CAMPING_DATA_BUILD = "mi-schoolcraft-seney-seasonal-permit-guide";
+window.CAMPING_VERSION = "v23.1.338";
 window.CAMPING_BUILD = {
-  version: "v23.1.337",
-  build: "mi-schoolcraft-fox-river-pathway-backpack",
-  dataVersion: "v23.1.337",
-  dataBuild: "mi-schoolcraft-fox-river-pathway-backpack",
+  version: "v23.1.338",
+  build: "mi-schoolcraft-seney-seasonal-permit-guide",
+  dataVersion: "v23.1.338",
+  dataBuild: "mi-schoolcraft-seney-seasonal-permit-guide",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };
