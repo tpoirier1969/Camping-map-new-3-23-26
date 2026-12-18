@@ -8,11 +8,24 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.348 adds the verified Northern Waters RV Park. **895 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **9 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.348 adds the verified Northern Waters RV Park. **895 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **10 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Gogebic → Keweenaw → Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
+**Binding NEXT geographic queue:** **Keweenaw → Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
 **Latest integration:** Northern Waters paid RV loop mapped separately from casino parking.
-**Next safe action:** Ontonagon documented-source pass closed. Continue immediately to Gogebic.
+**Next safe action:** Gogebic documented-source pass closed. Continue immediately to Keweenaw.
+
+### December 18 — Gogebic documented-source closeout
+
+Reviewed three cities, six townships and Lac Vieux Desert Reservation using the [adopted county plan](https://static1.squarespace.com/static/5f5784a77a79a6713d7c703d/t/63e16b906c8dbc7be46e2ee0/1675717568075/GoCoRecPlan2023-27_FINAL.pdf#page=45), [regional facility inventory](https://ironwoodchamber.org/wp-content/uploads/2025/08/Gogebic_Iron_County_Resource_Guide-2025_web.pdf#page=31), all eight state license labels, state and Ottawa rules, city and tribal operators, public booking sources, known-source dispersed evidence and mapped county geography.
+
+| Geography / system | Disposition |
+|---|---|
+| Ironwood city, Ironwood Township, Lake Superior and the Wisconsin border | Curry Park RV and tent reservations, Little Girl’s Point and McDonald Lake kept distinct. McDonald Lake only is a free designated tent campground; no vehicle stay at the ramp. Do not add the nearby fairgrounds as a separate campground without current transient approval. |
+| Bessemer city/township, Wakefield city/township, Black River, Erwin and western Porkies | Alpine, Stargazers, centrally reservable Eddy Park and Black River Harbor all accounted for. The federal harbor day pavilion/falls parking are not the campground. The county forest general permit rule controls despite untethered trail descriptions. Presque Isle Rustic stays distinct from East Union Bay closure and the designated state backcountry system. |
+| Marenisco / Lake Gogebic and M-64 | County park is separate from the state park and Ontonagon County's facility. DNR modern campground closed Oct. 13, 2026 through June 7, 2027; generic state tariff cannot override the dated notice. Existing Gogebic Lodge named lead is real paid camping but its exact position is not established from mixed-use imagery and the booking page. No restaurant/launch/storage substitution. |
+| Watersmeet / Lac Vieux Desert / Sylvania / Ottawa and US-2 or US-45 | Northern Waters separate paid RV loop added; no free casino lot inference. North Shore, Marion regular/group, Burned Dam, Imp, Henry, Bobcat Lake, Moosehead and Pomeroy stay separate. Sylvania developed campground, designated backcountry system and High Lake Bobcat/Crooked Lake Fisher records distinct. Former Vacationland cabin property not promoted to active camping. Golden Lake is in Iron County; FR 360 community point is in Ontonagon County. |
+
+Final geographic check: 28 stable points after one new paid RV park, and all eight state license labels matched. Campground addresses are not interchangeable across the lake or state line. Named Gogebic Lodge coordinate rescue and any future defensible free pad remain exceptions, not a claim that they were proved absent or that every road was driven.
 
 ### December 18 — Gogebic: Northern Waters tribal RV park located and added
 
@@ -1329,7 +1342,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Emmet | LP | — | — | — | — | — | OPEN |  |
 | Genesee | LP | — | — | — | — | — | OPEN |  |
 | Gladwin | LP | — | — | — | — | — | OPEN |  |
-| Gogebic | UP | — | P | P | P | P | OPEN | Dec. 18: Ottawa and state campground reconcile, Sylvania named sites and Eddy Park; further access review remains. |
+| Gogebic | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.348: 28 geographic points and eight state license rows; one mixed-use campground coordinate exception. |
 | Grand Traverse | LP | — | — | — | — | — | OPEN |  |
 | Gratiot | LP | — | — | — | — | — | OPEN |  |
 | Hillsdale | LP | — | — | — | — | — | OPEN |  |
