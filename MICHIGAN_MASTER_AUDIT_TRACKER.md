@@ -8,12 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.243 adds one County Road G-18 Uplands State / Local Areas outline. Parent `1d3eff24bc3b55578b71e1b69b9ec11c4e6247fa`, v23.1.242. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.244 adds one Cedar River East Uplands State / Local Areas outline. Parent `94da8fca461d8aa90b9dbfccf4b55cb3f259d16d`, v23.1.243. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN; Delta and Alger remain OPEN for specific new evidence.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
-**Latest integration:** One 6.56-acre upland dispersed camping guide at County Road 374/G-18. No campsite pin.
-**Latest research check:** Owned surface rights and county approach corroborated; maps do not establish parking.
-**Next safe action:** Screen a distinct Menominee corridor, not a second outline from the same G-18 approach without a distinct opportunity.
+**Latest integration:** One 12.77-acre upland dispersed camping guide east of County Road 551. No campsite pin.
+**Latest research check:** Verified uplands and public approach; the long wetland approach means no drive-in claim.
+**Next safe action:** Screen a distinct Menominee corridor, not a second outline from this approach without a distinct opportunity.
+
+### December 18 — Cedar River East Uplands
+- [DNR 33045 p. 2](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Escanaba/2026/esc045_comp_info.pdf#page=2) documents County Road 551 access and upland ridges next to extensive low ground. County-owned public-open 413311 meets state dirt roads 19360, 40421, 53441 and 38583 on active state surface. Aerial corroborates the tread, not road condition. NWI intersections on 19360 and 40421 total about 1,036 m. Present as foot-scouting area, no drive-in routing, camping pin or known parking.
+- One 12.77-acre inland component, MiFI stand 40 (20525), clipped to active state acreage, inset, subtract NWI/HCVA 100-foot buffers and road corridors. More than 2.22 km from official Cedar River North state campground location, over 1.79 km from a mapped closure; no intersecting state park. [State forest camping rules](https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest) apply. Interior guide 45.4929091, -87.3694882 is not a destination.
+- Valid distinct geometry, no change to actual campsite count or county gates. Roll back only this outline, tracker block and unified version.
 
 ### December 18 — County Road G-18 Uplands
 - [DNR 33009 p. 2](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2019/esc009_comp_info.pdf#page=2) documents a dirt access road north from G-18 and upland forest, not a campsite designation. [Michigan state forest rules](https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest) apply. County-owned public-open CR374 features 482117/219582 touch the open DNR spur 31180. All 679 m of that spur are on mapped state surface. Aerial shows the road in the corridor but no parking is claimed.
