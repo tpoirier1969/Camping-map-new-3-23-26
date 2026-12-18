@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.329 reconciles Baraga’s legacy source and adds current amenities for four rustic campgrounds; parent `c4a9a7dbbd10817325b6cf5d5284e45c85801dae`. **896 Michigan point records and 48 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **1 U.P. county signed off for the documented-source pass**.
+**Last integrated:** v23.1.330 replaces a Sturgeon River legacy point with a non-routing area guide; parent `929188396a64dd6e013d3cd71076981cf21ee5d0`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **1 U.P. county signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Baraga and Alger independent source closeout → remaining U.P. county matrices; Delta open for specific evidence**.
-**Latest integration:** One surviving Witz marker, one already-rejected unsourced bridge pin suppressed, four rustic facilities corrected; documented historic Ford campground stays a lead.
-**Next safe action:** Finish Baraga source/place-anchor matrix and suspected Sturgeon Gorge duplicate/access proof. Then Alger overnight sources.
+**Latest integration:** Converted misleading exact-looking Sturgeon boondocking pin to an actual forest camping area and verified the separately paid campground.
+**Next safe action:** Close Baraga documented-source matrix after area QA, then Alger source completion and lost-area checks.
+
+### December 18 — Baraga: Sturgeon River federal uplands are not the paid campground
+
+- Retain the existing `s887` identity as one approximately 19-acre non-routing dispersed area instead of its wetland-adjacent legacy dot at 46.5737562/−88.6635304. Legacy dot lies on [acquired Ottawa public ground 112086](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/112086), but is ~18 m from the public FR 2200 road and ~22 m from mapped wetland, not an assured camp. Current [signed MVUM feature 22400506](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22400506) identifies FR 2200 as open to passenger vehicles, not an off-road campsite. Use eligible general forest only.
+- Clipped the area to that USDA surface with dry connected access to FR 2200, up to 260 m away, outside [wilderness polygon 383](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_Wilderness_02/MapServer/0/383) with at least 30 m separation, 61/65 m wetland/stream setbacks, 28 m mapped road buffer, and not adjacent to the managed campsite (450 m campground buffer). [Wetlands](https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0), [river/streams](https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6) and [Ottawa rules](https://www.fs.usda.gov/r09/ottawa/recreation/camping-cabins) verify planning limits. Do not invent a path, pad, legal pull-off or off-road motor permission. The wilderness's independent backpacking guide remains unchanged.
+- **Paid `s889`:** the [specific official facility page](https://www.fs.usda.gov/r09/ottawa/recreation/sturgeon-river-campground) was fetched and its live fee/season panels read; it states $16 per night, nine sites, first come, after October 15 reduced service and snow-dependent access. Older third-party/USFS inventory transcriptions say no fee and a Recreation.gov wilderness overview says seven sites. Prefer the current site-specific facility page, not an older inference from the forest-wide table. Keep separate road-approved facility marker and its current $16 listing.
+- Active-point count falls by one, area count rises by one; no loss of camping opportunity, source evidence or stable area identity. No change to leads, rejections or other authorities. Revert the supplemental exclusion and outline to restore prior display.
 
 ### December 18 — Baraga legacy markers, name aliases and rustic facility details
 

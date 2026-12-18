@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.329";
-window.CAMPING_APP_BUILD = "mi-baraga-campground-duplicates-and-rustic-details";
-window.CAMPING_DATA_VERSION = "v23.1.329";
-window.CAMPING_DATA_BUILD = "mi-baraga-campground-duplicates-and-rustic-details";
-window.CAMPING_VERSION = "v23.1.329";
+window.CAMPING_APP_VERSION = "v23.1.330";
+window.CAMPING_APP_BUILD = "mi-baraga-sturgeon-river-uplands";
+window.CAMPING_DATA_VERSION = "v23.1.330";
+window.CAMPING_DATA_BUILD = "mi-baraga-sturgeon-river-uplands";
+window.CAMPING_VERSION = "v23.1.330";
 window.CAMPING_BUILD = {
-  version: "v23.1.329",
-  build: "mi-baraga-campground-duplicates-and-rustic-details",
-  dataVersion: "v23.1.329",
-  dataBuild: "mi-baraga-campground-duplicates-and-rustic-details",
+  version: "v23.1.330",
+  build: "mi-baraga-sturgeon-river-uplands",
+  dataVersion: "v23.1.330",
+  dataBuild: "mi-baraga-sturgeon-river-uplands",
   released: "2026-12-18",
-  label: "Reconcile Baraga legacy points and campground details"
+  label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -3215,3 +3215,22 @@
   const omit=new Set(["mi-v231311-witz-marina-campground","s888"]);
   window.CAMPING_STATE_DATA.MI=rows.filter(row=>!omit.has(row.id));
 })();
+
+/* v23.1.330: retain the Sturgeon campsite source and display the legacy dispersed record as an area. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const camp=rows.find(x=>x.id==='s889');
+  if(camp)Object.assign(camp,{
+    website:'https://www.fs.usda.gov/r09/ottawa/recreation/sturgeon-river-campground',sourceUrl:'https://www.fs.usda.gov/r09/ottawa/recreation/sturgeon-river-campground',sourceUrls:['https://www.fs.usda.gov/r09/ottawa/recreation/sturgeon-river-campground','https://www.fs.usda.gov/r09/ottawa/recreation/camping-cabins'],
+    sourceName:'Ottawa National Forest site-specific condition and fee page',
+    cost:'Forest Service site lists $16/night, first come, first served.',
+    costDisplay:'Specific Ottawa National Forest facility page lists $16 per night. Older indexes say free; confirm current posted charge.',
+    costSourceUrl:'https://www.fs.usda.gov/r09/ottawa/recreation/sturgeon-river-campground',costSourceName:'Official facility fee accordion',costCheckedDate:'2026-12-18',costCheckedYear:2026,costNeedsReview:false,
+    description:'Nine rustic sites per the Forest Service on FR 2200 near the river. Separate from the adjacent wilderness and the dispersed uplands north of camp.',
+    season:'Reported open, reduced service after October 15, 2026. Snow can preclude access; no plowing guarantee.',
+    access:'USFS directs from M-28 near Sidnaw along FR 2200. First come, first served; verify road conditions.',
+    amenities:'Double vault toilet and fire rings; no supplied drinking water or winter trash service indicated.'
+  });
+  window.CAMPING_STATE_DATA.MI=rows.filter(x=>x.id!=='s887');
+})();
