@@ -8,13 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.241 adds one Sturgeon Landing Uplands State / Local Areas outline. Parent `cd375cdce143c716410c27495f00531c1bb821e8`, v23.1.240. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.242 adds one Miscauna Creek Uplands State / Local Areas outline. Parent `16c788cfd382fa81fa882721a0285b3c27ad8f58`, v23.1.241. **818 actual MI campsite records**, 6 pending, 2,045 leads, 829 rejected, 0/83 counties complete.
 **Current geographic lock:** Menominee OPEN and active per Tod’s December 17 approval. Delta and Alger remain OPEN for specific new evidence; do not repeat spent searches.
 **Binding NEXT geographic queue:** **Menominee → Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. No further county gate exception was granted.
-**Latest integration:** One dispersed camping guide area of about 10 acres south of County Road 352 via Sturgeon Landing Road. No campsite pin.
+**Latest integration:** One 17.30-acre dispersed camping guide area off County Road 374 via Miscauna Creek Road. No campsite pin.
 **Latest research check:** Verified state surface, buffered mapped wetland/HCVA, public road approach and no mapped temporary closure or state forest campground in the candidate search envelope.
-**Next safe action:** Continue a distinct Menominee corridor. Do not repeat Sturgeon Landing, County Road 366, South Fox, Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
+**Next safe action:** Continue a distinct Menominee corridor. Do not repeat Miscauna Creek, Sturgeon Landing, County Road 366, South Fox, Broberg, DeTemple, Ross Creek, Z-1, Oak Hill, Pemene, or wet Hayward Lake.
 
+
+### December 18 — Miscauna Creek Uplands
+- One 17.30-acre State / Local Areas outline for guide use, not a campsite or parking location. The [DNR Compartment 33010 review](https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2020/esc010_comp_info.pdf#page=2) documents camping and state forest road access. The inaccessible eastern parcel mentioned in the review is outside the outline.
+- [DNR road inventory](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNR_ROADS/FeatureServer/0) connects county-owned public-open CR374 feature 42838 to state-owned open segments 35351, 36834, 49304, 40137 and 19731. Aerial imagery corroborates the alignment, not road condition, parking or permission on adjacent spurs.
+- MiFI stand 13 (19394) was clipped to active state surface acreage, inset, and mapped NWI wetland/HCVA and road buffers removed; the resulting outline is valid and distinct from existing records. Anchor 45.5714557, -87.7429069 is an interior reference only. Checked DNR campground, temporary-closure and park layers. No campsite count or county gate change. Roll back only this outline, tracker block and unified version.
 
 ### December 17 — Sturgeon Landing Uplands
 - One State / Local Areas guide outline (10.39 acres); no developed site, landing, roadside overnight parking, or verified rig clearance. [DNR Compartment 33031, p. 2](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Escanaba/2023/esc031_comp_info.pdf#page=2) identifies the county and state dirt-road access and wet-weather limitations. [Earlier compartment review](https://www2.dnr.state.mi.us/publications/pdfs/forestslandwater/Cmpt_Reviews/Compartment_Map_Packets/33031_comp_info.pdf#page=1) documents recreational camping use. Current [Michigan DNR state forest camping rules](https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest) govern the area.
