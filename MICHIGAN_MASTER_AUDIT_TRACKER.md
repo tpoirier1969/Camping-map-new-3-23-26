@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.271 adds East Bluff Campground and clarifies High Rock Bay; parent `d36dec92e7674b0084861b14d0d52ab793f770f0`. **834 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Keweenaw; Gogebic and Ontonagon remain open for exact source and access follow-up. Earlier counties remain OPEN.
-**Binding NEXT geographic queue:** **Keweenaw → Mackinac → Chippewa → Marquette**, with specific earlier blockers preserved.
-**Latest integration:** One paid Copper Harbor campground added; the existing community High Rock Bay pin is verified on state-forest surface outside the November acquisition.
-**Next safe action:** Verify Montreal River cluster access and surface against the November acquisition map and state parcels. Review Fort Wilkins components and other Keweenaw omissions in parallel with readily available official data, then rotate to Mackinac.
+**Last integrated:** v23.1.272 reconciles Fort Wilkins camping components and Montreal River land status; parent `278b8b503574dd67623300ce1d4e35ce685f8040`. **833 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Keweenaw and next actionable Mackinac inventory. Gogebic and Ontonagon remain open for exact source and access follow-up.
+**Binding NEXT geographic queue:** **Keweenaw → Mackinac → Chippewa → Marquette**, leaving precise earlier blockers documented.
+**Latest integration:** Three real Fort Wilkins campground components fixed and priced; Montreal River community guide now has state-forest parcel corroboration.
+**Next safe action:** Check Keweenaw’s local and TNC remaining leads for current overnight policy; rotate to Mackinac (Round Island official access/camping, then designated state/local roster).
+
+### December 18 — Keweenaw: Fort Wilkins campground identities and Montreal River state forest
+
+- [DNR Fort Wilkins operator listing](https://www.michigan.gov/recsearch/parks/fortwilkins), [park layout](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsE-H/fort_wilkins_map.pdf), aerial and [East](https://www.openstreetmap.org/way/1159180577)/[West](https://www.openstreetmap.org/way/1159178348) mapped grounds distinguish the two modern campgrounds from the group use area and private Lake Fanny Hooe Resort. Updated **s310 East** to 47.46599, −87.85858; **s1009 West** to 47.46622, −87.87218. Reclassified **s355**, the four-site State Park Group Use Area, as Rustic / Primitive at 47.46642, −87.87767, in the campground approach west of the separate boat launch. The [2027 rate table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) lists $37/$42 modern and $20 per group of six; group availability remains confirmation-specific.
+- **Wrong-pin disposition:** suppressed inherited generic state campground s311 at 47.468, −87.888, over 1 km west of even the West loop in the resort/city vicinity. Do not restore it as a fourth Fort Wilkins campground. Kept the distinct private Lake Fanny Hooe s1065 unchanged. Earlier Fort Wilkins review lead is satisfied for the three camping components; this tracker is the written disposition. Cabins are not extra campground pins.
+- Montreal River Mouth existing Boat / Backpack location: [official state surface parcel 142017](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/142017) contains the pin (about 20 m inside boundary); georeferenced [November DNR map](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsE-H/Fort_Wilkins_KeweenawPointStateLands.pdf) shows state-forest classification. [Copper Harbor’s shoreline route information](https://copperharbor.org/kayaking-canoeing/) provides only general paddle/overnight context. This does not verify an exact campsite or public vehicle approach; no new pin or position change. Revert release to restore prior records. No county sign-off.
 
 ### December 18 — Keweenaw: East Bluff Campground and High Rock Bay restrictions
 

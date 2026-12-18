@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.271";
-window.CAMPING_APP_BUILD = "mi-keweenaw-east-bluff-and-high-rock-note";
-window.CAMPING_DATA_VERSION = "v23.1.271";
-window.CAMPING_DATA_BUILD = "mi-keweenaw-east-bluff-and-high-rock-note";
-window.CAMPING_VERSION = "v23.1.271";
+window.CAMPING_APP_VERSION = "v23.1.272";
+window.CAMPING_APP_BUILD = "mi-fort-wilkins-components-and-montreal-river";
+window.CAMPING_DATA_VERSION = "v23.1.272";
+window.CAMPING_DATA_BUILD = "mi-fort-wilkins-components-and-montreal-river";
+window.CAMPING_VERSION = "v23.1.272";
 window.CAMPING_BUILD = {
-  version: "v23.1.271",
-  build: "mi-keweenaw-east-bluff-and-high-rock-note",
-  dataVersion: "v23.1.271",
-  dataBuild: "mi-keweenaw-east-bluff-and-high-rock-note",
+  version: "v23.1.272",
+  build: "mi-fort-wilkins-components-and-montreal-river",
+  dataVersion: "v23.1.272",
+  dataBuild: "mi-fort-wilkins-components-and-montreal-river",
   released: "2026-12-18",
-  label: "Map East Bluff Campground and clarify Keweenaw Point camping rules"
+  label: "Correct Fort Wilkins camping locations and Montreal River land context"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

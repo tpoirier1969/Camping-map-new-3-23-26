@@ -435,3 +435,66 @@
     verificationStatus:'community-reported-state-forest-parcel-confirmed', season:'Check current posted restrictions, weather and road access.', trailheads:'High Rock Bay forest-road corridor; not a trailhead overnight designation.', amenities:'No developed services verified; pack out all waste.', ...checked
   });
 })();
+
+/* v23.1.272: distinguish three real state park camping areas and a forest shoreline guide. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if (!Array.isArray(list)) return;
+  const park='https://www.michigan.gov/recsearch/parks/fortwilkins';
+  const map='https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsE-H/fort_wilkins_map.pdf';
+  const rates='https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates';
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.272',dataCorrectionDate:'2026-12-18'};
+  const common={website:park,sourceUrl:park,sourceName:'Michigan DNR — Fort Wilkins campground listing and map',
+    owner:'Michigan DNR — Fort Wilkins Historic State Park',
+    coordinateConfidence:'DNR campground layout matches aerial and mapped grounds.',
+    locationPrecision:'Representative campground area, not an individual numbered site.',
+    exactCampsiteLocation:false,costSourceName:'Michigan DNR’s 2027 camping schedule',
+    costSourceUrl:rates,costCheckedDate:'2026-12-18',costCheckedYear:2026,costNeedsReview:false,
+    verificationStatus:'verified-fort-wilkins-campground-component'};
+  for (const [id,name,lat,lng,way,features] of [
+    ['s310','East',47.46599,-87.85858,'1159180577','Lake Fanny Hooe observation decks near the campground.'],
+    ['s1009','West',47.46622,-87.87218,'1159178348','Boat launch and fishing pier west of the campground.']
+  ]) {
+    const row = list.find(x=>x.id===id);
+    if (!row) continue;
+    Object.assign(row, common, checked, {
+      name:'Fort Wilkins State Park — '+name+' Modern Campground',lat,lng,
+      layer:'modern',rawCategory:'Modern Campgrounds',categoryLabel:'Modern Campgrounds',layerLabel:'Modern Campgrounds',
+      subtype:'modern campground',siteForm:'designated state park campground',sourceFolder:'Michigan state park campgrounds',
+      sourceUrls:[park,map,'https://www.openstreetmap.org/way/'+way],
+      description:'Paid '+name.toLowerCase()+' state park campground on Lake Fanny Hooe, separate from the other loop, group use and the private Lake Fanny Hooe resort.',
+      access:'Drive in from US-41. Reserve the '+name+' campground and match the campsite dimensions with your rig.',
+      amenities:'Electrical campsites, modern restrooms and showers during the reservable season.',showers:'Yes, during the reservable season.',
+      trailheads:features, season:'May 15–October 14 in DNR’s 2027 schedule. Check reservations and closures for the specific loop.',
+      cost:'$37–$42 per night in the 2027 DNR schedule.',costDisplay:'DNR lists $37 for 20/30-amp campsites and $42 for 50-amp campsites in 2027. Vehicle Recreation Passport required.',
+      reviewSummary:'Paid developed overnight camping, not the historic fort office or a day-use lot.'
+    });
+  }
+  const group=list.find(x=>x.id==='s355');
+  if (group) Object.assign(group, common, checked, {
+    name:'Fort Wilkins State Park — Rustic Group Use Area',lat:47.46642,lng:-87.87767,
+    layer:'rustic',rawCategory:'Rustic / Primitive',categoryLabel:'Rustic / Primitive',layerLabel:'Rustic / Primitive',
+    subtype:'rustic group campground',siteForm:'designated group campground',sourceFolder:'Michigan state park campgrounds',
+    sourceUrls:[park,map,rates],
+    description:'Four reservable rustic group sites with room for up to 100 people in total. Separate location west of the boat access, not an RV loop.',
+    access:'Ask the state park about available group sites and eligibility before arrival. Not an individual overnight site.',
+    amenities:'Drinking water and vault toilets.', showers:'No modern restrooms in the group area.',
+    trailheads:'Separate from the boat launch and West Modern Campground.',
+    season:'Listed year-round in the 2027 schedule; confirm group availability and winter access with the park.',
+    cost:'$20 per group of six in the 2027 schedule.',costDisplay:'DNR lists $20 per group of six in 2027; confirm total group pricing with the park.',
+    reviewSummary:'Paid rustic group camping, not a municipal campground or boat launch.'
+  });
+  const proxy=list.findIndex(x=>x.id==='s311');
+  if (proxy>=0) list.splice(proxy,1);
+  const shore=list.find(x=>x.id==='mi-boondocking-montreal-river-mouth');
+  if (shore) Object.assign(shore,checked,{
+    description:'Approximate hike-in or paddle-in dispersed camping guide near the Montreal River mouth. The existing coordinate is on mapped state-forest surface; no individual pad or road approach is verified.',
+    sourceName:'Michigan DNR — 2026 Keweenaw Point map and state surface parcel; shoreline camping reports',
+    sourceUrl:'https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/142017',
+    sourceUrls:['https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsE-H/Fort_Wilkins_KeweenawPointStateLands.pdf','https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack','https://copperharbor.org/kayaking-canoeing/'],
+    access:'Hike or paddle only; verify lawful route, shoreline landing, weather and current restrictions. Do not drive to the map point.',
+    userFacingCaution:'Stay only on eligible state forest land and follow DNR registration, posting, spacing and fire rules. This is not permission to camp on every beach or at the river mouth.',
+    verificationStatus:'state-forest-surface-confirmed-approach-site-specific'
+  });
+})();
