@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.327";
-window.CAMPING_APP_BUILD = "mi-baraga-state-and-ojibwa-operator-rates";
-window.CAMPING_DATA_VERSION = "v23.1.327";
-window.CAMPING_DATA_BUILD = "mi-baraga-state-and-ojibwa-operator-rates";
-window.CAMPING_VERSION = "v23.1.327";
+window.CAMPING_APP_VERSION = "v23.1.328";
+window.CAMPING_APP_BUILD = "mi-abbaye-uplands-le-chance-creek";
+window.CAMPING_DATA_VERSION = "v23.1.328";
+window.CAMPING_DATA_BUILD = "mi-abbaye-uplands-le-chance-creek";
+window.CAMPING_VERSION = "v23.1.328";
 window.CAMPING_BUILD = {
-  version: "v23.1.327",
-  build: "mi-baraga-state-and-ojibwa-operator-rates",
-  dataVersion: "v23.1.327",
-  dataBuild: "mi-baraga-state-and-ojibwa-operator-rates",
+  version: "v23.1.328",
+  build: "mi-abbaye-uplands-le-chance-creek",
+  dataVersion: "v23.1.328",
+  dataBuild: "mi-abbaye-uplands-le-chance-creek",
   released: "2026-12-18",
-  label: "Update three Baraga campground listings and prices"
+  label: "Map Abbaye forestry uplands and Le Chance Creek camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
