@@ -190,7 +190,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MI",
     "name": "Michigan",
     "file": "data/states/MI.js",
-    "count": 830,
+    "count": 828,
     "files": [
       "data/states/MI.js",
       "data/states/MI2.js",

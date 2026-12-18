@@ -14768,6 +14768,50 @@ window.CAMPING_REJECTED = [
     "lastCheckedDate": "2026-12-10",
     "lastCheckedVersion": "v23.1.223",
     "notes": "Do not infer a permanent closure or a closure of FR 2233K or of the whole lake. Keep any separate claimed campsites unverified unless independently located and supported."
+  },
+  {
+    "id": "mi-v231256-superseded-s935",
+    "state": "MI",
+    "name": "Triangle Lake - Manistique Rapid River Dispersed",
+    "countyRegion": "Schoolcraft County",
+    "rejectedAsLayer": "Boondocking / dispersed",
+    "rejectionType": "Unproven free duplicate",
+    "currentDecision": "Retire unsupported legacy free marker; retain official booking group s1081.",
+    "relatedActiveOrPendingRecord": "s1081",
+    "sourceSummary": "The legacy directory reports no camper reviews and its point is about 31 m from the paid facility’s published booking coordinate. It establishes no separate free site. Retain the two designated campgrounds under their single existing booking-group listing.",
+    "sourceUrl": "https://www.recreation.gov/camping/campgrounds/273342",
+    "sourceUrls": [
+      "https://www.recreation.gov/camping/campgrounds/273342",
+      "https://federalcampgrounds.com/state/michigan/triangle-lake-campsites/",
+      "https://thedyrt.com/camping/michigan/east-lake-dispersed-campsite"
+    ],
+    "lastCheckedVersion": "v23.1.256",
+    "legacyRecordId": "s935",
+    "legacyLat": 46.16667858,
+    "legacyLng": -86.49723918,
+    "historicWebsite": "https://thedyrt.com/camping/michigan/east-lake-dispersed-campsite"
+  },
+  {
+    "id": "mi-v231256-superseded-s879",
+    "state": "MI",
+    "name": "Steuben Lake - Manistique Rapid River Dispersed",
+    "countyRegion": "Schoolcraft County",
+    "rejectedAsLayer": "Boondocking / dispersed",
+    "rejectionType": "Boat access mislabeled as free camping",
+    "currentDecision": "Retire unsupported legacy free marker; retain official booking group s1082.",
+    "relatedActiveOrPendingRecord": "s1082",
+    "sourceSummary": "The legacy directory mixes Crooked Lake copy with Steuben Lake labels. Its point is within about 17 m of the separately mapped northwest boat access, not either of the two designated campsites. No independent free use established.",
+    "sourceUrl": "https://www.recreation.gov/camping/campgrounds/273357",
+    "sourceUrls": [
+      "https://www.recreation.gov/camping/campgrounds/273357",
+      "https://www.howsyourriver.com/access_sites/steuben-lake",
+      "https://thedyrt.com/camping/michigan/crooked-lake-dispersed-campsite"
+    ],
+    "lastCheckedVersion": "v23.1.256",
+    "legacyRecordId": "s879",
+    "legacyLat": 46.2024167,
+    "legacyLng": -86.42781518,
+    "historicWebsite": "https://thedyrt.com/camping/michigan/crooked-lake-dispersed-campsite"
   }
 ];
 

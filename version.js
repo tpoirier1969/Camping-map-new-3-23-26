@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.255";
-window.CAMPING_APP_BUILD = "mi-schoolcraft-four-private-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.255";
-window.CAMPING_DATA_BUILD = "mi-schoolcraft-four-private-campgrounds";
-window.CAMPING_VERSION = "v23.1.255";
+window.CAMPING_APP_VERSION = "v23.1.256";
+window.CAMPING_APP_BUILD = "mi-schoolcraft-triangle-steuben-access-cleanup";
+window.CAMPING_DATA_VERSION = "v23.1.256";
+window.CAMPING_DATA_BUILD = "mi-schoolcraft-triangle-steuben-access-cleanup";
+window.CAMPING_VERSION = "v23.1.256";
 window.CAMPING_BUILD = {
-  version: "v23.1.255",
-  build: "mi-schoolcraft-four-private-campgrounds",
-  dataVersion: "v23.1.255",
-  dataBuild: "mi-schoolcraft-four-private-campgrounds",
+  version: "v23.1.256",
+  build: "mi-schoolcraft-triangle-steuben-access-cleanup",
+  dataVersion: "v23.1.256",
+  dataBuild: "mi-schoolcraft-triangle-steuben-access-cleanup",
   released: "2026-12-18",
-  label: "Add four verified Schoolcraft County campgrounds"
+  label: "Correct Triangle Lake and Steuben Lake camping and access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

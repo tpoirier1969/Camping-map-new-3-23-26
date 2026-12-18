@@ -8,12 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.255 adds four source-backed private campgrounds in Schoolcraft. Parent `d47530a002fa6c508a59f5f9c367de7a295f2031`, v23.1.254. **830 Michigan runtime rows**, 6 pending, 2,040 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** Schoolcraft access and camping-area audit underway. Dickinson and Menominee remain OPEN; Delta and Alger OPEN for specific new evidence.
-**Binding NEXT geographic queue:** **Finish remaining Dickinson and Schoolcraft checks → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; pick up outstanding Menominee evidence when available.
-**Latest integration:** Four different paid campgrounds. Existing sites, area outlines and boondocking pins unchanged.
-**Latest research check:** Operator sites and independent campground locators matched. Big Island Lake Wilderness is designated camping; still needs boundary geometry for the planned outline.
-**Next safe action:** Prioritize Schoolcraft nonmodern opportunities and the remaining Dickinson access checks. Verify newly named Jack Pine and other public leads against runtime IDs. Reopen Menominee Area 1 when campground-group geometry is found.
+**Last integrated:** v23.1.256 clarifies two designated Schoolcraft camping groups and retires two misleading free markers. Parent `dd08c3f6d75e0fa1895c66e6172e2a03c3759f86`, v23.1.255. **828 Michigan runtime rows**, 6 pending, 2,040 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Schoolcraft OPEN for nonmodern and area opportunities; Dickinson and Menominee OPEN with named access checks. Delta and Alger OPEN for specific evidence.
+**Binding NEXT geographic queue:** **Remaining Dickinson and Schoolcraft checks → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**.
+**Latest integration:** Two official campground descriptions and approaches corrected. Removed two misleading free map markers, preserving exact legacy positions in the verification ledger.
+**Next safe action:** Big Island area geometry remains a known download issue; pursue separate Schoolcraft nonmodern opportunities without repeated retries. Recheck the DNR's newly public Shingleton tracts using exact legal future access and polygons. Move on from spent lines rather than waiting.
+
+### December 18 — Schoolcraft: Triangle and Steuben booking and access
+
+- [Official Triangle Lake listing](https://www.fs.usda.gov/r09/hiawatha/recreation/triangle-lake-campsite) and [booking facility 273342](https://www.recreation.gov/camping/campgrounds/273342) distinguish the two reservable sites and their different drive-in roads (2734 and 2452); the day-use water access at Site 1 is separate. The legacy s935 [directory entry](https://thedyrt.com/camping/michigan/east-lake-dispersed-campsite) has no camper reviews and is about 31 m from the [paid group's booking-data point](https://federalcampgrounds.com/state/michigan/triangle-lake-campsites/). No evidence for a distinct free pull-off. Updated s1081 in place and moved s935 to rejected with original position and source. This is not a claim about all public land around the lake.
+- [Official Steuben Lake listing](https://www.fs.usda.gov/r09/hiawatha/recreation/steuben-lake-campsites) and [booking facility 273357](https://www.recreation.gov/camping/campgrounds/273357) distinguish two paid sites (FR 2554 and FR 2662/2662A) from the northwest boat ramp. The legacy s879 [unreviewed directory entry](https://thedyrt.com/camping/michigan/crooked-lake-dispersed-campsite) mixes Crooked Lake text with Steuben Lake coordinates, about 17 m from the [boat access locator](https://www.howsyourriver.com/access_sites/steuben-lake); no separate overnight evidence. Updated s1082 and moved s879 to rejected with original coordinates and source.
+- Both agency pages list $8 in season; booking records describe winter closures notwithstanding the more general agency page's offseason fee text. No recommendation to winter camp at these sites. No new site or county closure. Reverse only the two changed records, two legacy rows and dispositions, manifest, tracker and version.
 
 ### December 18 — Schoolcraft: four campground property guides
 
