@@ -3811,3 +3811,52 @@
   for(const row of rows)if(Object.hasOwn(facts,row.id))Object.assign(row,facts[row.id]);
   window.CAMPING_STATE_DATA.MI=rows.filter(row=>row.id!=="s78");
 })();
+
+/* v23.1.342: Deer Lake and Lake Ottawa current campground facts. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const patch={
+  "s236": {
+    "website": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/deerlake",
+    "sourceUrl": "https://www.michigan.gov/recsearch/sfcampgroundsa-m/deerlake",
+    "sourceUrls": [
+      "https://www.michigan.gov/recsearch/sfcampgroundsa-m/deerlake",
+      "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table"
+    ],
+    "sourceName": "Michigan DNR location and current campground roster",
+    "cost": "$20/night published by DNR; Recreation Passport separate.",
+    "costDisplay": "DNR roster lists $20 per night. First come, first served; register at the kiosk.",
+    "costSourceName": "Michigan DNR official campground roster",
+    "costSourceUrl": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table",
+    "costCheckedYear": 2026,
+    "costCheckedDate": "2026-12-18",
+    "costNeedsReview": false,
+    "season": "Weather dependent according to DNR; verify conditions before relying on the forest road.",
+    "access": "State directs from Amasa via Old US 141 North, Corral Road and The Grade; use campground entrance not day-use access.",
+    "description": "Twelve designated first-come rustic tent and small-trailer sites on Deer Lake. Separate from lake access/boat ramp.",
+    "amenities": "Vault toilets and hand-pump drinking water when available. No hookups or showers."
+  },
+  "s1034": {
+    "website": "https://www.fs.usda.gov/r09/ottawa/recreation/lake-ottawa-recreation-area",
+    "sourceUrl": "https://www.fs.usda.gov/r09/ottawa/recreation/lake-ottawa-recreation-area",
+    "sourceUrls": [
+      "https://www.fs.usda.gov/r09/ottawa/recreation/lake-ottawa-recreation-area",
+      "https://www.recreation.gov/camping/campgrounds/10047120"
+    ],
+    "sourceName": "Ottawa National Forest specific campground and linked official reservations",
+    "cost": "Forest Service lists $22 per night, plus separate day-use/boat fees when applicable.",
+    "costDisplay": "Posted camping $22/night. Verify next season during booking. Day use/boat launch listed at $5 per vehicle/day or $30 per season, not an overnight charge.",
+    "costSourceName": "Ottawa official facility fee panel",
+    "costSourceUrl": "https://www.fs.usda.gov/r09/ottawa/recreation/lake-ottawa-recreation-area",
+    "costCheckedYear": 2026,
+    "costCheckedDate": "2026-12-18",
+    "costNeedsReview": false,
+    "description": "32 developed non-electric Ottawa National Forest sites; campground is distinct from the day-use boat ramp and picnic facility.",
+    "season": "Last posted campground season May 22–September 30, 2026; verify 2027 reservation availability. Day-use pavilion listed closed for rehabilitation.",
+    "access": "Use posted campground access, not the lakeside day-use launch; see Forest Service’s booking link.",
+    "amenities": "Water and a dump station, flush toilets; no hookups. Do not assume the day-use pavilion has reopened."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
+})();

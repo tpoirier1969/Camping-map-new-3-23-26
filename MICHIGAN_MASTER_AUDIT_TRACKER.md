@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.341 consolidates Bewabic and corrects Pentoga Park; parent `0be008bb4a2485fc77862f66b92835b617972f50`. **894 Michigan point records and 52 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **6 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.342 adds Ponozzo Road forest uplands plus campground corrections; parent `f1bb11d59fc533c4cd03aa9abbc2f39b6fe5091b`. **894 Michigan point records and 53 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **6 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Iron → Houghton → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Corrected Bewabic’s actual campground marker and Pentoga’s official booking, removed one alias.
+**Latest integration:** New Iron non-routing dispersed guide for Ponozzo Road and verified Deer Lake/Lake Ottawa facilities.
 **Next safe action:** Luce documented-source review closed below. Continue immediately to Iron.
+
+### December 18 — Iron: Ponozzo Forest Road dispersed opportunity and paid campground details
+
+- [FR 2130 segment 22400200](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22400200) and [Ottawa dispersed rules](https://www.fs.usda.gov/r09/ottawa/recreation/camping-cabins) support two acquired federal upland components (49.04 and 21.55 acres) in Census Iron County, directly accessible on foot from the designated forest road. No currently verified vehicle pull-off or named camping pads; the independent road scout actually found no particular dispersed campsite, so only an area guide is published. Ownership source objects 61644, 64354, 64402, 30 m road buffer, 68 m mapped water/wetland and 78 m stream buffers, acquired surface inset with dry route connection; paid sites deliberately excluded. No connection inferred through neighborhood inholdings or incompatible waterside use.
+- [Deer Lake facility](https://www.michigan.gov/recsearch/sfcampgroundsa-m/deerlake) and [DNR table](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table) establish twelve first-come paid rustic sites, $20, and weather-dependent opening; distinguish location from boat parking. [Lake Ottawa](https://www.fs.usda.gov/r09/ottawa/recreation/lake-ottawa-recreation-area) posts $22 camping, 32 sites and separate day fees and 2026 dates, not an unverified 2027 tariff or site count. Preserve the verified [USFS-linked reservation hub](https://www.recreation.gov/camping/campgrounds/10047120) and distinguish listed day-use pavilion rehabilitation. Data updated in place.
+- No new campground point, lease change or ledger entry. One additional non-routing area guide containing two shapes.
 
 ### December 18 — Iron: Bewabic alias removed, retain all actual sites
 

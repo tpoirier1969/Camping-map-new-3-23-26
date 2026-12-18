@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.341";
-window.CAMPING_APP_BUILD = "mi-iron-bewabic-pentoga-official-details";
-window.CAMPING_DATA_VERSION = "v23.1.341";
-window.CAMPING_DATA_BUILD = "mi-iron-bewabic-pentoga-official-details";
-window.CAMPING_VERSION = "v23.1.341";
+window.CAMPING_APP_VERSION = "v23.1.342";
+window.CAMPING_APP_BUILD = "mi-iron-ponozzo-road-forest-uplands";
+window.CAMPING_DATA_VERSION = "v23.1.342";
+window.CAMPING_DATA_BUILD = "mi-iron-ponozzo-road-forest-uplands";
+window.CAMPING_VERSION = "v23.1.342";
 window.CAMPING_BUILD = {
-  version: "v23.1.341",
-  build: "mi-iron-bewabic-pentoga-official-details",
-  dataVersion: "v23.1.341",
-  dataBuild: "mi-iron-bewabic-pentoga-official-details",
+  version: "v23.1.342",
+  build: "mi-iron-ponozzo-road-forest-uplands",
+  dataVersion: "v23.1.342",
+  dataBuild: "mi-iron-ponozzo-road-forest-uplands",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };
