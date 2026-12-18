@@ -343,3 +343,54 @@
     exactCampsiteLocation:false, verificationStatus:'verified-municipal-campground-and-site-area', ...checked
   });
 })();
+
+/* v23.1.270: correct the two legacy Sylvania pins and distinguish Bobcat Lake. */
+(function(){
+  'use strict';
+  const list = window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if (!Array.isArray(list)) return;
+  const sylvania = 'https://www.recreation.gov/camping/campgrounds/234526';
+  const bobcat = 'https://www.recreation.gov/camping/campsites/44987';
+  const fisher1 = 'https://www.recreation.gov/camping/campsites/44845';
+  const fisher2 = 'https://www.recreation.gov/camping/campsites/44309';
+  const drive = 'https://www.fs.usda.gov/r09/ottawa/recreation/bobcat-lake-campground';
+  const backcountry = {
+    layer:'boat-backpack', subtype:'designated wilderness tent campsite', siteForm:'designated wilderness campsite',
+    rawCategory:'Boat / Backpack', categoryLabel:'Boat / Backpack', layerLabel:'Boat / Backpack',
+    owner:'U.S. Forest Service — Ottawa National Forest', sourceFolder:'Sylvania Wilderness',
+    access:'Tent camping only; no vehicles at the sites. Use the official Sylvania map for paddle/portage or any designated foot approach. Reserve the named site and follow wilderness rules.',
+    amenities:'Primitive tent site. Bring or treat water and follow Sylvania waste and fire rules.', showers:'No',
+    trailheads:'Use the official Sylvania map. The public Clark and Crooked Lake landings are not campsites.',
+    season:'Check Recreation.gov for reservable dates and the Forest Service for current winter and access conditions.',
+    cost:'$15 per night wilderness permit.', costDisplay:'$15 per night wilderness permit; check the booking page for any separate transaction fees.',
+    costSourceName:'Recreation.gov — Sylvania Wilderness', costSourceUrl:sylvania, costNeedsReview:false, costCheckedDate:'2026-12-18', costCheckedYear:2026,
+    verificationStatus:'verified-designated-wilderness-campsite'
+  };
+  const props = {
+    s117: {...backcountry, name:'Bobcat Wilderness Campsite — High Lake (Sylvania)', lat:46.23568918, lng:-89.27846369,
+      description:'One designated tent campsite on High Lake in Sylvania Wilderness, up to six people. The booking site’s group label is not a larger campground. This is not the drive-in Bobcat Lake Campground near Marenisco.',
+      website:bobcat, sourceUrl:bobcat, sourceName:'Recreation.gov — Bobcat site 44987', sourceUrls:[bobcat, sylvania],
+      locationPrecision:'Official Recreation.gov campsite coordinates for Bobcat 44987.', exactCampsiteLocation:true,
+      coordinateConfidence:'High — coordinates from the official campsite catalog.',
+      reviewSummary:'No vehicle access. Named backcountry site, not a municipal or drive-up campground.'},
+    s296: {...backcountry, name:'Fisher 1 & 2 Wilderness Campsites — Crooked Lake (Sylvania)', lat:46.21769338, lng:-89.2818288,
+      description:'Two separately bookable wilderness tent sites on Crooked Lake, Fisher 1 and Fisher 2. Both are within Sylvania; no Pictured Rocks fee or permit applies.',
+      website:sylvania, sourceUrl:sylvania, sourceName:'Recreation.gov — Fisher 1 and Fisher 2', sourceUrls:[fisher1,fisher2, sylvania],
+      locationPrecision:'Representative two-site reference placed at the official Fisher 2 coordinates, not a point for Fisher 1.', exactCampsiteLocation:false,
+      coordinateConfidence:'High — official Fisher 2 position is the reference for the neighboring pair.',
+      reviewSummary:'Pick and reserve the specific site using the source. This is not another developed campground.'},
+    s118: {description:'Developed, paid 11-site Forest Service drive-in campground on Bobcat Lake near Marenisco. Not the Bobcat wilderness tent site on High Lake.',
+      website:drive, sourceUrl:drive, sourceName:'Ottawa National Forest campground page', sourceUrls:[drive,'https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5086502'],
+      access:'Drive in on Forest Road 8500 from M-64. Check road conditions and campground status before towing.',
+      amenities:'Gravel parking spurs and vault toilets. Water and garbage services vary seasonally.', showers:'No',
+      season:'Full services are seasonal. Fall 2026 reduced services began October 15; access ends when snow prevents it or January 1, whichever comes first.',
+      cost:'$22/night when full services are provided.', costDisplay:'Full-service single sites $22/night. Check posted fee in reduced-service periods.',
+      costSourceName:'Ottawa National Forest campground page', costSourceUrl:drive, costCheckedYear:2026, costCheckedDate:'2026-12-18', costNeedsReview:false,
+      reviewSummary:'Vehicle-accessible Forest Service campground, not unrestricted dispersed camping.',
+      verificationStatus:'verified-operator-paid-drive-in-campground'}
+  };
+  for (const [id, fields] of Object.entries(props)) {
+    const row=list.find(x=>x.id===id);
+    if (row) Object.assign(row, fields, {verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.270',dataCorrectionDate:'2026-12-18'});
+  }
+})();

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.269";
-window.CAMPING_APP_BUILD = "mi-bond-falls-uppco-and-eddy-park";
-window.CAMPING_DATA_VERSION = "v23.1.269";
-window.CAMPING_DATA_BUILD = "mi-bond-falls-uppco-and-eddy-park";
-window.CAMPING_VERSION = "v23.1.269";
+window.CAMPING_APP_VERSION = "v23.1.270";
+window.CAMPING_APP_BUILD = "mi-sylvania-bobcat-and-fisher";
+window.CAMPING_DATA_VERSION = "v23.1.270";
+window.CAMPING_DATA_BUILD = "mi-sylvania-bobcat-and-fisher";
+window.CAMPING_VERSION = "v23.1.270";
 window.CAMPING_BUILD = {
-  version: "v23.1.269",
-  build: "mi-bond-falls-uppco-and-eddy-park",
-  dataVersion: "v23.1.269",
-  dataBuild: "mi-bond-falls-uppco-and-eddy-park",
+  version: "v23.1.270",
+  build: "mi-sylvania-bobcat-and-fisher",
+  dataVersion: "v23.1.270",
+  dataBuild: "mi-sylvania-bobcat-and-fisher",
   released: "2026-12-18",
-  label: "Confirm free Bond Falls camping and add Eddy Park Campground"
+  label: "Correct Sylvania Bobcat and Fisher campsite access and location"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

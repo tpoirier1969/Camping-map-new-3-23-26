@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.269 confirms Bond Falls public camping and adds Eddy Park; parent `794d5ee5377fd81ffbf43340248d17ecea51340e`. **833 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Gogebic now leads; Ontonagon remains open for exact access and roster follow-up. Earlier counties remain OPEN.
+**Last integrated:** v23.1.270 corrects Sylvania wilderness and Bobcat Lake records; parent `93c6ecef359d98fec8a611052b2921425d7af685`. **833 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Gogebic; Ontonagon remains open for exact access and roster follow-up. Earlier counties remain OPEN.
 **Binding NEXT geographic queue:** **Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with specific earlier blockers preserved.
-**Latest integration:** Bond Falls East and West updated in place and the missing Eddy Park campground mapped in Wakefield.
-**Next safe action:** Review Gogebic's unsupported Bobcat s117, preserve the separate official Bobcat Lake s118, and look for omitted lawful rustic and dispersed camping. Keep Crowned Creek community-only until road legality is established.
+**Latest integration:** Correct the two Sylvania backcountry markers and distinguish them from paid drive-in Bobcat Lake Campground.
+**Next safe action:** Check other Gogebic official campground points against active locations and direct fees, then rotate to Keweenaw. Do not add Raccoon as a duplicate broad backcountry location; already covered by the Sylvania camping system.
+
+### December 18 — Gogebic: resolve the Bobcat namesake and Fisher fee error
+
+- The former generic local “Bobcat Campground” s117 near Watersmeet matches [Bobcat 44987](https://www.recreation.gov/camping/campsites/44987), the single High Lake campsite in **Sylvania Wilderness**, not a drive-in municipal park. Stable ID now Boat / Backpack at 46.23568918, −89.27846369 from the [official site catalog](https://www.recreation.gov/api/camps/campsites/44987). The old locale point is about 68 m away; aerial and the Forest Service Sylvania map identify the lake setting. Nearby Raccoon 44637 is separate and already within the existing Sylvania area coverage. No vehicle, RV or municipal services.
+- Fisher s296 was already Boat / Backpack but showed fees for unrelated Pictured Rocks. Recreation.gov identifies [Fisher 1](https://www.recreation.gov/camping/campsites/44845) and [Fisher 2](https://www.recreation.gov/camping/campsites/44309) on Crooked Lake in Sylvania. Their federal site coordinates (46.21758436, −89.28110658 and 46.21769338, −89.28182880) corroborate the old generalized marker; keep one representative pin at Fisher 2 with links to both, not a second developed campground. The Sylvania booking source lists a $15 per night wilderness permit, not the Pictured Rocks rate.
+- [Bobcat Lake Campground s118](https://www.fs.usda.gov/r09/ottawa/recreation/bobcat-lake-campground) near Marenisco is a different current 11-site vehicle-access campground; [USFS 5086502](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5086502) matches the inherited position (unchanged). Current source confirms $22 full-services and explicitly warns of reduced services. No new pin, no blanket wilderness access, no county sign-off. Revert this release to restore prior source data if needed.
 
 ### December 18 — Ontonagon and Gogebic: Bond Falls and Sunday Lake
 
