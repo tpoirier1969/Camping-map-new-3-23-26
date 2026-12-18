@@ -205,6 +205,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.56: WI/MI/UP combined closeout cleanup adds no new area pins; applies Worker 1/2 closeout QA corrections and memory updates. MI corrections move East Lake Campsites, Swan Lake Campsites, Lake Gogebic County Park, and Little Girls Point County Park to Rustic / Primitive where Modern proof is not met; adds closeout lead/rejected memory for official GPS extraction and the bad legacy Paint River Forks coordinate."
     ],
     "notes": [
+      "v23.1.347: Verify six Gogebic area roles, municipal rates, county camping and permit rules; 894 Michigan points.",
       "v23.1.346: Add Victoria NCT walk-in area; verify Ontonagon township and county rules; 894 Michigan points.",
       "v23.1.345: Verify four Houghton County municipal campground operators and conditions; 894 Michigan points.",
       "v23.1.344: Map Houghton Marsin reserved retreat and verify two campground records; 894 Michigan points.",

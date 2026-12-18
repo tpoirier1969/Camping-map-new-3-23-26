@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.346";
-window.CAMPING_APP_BUILD = "mi-ontonagon-victoria-nct-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.346";
-window.CAMPING_DATA_BUILD = "mi-ontonagon-victoria-nct-backpack";
-window.CAMPING_VERSION = "v23.1.346";
+window.CAMPING_APP_VERSION = "v23.1.347";
+window.CAMPING_APP_BUILD = "mi-gogebic-county-campground-rules";
+window.CAMPING_DATA_VERSION = "v23.1.347";
+window.CAMPING_DATA_BUILD = "mi-gogebic-county-campground-rules";
+window.CAMPING_VERSION = "v23.1.347";
 window.CAMPING_BUILD = {
-  version: "v23.1.346",
-  build: "mi-ontonagon-victoria-nct-backpack",
-  dataVersion: "v23.1.346",
-  dataBuild: "mi-ontonagon-victoria-nct-backpack",
+  version: "v23.1.347",
+  build: "mi-gogebic-county-campground-rules",
+  dataVersion: "v23.1.347",
+  dataBuild: "mi-gogebic-county-campground-rules",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.346 adds Victoria Highlands and updates Ontonagon public campsite rules; parent `70b1af62a3c83e577cb57e21f57fce56d1468042`. **894 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **9 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.347 verifies Gogebic local rates, access and county permit rules. **894 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **9 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Gogebic → Keweenaw → Mackinac → Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** Mapped a free Victoria Highlands NCT upland area and verified three public campground rules.
+**Latest integration:** Updated six Gogebic area listings; all coordinates, points, outlines and research registers unchanged.
 **Next safe action:** Ontonagon documented-source pass closed. Continue immediately to Gogebic.
+
+### December 18 — Gogebic: 2027 municipal rates, tent-camping exception and county permit rule
+
+- [Ironwood](https://ironwoodmi.gov/curry-park-campground/) gives Curry Park online booking, $35/$40/$45 nightly by hookup, January 5 opening for reservations, and a tentative May 19 campground opening. Preserve the existing verified campground coordinates and use the current city address.
+- [Wakefield’s rate PDF](https://cityofwakefieldmi.gov/wp-content/uploads/2026/12/Campground-Rates-2027.pdf) is linked as the 2027 tariff (it retains a legacy effective-date header). Its prices are $15 walk-in rustic tent and $35/$50 RV. [Separately dated city policy](https://cityofwakefieldmi.gov/wp-content/uploads/2026/12/Campground-Policy-2027.pdf) confirms the May 21 to October 3 operating dates and February 1 reservation opening for 2027.
+- [County park announcement](https://www.gogebicforestryandparks.com/county-parks) says currently closed for season, tentative May 7 reopening, and online reservations for fee-campground nightly/monthly sites. [McDonald Lake’s site-specific rules](https://www.gogebicforestryandparks.com/mcdonald-lake-county-park) still control its four first-come no-fee tent sites. No vehicle sleeping and no new island waypoint. Little Girl’s Point and Gogebic County Park link to their actual operator pages.
+- [County forestry](https://www.gogebicforestryandparks.com/county-forest) requires a special-use permit for remote camping. The [NCT chapter guide](https://northcountrytrail.org/files/chapters/nmk/NMK-Segment-Guide-2025.pdf#page=1) speaks generally about dispersed camping ability but does not provide a county-issued exemption; do not advertise walk-up camping on county forest without the permit. Keep the county marker advisory, not directions to a campsite. Gogebic remainder: forest/operator and local-source sign-off.
 
 ### December 18 — Ontonagon documented-source closeout
 

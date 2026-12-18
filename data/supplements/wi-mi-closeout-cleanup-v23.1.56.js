@@ -4029,3 +4029,84 @@
 };
   for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
 })();
+
+/* v23.1.347: Gogebic municipal and county camping rules. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const patch={
+  "s1051": {
+    "website": "https://ironwoodmi.gov/curry-park-campground/",
+    "sourceName": "City of Ironwood 2027 rates and opening dates",
+    "sourceUrl": "https://ironwoodmi.gov/curry-park-campground/",
+    "cost": "$35–$45/night by hookup (2027).",
+    "costDisplay": "2027: 30 amp $35, 50 amp $40, full hookup $45. Online only; no walk-up or phone booking.",
+    "costSourceName": "City of Ironwood campground rates",
+    "costSourceUrl": "https://ironwoodmi.gov/curry-park-campground/",
+    "costCheckedYear": 2027,
+    "costCheckedDate": "2026-12-18",
+    "costNeedsReview": false,
+    "access": "Drive-in campsites for tents and RVs. Published address 690 W. Cloverland Dr.; online reservation only.",
+    "season": "Tentatively May 19 through October 10, 2027; registration opens January 5."
+  },
+  "mi-v231269-eddy-park-sunday-lake-campground": {
+    "sourceName": "City of Wakefield linked 2027 rates and reservation policy",
+    "sourceUrl": "https://cityofwakefieldmi.gov/wp-content/uploads/2026/12/Campground-Policy-2027.pdf",
+    "sourceUrls": [
+      "https://cityofwakefieldmi.gov/play/",
+      "https://cityofwakefieldmi.gov/wp-content/uploads/2026/12/Campground-Rates-2027.pdf",
+      "https://cityofwakefieldmi.gov/wp-content/uploads/2026/12/Campground-Policy-2027.pdf"
+    ],
+    "cost": "$15/night for rustic walk-in tents, $35 or $50/night for RV sites (2027).",
+    "costDisplay": "City’s linked 2027 policy and rate sheet: $15 walk-in tents, $35 standard RV, $50 lots 48–52.",
+    "costSourceName": "City of Wakefield linked 2027 rate sheet",
+    "costSourceUrl": "https://cityofwakefieldmi.gov/wp-content/uploads/2026/12/Campground-Rates-2027.pdf",
+    "costCheckedYear": 2027,
+    "costCheckedDate": "2026-12-18",
+    "costNeedsReview": false,
+    "season": "May 21 through October 3, 2027. Daily, weekly and monthly bookings open February 1, 2027 at 8 a.m. Central.",
+    "access": "Use the city’s online reservation link. RV loops are drive-in; the separate rustic tent option is walk-in."
+  },
+  "s497": {
+    "website": "https://www.gogebicforestryandparks.com/lakegogebic",
+    "sourceUrl": "https://www.gogebicforestryandparks.com/county-parks",
+    "sourceUrls": [
+      "https://www.gogebicforestryandparks.com/lakegogebic",
+      "https://www.gogebicforestryandparks.com/county-parks"
+    ],
+    "access": "Drive-in designated campground; reserve online before occupying a site. Separate from Ontonagon County Park and Lake Gogebic State Park.",
+    "season": "County parks are currently seasonal-closed. County posts tentative May 7, 2027 opening, with nightly/monthly reservations opening the second Monday of January at 8:30 a.m. Central. Check current 2027 campground dates and rates."
+  },
+  "s545": {
+    "website": "https://www.gogebicforestryandparks.com/littlegirlspoint",
+    "sourceUrl": "https://www.gogebicforestryandparks.com/county-parks",
+    "sourceUrls": [
+      "https://www.gogebicforestryandparks.com/littlegirlspoint",
+      "https://www.gogebicforestryandparks.com/county-parks"
+    ],
+    "access": "Designated campsites on Lake Road, not beach or day-use parking. Reserve online before occupying a site; cell service can be unreliable.",
+    "season": "County parks are currently seasonal-closed. County posts tentative May 7, 2027 opening. Check the individual park page for dates and rates."
+  },
+  "mi-gogebic-county-forest-remote-camping-permit-rule-area-v23115": {
+    "website": "https://www.gogebicforestryandparks.com/county-forest",
+    "sourceName": "Gogebic County Forestry land-manager rules",
+    "sourceUrl": "https://www.gogebicforestryandparks.com/county-forest",
+    "sourceUrls": [
+      "https://www.gogebicforestryandparks.com/county-forest",
+      "https://northcountrytrail.org/files/chapters/nmk/NMK-Segment-Guide-2025.pdf#page=1"
+    ],
+    "access": "Obtain the special-use permit from county forestry before remote camping. Under general trail guidance alone, do not assume an exception to the county permit rule. Marker does not show a campsite, parking or a route.",
+    "verificationStatus": "verified-current-county-remote-camping-permit",
+    "verificationDate": "2026-12-18"
+  },
+  "mi-v231116-mcdonald-lake-county-park-rustic-sites": {
+    "season": "Currently seasonal-closed; county parks tentatively open May 7, 2027. At most seven nights per 30 days during the county-defined operating season.",
+    "sourceUrls": [
+      "https://www.gogebicforestryandparks.com/mcdonald-lake-county-park",
+      "https://www.gogebicforestryandparks.com/county-parks"
+    ],
+    "access": "Free first-come tent camping under this park’s specific rules, not vehicle overnighting. Shoreline sites and the island differ; the marker is the campground area, not the dam, parking lot or a pad."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
+})();
