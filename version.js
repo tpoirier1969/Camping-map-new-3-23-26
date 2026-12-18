@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.361";
-window.CAMPING_APP_BUILD = "wi-forest-rat-river-bridge";
-window.CAMPING_DATA_VERSION = "v23.1.361";
-window.CAMPING_DATA_BUILD = "wi-forest-rat-river-bridge";
-window.CAMPING_VERSION = "v23.1.361";
+window.CAMPING_APP_VERSION = "v23.1.362";
+window.CAMPING_APP_BUILD = "wi-oconto-old32-mccaslin";
+window.CAMPING_DATA_VERSION = "v23.1.362";
+window.CAMPING_DATA_BUILD = "wi-oconto-old32-mccaslin";
+window.CAMPING_VERSION = "v23.1.362";
 window.CAMPING_BUILD = {
-  version: "v23.1.361",
-  build: "wi-forest-rat-river-bridge",
-  dataVersion: "v23.1.361",
-  dataBuild: "wi-forest-rat-river-bridge",
+  version: "v23.1.362",
+  build: "wi-oconto-old32-mccaslin",
+  dataVersion: "v23.1.362",
+  dataBuild: "wi-oconto-old32-mccaslin",
   released: "2026-12-18",
-  label: "Correct the Rat River Bridge camping area and access warning"
+  label: "Clarify the Old 32 / McCaslin Brook camping area and fee"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
