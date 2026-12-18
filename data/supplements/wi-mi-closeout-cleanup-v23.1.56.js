@@ -1107,3 +1107,37 @@
     verificationStatus:'verified-current-operator-rates-and-winter-services'
   });
 })();
+
+/* v23.1.286: reconcile Pictured Rocks backcountry permit and approach details. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const fee='https://www.nps.gov/piro/planyourvisit/fees.htm';
+  const back='https://www.nps.gov/piro/planyourvisit/backcountry.htm';
+  const plan='https://www.nps.gov/piro/planyourvisit/upload/Backcountry_Travel_Planner_2026_508.pdf#page=23';
+  const book='https://www.recreation.gov/camping/campgrounds/256367';
+  const winter='https://www.nps.gov/piro/planyourvisit/winter-road-closures.htm';
+  const paddling=new Set(['mi-v231116-pictured-rocks-mosquito-river','mi-v231116-pictured-rocks-chapel-beach','mi-v231116-pictured-rocks-beaver-creek','mi-v231116-pictured-rocks-sevenmile']);
+  const markedNoSuperior=new Set(['s198','mi-v231116-pictured-rocks-potato-patch','mi-v231181-alger-cliffs-group','mi-v231181-alger-coves-group',
+    'mi-v231116-pictured-rocks-lowney-creek-beaver-lake','mi-v231182-alger-lowney-creek-group','mi-v231116-pictured-rocks-trappers-lake',
+    'mi-v231181-alger-trappers-lake-group','mi-v231116-pictured-rocks-masse-homestead','mi-v231181-alger-masse-homestead-group']);
+  for(const r of list){
+    if(!(r.id==='s198'||r.id==='mi-pictured-rocks-backcountry-camping-system-v23115'||r.id==='mi-v231155-alger-pictured-rocks-grand-sable-lake-boat-in'||
+         r.id.startsWith('mi-v231116-pictured-rocks-')||(/^mi-v23118[012]-alger-/.test(r.id)&&r.name.startsWith('Pictured Rocks')&&r.name.includes('Group'))))continue;
+    const ref=r.id==='mi-pictured-rocks-backcountry-camping-system-v23115';
+    const gs=r.id==='mi-v231155-alger-pictured-rocks-grand-sable-lake-boat-in';
+    const hints=ref?' This system reference is not a campsite.':gs?' Boat in via Grand Sable Lake only, not Lake Superior.':
+       paddling.has(r.id)?' The NPS paddling planner identifies this camping area from Lake Superior; verify the exact landing, current access and water conditions.':
+       markedNoSuperior.has(r.id)?' Do not use a Lake Superior landing to reach this site.':'';
+    Object.assign(r,{
+      cost:'$15 reservation fee plus $5 per person per night.',
+      costDisplay:'NPS published backcountry rate: $15 per reservation plus $5 per person per night. The park entrance pass is separate.',
+      costSourceName:'National Park Service backcountry camping fees',costSourceUrl:fee,costNeedsReview:false,costCheckedYear:2026,costCheckedDate:'2026-12-18',costIsFree:false,
+      access:(r.access||'Use the official backcountry camping map and the route shown on your reservation.')+hints,
+      season:'Permitted backcountry camping is available year-round by reservation. Check the particular site, winter road restrictions, approach and current NPS alerts before travel.',
+      sourceUrls:[...new Set([...(r.sourceUrls||[]),r.sourceUrl,back,fee,plan,book,winter].filter(Boolean))],
+      verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.286',dataCorrectionDate:'2026-12-18'
+    });
+  }
+})();

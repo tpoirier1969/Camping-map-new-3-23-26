@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.285 refreshes three mainland Keweenaw private campground records; parent `fe4b9915ce686da3b42df1cadbd7d0b17d5e00cf`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. county and source-system closure review; no Lower Peninsula.
-**Binding NEXT geographic queue:** **U.P. unresolved authorities and practical access checks, focusing on named leads rather than repeated broad searches**.
-**Latest integration:** Verified winter-service and fee differences at Wilderness Resort, Trails End and Fanny Hooe.
-**Next safe action:** Reconcile Keweenaw mainland local ordinances and area boundaries, Alger precise pending access and remaining Menominee source gaps. Preserve no-camping and unverified conditions; don't claim sign-off from good campsite coverage alone.
+**Last integrated:** v23.1.286 reconciles the official Pictured Rocks backcountry system; parent `baec1fbb612c5db1312ed9dd82ed46432b126624`. **844 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. final county-by-county proof and unresolved cases only.
+**Binding NEXT geographic queue:** **Alger and Menominee reconciliation gates → other named U.P. open gaps**.
+**Latest integration:** Validated the official 13 named Pictured Rocks backcountry campgrounds, eight group sites and the one separate paddle-only site. Corrected booking and operating details without new pins.
+**Next safe action:** Test released layer/popup behavior and record named blocker dispositions. Reopen Tyoga only with a signed footprint/authority or documented amendment, not another general source search.
+
+### December 18 — Alger: Pictured Rocks complete named NPS backcountry roster
+
+- [NPS backcountry list](https://www.nps.gov/piro/planyourvisit/backcountry.htm), [official planner](https://www.nps.gov/piro/planyourvisit/upload/Backcountry_Travel_Planner_2026_508.pdf) and [fees](https://www.nps.gov/piro/planyourvisit/fees.htm) corroborate 13 named individual camping areas, eight named group locations, and the separately discussed Grand Sable Lake boat-in-only site. All are represented by stable map IDs; a separate broad system guide is not another campsite. Pictured Rocks additionally has three drive-in campground records; Hurricane River's upper/lower loops are documented in one named facility. Those drive-in records are unchanged.
+- Updated 23 existing Boat / Backpack records including the system guide, with $15 reservation plus $5 per person/night and park entry separate; legal backcountry camping is permitted year-round only on a reservation with site and route restrictions. Four places commonly identifiable from Lake Superior for paddlers are distinguished from sites the NPS excludes from Lake Superior access; the separate Grand Sable Lake access stays inland-boat-only. No beach camping, parking-lot camping, Highway H-58 winter approach, campsite relocation, or group capacity change. Revert the release to undo metadata only. Closed this NPS source matrix subsection, not all of Alger.
+- Isle Royale off-trail camping has [an official zone map](https://www.nps.gov/isro/planyourvisit/upload/ISRO_Web_Accessible_Backcountry_Camping_Zones.pdf) and [permit instructions](https://www.nps.gov/isro/planyourvisit/off-trail-camping.htm): zones must be assigned and unclosed, with site-distance and sightline limits. No GIS-quality current geometry or definitive 2027 zone/closure list validated here. Do not show the whole park as campable, count 46 pads, or repeat the 36 campground pins. An appropriate rules/area representation must point at current NPS eligibility.
 
 ### December 18 — Keweenaw: mainland operator type and seasonal comparison
 
