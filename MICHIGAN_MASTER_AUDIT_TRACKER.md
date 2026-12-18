@@ -8,11 +8,27 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.330 replaces a Sturgeon River legacy point with a non-routing area guide; parent `929188396a64dd6e013d3cd71076981cf21ee5d0`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **1 U.P. county signed off for the documented-source pass**.
+**Last integrated:** v23.1.330 replaces a Sturgeon River legacy point with a non-routing area guide; parent `929188396a64dd6e013d3cd71076981cf21ee5d0`. **895 Michigan point records and 49 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, **2 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
-**Binding NEXT geographic queue:** **Baraga and Alger independent source closeout → remaining U.P. county matrices; Delta open for specific evidence**.
+**Binding NEXT geographic queue:** **Alger independent source closeout → remaining U.P. county matrices; Delta open for specific evidence**.
 **Latest integration:** Converted misleading exact-looking Sturgeon boondocking pin to an actual forest camping area and verified the separately paid campground.
-**Next safe action:** Close Baraga documented-source matrix after area QA, then Alger source completion and lost-area checks.
+**Next safe action:** Baraga documented-source matrix closed below. Begin Alger source completion and lost-area checks.
+
+### December 18 — Baraga documented-source county closeout
+
+Reviewed all five townships, the Baraga and L’Anse villages, named communities from Pelkie and Zeba to Alberta, Nestoria and Three Lakes, and all eight licenses in the December EGLE roster above. Cross-checked the [39 county recreation sites](https://keweenawbay.org/wp-content/uploads/BaragaRecPlan2023-27.pdf#page=11) against the detailed owner pages, track and parcel sources in the preceding batches, and live map data. Prioritize public free areas and place permitted camping on an area when a specific campsite is not established. The license roster was only one check, not the definition of camping.
+
+| Travel corridor / authority | Disposition |
+|---|---|
+| Baraga Village and Township/Pelkie, US-41, M-38, Keweenaw Bay and tribal enterprise | Baraga State Park, Sand Point Ojibwa and casino RV operations separately matched to current owner/reservation terms. [Township 2025 plan](https://baragatownship.org/PDF/Master-Plan.pdf#page=29) lists Capul facilities but not an independent camp. County marina, parks, school and trail entries lack overnight authority. [UPPCO](https://www.uppco.com/news-releases/discover-uppcos-hidden-gems-three-free-waterfront-campgrounds/) confirms free Prickett campground already served by the Houghton/Laird pin; do not move it to a reservoir centroid or duplicate it. |
+| L’Anse Village/Township, Zeba, Pequaming, Aura and Point Abbaye | Operator-confirmed [township developed campground](https://www.lansetownship.org/lanse-township-park-and-campground/), county’s informal foot camping, Finlander Bay and Camp Ground Road represented. [KLT reservable listings](https://keweenawlandtrust.org/reservable-properties) distinguish the Point of View cabin from tent camping; do not create sites at the cabin, Koski Woods, Koski Shores, Field Station, the day-use bathing areas or boat launches. Former Ford campground stays a lead, no verified active operator offering. |
+| Arvon/Skanee, Huron Bay, Huron River and lake shore, CR 510/Skanee–Erick approaches | Verified Witz and DNR Big Eric’s separately; keep Lightfoot’s owner-designated reserved tent area, not a vehicle campsite. DNR confirms dispersed use at the river mouth, not beach-driving or every private access. Arvon Township Park advertises day facilities and a public launch, not camping. Offshore Huron Refuge belongs to Marquette County; [FWS](https://www.fws.gov/locations/huron-national-wildlife-refuge/rules-and-policies) forbids camping and restricts land access to day use on Lighthouse Island only. |
+| Covington/Watton, south US-141 and US-41, M-28, Plains Road and Ottawa west | Big Lake/King Lake designated DNR sites, Ottawa’s Sturgeon campground and wilderness, new FR 2200 upland outline and Oren Krumm shelter distinct. A bridge, paddling access, wildlife management area or the Baraga Plains ORV trail does not establish camping. [County’s separate Sturgeon River Recreation Area plan](https://keweenawbay.org/wp-content/uploads/BaragaRecPlan2023-27.pdf#page=13) proposes a new campground; December sources confirm no actual public campsite opening yet. Do not confuse this future site with the existing national forest campground. |
+| Spurr/Three Lakes/Nestoria, Alberta, eastern US-41/M-28 and North Country Trail | Beaufort, Michigamme Beach and Craig Lake verified; the Craig Lake guide and its two verified paddle sites deliberately coexist. McCormick Wilderness spans county lines and permits hiking backcountry camping. Matt & Luke Manger-Lynch shelter verified; Canyon Falls rest area/private approach and uncertain Segment 55 do not establish an independent overnight stop. No distinct public equestrian or youth campground was verified. |
+
+**Runtime/coordinate QA:** 20 active point records inside Census county geometry: `s47`, `s63`, `s86`, `s88`, `s1053`, `s465`, `s1061`, `s606`, `s658`, `s1062`, `s727`, `s889`, `s1018`, Finlander, two Craig Lake paddle-ins, two NCT shelters, and the Sturgeon Gorge and McCormick wilderness guides. This is not 20 distinct campgrounds. Three separable Baraga outlines: Lightfoot Bay, Camp Ground Road and FR 2200. Huron mouth shoreline eligibility is independently covered by `s621` even where its legacy coastal point falls outside land-polygon geometry. All eight license records have an active match (Witz uses retained `s1018`). No record release for the matrix itself.
+
+**Reopen only for specific evidence:** final Point Abbaye formal opening details; county Sturgeon River Recreation Area campground opening; public RV availability at old Ford Pequaming; eligible dry overnight land and permission for Baraga Plains Segment 55; exact public approach/posted motor limits at the Huron mouth. Distinguish documented-source closeout from a guarantee about current field conditions.
 
 ### December 18 — Baraga: Sturgeon River federal uplands are not the paid campground
 
@@ -1120,7 +1136,7 @@ Every county must have all of the following before its closure changes to `COMPL
 | Alpena | LP | — | — | — | — | — | OPEN |  |
 | Antrim | LP | — | — | — | — | — | OPEN |  |
 | Arenac | LP | — | — | — | — | — | OPEN |  |
-| Baraga | UP | — | P | P | P | P | OPEN | Dec. 18: Finlander Bay and Point Abbaye integrated; Huron shore and resort/access follow-up open. |
+| Baraga | UP | Tool intentionally not used | Complete | Complete | Complete | Complete | DONE (documented sources) | Dec. 18 v23.1.330, 20 active point records and three separate local outlines; project candidates remain in the closeout exceptions. |
 | Barry | LP | — | — | — | — | — | OPEN |  |
 | Bay | LP | — | — | — | — | — | OPEN |  |
 | Benzie | LP | — | — | — | — | — | OPEN |  |
