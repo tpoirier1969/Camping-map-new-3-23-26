@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.317";
-window.CAMPING_APP_BUILD = "mi-luce-schoolcraft-license-omissions";
-window.CAMPING_DATA_VERSION = "v23.1.317";
-window.CAMPING_DATA_BUILD = "mi-luce-schoolcraft-license-omissions";
-window.CAMPING_VERSION = "v23.1.317";
+window.CAMPING_APP_VERSION = "v23.1.318";
+window.CAMPING_APP_BUILD = "mi-up-campground-license-finish";
+window.CAMPING_DATA_VERSION = "v23.1.318";
+window.CAMPING_DATA_BUILD = "mi-up-campground-license-finish";
+window.CAMPING_VERSION = "v23.1.318";
 window.CAMPING_BUILD = {
-  version: "v23.1.317",
-  build: "mi-luce-schoolcraft-license-omissions",
-  dataVersion: "v23.1.317",
-  dataBuild: "mi-luce-schoolcraft-license-omissions",
+  version: "v23.1.318",
+  build: "mi-up-campground-license-finish",
+  dataVersion: "v23.1.318",
+  dataBuild: "mi-up-campground-license-finish",
   released: "2026-12-18",
-  label: "Map Luce and Schoolcraft licensed camping omissions"
+  label: "Finish all 15 U.P. campground license crosswalks"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

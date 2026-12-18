@@ -8,11 +8,67 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.317 resolves remaining Luce license omissions, adds two Schoolcraft campgrounds; parent `1969046cff3831f1a61c9971e54214597f14899e`. **890 Michigan point records and 40 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.318 completes all **217 EGLE licenses across 15 U.P. counties**, adds six paid campgrounds in Schoolcraft and Marquette; parent `a00c94ff803424d08c4eb1695f1853c737e1dac9`. **896 Michigan point records and 40 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Luce’s two withheld licenses now mapped (Big Lake campground and an accurately scoped museum camping guide); Schoolcraft gained Jack Pine Lodge and Woodstar Beach. No alias to similarly named places.
-**Next safe action:** Finish Schoolcraft’s three remaining paid camping cluster locations and verify Marquette license exceptions; return to real dispersed sources after completing the bounded license matrix.
+**Latest integration:** Finish source-wide license disposition, including visitor-rights and exact-location exceptions. Not a county or public camping closure; licensing does not cover many dispersed opportunities.
+**Next safe action:** Return to the source/route closeout order: Iron reservoir designated paid camping and free water/forest-area checks, Sturgeon Landing confirmation, then county-by-county named access, seasonal and visual QA. Continue Delta only with new concrete lead.
+
+### December 18 — completed EGLE U.P. license matrix (217 source rows)
+
+**Schoolcraft:** 21/21 license rows matched, with three newly mapped Indian Lake visitor grounds this batch. **Marquette:** 20/23 rows matched, including three new facility pins; three rows retained as restriction/location exceptions. 217 is the EGLE roster record count, not the number of verified camping properties, available pads, sites without fees, or completed geographic audits.
+
+| Schoolcraft EGLE | Name | Disposition |
+|---|---|---|
+| 2178 | Geromettas Resort | mi-v231318-schoolcraft-geromettas-indian-lake |
+| 2179 | Indian Lake RV Resort | mi-v231255-schoolcraft-indian-lake-rv-resort |
+| 2180 | Jackpine Lodge | mi-v231317-schoolcraft-jack-pine-lodge |
+| 2181 | Woodstar | mi-v231317-schoolcraft-woodstar-beach |
+| 2182 | Northland Outfitters | mi-v231255-schoolcraft-northland-outfitters |
+| 2183 | Campfire Shores | mi-v231255-schoolcraft-campfire-shores |
+| 2184 | Sandy Shores | mi-v231318-schoolcraft-sandy-shores-indian-lake (not Mears) |
+| 2185 | Seney Township | s825 |
+| 2186 | Big Cedar | mi-v231255-schoolcraft-big-cedar |
+| 2187 | Manistique Campground | s584 Manistique Lakeshore |
+| 2188 | Merwin Creek | s604 |
+| 2189 | Elli’s Days | mi-v231318-schoolcraft-ellis-lazy-days |
+| 2351 | Indian Lake State Park | s420 South modern |
+| 2352 | Indian Lake West | s421 West Shore |
+| 2358 | Cusino Lake | s230 |
+| 2359 | East Branch Fox River | s265 |
+| 2361 | Fox River | s315 |
+| 2363 | North Gemini Lake | s643 |
+| 2364 | Ross Lake | s791 |
+| 2365 | South Gemini Lake | s858 |
+| 2495 | Mead Creek | s594 |
+
+| Marquette EGLE | Name | Disposition |
+|---|---|---|
+| 1763 | AMVETS Post 122 | Licensed campground at Lake Unky supports veterans programs; no general public transient offer found. Do not add a public campsite pin. |
+| 1764 | Boney Falls | mi-v231280-boney-falls-campground |
+| 1765 | Country Village | mi-v231318-marquette-country-village |
+| 1766 | Marquette Tourist Park | s922 |
+| 1767 | Farquar/Metsa | s289 |
+| 1768 | Forestville | s306 |
+| 1769 | Gitche Gumee RV Park | s335; not Keweenaw’s Bible Camp |
+| 1772 | Marquette County Fairgrounds | [Fair camping](https://www.marquettecountyfair.org/fair-camping-exhibit-registration) only for livestock/equine exhibitors; other event camping is conditional. Existing not-general-public disposition kept. |
+| 1773 | Michigamme Shores | s607 |
+| 1775 | Northern Lights | mi-v231315-marquette-northern-lights-republic |
+| 1776 | Perkins Park | s687 |
+| 1777 | Rippling River | s774; not Raging River |
+| 1778 | Chocolay River | s191 |
+| 2325 | Van Riper | s959 modern and s960 rustic under one EGLE license |
+| 2455 | Anderson Lake West | s16 |
+| 2456 | Bass Lake | s50 (Marquette) |
+| 2457 | Little Lake | s546; not Charley’s |
+| 2460 | Ski-Kwe Zaag’igan | mi-v231127-dnr-sfcg650 |
+| 3024 | Kona Hills | mi-private-kona-hills-campground |
+| 3033 | Brasswire | mi-brasswire-campground |
+| 3047 | Raging River | mi-v231318-marquette-raging-river |
+| 3065 | Black River Homestead | [Paid prepared glamping](https://blackriverhomestead.com/) only; booking withholds property position until confirmation. Not a public DIY tent/RV campground and no invented/unpublished location. |
+| 3078 | Charlies RV Resort Campground | mi-v231318-marquette-charleys-little-lake, matched current public host spelling “Charley’s,” address and locality. |
+
+The Raging River and Charley’s points represent the respective reservation/check-in vicinity, and the operators give current approach instructions. Charley’s published all-year lodging is not proof of winter RV stays. Country Village was verified as a campground separate from the shopping strip, with corroborated 2027 group camping. Elli’s and Sandy Shores are not state parks or synonyms for each other. All six additions are paid.
 
 ### December 18 — Luce roster and two Schoolcraft omissions
 
