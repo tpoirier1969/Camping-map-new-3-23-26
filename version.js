@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.360";
-window.CAMPING_APP_BUILD = "wi-forest-robinson-lake-community";
-window.CAMPING_DATA_VERSION = "v23.1.360";
-window.CAMPING_DATA_BUILD = "wi-forest-robinson-lake-community";
-window.CAMPING_VERSION = "v23.1.360";
+window.CAMPING_APP_VERSION = "v23.1.361";
+window.CAMPING_APP_BUILD = "wi-forest-rat-river-bridge";
+window.CAMPING_DATA_VERSION = "v23.1.361";
+window.CAMPING_DATA_BUILD = "wi-forest-rat-river-bridge";
+window.CAMPING_VERSION = "v23.1.361";
 window.CAMPING_BUILD = {
-  version: "v23.1.360",
-  build: "wi-forest-robinson-lake-community",
-  dataVersion: "v23.1.360",
-  dataBuild: "wi-forest-robinson-lake-community",
+  version: "v23.1.361",
+  build: "wi-forest-rat-river-bridge",
+  dataVersion: "v23.1.361",
+  dataBuild: "wi-forest-rat-river-bridge",
   released: "2026-12-18",
-  label: "Restore Robinson Lake as a community-reported boondocking area"
+  label: "Correct the Rat River Bridge camping area and access warning"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

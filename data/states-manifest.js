@@ -639,7 +639,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-seven-worker-reconciliation-v23.1.124.js",
       "data/supplements/wi-oconto-fanny-lake-v23.1.358.js",
       "data/supplements/wi-forest-himley-lake-v23.1.359.js",
-      "data/supplements/wi-forest-robinson-lake-v23.1.360.js"
+      "data/supplements/wi-forest-robinson-lake-v23.1.360.js",
+      "data/supplements/wi-forest-rat-river-bridge-v23.1.361.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -650,7 +651,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.124: Reconciles four Wisconsin blank-spot workers and three technical GIS/component workers. Adds Van Loon canoe camp and two Wood County Wildlife Area seasonal primitive areas; corrects county-forest layers/statuses; adds and enriches official area outlines; and reconciles all named leads and rejected traps without creating arbitrary forest, landing, parking or road-center pins.",
       "v23.1.358: Wisconsin pass begins in Oconto County; promotes the five Fanny Lake walk-in campsites as one non-routing Boat / Backpack group. No new drive-in site or exact pad coordinates.",
       "v23.1.359: Adds the verified fee-bearing Himley Lake camping area in Forest County as a single non-routing rustic reference; confirms FR 2860 approach, retains the exact-component lead, and leaves the separate launch rejected as a campsite.",
-      "v23.1.360: Restores the existing Robinson Lake group to Community Reported Boondocking / Dispersed on three camper accounts, federal parcel and approach checks; no new pins or routing to a pad."
+      "v23.1.360: Restores the existing Robinson Lake group to Community Reported Boondocking / Dispersed on three camper accounts, federal parcel and approach checks; no new pins or routing to a pad.",
+      "v23.1.361: Reconciles the existing Rat River bridge area with USFS site 56819 in Forest County; removes routing because the spur is motor-closed and parking unverified. No new pin."
     ]
   },
   "WY": {

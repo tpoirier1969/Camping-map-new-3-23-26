@@ -1,0 +1,67 @@
+// Reconcile the existing Rat River reference; do not create another pin or route.
+(function () {
+  'use strict';
+  const wi = window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.WI;
+  const record = Array.isArray(wi) && wi.find(site => site.id === "wi-cnf-rat-river-fr2141-v2318");
+  if (!record) return;
+  Object.assign(record, {
+    "name": "Rat River Bridge Dispersed Camping Area",
+    "lat": 45.4797306,
+    "lng": -88.4447286,
+    "county": "Forest",
+    "nearestTown": "Wabeno area",
+    "nearestRoadOrAccess": "FR 2141 / Rat River bridge area; no verified final approach",
+    "subtype": "official dispersed camping area",
+    "rawCategory": "USFS camping area",
+    "markerType": "system",
+    "siteGeometryType": "Non-routing official camping area reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "legalityStatus": "USFS-listed camping area",
+    "verificationStatus": "verified-v231361-usfs-area-and-county",
+    "qualityGate": "official camping-area coordinate without vehicle or pad precision",
+    "confidence": "High",
+    "confidenceReason": "Agency record verifies the camp area and fee status; parking and final access have not been verified.",
+    "website": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5112806",
+    "sourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5112806",
+    "sourceName": "USDA Forest Service recreation and road inventories; U.S. Census Bureau TIGERweb",
+    "sourceSummary": "USFS INFRA site 56819 is listed open, fee not charged; nearby FR 2141CB is closed to motor vehicles; TIGERweb identifies Forest County.",
+    "coordinateSource": "USFS recreation inventory site 56819 (camping area, not access or pad)",
+    "coordinateSourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5112806",
+    "cost": "No fee listed by the Forest Service; obey current postings.",
+    "costDisplay": "No fee listed by the Forest Service.",
+    "showers": "Not verified",
+    "electric": "Not verified",
+    "water": "Not verified",
+    "toilets": "Not verified",
+    "amenities": "No amenities confirmed.",
+    "season": "No site season stated in current inventory. See postings, alerts and road conditions.",
+    "access": "FR 2141 is the road through the bridge area. The nearby FR 2141CB spur is closed to motor vehicles. Legal parking and the final approach to the camping area have not been verified.",
+    "warnings": "No campsite driving directions. Do not drive FR 2141CB or park on the bridge or in the roadway.",
+    "knownRestrictions": "Do not drive the FR 2141CB spur. Observe forest orders and on-site signs.",
+    "ruleSummary": "Forest Order 09-13-25-02 applies; check signs and current closures.",
+    "stayLimit": "At most 21 days in 28 at the same dispersed location; move at least one road mile to another site. Follow stricter posted limits.",
+    "description": "The Forest Service lists this dispersed camping area as open and fee-free near the Rat River crossing in Forest County. The marker is an area reference, not a campsite pad, a parking space, or vehicle access.",
+    "locationPrecision": "Official camping-area inventory point; not a pad, parking area or vehicle destination.",
+    "popupNote": "No verified parking or final approach. FR 2141CB is closed to motor vehicles.",
+    "reviewSummary": "Reconciled with the same Rat River bridge site; replaced the prior road-adjacent Oconto reference (45.480441,-88.445488), retained its source, and disabled directions.",
+    "officialRulesUrl": "https://www.fs.usda.gov/r09/chequamegon-nicolet/alerts/forest-order-09-13-25-02-general-occupancy-and-use-restrictions",
+    "officialOwnershipUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5112806",
+    "motorVehicleSourceUrl": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RoadBasic_01/MapServer/1/60991591",
+    "sources": [
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5112806",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RoadBasic_01/MapServer/0/61129638",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RoadBasic_01/MapServer/1/60991591",
+      "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1/query?where=1%3D1&geometry=-88.44472862%2C45.47973061&geometryType=esriGeometryPoint&inSR=4326&outFields=NAME%2CGEOID&returnGeometry=false&f=pjson",
+      "https://www.fs.usda.gov/r09/chequamegon-nicolet/alerts/forest-order-09-13-25-02-general-occupancy-and-use-restrictions",
+      "https://www.fs.usda.gov/r09/chequamegon-nicolet/conditions",
+      "https://www.fs.usda.gov/sites/nfs/files/r09/chequamegon-nicolet/publication/Final%20Recreation%20Facility%20Strategy.pdf#page=51",
+      "https://www.youtube.com/watch?v=jRkQAT-GK2s"
+    ],
+    "lastChecked": "2026-12-18",
+    "dataCorrectionFile": "data/supplements/wi-forest-rat-river-bridge-v23.1.361.js",
+    "dataCorrectionVersion": "v23.1.361",
+    "dataCorrectionDate": "2026-12-18",
+    "userFacingCaution": "Use this as an area reference only. The nearby FR 2141CB spur is closed to vehicles, and legal parking and final access are unverified."
+  });
+})();
