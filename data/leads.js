@@ -34768,25 +34768,6 @@ window.CAMPING_LEADS = [
     "notes": ""
   },
   {
-    "id": "mi-v23192-lead-lake-perrault-perrault-lake-primitive-dispersed-support",
-    "state": "MI",
-    "name": "Lake Perrault / Perrault Lake primitive/dispersed support",
-    "countyRegion": "Houghton / Keweenaw Bay area",
-    "leadType": "up_public_discovery_coordinate_or_correction_rescue_v23192",
-    "likelyLayer": "Boondocking / Dispersed",
-    "status": "proof_or_policy_rescue",
-    "priority": "Medium",
-    "sourceType": "UP public-discovery worker return",
-    "coordinate": null,
-    "coordinateConfidence": "NO HONEST ACTIVE-MAP COORDINATE ACCEPTED",
-    "blocker": "Existing/community proof appears app-heavy; official ownership/legal check needed.",
-    "nextAction": "Acquire official/operator map, reservation map, Google/Apple/Bing map POI, OSM/Overpass point, DNR/USFS GIS, aerial-confirmed campground loop, or direct agency/operator confirmation. Do not use lake centers, park centroids, offices, boat launches, ferry docks, beaches, trailheads, or broad property centers.",
-    "relatedActiveOrPendingRecord": null,
-    "lastCheckedVersion": "v23.1.92",
-    "leadRejectedFileResult": "Added/retained as durable lead from U.P. public-discovery workers because the active import gate would not accept missing/weak/ambiguous coordinates or unresolved proof.",
-    "notes": ""
-  },
-  {
     "id": "mi-v23192-lead-ski-kwe-zaag-igan-lake-state-forest-campground",
     "state": "MI",
     "name": "Ski-Kwe zaag’igan Lake State Forest Campground",

@@ -133,22 +133,35 @@
   });
 
   add({
-    id: 'mi-v231125-lake-perrault-community-boondocking',
-    name: 'Lake Perrault Dispersed Camping',
-    lat: 47.02924716,
-    lng: -88.73128049,
-    owner: 'Public-land setting; community sources describe dispersed camping, but verify current land manager and postings',
-    description: 'Community Reported dispersed camping around Lake Perrault. The Dyrt lists the location as drive-in dispersed camping and contains multiple firsthand overnight reports describing cleared sites and rock fire rings, including several near the water. Access road potholes and limited room for larger rigs are recurring cautions.',
-    website: 'https://thedyrt.com/camping/michigan/lake-perrault',
-    sourceName: 'The Dyrt camping-app listing with multiple firsthand camper overnight reports',
-    sourceUrl: 'https://thedyrt.com/camping/michigan/lake-perrault',
-    access: 'Drive-in on an unpaved road reported to have large potholes. Best suited to tents, vans and smaller trailers; larger rigs may have limited turning room.',
-    reviewSummary: 'Community Reported — multiple campers describe overnight dispersed camping, cleared sites and fire rings at the same lakefront cluster.',
-    communityEvidence: 'The Dyrt lists dispersed camping at 47.02924716, -88.73128049 and carries multiple firsthand reports of overnight stays and established cleared camping spots.',
-    officialContradictionCheck: 'No site-specific official contradiction was located in the checked public sources. Current ownership, permit requirements and posted restrictions should be verified before staying.',
-    coordinateConfidence: 'High for the community-reported camping cluster; not an official agency campsite coordinate.',
-    locationPrecision: 'Camping-app/community pin for the Lake Perrault dispersed cluster, not an individual campsite pad.',
-    userFacingCaution: 'Community Reported. Rough potholed access and no services. Verify current ownership, permits and posted rules before staying.'
+  "id": "mi-v231125-lake-perrault-community-boondocking",
+  "name": "Lake Perrault Dispersed Camping",
+  "lat": 47.02924716,
+  "lng": -88.73128049,
+  "county": "Houghton",
+  "owner": "Michigan DNR state forest surface parcel 138968",
+  "description": "Free community-reported dispersed camping on mapped state forest land near the east shore of Lake Perrault. Multiple independent overnight reports describe primitive clearings. This is not a modern campground and no individual site is implied.",
+  "website": "https://thedyrt.com/camping/michigan/lake-perrault",
+  "sourceName": "Michigan DNR land ownership and forestry review; multiple firsthand camper reports",
+  "sourceUrl": "https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Baraga/2027/bar031_comp_info.pdf#page=2",
+  "officialSourceUrl": "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/138968",
+  "sourceUrls": [
+    "https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Baraga/2027/bar031_comp_info.pdf#page=2",
+    "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/138968",
+    "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+    "https://thedyrt.com/camping/michigan/lake-perrault"
+  ],
+  "access": "Turn off M-26 and use the existing unpaved access only where legally open and posted; potholes, space and conditions vary. Do not assume RV or winter access.",
+  "reviewSummary": "Mapped state ownership and multiple firsthand stays corroborate this dispersed camping area. No utilities, reservations or individually confirmed tent pads.",
+  "communityEvidence": "Independent camper accounts at the same locator describe overnight stays, primitive clearings and road conditions. Avoid assuming every clearing is eligible.",
+  "officialContradictionCheck": "The DNR maps the camping group on active state surface parcel 138968 and its current review identifies the Lake Perrault parcel. No nearby state forest campground, park or mapped trail closure in the query envelope. Follow on-site postings and required registration.",
+  "coordinateConfidence": "Existing community campsite cluster coordinate, corroborated by municipal geography, state ownership, aerial and multiple stays. It is not an individual pad or an agency-designated facility.",
+  "locationPrecision": "Existing approximate camping-area guide with published first-hand overnight accounts.",
+  "userFacingCaution": "No services. Do not camp on the roadside, at a launch or in sensitive wet areas. Post the free DNR registration, obey all signs, and bring drinking water and sanitation.",
+  "costIsFree": true,
+  "cost": "Free dispersed camping; registration required.",
+  "costDisplay": "Free dispersed camping; post the DNR registration.",
+  "dataCorrectionVersion": "v23.1.266",
+  "dataCorrectionDate": "2026-12-18"
   });
 
   add({

@@ -8,11 +8,16 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.265 adds free Finlander Bay tent camping and confirms Point Abbaye informal camping. Parent `677a433483214ebb5496ed91475d7a1d85ae5c18`, v23.1.264. **832 Michigan runtime rows**, 6 pending, 2,039 leads, 831 rejected, 0/83 counties complete.
-**Current geographic lock:** Baraga public camping and Sturgeon River corridor; Iron and earlier counties remain OPEN.
-**Binding NEXT geographic queue:** **Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**. Recheck earlier counties only at their outstanding specific acquisition paths.
-**Latest integration:** One established, free tent camping destination, and one corrected existing informal area, both Boat / Backpack; no drive-in overnight promise.
-**Next safe action:** Sturgeon River named campground and bridge claims; review local permits and matching authority. Baraga Point Abbaye construction acceptance remains an exact open lead, not reason to remove existing informal coverage.
+**Last integrated:** v23.1.266 consolidates two Lake Perrault pins, upgrading free boondocking proof and removing a misleading modern duplicate. Parent `1eb4522d5ef166fc039b5787852e78208fc9e21a`, v23.1.265. **831 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Houghton state land and local nonmodern inventory. Baraga remains OPEN for exact river and new-construction access. Iron/Luce and earlier counties remain OPEN.
+**Binding NEXT geographic queue:** **Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**, with exact earlier blockers preserved.
+**Latest integration:** Lake Perrault boondocking verified from ownership, multiple stays and aerial, not a newly discovered campsite.
+**Next safe action:** Finish bounded Houghton source roster, then advance to Ontonagon. Earlier pending points are not equivalent to complete counties.
+
+### December 18 — Houghton: Lake Perrault source upgrade and duplicate removal
+
+- [Baraga unit compartment review, Houghton County](https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Baraga/2027/bar031_comp_info.pdf#page=2) identifies the Perrault parcel. [Active state surface parcel 138968](https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/138968) contains both the east-shore campsite guide and the legacy duplicate. [Several independent campers](https://thedyrt.com/camping/michigan/lake-perrault) report overnight dispersed use at the same area; the latest 2026 accounts corroborate the primitive clearings. Aerial shows the east-shore access and openings, not defined sites. DNR geometry checks found no campground, park or active trail closure in the local query envelope; general state-forest registration and postings apply. Drive-in reports do not guarantee route, parking, RV or winter access.
+- Preserved the current active boondocking ID and position 47.02924716, −88.73128049. Retired legacy s688 with its original coordinate into the duplicate ledger and removed the resolved ownership lead. No second modern/municipal campground or exact tent pad claimed. No county closure.
 
 ### December 18 — Baraga: Finlander Bay and Point Abbaye
 

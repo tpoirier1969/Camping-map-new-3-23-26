@@ -14797,6 +14797,27 @@ window.CAMPING_REJECTED = [
     "lastCheckedVersion": "v23.1.263",
     "relatedActiveOrPendingRecord": "—",
     "notes": "Not the Wisconsin Blockhouse Lake or the Paint River Forks Campground. Do not pin the launch as an overnight location."
+  },
+  {
+    "id": "mi-v231266-houghton-lake-perrault-modern-duplicate",
+    "state": "MI",
+    "name": "Perrault Lake Campground (legacy modern duplicate)",
+    "countyRegion": "Houghton County",
+    "rejectedAsLayer": "Local / Modern Campgrounds",
+    "rejectionType": "Duplicate / modern amenities unsupported",
+    "currentDecision": "Retire duplicate s688; keep the existing Lake Perrault Dispersed Camping marker with official ownership and firsthand evidence.",
+    "legacyRecordId": "s688",
+    "legacyLat": 47.0296262,
+    "legacyLng": -88.7310288,
+    "relatedActiveOrPendingRecord": "mi-v231125-lake-perrault-community-boondocking",
+    "sourceSummary": "The older marker is about 46 m from the same east-shore state parcel and community campsite cluster. No different local, reservable or modern campground is independently documented.",
+    "sourceUrl": "https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Baraga/2027/bar031_comp_info.pdf#page=2",
+    "sourceUrls": [
+      "https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Baraga/2027/bar031_comp_info.pdf#page=2",
+      "https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRLOTSParcelsOPENDATA/FeatureServer/4/138968",
+      "https://thedyrt.com/camping/michigan/lake-perrault"
+    ],
+    "lastCheckedVersion": "v23.1.266"
   }
 ];
 
