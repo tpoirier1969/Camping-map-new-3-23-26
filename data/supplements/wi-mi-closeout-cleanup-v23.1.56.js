@@ -1197,3 +1197,43 @@
     verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.288',dataCorrectionDate:'2026-12-18'
   });
 })();
+
+/* v23.1.289: make DNR-listed seasonal closures and conflicting winter language explicit. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const matrix='https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table';
+  const winter='https://www.michigan.gov/dnr/things-to-do/winter/camping';
+  const rec='https://www.michigan.gov/recsearch/';
+  const rows=[
+    ['s18','November 30–May 1','sfcampgroundsa-m/AndrusLake',true],
+    ['s63','November 1–May 1','sfcampgroundsa-m/BeaufortLake',false],
+    ['s119','November 30–May 1','sfcampgroundsa-m/BodiLake',true],
+    ['s165','November 1–May 1','sfcampgroundsa-m/CarneyLake',false],
+    ['s229','November 30–May 1','sfcampgroundsa-m/culhanelake',true],
+    ['s244','November 1–May 1','sfcampgroundsa-m/DeTour',false],
+    ['s277','October 31–May 17','sfcampgroundsa-m/emilylake',false],
+    ['s338','November 1–May 1','sfcampgroundsa-m/GliddenLake',false],
+    ['s622','November 30–May 1','sfcampgroundsa-m/mouthoftwoheartedriver',true],
+    ['s625','December 1–May 11','sfcampgroundsa-m/MunuscongRiver',false],
+    ['s697','November 30–May 1','sfcampgroundsn-z/pikelake',true],
+    ['s766','November 30–May 1','sfcampgroundsn-z/reedgreenbridge',true],
+    ['mi-v231127-dnr-sfcg650','November 1–May 1','sfcampgroundsn-z/skikwezaagigan',false]
+  ];
+  for(const [id,dates,slug,conflict] of rows){
+    const r=list.find(x=>x.id===id);
+    if(!r)continue;
+    const site=rec+slug;
+    const note=conflict
+      ? 'DNR’s operating table lists a seasonal closure '+dates+', but its individual campground page says open year-round and unplowed. Confirm with the managing office before relying on winter camping or vehicle access.'
+      : 'DNR’s operating table lists a seasonal closure '+dates+'. Confirm actual opening, road access and conditions before relying on dates.';
+    Object.assign(r,{
+      website:site,sourceUrl:site,sourceName:'Michigan DNR campground details and operating table',
+      sourceUrls:[...new Set([...(r.sourceUrls||[]),site,matrix,winter])],
+      season:note,cost:'$20/night published by Michigan DNR.',costDisplay:'DNR statewide campground table lists $20/night; Recreation Passport required for vehicle entry.',
+      costSourceName:'Michigan DNR campground amenities and rates table',costSourceUrl:matrix,costNeedsReview:false,costCheckedYear:2026,costCheckedDate:'2026-12-18',
+      verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.289',dataCorrectionDate:'2026-12-18'
+    });
+  }
+})();

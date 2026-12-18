@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.288 adds Hamilton’s North Coast Adventure Campground; parent `2c5788c192e880faab183d218117eadf422f71ae`. **846 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
-**Current geographic lock:** U.P. final county-by-county proof and named unresolved cases only.
-**Binding NEXT geographic queue:** **U.P. authority/access checks and unreviewed source inventories; don't repeat failed parcel reads without a fresh source**.
-**Latest integration:** One paid Ontonagon campground added; Pictured Rocks permit language punctuation refined after live popup check.
-**Next safe action:** Complete named source and geographic coverage matrices, prioritizing strong free-area candidates and actionable authority gaps, not repeated broad camping directory searches.
+**Last integrated:** v23.1.289 reconciles the U.P. DNR state forest campground roster and flags 13 seasonal schedules; parent `920559b89f1435810d66c5d2260845f1891f29ad`. **846 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** U.P. final county-by-county proof, especially omitted places, access and regional source checks.
+**Binding NEXT geographic queue:** **Remaining U.P. federal and local operator rosters, named authority and access gaps, and county closeout evidence**.
+**Latest integration:** State forest campground table crosswalk complete against map; winter schedules highlighted on 13 map entries, six with contradictory official wording.
+**Next safe action:** Verify current controlling winter operation in the six discrepancies when the managing agency makes it available. Continue to remaining U.P. source gaps rather than waiting on seasonal clarification.
+
+### December 18 — U.P. DNR state forest campground table: complete source crosswalk
+
+- Read the current [full Michigan DNR campground matrix](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/state-forest-campgrounds/amenity-table) and filtered its 50 U.P. rows by named county. Matched 49 to active map records after exact alias, county and near-neighbor review (48 paid campgrounds and one cabin listing). The 50th, Forest Lake, is permanently closed and already rejected, not a missing marker. Marquette's [separately listed Bass Lake campground](https://www.michigan.gov/recsearch/sfcampgroundsa-m/BassLakeMQT) is already mapped and distinct from the Luce roster row. This is a source-system crosswalk, not the entire U.P. campground universe; the table excludes or treats separately some facilities, each federal/operator roster and dispersed areas. Retained no additional pin from this comparison.
+- **Thirteen active records had scheduled seasonal closure dates in the matrix.** Updated Andrus s18, Beaufort s63, Bodi s119, Carney s165, Culhane s229, DeTour s244, Emily s277, Glidden s338, Mouth of Two Hearted s622, Munuscong s625, Pike s697, Reed & Green s766, and Ski-kwe zaag’igan sfcg650 with dates and a current $20/night published rate. Preserved layer and coordinates. DNR's [winter camping instructions](https://www.michigan.gov/dnr/things-to-do/winter/camping) point users to the matrix; at Andrus, Bodi, Culhane, Mouth of Two Hearted, Pike and Reed & Green, individual pages simultaneously say open all year/unplowed. Don't promise they are open or claim the physical gate was inspected. Both sources are linked, and confirmation is needed before a winter trip. The other seven pages lacked individual winter information, not evidence they override the table.
+- Historical closure alias and all matching stable IDs were reconciled against the actual MI runtime; no point added, suppressed, relocated or reclassified, no ledger change. Revert release to remove these 13 metadata edits; formal county statuses remain open.
 
 ### December 18 — Ontonagon: Hamilton’s North Coast Adventure Campground
 

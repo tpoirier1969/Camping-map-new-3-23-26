@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.288";
-window.CAMPING_APP_BUILD = "mi-hamiltons-ontonagon-campground";
-window.CAMPING_DATA_VERSION = "v23.1.288";
-window.CAMPING_DATA_BUILD = "mi-hamiltons-ontonagon-campground";
-window.CAMPING_VERSION = "v23.1.288";
+window.CAMPING_APP_VERSION = "v23.1.289";
+window.CAMPING_APP_BUILD = "mi-up-state-forest-winter-status";
+window.CAMPING_DATA_VERSION = "v23.1.289";
+window.CAMPING_DATA_BUILD = "mi-up-state-forest-winter-status";
+window.CAMPING_VERSION = "v23.1.289";
 window.CAMPING_BUILD = {
-  version: "v23.1.288",
-  build: "mi-hamiltons-ontonagon-campground",
-  dataVersion: "v23.1.288",
-  dataBuild: "mi-hamiltons-ontonagon-campground",
+  version: "v23.1.289",
+  build: "mi-up-state-forest-winter-status",
+  dataVersion: "v23.1.289",
+  dataBuild: "mi-up-state-forest-winter-status",
   released: "2026-12-18",
-  label: "Map Hamilton’s North Coast campground in Ontonagon County"
+  label: "Audit U.P. state forest campground winter status and source conflicts"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
