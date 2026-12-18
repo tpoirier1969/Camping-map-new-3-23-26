@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.275";
-window.CAMPING_APP_BUILD = "mi-chippewa-pine-river-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.275";
-window.CAMPING_DATA_BUILD = "mi-chippewa-pine-river-primitive";
-window.CAMPING_VERSION = "v23.1.275";
+window.CAMPING_APP_VERSION = "v23.1.276";
+window.CAMPING_APP_BUILD = "mi-chippewa-sherman-hemlock-portage-drummond";
+window.CAMPING_DATA_VERSION = "v23.1.276";
+window.CAMPING_DATA_BUILD = "mi-chippewa-sherman-hemlock-portage-drummond";
+window.CAMPING_VERSION = "v23.1.276";
 window.CAMPING_BUILD = {
-  version: "v23.1.275",
-  build: "mi-chippewa-pine-river-primitive",
-  dataVersion: "v23.1.275",
-  dataBuild: "mi-chippewa-pine-river-primitive",
+  version: "v23.1.276",
+  build: "mi-chippewa-sherman-hemlock-portage-drummond",
+  dataVersion: "v23.1.276",
+  dataBuild: "mi-chippewa-sherman-hemlock-portage-drummond",
   released: "2026-12-18",
-  label: "Map free Pine River Primitive Campground in Chippewa County"
+  label: "Restore Sherman Park and reconcile Chippewa campground locations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

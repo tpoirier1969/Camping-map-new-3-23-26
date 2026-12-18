@@ -629,3 +629,88 @@
     verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.275',dataCorrectionDate:'2026-12-18'
   });
 })();
+
+/* v23.1.276: Chippewa campground identity, access, and map corrections. */
+(function(){
+  'use strict';
+  const list=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(list))return;
+  const tahq='https://www.michigan.gov/recsearch/parks/tahquamenonfalls';
+  const map='https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/tahquamenon_lower_falls_camp_map.pdf';
+  const dnrRates='https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates';
+  const town='https://www.drummondislandtownship.org/campground';
+  const city='https://www.saultcity.com/parksrec/page/sherman-park-campground';
+  const reservation='https://www.campspot.com/park/sherman-park-campground-sault-ste-marie-mi';
+  const checked={verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.276',dataCorrectionDate:'2026-12-18'};
+  const base={layer:'modern',subtype:'modern campground',rawCategory:'Modern Campgrounds',categoryLabel:'Modern Campgrounds',layerLabel:'Modern Campgrounds',owner:'Michigan DNR',
+    website:tahq,sourceUrl:tahq,sourceName:'Michigan DNR park and campground map',sourceUrls:[tahq,map,dnrRates],
+    showers:'Modern bathhouse; verify current seasonal services.', exactCampsiteLocation:false,
+    locationPrecision:'Representative campground position, not an individual numbered site.',
+    costSourceName:'Michigan DNR 2027 rates and operating dates',costSourceUrl:dnrRates,costCheckedYear:2026,costCheckedDate:'2026-12-18',costNeedsReview:false};
+  const hemlock=list.find(x=>x.id==='s569');
+  if(hemlock)Object.assign(hemlock,base,checked,{
+    name:'Tahquamenon Falls State Park — Lower Falls Hemlock Campground',lat:46.60965178,lng:-85.20747582,
+    description:'The wooded Hemlock loop sits about a mile from Lower Falls, separate from Portage on the river. Sites 101–188 on the DNR map.',
+    access:'Drive from M-123 to the signed Lower Falls campground entrance and follow the Hemlock branch.',
+    season:'Hemlock is open year-round; check reservations, weather, and any temporary closures.',
+    trailheads:'Lower Falls and Clark Lake trail connections.',
+    amenities:'Electric campsites and an accessible year-round toilet and shower building.',
+    cost:'$43–$48 per night in the regular 2027 rate table; lower off-season rates listed.',
+    costDisplay:'DNR lists $43–$48 during regular season and $38–$43 off-season in its 2027 table, according to site type. Vehicle Recreation Passport required.',
+    reviewSummary:'Paid modern campground. Distinct from Portage and from the separate Rivermouth campgrounds.',
+    coordinateConfidence:'DNR map identifies the distinct Hemlock loop; published visitor area locator rather than a surveyed pad.',
+    sourceUrls:[tahq,map,dnrRates,'https://thedyrt.com/camping/michigan/tahquamenon-falls-2-state-park','https://northcountrytrail.org/events/locations/tahquamenon-falls-state-park-lower-falls-2/'],
+    verificationStatus:'verified-dnr-hemlock-component'
+  });
+  const portage=list.find(x=>x.id==='s901');
+  if(portage)Object.assign(portage,base,checked,{
+    name:'Tahquamenon Falls State Park — Lower Falls Portage Campground',
+    description:'Modern Lower Falls loop near the river, about a quarter mile from the falls. Sites 1–82 on the DNR map.',
+    access:'Use the signed Portage branch in the regular season. DNR lists winter camping as hike-in only.',
+    season:'The 2027 drive-in schedule is May 15–October 14. Winter hike-in is separate; check dates, services and reservations.',
+    trailheads:'North Country Trail, Lower Falls, and river access.',
+    amenities:'Electrical campsites and modern accessible bathhouse in season.',
+    cost:'$43–$48 per night in the 2027 rate table.',
+    costDisplay:'DNR lists $43–$48 according to site type in the 2027 schedule; vehicle Recreation Passport required.',
+    reviewSummary:'Paid modern campground in season; winter camping is not drive-in.',
+    verificationStatus:'verified-dnr-portage-component'
+  });
+  const drummond=list.find(x=>x.id==='s926');
+  if(drummond)Object.assign(drummond,checked,{
+    name:'Drummond Island Township Park Campground',lat:45.99782,lng:-83.78691,
+    website:town,sourceUrl:town,sourceName:'Drummond Island Township campground and linked reservations',
+    sourceUrls:[town,'https://visitdrummondisland.com/places/drummond-island-township-park-campground/','https://outdoormichigan.org/feature/12848'],
+    owner:'Drummond Island Township',description:'Paid municipal campground with a mixture of electric and non-electric sites. Not the nearby marina, boat ramp or private campground.',
+    access:'27405 East Township Park Road. Follow the Township Park sign off M-134. Consult the township booking map for site dimensions.',
+    amenities:'Pit toilets, fresh water spigots, picnic tables and fire rings; electric only at some sites. Not full hookup.',
+    showers:'Not listed.',cost:'Paid; check site price in township booking portal.',
+    costDisplay:'Paid municipal campgrounds; site prices vary. Use the township reservation link.',
+    costSourceUrl:town,costSourceName:'Drummond Island Township',costNeedsReview:true,
+    season:'Township lists May 1–October 31; confirm reservations and ferry schedule.',
+    reviewSummary:'Paid camping for tents and appropriate-size RVs; not boondocking.',
+    locationPrecision:'Township campground area, not the public boat launch or an individual pad.',
+    verificationStatus:'verified-township-campground'
+  });
+  const id='mi-v231276-sherman-park-campground';
+  if(!list.some(x=>x.id===id))list.push({
+    id,name:'Sherman Park Campground — Sault Ste. Marie',
+    lat:46.48509,lng:-84.41961,stateCode:'MI',stateName:'Michigan',
+    layer:'modern',subtype:'municipal campground',siteForm:'designated municipal campground with mixed amenities',
+    rawCategory:'Modern Campgrounds',categoryLabel:'Modern Campgrounds',layerLabel:'Modern Campgrounds',
+    owner:'City of Sault Ste. Marie',sourceFolder:'Municipal campgrounds',
+    website:city,sourceUrl:city,sourceName:'City campground rules and current booking partner',
+    sourceUrls:[city,'https://www.saultcity.com/media/6301',reservation,'https://www.openstreetmap.org/way/1227619227'],
+    description:'Paid city campground on the St. Marys River. The current booking system lists full-hookup, water/sewer and rustic sites; choose the correct site type.',
+    access:'Use the designated campground area at Sherman Park in the Sault. Register and pay through the city’s booking system before setting up.',
+    amenities:'Amenities depend on site type; full-hookup, water/sewer-only and rustic options. Do not assume every site has utilities.',
+    showers:'Check current bathhouse facilities with the operator.',
+    cost:'Starting rates: $25 rustic, $35 water/sewer, $50 full-hookup.',
+    costDisplay:'Booking partner lists starting rates of $25 rustic, $35 water/sewer and $50 full hookup; confirm for your dates.',
+    costSourceName:'Campspot — Sherman Park Campground',costSourceUrl:reservation,costCheckedDate:'2026-12-18',costCheckedYear:2026,costNeedsReview:false,
+    season:'Seasonal; confirm availability and opening dates through the city.',
+    reviewSummary:'Paid municipal camping, separate from Aune-Osborn and from the Sherman Park day-use beach.',
+    locationPrecision:'Representative mapped campground interior, not the city park centroid, beach or campsite.',
+    coordinateConfidence:'Campground polygon and independent current booking listing identify the facility.',
+    exactCampsiteLocation:false,verificationStatus:'verified-city-and-current-booking-operator',...checked
+  });
+})();

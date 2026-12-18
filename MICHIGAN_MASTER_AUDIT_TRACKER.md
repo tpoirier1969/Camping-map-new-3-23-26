@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.275 adds free Pine River Primitive Campground; parent `6dcb28bab16d062aa0c402635c0deb6a83da7709`. **835 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.276 restores Sherman Park and corrects Lower Falls and Drummond camp records; parent `47e99b6b1252035c08365d7f9c368ea6822cfe6a`. **836 Michigan runtime rows**, 6 pending, 2,038 leads, 830 rejected, 0/83 counties complete.
 **Current geographic lock:** Chippewa; earlier exact Mackinac and western U.P. leads remain open.
 **Binding NEXT geographic queue:** **Chippewa → Marquette**, preserving earlier exact blockers.
-**Latest integration:** One verified free primitive road-access camping area, with the public approach correctly described as seasonal.
-**Next safe action:** Finish the bounded Hiawatha east roster, check Chippewa official state/local omissions and exact road-access leads, then rotate to Marquette.
+**Latest integration:** Sherman Park paid campground restored; two Lower Falls components identified including winter hike-in limits, Drummond municipal park corrected.
+**Next safe action:** Verify Wide Waters against current land/road rules, then continue Chippewa’s public directory and dispersed opportunities.
+
+### December 18 — Chippewa: Sherman Park and distinct campground locations
+
+- **Sherman Park restored:** [City campground page](https://www.saultcity.com/parksrec/page/sherman-park-campground), [City rules](https://www.saultcity.com/media/6301), and [live Campspot partner listing](https://www.campspot.com/park/sherman-park-campground-sault-ste-marie-mi) prove paid current public designated camping with full-hookup, water/sewer and rustic options. Not merely an old day-use listing. Used the independently mapped [campground polygon](https://www.openstreetmap.org/way/1227619227) at 46.48509, −84.41961, not the beach or park centroid. Retired the two stale absence/duplicate rejects from v23.1.116 (`mi-v231116-retired-mi-v23192-lead-sherman-park-campground` and `mi-v231116-retired-mi-v231115-w3-g-sherman-park-camping-sault-ste-marie`); their original absence conclusion is preserved in git history. Tent-only/first-come older directories conflict with city rules/booking, so not used for status.
+- **Lower Falls:** Stable s569's generic point over seven km away moved to Hemlock's campground area at 46.60965178, −85.20747582. [DNR campground diagram](https://www.michigan.gov/recsearch/-/media/Project/Websites/recsearch/documents/MapsT-Z/tahquamenon_lower_falls_camp_map.pdf) places shaded Hemlock northwest of the distinct s901 Portage loop. [Park operator](https://www.michigan.gov/recsearch/parks/tahquamenonfalls) and [2027 rates](https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/camping-and-lodging-rates-and-operating-dates) verify Hemlock year-round and Portage winter hike-in versus regular-season modern use. Hemlock location corroborated by [camper cluster](https://thedyrt.com/camping/michigan/tahquamenon-falls-2-state-park) and the [NCTA campground-area locator](https://northcountrytrail.org/events/locations/tahquamenon-falls-state-park-lower-falls-2/). Kept s901 position and no fourth generic Lower Falls marker.
+- **Drummond Township:** s926 generic “Township Park” renamed and moved to 45.99782, −83.78691 from the old southern proxy; [township operator](https://www.drummondislandtownship.org/campground) confirms public paid camping and May 1–October 31; [campground/visitor locator](https://visitdrummondisland.com/places/drummond-island-township-park-campground/) and independent [campground mapping](https://outdoormichigan.org/feature/12848) locate the active property, not the boat launch. Operator pages conflict on site count, so no count asserted. No change to nearby private campgrounds. One new map record, three corrected records, two superseded reject rows. Revert release to undo. No county sign-off.
 
 ### December 18 — Chippewa: Pine River Primitive Campground
 

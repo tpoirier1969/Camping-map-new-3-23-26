@@ -12876,19 +12876,6 @@ window.CAMPING_REJECTED = [
     "sourceUrl": ""
   },
   {
-    "id": "mi-v231116-retired-mi-v23192-lead-sherman-park-campground",
-    "state": "MI",
-    "name": "Sherman Park Campground",
-    "countyRegion": "",
-    "rejectedAsLayer": "Lead ledger candidate",
-    "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "Sault Ste. Marie city campground pages; current city camping inventory; exact-name and park-rule searches; runtime check.",
-    "relatedActiveOrPendingRecord": "",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Sherman Park is not proved as a current campground; reject rather than convert a park point into camping.",
-    "sourceUrl": ""
-  },
-  {
     "id": "mi-v231116-retired-mi-v23192-lead-bay-mills-sunrise-rv-park-naming-coordinate-resolution",
     "state": "MI",
     "name": "Bay Mills Sunrise RV Park naming/coordinate resolution",
@@ -13068,19 +13055,6 @@ window.CAMPING_REJECTED = [
     "relatedActiveOrPendingRecord": "Existing named Hiawatha remote-lake rows",
     "lastCheckedVersion": "v23.1.116",
     "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Retire the umbrella lead; preserve separate named sites and access types.",
-    "sourceUrl": ""
-  },
-  {
-    "id": "mi-v231116-retired-mi-v231115-w3-g-sherman-park-camping-sault-ste-marie",
-    "state": "MI",
-    "name": "Sherman Park Camping / Sault Ste. Marie",
-    "countyRegion": "",
-    "rejectedAsLayer": "Lead ledger candidate",
-    "rejectionType": "MERGE / REMOVE DUPLICATE",
-    "sourceSummary": "Same-name and same-place comparison with assigned lead 9; city camping source check.",
-    "relatedActiveOrPendingRecord": "No active survivor; duplicate of rejected lead 9",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Remove this duplicate lead; no active survivor is recommended.",
     "sourceUrl": ""
   },
   {
