@@ -14770,3 +14770,32 @@ window.CAMPING_REJECTED = [
     "notes": "Do not infer a permanent closure or a closure of FR 2233K or of the whole lake. Keep any separate claimed campsites unverified unless independently located and supported."
   }
 ];
+
+window.CAMPING_REJECTED.push(
+{
+  "id": "mi-dickinson-reject-closed-campground-s568",
+  "state": "MI",
+  "name": "Lower Dam Campground",
+  "countyRegion": "Dickinson County",
+  "rejectedAsLayer": "Camping / Overnight",
+  "rejectionType": "official_closed_and_camping_prohibited",
+  "sourceSummary": "Michigan DNR Land Use Order 4.3(4) lists Lower Dam Campground as closed with camping prohibited. Current legacy coordinates fall in 44N27W27NENE, matching section 27, T44N R27W.",
+  "relatedActiveOrPendingRecord": "s568 (Info / Reference only)",
+  "lastCheckedVersion": "v23.1.252",
+  "notes": "Retain legacy ID and location as closed historical reference, not a camping opportunity. Reopen only if Michigan DNR removes closure and publishes an overnight listing.",
+  "sourceUrl": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=5"
+},
+{
+  "id": "mi-dickinson-reject-closed-campground-s986",
+  "state": "MI",
+  "name": "West Branch State Forest Campground",
+  "countyRegion": "Dickinson County",
+  "rejectedAsLayer": "Camping / Overnight",
+  "rejectionType": "official_closed_and_camping_prohibited",
+  "sourceSummary": "Michigan DNR Land Use Order 4.3(4) lists West Branch State Forest Campground as closed with camping prohibited. Current legacy coordinates fall in 44N28W25NWNE, matching section 25, T44N R28W.",
+  "relatedActiveOrPendingRecord": "s986 (Info / Reference only)",
+  "lastCheckedVersion": "v23.1.252",
+  "notes": "Retain legacy ID and location as closed historical reference, not a camping opportunity. Reopen only if Michigan DNR removes closure and publishes an overnight listing.",
+  "sourceUrl": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=5"
+}
+);

@@ -8,12 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.251 adds Lake Antoine and Rivers Bend in Dickinson. Parent `16bd84c704b4158ad15d6db6cc5bd0aee3b9e5b0`, v23.1.250. **825 active Michigan runtime rows**, 6 pending, 2,041 leads, 828 rejected, 0/83 counties complete.
-**Current geographic lock:** Dickinson named and nonmodern proof; Menominee OPEN with specifically documented remaining access conditions. Delta and Alger OPEN for specific new evidence.
+**Last integrated:** v23.1.252 adds the Camp Nine Road upland area and corrects two Dickinson closed campgrounds to reference only. Parent `f07c46b5ea142f3f237e82b1064da652789ee5b4`, v23.1.251. **825 Michigan runtime rows**, 6 pending, 2,041 leads, 830 rejected, 0/83 counties complete. No new campground point in this batch; two former campground pins no longer appear as camping.
+**Current geographic lock:** Dickinson nonmodern/access proof; Menominee OPEN with documented remaining access conditions. Delta and Alger OPEN for specific new evidence.
 **Binding NEXT geographic queue:** **Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; pick up outstanding Menominee evidence when available.
-**Latest integration:** Added paid Lake Antoine county campground and private Rivers Bend; retired stale Rivers Bend rejection against verified current operator and booking.
-**Latest research check:** County/operator sites, reservation products, independent locators and aerial-confirmed campground areas checked. No navigation point at a launch, roadway, or individual pad.
-**Next safe action:** Verify Dickinson dispersed camping and the Stromberg/WE Energies nonmodern systems; distinguish dated proposals and authorization.
+**Latest integration:** One State / Local Areas guide, Camp Nine Road Uplands, 57.33 acres. Lower Dam and West Branch old campground markers are explicitly closed Info / Reference only, with clear rejected dispositions.
+**Latest research check:** Current DNR order and PLSS match both legacy campground markers. Camp Nine checked for state surface, travel routes, wetlands/stream buffers, nearby campground exclusion, current closure layer and park boundaries; no campsite or overnight vehicle spot verified.
+**Next safe action:** Investigate Dickinson Stromberg and WE Energies legal camping systems, and the distinct 12077 Merriman/Calumet Mine corridor. County remains open.
+
+### December 18 — Dickinson: Camp Nine Road area and two closed campgrounds
+
+- [Crystal Falls Compartment 12064, p. 2](https://www2.dnr.state.mi.us/PUBLICATIONS/pdfs/ForestsLandWater/Cmpt_Reviews/Crystal_Falls/2026/cry064_comp_info.pdf#page=2) documents dispersed camping and county seasonal access on Camp Nine Road. Retained one 57.33-acre inland component of MiFI stand 40 (6581) at about 46.07201, −87.67238. Clipped to published active state surface with 5 m inset; removed NWI wetland/water margin of 300 ft, conservation offsets and 20 m road corridors. Exact county segments 437553/231004/622971 and state spur 28802 mapped public/open; 28802 and spur 54467 are entirely on mapped state surface. Current aerial corroborates woods-road tread, not legal parking or winter use. NWI intersects about 173 m of seasonal county segment 437553; no RV access implied. Checked campground and park layers returned no features in the expanded envelope; current trail closure layer empty. No overlap with existing area guides. Deer wintering complex is disclosed; no individual site, vehicle parking or driveway recommendation.
+- [Michigan DNR closure order, 4.3(4)](https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf#page=5) prohibits camping at historic Lower Dam (s568, T44N R27W Sec 27) and West Branch (s986, T44N R28W Sec 25). Published state PLSS lookup puts those exact existing marker coordinates in the specified sections (44N27W27NENE and 44N28W25NWNE). Keep original IDs and positions as closure references; neither is an active local or rustic campground. Prohibition is for the closed campground, not an assertion about all nearby forest land.
+- No claim of county closure. Roll back only this outline, two changed historical references, the matching rejected entries, tracker and unified version.
 
 ### December 18 — Dickinson: Lake Antoine and Rivers Bend
 
