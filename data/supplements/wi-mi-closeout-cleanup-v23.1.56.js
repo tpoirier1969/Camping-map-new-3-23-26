@@ -598,3 +598,34 @@
     if(s) Object.assign(s,checked,fields);
   }
 })();
+
+/* v23.1.275: documented Pine River free primitive camping area. */
+(function(){
+  'use strict';
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  const id='mi-v231275-pine-river-primitive-campground';
+  if(!Array.isArray(rows) || rows.some(s=>s.id===id)) return;
+  const record='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5087370';
+  const road='https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/';
+  const map='https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha3_MVUM_e_size_Front_SaultSteMarie_20250603_signed.pdf';
+  rows.push({
+    id,name:'Pine River Primitive Campground — Hiawatha National Forest',
+    lat:46.227797,lng:-84.875478,stateCode:'MI',stateName:'Michigan',
+    layer:'boondocking',subtype:'free primitive camping area',siteForm:'agency camping area with seasonal vehicle approach',
+    rawCategory:'Boondocking / Dispersed',categoryLabel:'Boondocking / Dispersed',layerLabel:'Boondocking / Dispersed',
+    owner:'U.S. Forest Service — Hiawatha National Forest',sourceFolder:'Hiawatha National Forest primitive camping',
+    description:'Free primitive camping area on the North Country Trail near the Pine River in Chippewa County. The map uses the Forest Service camping-area position, not a marked tent pad.',
+    website:record,sourceUrl:record,sourceName:'USFS recreation site 5087370; signed Hiawatha motor-use map and current road inventory',
+    sourceUrls:[record,map,road+'22316151',road+'22346170','https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/60006','https://www.hammockforums.net/forum/showthread.php/140684-Grand-Island-Michigan-Backpacking-Trip-%28August-2017%29'],
+    access:'Forest Road 3135 is a high-clearance campground spur off Forest Road 3137. The mapped passenger-vehicle approach on 3137 is open April 1–November 30. Follow signs, gates and current conditions; no winter drive-in or trailer clearance implied.',
+    amenities:'Primitive camping. Do not rely on toilets, drinking water, hookups or cell service. Pack out all waste.',
+    trailheads:'North Country Trail near the Pine River. Check current trail routing and access if hiking in.',
+    season:'Seasonal vehicle approach on FR 3137, subject to closures and road conditions. No winter stay verified.',
+    cost:'Free',costIsFree:true,costDisplay:'No fee in the Forest Service recreation inventory. Check current fire and occupancy orders.',
+    costSourceName:'USFS recreation site 5087370',costSourceUrl:record,costCheckedDate:'2026-12-18',costCheckedYear:2026,costNeedsReview:false,
+    locationPrecision:'Forest Service camping-area and approach locator, not an individually verified campsite or parking spot.',
+    exactCampsiteLocation:false,coordinateConfidence:'High for named camping area; agency road, land ownership, and earlier stay matched.',
+    verificationStatus:'verified-usfs-free-primitive-camping-area-and-seasonal-access',
+    verificationDate:'2026-12-18',dataCorrectionVersion:'v23.1.275',dataCorrectionDate:'2026-12-18'
+  });
+})();

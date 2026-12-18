@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.274";
-window.CAMPING_APP_BUILD = "mi-search-bay-and-little-brevort-audit";
-window.CAMPING_DATA_VERSION = "v23.1.274";
-window.CAMPING_DATA_BUILD = "mi-search-bay-and-little-brevort-audit";
-window.CAMPING_VERSION = "v23.1.274";
+window.CAMPING_APP_VERSION = "v23.1.275";
+window.CAMPING_APP_BUILD = "mi-chippewa-pine-river-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.275";
+window.CAMPING_DATA_BUILD = "mi-chippewa-pine-river-primitive";
+window.CAMPING_VERSION = "v23.1.275";
 window.CAMPING_BUILD = {
-  version: "v23.1.274",
-  build: "mi-search-bay-and-little-brevort-audit",
-  dataVersion: "v23.1.274",
-  dataBuild: "mi-search-bay-and-little-brevort-audit",
+  version: "v23.1.275",
+  build: "mi-chippewa-pine-river-primitive",
+  dataVersion: "v23.1.275",
+  dataBuild: "mi-chippewa-pine-river-primitive",
   released: "2026-12-18",
-  label: "Verify Search Bay dispersed camping and correct Little Brevort access"
+  label: "Map free Pine River Primitive Campground in Chippewa County"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

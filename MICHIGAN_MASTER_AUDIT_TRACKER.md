@@ -8,11 +8,16 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.274 verifies Search Bay and distinguishes Little Brevort North/South; parent `cc1cfa5dd57f4f022e9a97802695a196c7dcc46e`. **834 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
-**Current geographic lock:** Mackinac. Keweenaw, Gogebic and Ontonagon remain OPEN for precise access or omitted-site follow-up.
-**Binding NEXT geographic queue:** **Mackinac → Chippewa → Marquette**, preserving earlier exact blockers.
-**Latest integration:** Search Bay remains free dispersed with verified agency area locator; South at Little Brevort no longer represents active camping and North is confirmed current.
-**Next safe action:** Investigate Bay City Lake as an informal state-forest opportunity, not a state-run campground; check current access and legal forest parcels. Continue Mackinac’s omitted official roster, then move to Chippewa.
+**Last integrated:** v23.1.275 adds free Pine River Primitive Campground; parent `6dcb28bab16d062aa0c402635c0deb6a83da7709`. **835 Michigan runtime rows**, 6 pending, 2,038 leads, 832 rejected, 0/83 counties complete.
+**Current geographic lock:** Chippewa; earlier exact Mackinac and western U.P. leads remain open.
+**Binding NEXT geographic queue:** **Chippewa → Marquette**, preserving earlier exact blockers.
+**Latest integration:** One verified free primitive road-access camping area, with the public approach correctly described as seasonal.
+**Next safe action:** Finish the bounded Hiawatha east roster, check Chippewa official state/local omissions and exact road-access leads, then rotate to Marquette.
+
+### December 18 — Chippewa: Pine River Primitive Campground
+
+- [USFS recreation point 5087370](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0/5087370), Hiawatha 0910 current extract, lists Pine River Campground as a free, open camping area, 46.227797, −84.875478. This falls within Chippewa County and [Forest Service surface polygon 60006](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0/60006), about 111 m inside. The geo-referenced road layer puts it within a metre of the named 3135 campground spur; aerial shows the forest tracks, not individual pads. [A 2017 camper](https://www.hammockforums.net/forum/showthread.php/140684-Grand-Island-Michigan-Backpacking-Trip-%28August-2017%29) independently describes camping free and the NCT passing through. USGS historic locale 1622733 is nearby; agency point controls.
+- [Signed MVUM](https://www.fs.usda.gov/sites/nfs/files/r09/hiawatha/publication/Hiawatha3_MVUM_e_size_Front_SaultSteMarie_20250603_signed.pdf) and current [road 3135](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22316151) / [road 3137](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22346170) geometry confirm the junction. Spur is marked yearlong but high clearance; 3137 public highway-legal approach is April 1–November 30. No assertion of winter access, pad location, RV fit or permission beyond the existing camping area. Not the Lower Peninsula Pine River or Maple River. No matching active, pending, lead or reject record in runtime. Undo by reverting this release, which adds one camping area and no other changes. Chippewa is not signed off.
 
 ### December 18 — Mackinac: Search Bay and Little Brevort current operating status
 
