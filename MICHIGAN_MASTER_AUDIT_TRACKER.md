@@ -8,11 +8,44 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.312 adds Lightfoot Bay for advance-reservation tent camping; parent `a790cbc6a4c6223a8b132774076faac8bc31fbb2`. **876 Michigan runtime rows and 36 Michigan area overlays**, 4 pending, 2,038 leads, 828 rejected, 0/83 counties complete.
+**Last integrated:** v23.1.313 cross-checks 11 Houghton and 13 Iron licenses and adds four actual Iron County campgrounds; parent `430e2349380c1acde0428b78f8f52d2420294627`. **880 Michigan runtime points and 36 Michigan area overlays**, 4 pending, 2,037 leads, 828 rejected, 0/83 counties complete.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Named no-fee areas and the remaining U.P. county source crosswalks → county closeout evidence**.
-**Latest integration:** Lightfoot Bay’s published tent camping added as an approximate non-routing area, distinct from Witz Marina and Finlander Bay. The Baraga and Keweenaw license crosswalk added three separate paid campgrounds.
-**Next safe action:** Continue with Houghton and remaining U.P. licensing/source matrices and grounded boondocking checks; rotate away from stalled duplicate leads.
+**Latest integration:** Three licensed Iron campgrounds and Gibson Lake added; $60 nightly Houghton City RV rules updated on existing record; six named Michigan license rows still require separate placement or visitor access decisions.
+**Next safe action:** Use We Energies individual North Area source and FERC/Township maps for Iron’s three shoreline facilities, then current Block House federal decision and remaining county matrices. Check other counties during sustained GIS requests.
+
+### December 18 — Houghton and Iron licenses and campground omissions
+
+[EGLE public roster](https://app.powerbigov.us/view?r=eyJrIjoiZjQ1MTFlYjAtNzQ0My00ODgxLTk4MWMtYzM1ODA4OWMzNjdiIiwidCI6ImQ1ZmI3MDg3LTM3NzctNDJhZC05NjZhLTg5MmVmNDcyMjVkMSJ9) dated December 17: **11 Houghton rows and 13 Iron rows**. Nine Houghton and nine Iron are now matched to visitor-map records. This test covers the active licensing roster only.
+
+| County | License and facility | Map disposition |
+|---|---|---|
+| Houghton | 1458 Agate Beach | s1055 |
+| Houghton | 1460 Dreamland | Restaurant address and license agree, but no published current public overnight access or separate camping footprint confirmed; not mapped as restaurant parking. |
+| Houghton | 1461 Hancock Municipal Beach | s1057 |
+| Houghton | 1462 Lake Linden Village | s1060 |
+| Houghton | 1463 Raymond Kestner RV | Existing s1058 City of Houghton RV Park; operator current rate/terms and May 1 reopening updated. Separate from Hancock across the water. |
+| Houghton | 1464 Schoolcraft Township | s821 Big Traverse Bay; township is in Houghton County, not Schoolcraft County. |
+| Houghton | 2306 F. J. McLain | s593 |
+| Houghton | 2307 Twin Lakes State Park | s1064; not s943 Twin Lakes State Forest Campground in the Lower Peninsula. |
+| Houghton | 2420 Emily Lake | s277 |
+| Houghton | 3022 Keweenaw Waters | s1059 |
+| Houghton | 3062 Hubbell Hideaway | No independently confirmed current transient offer/physical camp footprint; no pin yet. |
+| Iron | 1523 Bates Township — Sunset Lake | mi-v231313-iron-sunset-lake-campground; operator plan Figure 2 and aerial put it in the loop, not the park centroid or boat ramp. Retired old coordinate-rescue lead. |
+| Iron | 1524 Camp Christine | Recreation directory invites registration and health department confirms camping; need current public terms and distinct camp footprint vs halls/other buildings. |
+| Iron | 1525 Klint Safford | mi-v231263-iron-klint-safford |
+| Iron | 1526 Mansfield Township — Dawson Lake | mi-v231313-iron-dawson-lake-campground; paid local tents and RVs. |
+| Iron | 1527 Mountain Lake Michigamme Reservoir | Confirmed camping in operator inventory; pending separation of campground from other Mountain Lake objects and signed route. |
+| Iron | 1528 Paint River Hills | mi-v231313-iron-paint-river-hills; currently seasonal and operator expects May 2027 opening. |
+| Iron | 1529 Pentoga Park | s682 |
+| Iron | 1530 Runkle Lake | mi-v231263-iron-runkle-lake |
+| Iron | 1531 South Bay Area 20 | Confirmed paid camp; must separate north/south road approach and nearby launch before local placement. |
+| Iron | 1532 Wilderness Shores Area 19 | Confirmed paid camp; distinguish from Challancin Landing. Active operator map now provides a reviewed promotion path despite retired coarse historic cluster. |
+| Iron | 2312 Bewabic | s76; audit other similarly named nearby legacy record separately. |
+| Iron | 2422 Deer Lake | s236 |
+| Iron | 2423 Glidden Lake | s338 |
+
+**Beyond EGLE:** [Crystal Falls Township Gibson Lake](https://crystalfallstownship.org/parks-recreation/) added as paid $15 designated rustic camping, not free. [USFS Silver Branch EA](https://bridgemi.com/wp-content/uploads/2026/02/Silver-Branch-Environmental-Assessment.pdf#page=17) acknowledges dispersed use near former Block House while not presenting it as an active campground; investigate current decision, official approaches and appropriate rule-area marker, not a landing pin. Little Smokey Lake Holmes Park is a separate confirmed Stambaugh Township camping facility, not Mastodon Township’s Holmes Lake; hold until coordinates and access verified.
 
 ### December 18 — Lightfoot Bay reserve (Baraga), tents by advance reservation
 
