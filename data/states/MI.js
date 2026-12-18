@@ -16759,5 +16759,42 @@ window.CAMPING_STATE_DATA['MI'] = [
     "reviewSummary": "Designated first-come primitive campsite, not RV/vehicle boondocking. Source-record level position.",
     "dataCorrectionVersion": "v23.1.191",
     "dataCorrectionDate": "2026-12-06"
+  },
+  {
+    "id": "mi-v231253-menominee-wilderness-shores-area-3",
+    "name": "Wilderness Shores Recreation Area 3 (Chalk Hill)",
+    "lat": 45.52288,
+    "lng": -87.80074,
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "county": "Menominee",
+    "layer": "private",
+    "subtype": "private",
+    "rawCategory": "Utility-operated designated rustic campground",
+    "categoryLabel": "Private Campgrounds",
+    "layerLabel": "Private Campgrounds",
+    "owner": "We Energies",
+    "website": "https://www.we-energies.com/environment/wilderness-shores",
+    "description": "Four designated rustic campsites on the Michigan side of the Chalk Hill Flowage. This is We Energies Recreation Area 3, not the separate private Chalk Hills Campground to the south.",
+    "access": "Use the operator's southeast recreation map and posted approach for Area 3. Marker identifies the campground group, not an individual pad. Vehicle clearance, parking and rig size are not verified.",
+    "amenities": "Toilet; no drinking water shown on the operator map. Plan for primitive camping without hookups.",
+    "season": "Opening varies with weather, typically by Memorial Day weekend; season ends September 30 under the published operator rules. Check before travel.",
+    "cost": "$15 per night, standard designated site; register and pay at the area.",
+    "costDisplay": "$15 per night (operator standard rate); on-site registration.",
+    "costSourceName": "We Energies Wilderness Shores rules",
+    "costSourceUrl": "https://www.we-energies.com/environment/wilderness-shores",
+    "costCheckedYear": 2026,
+    "sourceUrl": "https://www.we-energies.com/environment/pdf/wilderness-shores-se-area-map.pdf",
+    "sourceUrls": [
+      "https://www.we-energies.com/environment/wilderness-shores",
+      "https://www.we-energies.com/environment/pdf/wilderness-shores-se-area-map.pdf",
+      "https://www.openstreetmap.org/way/1065873216",
+      "https://mapcarta.com/25039338"
+    ],
+    "coordinateConfidence": "Group locator from the named OSM campground polygon agrees with the operator map and nearby separate named park coordinate. Individual pads and entrance not verified.",
+    "exactCampsiteLocation": false,
+    "reviewSummary": "Paid utility-operated primitive campground, not free dispersed camping. No site or RV promise.",
+    "dataCorrectionVersion": "v23.1.253",
+    "dataCorrectionDate": "2026-12-18"
   }
 ];

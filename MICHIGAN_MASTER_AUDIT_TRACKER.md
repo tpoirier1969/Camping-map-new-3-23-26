@@ -8,12 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.252 adds the Camp Nine Road upland area and corrects two Dickinson closed campgrounds to reference only. Parent `f07c46b5ea142f3f237e82b1064da652789ee5b4`, v23.1.251. **825 Michigan runtime rows**, 6 pending, 2,041 leads, 830 rejected, 0/83 counties complete. No new campground point in this batch; two former campground pins no longer appear as camping.
-**Current geographic lock:** Dickinson nonmodern/access proof; Menominee OPEN with documented remaining access conditions. Delta and Alger OPEN for specific new evidence.
+**Last integrated:** v23.1.253 adds one designated utility-operated rustic campground, Wilderness Shores Recreation Area 3. Parent `7e4451f8bd2159c28f14ffdc625701f536fe7fda`, v23.1.252. **826 Michigan runtime rows**, 6 pending, 2,041 leads, 830 rejected, 0/83 counties complete.
+**Current geographic lock:** Dickinson nonmodern/access proof; Menominee OPEN with Area 1 and prior access conditions recorded. Delta and Alger OPEN for specific new evidence.
 **Binding NEXT geographic queue:** **Dickinson → Schoolcraft → Luce → Iron → Baraga → Houghton → Ontonagon → Gogebic → Keweenaw → Mackinac → Chippewa → Marquette**; pick up outstanding Menominee evidence when available.
-**Latest integration:** One State / Local Areas guide, Camp Nine Road Uplands, 57.33 acres. Lower Dam and West Branch old campground markers are explicitly closed Info / Reference only, with clear rejected dispositions.
-**Latest research check:** Current DNR order and PLSS match both legacy campground markers. Camp Nine checked for state surface, travel routes, wetlands/stream buffers, nearby campground exclusion, current closure layer and park boundaries; no campsite or overnight vehicle spot verified.
-**Next safe action:** Investigate Dickinson Stromberg and WE Energies legal camping systems, and the distinct 12077 Merriman/Calumet Mine corridor. County remains open.
+**Latest integration:** One paid, four-site campground group separate from Chalk Hills Campground s183. No new boondocking or county completion.
+**Latest research check:** Utility operator rules and map confirm designated groups; Area 3 geographic match, Area 1 location still unresolved.
+**Next safe action:** Check Dickinson Stromberg and the distinct 12077 Merriman/Calumet Mine corridor. Revisit Area 1 only with clear loop/destination geometry or a first-party pin.
+
+### December 18 — Menominee: Wilderness Shores Recreation Area 3
+
+- [We Energies southeast map, pp. 1–2](https://www.we-energies.com/environment/pdf/wilderness-shores-se-area-map.pdf) shows Area 3 on the Michigan shore upstream of Chalk Hill Dam; the table identifies four campsites and a toilet, not drinking water. [Current operator rules](https://www.we-energies.com/environment/wilderness-shores) confirm $15 standard camping, registration and camping only in designated sites. Placed one utility-operated Private Campgrounds marker at 45.52288, −87.80074, a [named campground group polygon](https://www.openstreetmap.org/way/1065873216) close to the separate [named park coordinate](https://mapcarta.com/25039338). It is about 740 m north of Chalk Hills Campground s183. Neither an individual pad, precise entrance, trailer suitability nor free camping is claimed.
+- Area 1 is also operator-confirmed for four campsites. A [firsthand drive-in stay](https://kareninthewoods-kareninthewoods.blogspot.com/2020/08/campground-review-we-energies-rec-site.html) locates the approach via County Road 356 and describes the Rosebush Lake launch across the channel from the campground. The group loop lacks corroborated coordinates; don't substitute the lake, launch or dam. Area 4 is on the Wisconsin approach side of the official operator map; no Michigan pin. Areas 2 and 30 are not operator-listed camping. There is no blanket campground or permission covering utility land.
+- Roll back by removing only the Area 3 row, restoring the umbrella reject wording and reversing manifest, tracker and version together. No county closure.
 
 ### December 18 — Dickinson: Camp Nine Road area and two closed campgrounds
 

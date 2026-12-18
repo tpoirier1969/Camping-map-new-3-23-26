@@ -12833,11 +12833,11 @@ window.CAMPING_REJECTED = [
     "countyRegion": "",
     "rejectedAsLayer": "Lead ledger candidate",
     "rejectionType": "REJECT / DO NOT IMPORT",
-    "sourceSummary": "WE Energies recreation/property sources; Iron County camping, maps and runtime. No current official public campground or permit-based camping product was proved.",
-    "relatedActiveOrPendingRecord": "—",
-    "lastCheckedVersion": "v23.1.116",
-    "notes": "Retired from data/leads.js during Michigan Bulldog closeout. Utility recreation land is not blanket camping permission.",
-    "sourceUrl": ""
+    "sourceSummary": "Generic utility land is not a statewide campground record. Current operator maps confirm specific designated camping units and must be evaluated individually.",
+    "relatedActiveOrPendingRecord": "mi-v231253-menominee-wilderness-shores-area-3",
+    "lastCheckedVersion": "v23.1.253",
+    "notes": "Keep the umbrella-only rejection. Area 3 is mapped individually; Area 1 has confirmed camping but its exact group location needs corroboration. Other units require county, position and rules checks.",
+    "sourceUrl": "https://www.we-energies.com/environment/wilderness-shores"
   },
   {
     "id": "mi-v231116-retired-mi-v23192-lead-we-energies-recreation-area-campground-cluster-tepee-lake-mountain-lake-south-ba",

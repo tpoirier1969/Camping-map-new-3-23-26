@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.252";
-window.CAMPING_APP_BUILD = "mi-dickinson-camp-nine-forest-and-closure-corrections";
-window.CAMPING_DATA_VERSION = "v23.1.252";
-window.CAMPING_DATA_BUILD = "mi-dickinson-camp-nine-forest-and-closure-corrections";
-window.CAMPING_VERSION = "v23.1.252";
+window.CAMPING_APP_VERSION = "v23.1.253";
+window.CAMPING_APP_BUILD = "mi-menominee-wilderness-shores-area-three";
+window.CAMPING_DATA_VERSION = "v23.1.253";
+window.CAMPING_DATA_BUILD = "mi-menominee-wilderness-shores-area-three";
+window.CAMPING_VERSION = "v23.1.253";
 window.CAMPING_BUILD = {
-  version: "v23.1.252",
-  build: "mi-dickinson-camp-nine-forest-and-closure-corrections",
-  dataVersion: "v23.1.252",
-  dataBuild: "mi-dickinson-camp-nine-forest-and-closure-corrections",
+  version: "v23.1.253",
+  build: "mi-menominee-wilderness-shores-area-three",
+  dataVersion: "v23.1.253",
+  dataBuild: "mi-menominee-wilderness-shores-area-three",
   released: "2026-12-18",
-  label: "Map Camp Nine Road uplands and flag two closed campgrounds"
+  label: "Map designated Wilderness Shores Recreation Area 3"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
