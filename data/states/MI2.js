@@ -13925,3 +13925,49 @@ window.CAMPING_STATE_DATA.MI.push(
 };
   if(!a.some(y=>y.id===x.id))a.push(x);
 })();
+
+/* v23.1.353: Sunrise is distinct from the inherited Riverview/Sunrise alias. */
+(function(){
+  const x=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(x))return;
+  const row={
+  "id": "mi-v231353-bay-mills-sunrise-rv-park",
+  "name": "Sunrise RV Park at Bay Mills Resort",
+  "lat": 46.4237144,
+  "lng": -84.6052043,
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "countyRegion": "Chippewa / Brimley / Bay Mills Reservation",
+  "layer": "private",
+  "subtype": "private campground",
+  "rawCategory": "private campground",
+  "categoryLabel": "Private Campgrounds",
+  "layerLabel": "Private Campgrounds",
+  "siteForm": "designated tribal operator RV campground",
+  "owner": "Bay Mills Resort & Casinos",
+  "description": "Private paid visitor RV campground at 11386 West Lakeshore Drive, across from Bay Mills Resort. This is not the separate Riverview campground or casino parking.",
+  "access": "Use the signed RV park entry opposite the casino. Check current rates and booking instructions with the operator.",
+  "amenities": "Developed RV stands with full and partial hookups, including pull-throughs.",
+  "season": "Check current RV operating dates with the resort; no winter access assumed.",
+  "cost": "Paid private RV park; see the resort for current rates.",
+  "costDisplay": "Paid; verify current rate directly with Sunrise RV Park, not Riverview.",
+  "costNeedsReview": true,
+  "costSourceName": "Bay Mills Resort Sunrise RV Park",
+  "costSourceUrl": "https://www.baymillscasinos.com/hotel-rv-park/rv-park/",
+  "website": "https://www.baymillscasinos.com/hotel-rv-park/rv-park/",
+  "sourceUrl": "https://www.baymillscasinos.com/hotel-rv-park/rv-park/",
+  "sourceName": "Bay Mills tribal operator, campground schematic and aerial",
+  "sourceUrls": [
+    "https://www.baymillscasinos.com/hotel-rv-park/rv-park/",
+    "https://www.baymillscasinos.com/wp-content/uploads/2020/01/RVParkLayout_2019.pdf#page=1",
+    "https://www.baymills.org/recreation",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.609,46.4207,-84.5993,46.4271&bboxSR=4326&imageSR=4326&f=image"
+  ],
+  "locationPrecision": "Representative developed RV loops, not a numbered site or the casino.",
+  "exactCampsiteLocation": false,
+  "verificationStatus": "verified-separate-tribal-operator-campground",
+  "verificationDate": "2026-12-18",
+  "dataCorrectionVersion": "v23.1.353"
+};
+  if(!x.some(y=>y.id===row.id))x.push(row);
+})();

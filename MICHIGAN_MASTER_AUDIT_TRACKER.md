@@ -8,11 +8,18 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.352 adds the Bois Blanc township camping guide and updates mainland park details. **896 Michigan point records and 60 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **12 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.353 splits tribal Bay Mills RV parks and adds Mariners’ Cove. **897 Michigan point records and 61 Michigan area overlays**, 4 pending, 2,039 leads, 829 rejected, **12 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Chippewa → Delta closeout review → Marquette; Delta stays open for specific new evidence**.
-**Latest integration:** One designated township airport-side ground camping guide; five mainland campground records corrected.
+**Latest integration:** Riverview identity corrected, Sunrise campground added, Mariners’ Cove reserved camping guide added.
 **Next safe action:** Mackinac documented-source pass closed. Continue immediately to Chippewa.
+
+### December 18 — Chippewa: two separate Bay Mills RV grounds and Mariners’ Cove
+
+- [Bay Mills Indian Community](https://www.baymills.org/recreation) lists Riverview and Sunrise at separate addresses. Some legacy sources combined Riverview’s northern coordinates with Sunrise’s address and reservation line; the inherited slash-name carried that error. Retained that stable ID for **Riverview** and sampled the actual [developed north pad loop](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.604,46.446,-84.594,46.4541&bboxSR=4326&imageSR=4326&f=image), 46.449906, -84.597794. [Tribal visitor site](https://www.destinationbaymills.com/riverview-park-campground/) and [current separate booking](https://www.roverpass.com/c/riverview-park-brimley-mi/) confirm non-member reservations ($40 starting) and a $25 tribal member rate. Street-number display differs; named site, dates and footprint agree.
+- **Sunrise** is [operator-confirmed](https://www.baymillscasinos.com/hotel-rv-park/rv-park/) across West Lakeshore Drive from the casino at 11386, about three km away. [Official campsite map](https://www.baymillscasinos.com/wp-content/uploads/2020/01/RVParkLayout_2019.pdf#page=1) and [aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.609,46.4207,-84.5993,46.4271&bboxSR=4326&imageSR=4326&f=image) match developed loop at 46.4237144, -84.6052043. No hotel parking substitution or fee copied from Riverview. Gumshoes is independently tribal members only, not public.
+- [Mariners’ Cove](https://cedarbay.us/about/facilities/mariners-cove) explicitly offers 20 campsites for registered guests, across the bay from Old Mill Point; [operator program and directions](https://cedarbay.us/events/family/summer-family-camp) specify separate entrances. Official directions resolve Mariners to 45.987538, -84.220170; use the [aerial](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.226,45.976,-84.215,45.9892&bboxSR=4326&imageSR=4326&f=image) to orient the adjacent developed campus with a nonrouting area guide, not a pad, beach or drop-in listing. [Operator’s Old Mill facility page](https://cedarbay.us/about/facilities/old-mill-point) does not establish a separately available transient campground. This Chippewa guide resolves the program-only license 1279 without opening public access.
+- One new visitor point, one identity/position correction, one reserved nonrouting guide; all other layers and ledgers unchanged. Separate direct access conditions from administered fees. Chippewa county pass continues.
 
 ### December 18 — Mackinac documented-source closeout
 

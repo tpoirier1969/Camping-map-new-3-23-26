@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.352";
-window.CAMPING_APP_BUILD = "mi-mackinac-township-airport-straits";
-window.CAMPING_DATA_VERSION = "v23.1.352";
-window.CAMPING_DATA_BUILD = "mi-mackinac-township-airport-straits";
-window.CAMPING_VERSION = "v23.1.352";
+window.CAMPING_APP_VERSION = "v23.1.353";
+window.CAMPING_APP_BUILD = "mi-chippewa-bay-mills-mariners";
+window.CAMPING_DATA_VERSION = "v23.1.353";
+window.CAMPING_DATA_BUILD = "mi-chippewa-bay-mills-mariners";
+window.CAMPING_VERSION = "v23.1.353";
 window.CAMPING_BUILD = {
-  version: "v23.1.352",
-  build: "mi-mackinac-township-airport-straits",
-  dataVersion: "v23.1.352",
-  dataBuild: "mi-mackinac-township-airport-straits",
+  version: "v23.1.353",
+  build: "mi-chippewa-bay-mills-mariners",
+  dataVersion: "v23.1.353",
+  dataBuild: "mi-chippewa-bay-mills-mariners",
   released: "2026-12-18",
   label: "Distinguish Sturgeon River dispersed uplands and paid campground"
 };

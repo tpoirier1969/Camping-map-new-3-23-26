@@ -4199,3 +4199,44 @@
 };
   for(const x of rows)if(Object.hasOwn(patch,x.id))Object.assign(x,patch[x.id]);
 })();
+
+/* v23.1.353: keep inherited ID for Riverview only. */
+(function(){
+  const x=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(x))return;
+  const row=x.find(y=>y.id==="mi-v231115-bay-mills-riverview-sunrise-rv-park");
+  if(row)Object.assign(row,{
+  "name": "Bay Mills Riverview Park & Campground",
+  "lat": 46.449906,
+  "lng": -84.597794,
+  "owner": "Bay Mills Indian Community",
+  "description": "Separately bookable Bay Mills campground at Riverview Park. Member and non-member bookings available; not Sunrise RV Park or Gumshoes.",
+  "website": "https://www.destinationbaymills.com/riverview-park-campground/",
+  "sourceUrl": "https://www.destinationbaymills.com/riverview-park-campground/",
+  "sourceName": "Bay Mills Indian Community and current authorized Riverview booking",
+  "sourceUrls": [
+    "https://www.baymills.org/recreation",
+    "https://www.destinationbaymills.com/riverview-park-campground/",
+    "https://www.roverpass.com/c/riverview-park-brimley-mi/",
+    "https://maps.campendium.com/us/brimley-mi/camping-rv/bay-mills-riverview-campground",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.604,46.446,-84.594,46.4541&bboxSR=4326&imageSR=4326&f=image"
+  ],
+  "cost": "$40/night non-member or $25/night enrolled Bay Mills member (published starting rates).",
+  "costDisplay": "Current booking listings show rates from $40 general / $25 Bay Mills member. Confirm date and RV site with the park.",
+  "costNeedsReview": false,
+  "costSourceName": "Riverview authorized booking page",
+  "costSourceUrl": "https://www.roverpass.com/c/riverview-park-brimley-mi/",
+  "costCheckedYear": 2026,
+  "costCheckedDate": "2026-12-18",
+  "access": "Use the dedicated Riverview campground loop off West Lakeshore Drive. Operator visitor page gives 12084; booking listing gives 12061. Both describe the same park; follow posted campground directions, not the nearby resort.",
+  "amenities": "Full-hookup RV campground with showers, dump, beach access and developed pads. Separate campground from the day-use sports area.",
+  "season": "Current booking page gives May 10–October 18; verify your year and chosen dates there.",
+  "locationPrecision": "Representative developed Riverview RV pad loop, not the adjoining beach or sports field.",
+  "coordinateConfidence": "Aerial campground loop agrees with tribally promoted park and independently named overnight site.",
+  "verificationStatus": "verified-separated-from-sunrise-v23.1.353",
+  "verificationDate": "2026-12-18",
+  "verificationNotes": "Retained the inherited ID for Riverview because its former coordinate was in the northern Riverview vicinity. Sunrise has a separate resort address and footprint.",
+  "extraLinks": "Riverview booking | https://www.roverpass.com/c/riverview-park-brimley-mi/",
+  "dataCorrectionVersion": "v23.1.353"
+});
+})();
