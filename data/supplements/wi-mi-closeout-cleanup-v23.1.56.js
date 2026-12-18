@@ -3973,3 +3973,59 @@
 };
   for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
 })();
+
+/* v23.1.346: verify operating rules for three Ontonagon local grounds. */
+(function(){
+  const rows=window.CAMPING_STATE_DATA && window.CAMPING_STATE_DATA.MI;
+  if(!Array.isArray(rows))return;
+  const patch={
+  "s666": {
+    "website": "https://ontonagontownshippark.com/rates-and-rules",
+    "sourceUrl": "https://ontonagontownshippark.com/rates-and-rules",
+    "sourceName": "Ontonagon Township official rates, first-come and same-day hold rules",
+    "cost": "Paid campground; site category and residency affect rates; see current operator’s list.",
+    "costDisplay": "Separate rates for tent, inland, premium lakeside and township residents. Use the township’s current list; 2026 rates may change for next season.",
+    "costSourceName": "Ontonagon Township campground rate page",
+    "costSourceUrl": "https://ontonagontownshippark.com/rates-and-rules",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true,
+    "description": "Township’s Lake Superior camping park in Ontonagon village vicinity, distinct from the Ontonagon County park on Lake Gogebic.",
+    "access": "First come, no advance campsite reservations. Town says you may phone the park office the day you arrive for a same-day hold if a site is available. Buildings can be reserved separately.",
+    "season": "Confirm the next season with the township. Restricted lakeside stay limits apply from June 1 to Labor Day."
+  },
+  "s1056": {
+    "website": "https://ontonagoncounty.org/county-offices/county-park/",
+    "sourceUrl": "https://ontonagoncounty.org/wp-content/uploads/2026/04/Park-Rules.pdf#page=1",
+    "sourceUrls": [
+      "https://ontonagoncounty.org/county-offices/county-park/",
+      "https://ontonagoncounty.org/wp-content/uploads/2026/04/Park-Rules.pdf#page=1"
+    ],
+    "sourceName": "Ontonagon County park and adopted April 2026 camping rules",
+    "cost": "Paid permit required; verify current charges on the county’s current park page.",
+    "costDisplay": "County camping rules require payment/registration; no verified nightly fee from the current county rule sheet.",
+    "costSourceName": "Ontonagon County park and current rules",
+    "costSourceUrl": "https://ontonagoncounty.org/wp-content/uploads/2026/04/Park-Rules.pdf#page=1",
+    "costCheckedDate": "2026-12-18",
+    "costCheckedYear": 2026,
+    "costNeedsReview": true,
+    "description": "County park campground on Lake Gogebic. Not Ontonagon Township Park on Lake Superior or Gogebic County Park.",
+    "access": "County rules accept advance site reservations only for seasonal campers. Other stays need a camping permit; register at the designated sites, not the picnic area or boat ramp.",
+    "season": "County rules generally start around May 1; check current dates with the county before arrival."
+  },
+  "s875": {
+    "sourceName": "2026 EGLE active-license roster and Peter Wolfe Chapter 2025 camper guidance",
+    "sourceUrl": "https://northcountrytrail.org/files/chapters/pwc/PWC-FAQ-Dec-2025.pdf#page=5",
+    "sourceUrls": [
+      "https://northcountrytrail.org/files/chapters/pwc/PWC-FAQ-Dec-2025.pdf#page=5",
+      "https://thedyrt.com/camping/michigan/michigan-stannard-township-park",
+      "https://maps.campendium.com/us/bruce-crossing-mi/nature/stannard-township-rv-park-bruce-crossing"
+    ],
+    "costDisplay": "Older visitor reports quoted $15/night. Confirm current price and operation with the township.",
+    "season": "Current seasonal dates not published by the township. Some directories still carry a 2020 temporary closure; later firsthand use and the 2025 trail chapter list indicate it was not a reliable permanent closure notice.",
+    "description": "Licensed Stannard Township campground in Bruce Crossing. Established as a township RV option; verify current walk-in or drive-up operation before relying on it.",
+    "access": "Verify present conditions through the township. Historical camping reports, the 2025 trail guide, and license status do not guarantee a site or current hookups."
+  }
+};
+  for(const row of rows)if(Object.hasOwn(patch,row.id))Object.assign(row,patch[row.id]);
+})();

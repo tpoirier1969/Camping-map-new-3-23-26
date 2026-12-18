@@ -8,11 +8,17 @@
 
 ## Fast resume checkpoint (maintain after **every** batch)
 
-**Last integrated:** v23.1.345 updates four Houghton public campgrounds and closes the documented-source county review; parent `4b4699ac5d82fc4b0730a4232ac9696eddf4ac03`. **894 Michigan point records and 55 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **8 U.P. counties signed off for the documented-source pass**.
+**Last integrated:** v23.1.346 adds Victoria Highlands and updates Ontonagon public campsite rules; parent `70b1af62a3c83e577cb57e21f57fce56d1468042`. **894 Michigan point records and 56 Michigan area overlays**, 4 pending, 2,039 leads, 828 rejected, **8 U.P. counties signed off for the documented-source pass**.
 **Current geographic lock:** U.P. final county-by-county proof, alongside permitted nonmotor camping.
 **Binding NEXT geographic queue:** **Ontonagon → Gogebic → Keweenaw → remaining U.P. county matrices; Delta stays open for specific new evidence**.
-**Latest integration:** Verified Agate Beach, Hancock, Lake Linden and Big Traverse camping details directly with public operators.
+**Latest integration:** Mapped a free Victoria Highlands NCT upland area and verified three public campground rules.
 **Next safe action:** Houghton documented-source pass closed. Continue immediately to Ontonagon.
+
+### December 18 — Ontonagon: Victoria Trail uplands and municipal booking corrections
+
+- [Peter Wolfe Segment 19](https://northcountrytrail.org/files/chapters/pwc/PWC_16-32_May2026.pdf#page=9) describes potential hiking camps and a mixed federal/private corridor. Intersected the signed NCT track with Ottawa surface objects 112260, 61644, 62206, 62323, 64969, 133 by the [seasonal FR 733-F segment](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_02/MapServer/1/22398224), excluding private inholdings, mapped water, wetland, 480 m around the ford and state/county boundary mismatches. One 86.51-acre planning subset is wholly in Ontonagon with a direct foot connection to the signed NCT, not a river-crossing or overnight parking waypoint. The [current federal rules](https://www.fs.usda.gov/r09/ottawa/recreation/camping-cabins) govern actual dispersed use. The roadway is not a designated campsite or assured overnight parking. No route via ford is recommended.
+- [Township Park](https://ontonagontownshippark.com/rates-and-rules) is first come/no advance campsite bookings other than possible same-day hold; local and nonlocal rate classes differ. [County Park](https://ontonagoncounty.org/wp-content/uploads/2026/04/Park-Rules.pdf#page=1) on Lake Gogebic requires a permit and reserves only seasonal sites. Separate them by official rules and waters. [NCTA December 2025 guide](https://northcountrytrail.org/files/chapters/pwc/PWC-FAQ-Dec-2025.pdf#page=5) and active license support Stannard campground's identity; an older 2020 closure is not current evidence of permanent closure. Current tariff/opening days remain unverified.
+- One non-routing area guide and three amended records. County pass remains underway. No geographic point or research-ledger count change.
 
 ### December 18 — Houghton documented-source closeout
 
