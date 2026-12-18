@@ -4749,6 +4749,91 @@
     ]
   }
 },
+{
+  "id": "mi-g18-pemenee-uplands-dispersed-area",
+  "name": "County Road G-18 Uplands — Dispersed Camping Area",
+  "stateCode": "MI",
+  "category": "State / Local Areas · Dispersed camping",
+  "campingLayer": "boondocking",
+  "opportunityKind": "official-boondocking-rule-area-outline",
+  "status": "available",
+  "sourceName": "Michigan DNR Compartment 33009 and state forest public GIS",
+  "sourceUrl": "https://www2.dnr.state.mi.us/publications/pdfs/ForestsLandWater/Cmpt_Reviews/Escanaba/2019/esc009_comp_info.pdf#page=2",
+  "rulesSourceUrl": "https://www.michigan.gov/dnr/faqs/state-parks-and-camping/camping-in-a-state-forest",
+  "boundaryRepresents": "About 6.6 acres of inland state forest north of County Road 374 (G-18). Roads, mapped wetlands and adjoining private land are excluded. This is a scouting outline, not a campsite or parking location.",
+  "exactCampingBoundary": false,
+  "officialCampingLegality": "Michigan state forest dispersed camping rules apply to eligible ground, subject to current signs, restrictions and closures. This forest review documents access and uplands, not a designated campsite.",
+  "caution": "Scout from County Road 374 (G-18), using only legal parking and posted access. The mapped dirt state forest spur is not a verified overnight parking spot or a winter route.",
+  "rulesSummary": "No facilities. Check postings and closures and post a DNR camp registration card.",
+  "rulesDetails": [
+    "Camp more than one mile from a state forest campground and outside the Pemene Falls and township campground half-mile restriction.",
+    "Use only eligible state forest ground; do not camp on the road, at the junction or on private property.",
+    "The outline does not establish a parking place, turnaround, trailer clearance or road condition."
+  ],
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Dispersed camping guide area, not a campsite"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -87.75068,
+                45.5804311
+              ],
+              [
+                -87.7505595,
+                45.580548
+              ],
+              [
+                -87.7504363,
+                45.5809549
+              ],
+              [
+                -87.7503674,
+                45.5810044
+              ],
+              [
+                -87.7499893,
+                45.5811982
+              ],
+              [
+                -87.7489065,
+                45.5816517
+              ],
+              [
+                -87.7485261,
+                45.581676
+              ],
+              [
+                -87.7485142,
+                45.579779
+              ],
+              [
+                -87.7501544,
+                45.579781
+              ],
+              [
+                -87.7504047,
+                45.5803346
+              ],
+              [
+                -87.75068,
+                45.5804311
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "lastChecked": "2026-12-18"
+},
   {
     "id": "wi-iron-county-forest-outline-v23124",
     "name": "Iron County Forest",
