@@ -667,7 +667,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-flambeau-wannigan-v23.1.386.js",
       "data/supplements/wi-burnett-forest-permit-v23.1.387.js",
       "data/supplements/wi-rusk-forest-permit-v23.1.388.js",
-      "data/supplements/wi-florence-pine-flowage-v23.1.389.js"
+      "data/supplements/wi-florence-pine-flowage-v23.1.389.js",
+      "data/supplements/wi-washburn-forest-permit-v23.1.390.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -706,7 +707,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.386: Adds an approximate nonrouting reference for Wannigan Group Camp in Sawyer County.",
       "v23.1.387: Adds a nonrouting Burnett County Forest dispersed camping permit guide; retains the full-geometry follow-up.",
       "v23.1.388: Updates the existing Rusk County Forest guide with the official $25 permit and access rules; removes navigation to the representative point.",
-      "v23.1.389: Adds one nonrouting rustic campground reference for Pine Flowage Wilderness Shores sites 24 and 34, six paid campsites total."
+      "v23.1.389: Adds one nonrouting rustic campground reference for Pine Flowage Wilderness Shores sites 24 and 34, six paid campsites total.",
+      "v23.1.390: Clarifies the existing Washburn County Forest free tent permit and equipment, season and access restrictions; no navigation to the area marker."
     ]
   },
   "WY": {

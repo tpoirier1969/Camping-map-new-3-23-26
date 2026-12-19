@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.389";
-window.CAMPING_APP_BUILD = "wi-florence-pine-flowage";
-window.CAMPING_DATA_VERSION = "v23.1.389";
-window.CAMPING_DATA_BUILD = "wi-florence-pine-flowage";
-window.CAMPING_VERSION = "v23.1.389";
+window.CAMPING_APP_VERSION = "v23.1.390";
+window.CAMPING_APP_BUILD = "wi-washburn-forest-permit";
+window.CAMPING_DATA_VERSION = "v23.1.390";
+window.CAMPING_DATA_BUILD = "wi-washburn-forest-permit";
+window.CAMPING_VERSION = "v23.1.390";
 window.CAMPING_BUILD = {
-  version: "v23.1.389",
-  build: "wi-florence-pine-flowage",
-  dataVersion: "v23.1.389",
-  dataBuild: "wi-florence-pine-flowage",
+  version: "v23.1.390",
+  build: "wi-washburn-forest-permit",
+  dataVersion: "v23.1.390",
+  dataBuild: "wi-washburn-forest-permit",
   released: "2026-12-19",
-  label: "Map two Pine Flowage Wilderness Shores campgrounds"
+  label: "Clarify Washburn County Forest dispersed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
