@@ -1,12 +1,12 @@
-window.CAMPING_APP_VERSION = "v23.1.386";
+window.CAMPING_APP_VERSION = "v23.1.387";
 window.CAMPING_APP_BUILD = "wi-flambeau-wannigan";
-window.CAMPING_DATA_VERSION = "v23.1.386";
+window.CAMPING_DATA_VERSION = "v23.1.387";
 window.CAMPING_DATA_BUILD = "wi-flambeau-wannigan";
-window.CAMPING_VERSION = "v23.1.386";
+window.CAMPING_VERSION = "v23.1.387";
 window.CAMPING_BUILD = {
-  version: "v23.1.386",
+  version: "v23.1.387",
   build: "wi-flambeau-wannigan",
-  dataVersion: "v23.1.386",
+  dataVersion: "v23.1.387",
   dataBuild: "wi-flambeau-wannigan",
   released: "2026-12-19",
   label: "Map the Wannigan canoe camp group"
