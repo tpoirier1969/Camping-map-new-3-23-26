@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.391";
-window.CAMPING_APP_BUILD = "wi-oneida-forest-permit";
-window.CAMPING_DATA_VERSION = "v23.1.391";
-window.CAMPING_DATA_BUILD = "wi-oneida-forest-permit";
-window.CAMPING_VERSION = "v23.1.391";
+window.CAMPING_APP_VERSION = "v23.1.392";
+window.CAMPING_APP_BUILD = "wi-lincoln-forest-dispersed";
+window.CAMPING_DATA_VERSION = "v23.1.392";
+window.CAMPING_DATA_BUILD = "wi-lincoln-forest-dispersed";
+window.CAMPING_VERSION = "v23.1.392";
 window.CAMPING_BUILD = {
-  version: "v23.1.391",
-  build: "wi-oneida-forest-permit",
-  dataVersion: "v23.1.391",
-  dataBuild: "wi-oneida-forest-permit",
+  version: "v23.1.392",
+  build: "wi-lincoln-forest-dispersed",
+  dataVersion: "v23.1.392",
+  dataBuild: "wi-lincoln-forest-dispersed",
   released: "2026-12-19",
-  label: "Clarify Oneida County Forest dispersed camping"
+  label: "Map Lincoln County Forest dispersed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
