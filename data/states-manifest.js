@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 626,
+    "count": 627,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",
@@ -663,7 +663,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-eau-claire-forest-permit-v23.1.382.js",
       "data/supplements/wi-flambeau-cedar-rapids-v23.1.383.js",
       "data/supplements/wi-flambeau-bear-run-v23.1.384.js",
-      "data/supplements/wi-flambeau-camp-41-v23.1.385.js"
+      "data/supplements/wi-flambeau-camp-41-v23.1.385.js",
+      "data/supplements/wi-flambeau-wannigan-v23.1.386.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -698,7 +699,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.382: Restores the existing Eau Claire County Forest seasonal permit area guide using current county rules and an official mapped forest reference.",
       "v23.1.383: Adds one nonrouting reference for the five designated free Cedar Rapids canoe campsites in Rusk County.",
       "v23.1.384: Adds one approximate nonrouting reference for two designated Bear Run canoe campsites in Sawyer County.",
-      "v23.1.385: Adds one approximate nonrouting reference for the three designated Camp 41 canoe campsites in Sawyer County, separate from the launch."
+      "v23.1.385: Adds one approximate nonrouting reference for the three designated Camp 41 canoe campsites in Sawyer County, separate from the launch.",
+      "v23.1.386: Adds an approximate nonrouting reference for Wannigan Group Camp in Sawyer County."
     ]
   },
   "WY": {
