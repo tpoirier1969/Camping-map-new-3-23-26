@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.394";
-window.CAMPING_APP_BUILD = "wi-ackley-wildlife-seasonal";
-window.CAMPING_DATA_VERSION = "v23.1.394";
-window.CAMPING_DATA_BUILD = "wi-ackley-wildlife-seasonal";
-window.CAMPING_VERSION = "v23.1.394";
+window.CAMPING_APP_VERSION = "v23.1.395";
+window.CAMPING_APP_BUILD = "wi-juneau-forest-permit-outline";
+window.CAMPING_DATA_VERSION = "v23.1.395";
+window.CAMPING_DATA_BUILD = "wi-juneau-forest-permit-outline";
+window.CAMPING_VERSION = "v23.1.395";
 window.CAMPING_BUILD = {
-  version: "v23.1.394",
-  build: "wi-ackley-wildlife-seasonal",
-  dataVersion: "v23.1.394",
-  dataBuild: "wi-ackley-wildlife-seasonal",
+  version: "v23.1.395",
+  build: "wi-juneau-forest-permit-outline",
+  dataVersion: "v23.1.395",
+  dataBuild: "wi-juneau-forest-permit-outline",
   released: "2026-12-19",
-  label: "Map Ackley Wildlife Area seasonal camping"
+  label: "Map Juneau County Forest permit camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
