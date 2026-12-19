@@ -659,7 +659,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-price-county-campgrounds-v23.1.378.js",
       "data/supplements/wi-flambeau-hervas-canoe-v23.1.379.js",
       "data/supplements/wi-flambeau-forks-canoe-v23.1.380.js",
-      "data/supplements/wi-flambeau-elk-ridge-yurt-v23.1.381.js"
+      "data/supplements/wi-flambeau-elk-ridge-yurt-v23.1.381.js",
+      "data/supplements/wi-eau-claire-forest-permit-v23.1.382.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -690,7 +691,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.378: Adds three paid Price County campground references, distinct from the existing free Smith Lake canoe sites.",
       "v23.1.379: Locates Hervas Landing Canoe Camp as one nonrouting group for three existing free paddle-in campsites.",
       "v23.1.380: Adds a nonrouting reference at the fork junction to orient paddlers to two free Forks Camp sites on the nearby downstream left bank.",
-      "v23.1.381: Adds the state-listed Elk Ridge Yurt as a seasonal walk/paddle-in facility reference; no fee or parking-as-camping claim."
+      "v23.1.381: Adds the state-listed Elk Ridge Yurt as a seasonal walk/paddle-in facility reference; no fee or parking-as-camping claim.",
+      "v23.1.382: Restores the existing Eau Claire County Forest seasonal permit area guide using current county rules and an official mapped forest reference."
     ]
   },
   "WY": {
