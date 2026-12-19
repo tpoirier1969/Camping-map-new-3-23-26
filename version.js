@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.365";
-window.CAMPING_APP_BUILD = "wi-burnett-keizer-campsites";
-window.CAMPING_DATA_VERSION = "v23.1.365";
-window.CAMPING_DATA_BUILD = "wi-burnett-keizer-campsites";
-window.CAMPING_VERSION = "v23.1.365";
+window.CAMPING_APP_VERSION = "v23.1.366";
+window.CAMPING_APP_BUILD = "wi-vilas-buckatabon-creek";
+window.CAMPING_DATA_VERSION = "v23.1.366";
+window.CAMPING_DATA_BUILD = "wi-vilas-buckatabon-creek";
+window.CAMPING_VERSION = "v23.1.366";
 window.CAMPING_BUILD = {
-  version: "v23.1.365",
-  build: "wi-burnett-keizer-campsites",
-  dataVersion: "v23.1.365",
-  dataBuild: "wi-burnett-keizer-campsites",
+  version: "v23.1.366",
+  build: "wi-vilas-buckatabon-creek",
+  dataVersion: "v23.1.366",
+  dataBuild: "wi-vilas-buckatabon-creek",
   released: "2026-12-19",
-  label: "Add the Keizer remote campsite group"
+  label: "Add the Buckatabon Creek walk-in and canoe campsite"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
