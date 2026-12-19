@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.408";
-window.CAMPING_APP_BUILD = "wi-jackson-clark-forest-guides";
-window.CAMPING_DATA_VERSION = "v23.1.408";
-window.CAMPING_DATA_BUILD = "wi-jackson-clark-forest-guides";
-window.CAMPING_VERSION = "v23.1.408";
+window.CAMPING_APP_VERSION = "v23.1.409";
+window.CAMPING_APP_BUILD = "wi-meadow-valley-chippewa-guides";
+window.CAMPING_DATA_VERSION = "v23.1.409";
+window.CAMPING_DATA_BUILD = "wi-meadow-valley-chippewa-guides";
+window.CAMPING_VERSION = "v23.1.409";
 window.CAMPING_BUILD = {
-  version: "v23.1.408",
-  build: "wi-jackson-clark-forest-guides",
-  dataVersion: "v23.1.408",
-  dataBuild: "wi-jackson-clark-forest-guides",
+  version: "v23.1.409",
+  build: "wi-meadow-valley-chippewa-guides",
+  dataVersion: "v23.1.409",
+  dataBuild: "wi-meadow-valley-chippewa-guides",
   released: "2026-12-19",
-  label: "Clarify Jackson and Clark County dispersed camping permits and access"
+  label: "Correct Meadow Valley location and verify free Chippewa forest camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
