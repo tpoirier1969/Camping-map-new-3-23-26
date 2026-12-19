@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.393";
-window.CAMPING_APP_BUILD = "wi-woodboro-lakes-dispersed";
-window.CAMPING_DATA_VERSION = "v23.1.393";
-window.CAMPING_DATA_BUILD = "wi-woodboro-lakes-dispersed";
-window.CAMPING_VERSION = "v23.1.393";
+window.CAMPING_APP_VERSION = "v23.1.394";
+window.CAMPING_APP_BUILD = "wi-ackley-wildlife-seasonal";
+window.CAMPING_DATA_VERSION = "v23.1.394";
+window.CAMPING_DATA_BUILD = "wi-ackley-wildlife-seasonal";
+window.CAMPING_VERSION = "v23.1.394";
 window.CAMPING_BUILD = {
-  version: "v23.1.393",
-  build: "wi-woodboro-lakes-dispersed",
-  dataVersion: "v23.1.393",
-  dataBuild: "wi-woodboro-lakes-dispersed",
+  version: "v23.1.394",
+  build: "wi-ackley-wildlife-seasonal",
+  dataVersion: "v23.1.394",
+  dataBuild: "wi-ackley-wildlife-seasonal",
   released: "2026-12-19",
-  label: "Map Woodboro Lakes seasonal dispersed camping"
+  label: "Map Ackley Wildlife Area seasonal camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

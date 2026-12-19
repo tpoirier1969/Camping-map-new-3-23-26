@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 630,
+    "count": 631,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",
@@ -669,7 +669,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-rusk-forest-permit-v23.1.388.js",
       "data/supplements/wi-florence-pine-flowage-v23.1.389.js",
       "data/supplements/wi-washburn-forest-permit-v23.1.390.js",
-      "data/supplements/wi-woodboro-lakes-dispersed-v23.1.393.js"
+      "data/supplements/wi-woodboro-lakes-dispersed-v23.1.393.js",
+      "data/supplements/wi-ackley-wildlife-seasonal-v23.1.394.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -710,7 +711,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.388: Updates the existing Rusk County Forest guide with the official $25 permit and access rules; removes navigation to the representative point.",
       "v23.1.389: Adds one nonrouting rustic campground reference for Pine Flowage Wilderness Shores sites 24 and 34, six paid campsites total.",
       "v23.1.390: Clarifies the existing Washburn County Forest free tent permit and equipment, season and access restrictions; no navigation to the area marker.",
-      "v23.1.393: Adds one nonrouting reference for four free seasonal dispersed sites at Woodboro Lakes Wildlife Area."
+      "v23.1.393: Adds one nonrouting reference for four free seasonal dispersed sites at Woodboro Lakes Wildlife Area.",
+      "v23.1.394: Adds one nonrouting area reference for official seasonal pull-in camping at Ackley Wildlife Area."
     ]
   },
   "WY": {
