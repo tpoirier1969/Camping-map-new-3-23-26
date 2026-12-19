@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.364";
-window.CAMPING_APP_BUILD = "wi-burnett-timberland-hills";
-window.CAMPING_DATA_VERSION = "v23.1.364";
-window.CAMPING_DATA_BUILD = "wi-burnett-timberland-hills";
-window.CAMPING_VERSION = "v23.1.364";
+window.CAMPING_APP_VERSION = "v23.1.365";
+window.CAMPING_APP_BUILD = "wi-burnett-keizer-campsites";
+window.CAMPING_DATA_VERSION = "v23.1.365";
+window.CAMPING_DATA_BUILD = "wi-burnett-keizer-campsites";
+window.CAMPING_VERSION = "v23.1.365";
 window.CAMPING_BUILD = {
-  version: "v23.1.364",
-  build: "wi-burnett-timberland-hills",
-  dataVersion: "v23.1.364",
-  dataBuild: "wi-burnett-timberland-hills",
-  released: "2026-12-18",
-  label: "Add the Timberland Hills walk-in campsite group"
+  version: "v23.1.365",
+  build: "wi-burnett-keizer-campsites",
+  dataVersion: "v23.1.365",
+  dataBuild: "wi-burnett-keizer-campsites",
+  released: "2026-12-19",
+  label: "Add the Keizer remote campsite group"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
