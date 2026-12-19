@@ -24,18 +24,19 @@
     "dataCorrectionFile": "data/area-outlines-v23.1.124.js"
   },
   "wi-oneida-county-forest-outline-v2311": {
-    "sourceName": "Wisconsin DNR County Forests FeatureServer and Oneida County Forestry",
-    "officialCampingLegality": "Oneida County remote camping requires a $20 permit and is limited to 14 consecutive days on eligible County Forest land. Enterprise Campground is separate.",
-    "caution": "Official county-forest boundary only, not a campsite. A $20 permit is required and camping is limited to 14 consecutive days. Verify the exact eligible tract, legal access, gates, exclusions and current permit conditions; Enterprise Campground is separate.",
-    "rulesSummary": "Oneida County remote camping requires a $20 permit and has a 14-consecutive-day limit.",
+    "sourceName": "Wisconsin DNR county-forest boundaries, Oneida County dispersed camping permit",
+    "rulesSourceUrl": "https://www.oneidacountywi.gov/wp-content/uploads/Remote-Camping-Permit-1.pdf",
+    "officialCampingLegality": "Dispersed camping is permitted year-round on eligible Oneida County Forest land with an approved permit for the specific location. Enterprise Campground is separate.",
+    "caution": "Ownership outline only, not a campsite or driving destination. Check legal vehicle access, gates, postings, active logging and fire restrictions before leaving.",
+    "rulesSummary": "$20 per camping unit; up to 14 consecutive days and 28 days annually per permittee.",
     "rulesDetails": [
-      "Obtain the current $20 remote-camping permit.",
-      "Maximum stay is 14 consecutive days.",
-      "Verify eligible forest blocks, legal roads, gates and exclusions.",
-      "Do not merge the separate 11-site Enterprise Campground into the remote-camping outline."
+      "Apply through the County Forestry Office with the proposed location. Display the permit on the unit and occupy the shelter daily. Maximum three camping units at a site, each permitted.",
+      "Keep the unit outside public-road rights-of-way. Do not block a road or trail.",
+      "No camping within a quarter mile of a designated county forest campground, in county parks or recreation areas, at boat landings, or within active timber sales.",
+      "Keep at least 50 feet from water and from listed recreation trails while they are open for their intended use."
     ],
-    "lastChecked": "2026-07-23",
-    "dataCorrectionVersion": "v23.1.124",
+    "lastChecked": "2026-12-19",
+    "dataCorrectionVersion": "v23.1.391",
     "dataCorrectionFile": "data/area-outlines-v23.1.124.js"
   },
   "wi-marinette-county-forest-outline-v2311": {
