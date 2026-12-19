@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 615,
+    "count": 616,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",
@@ -653,7 +653,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-douglas-rovers-lake-v23.1.372.js",
       "data/supplements/wi-florence-pine-popple-canoe-area-v23.1.373.js",
       "data/supplements/wi-chequamegon-nct-campsites-v23.1.374.js",
-      "data/supplements/wi-chequamegon-nct-shelters-v23.1.375.js"
+      "data/supplements/wi-chequamegon-nct-shelters-v23.1.375.js",
+      "data/supplements/wi-clark-knobby-ridge-v23.1.376.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -678,7 +679,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.372: Adds one nonrouting, permit-required Rovers Lake primitive North Country Trail hike-in campsite in Douglas County.",
       "v23.1.373: Adds one nonrouting Pine and Popple Wild Rivers canoe-camping area guide in Florence County; no exact campsite or road approach asserted.",
       "v23.1.374: Adds three exact NCTA campsite waypoints in the Chequamegon chapter: East Davis Lake, Whiskey Creek, and Trout Brook. Hike-in, nonrouting; no vehicle access implied.",
-      "v23.1.375: Adds the separate Lake Three backpack campsite and the Marengo River and Penokee trail shelters. No route to camps or reopening of the Lake Three vehicle campground."
+      "v23.1.375: Adds the separate Lake Three backpack campsite and the Marengo River and Penokee trail shelters. No route to camps or reopening of the Lake Three vehicle campground.",
+      "v23.1.376: Adds one nonrouting area reference for paid on-site camping at Knobby Ridge in Clark County. No trailhead-as-campsite pin or current winter access claim."
     ]
   },
   "WY": {
