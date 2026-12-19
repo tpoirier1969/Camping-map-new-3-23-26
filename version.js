@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.377";
-window.CAMPING_APP_BUILD = "wi-price-smith-lake-canoe";
-window.CAMPING_DATA_VERSION = "v23.1.377";
-window.CAMPING_DATA_BUILD = "wi-price-smith-lake-canoe";
-window.CAMPING_VERSION = "v23.1.377";
+window.CAMPING_APP_VERSION = "v23.1.378";
+window.CAMPING_APP_BUILD = "wi-price-county-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.378";
+window.CAMPING_DATA_BUILD = "wi-price-county-campgrounds";
+window.CAMPING_VERSION = "v23.1.378";
 window.CAMPING_BUILD = {
-  version: "v23.1.377",
-  build: "wi-price-smith-lake-canoe",
-  dataVersion: "v23.1.377",
-  dataBuild: "wi-price-smith-lake-canoe",
+  version: "v23.1.378",
+  build: "wi-price-county-campgrounds",
+  dataVersion: "v23.1.378",
+  dataBuild: "wi-price-county-campgrounds",
   released: "2026-12-19",
-  label: "Add two free Smith Lake canoe-in campsites as one area"
+  label: "Add three paid Price County campground references"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
