@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.383";
-window.CAMPING_APP_BUILD = "wi-flambeau-cedar-rapids";
-window.CAMPING_DATA_VERSION = "v23.1.383";
-window.CAMPING_DATA_BUILD = "wi-flambeau-cedar-rapids";
-window.CAMPING_VERSION = "v23.1.383";
+window.CAMPING_APP_VERSION = "v23.1.384";
+window.CAMPING_APP_BUILD = "wi-flambeau-bear-run";
+window.CAMPING_DATA_VERSION = "v23.1.384";
+window.CAMPING_DATA_BUILD = "wi-flambeau-bear-run";
+window.CAMPING_VERSION = "v23.1.384";
 window.CAMPING_BUILD = {
-  version: "v23.1.383",
-  build: "wi-flambeau-cedar-rapids",
-  dataVersion: "v23.1.383",
-  dataBuild: "wi-flambeau-cedar-rapids",
+  version: "v23.1.384",
+  build: "wi-flambeau-bear-run",
+  dataVersion: "v23.1.384",
+  dataBuild: "wi-flambeau-bear-run",
   released: "2026-12-19",
-  label: "Map the Cedar Rapids canoe camp group"
+  label: "Map the Bear Run canoe camp group"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
