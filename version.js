@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.368";
-window.CAMPING_APP_BUILD = "wi-tiffany-bottoms-permit-area";
-window.CAMPING_DATA_VERSION = "v23.1.368";
-window.CAMPING_DATA_BUILD = "wi-tiffany-bottoms-permit-area";
-window.CAMPING_VERSION = "v23.1.368";
+window.CAMPING_APP_VERSION = "v23.1.369";
+window.CAMPING_APP_BUILD = "wi-washburn-sawmill-park";
+window.CAMPING_DATA_VERSION = "v23.1.369";
+window.CAMPING_DATA_BUILD = "wi-washburn-sawmill-park";
+window.CAMPING_VERSION = "v23.1.369";
 window.CAMPING_BUILD = {
-  version: "v23.1.368",
-  build: "wi-tiffany-bottoms-permit-area",
-  dataVersion: "v23.1.368",
-  dataBuild: "wi-tiffany-bottoms-permit-area",
+  version: "v23.1.369",
+  build: "wi-washburn-sawmill-park",
+  dataVersion: "v23.1.369",
+  dataBuild: "wi-washburn-sawmill-park",
   released: "2026-12-19",
-  label: "Add a Tiffany Bottoms permit camping guide"
+  label: "Add Sawmill Park rustic campground"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
