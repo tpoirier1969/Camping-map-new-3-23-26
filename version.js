@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.400";
-window.CAMPING_APP_BUILD = "wi-wood-forest-guide-reconciled";
-window.CAMPING_DATA_VERSION = "v23.1.400";
-window.CAMPING_DATA_BUILD = "wi-wood-forest-guide-reconciled";
-window.CAMPING_VERSION = "v23.1.400";
+window.CAMPING_APP_VERSION = "v23.1.401";
+window.CAMPING_APP_BUILD = "wi-bruce-village-park";
+window.CAMPING_DATA_VERSION = "v23.1.401";
+window.CAMPING_DATA_BUILD = "wi-bruce-village-park";
+window.CAMPING_VERSION = "v23.1.401";
 window.CAMPING_BUILD = {
-  version: "v23.1.400",
-  build: "wi-wood-forest-guide-reconciled",
-  dataVersion: "v23.1.400",
-  dataBuild: "wi-wood-forest-guide-reconciled",
+  version: "v23.1.401",
+  build: "wi-bruce-village-park",
+  dataVersion: "v23.1.401",
+  dataBuild: "wi-bruce-village-park",
   released: "2026-12-19",
-  label: "Reconcile Wood County Forest camping reference"
+  label: "Map Bruce Village Park primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -670,7 +670,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-florence-pine-flowage-v23.1.389.js",
       "data/supplements/wi-washburn-forest-permit-v23.1.390.js",
       "data/supplements/wi-woodboro-lakes-dispersed-v23.1.393.js",
-      "data/supplements/wi-ackley-wildlife-seasonal-v23.1.394.js"
+      "data/supplements/wi-ackley-wildlife-seasonal-v23.1.394.js",
+      "data/supplements/wi-bruce-village-park-v23.1.401.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
