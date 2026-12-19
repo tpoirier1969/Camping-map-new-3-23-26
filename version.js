@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.367";
-window.CAMPING_APP_BUILD = "wi-iron-spider-lake";
-window.CAMPING_DATA_VERSION = "v23.1.367";
-window.CAMPING_DATA_BUILD = "wi-iron-spider-lake";
-window.CAMPING_VERSION = "v23.1.367";
+window.CAMPING_APP_VERSION = "v23.1.368";
+window.CAMPING_APP_BUILD = "wi-tiffany-bottoms-permit-area";
+window.CAMPING_DATA_VERSION = "v23.1.368";
+window.CAMPING_DATA_BUILD = "wi-tiffany-bottoms-permit-area";
+window.CAMPING_VERSION = "v23.1.368";
 window.CAMPING_BUILD = {
-  version: "v23.1.367",
-  build: "wi-iron-spider-lake",
-  dataVersion: "v23.1.367",
-  dataBuild: "wi-iron-spider-lake",
+  version: "v23.1.368",
+  build: "wi-tiffany-bottoms-permit-area",
+  dataVersion: "v23.1.368",
+  dataBuild: "wi-tiffany-bottoms-permit-area",
   released: "2026-12-19",
-  label: "Add the Spider Lake boat-in campsite reference"
+  label: "Add a Tiffany Bottoms permit camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
