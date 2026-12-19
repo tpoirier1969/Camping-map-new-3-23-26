@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.374";
-window.CAMPING_APP_BUILD = "wi-chequamegon-nct-campsites";
-window.CAMPING_DATA_VERSION = "v23.1.374";
-window.CAMPING_DATA_BUILD = "wi-chequamegon-nct-campsites";
-window.CAMPING_VERSION = "v23.1.374";
+window.CAMPING_APP_VERSION = "v23.1.375";
+window.CAMPING_APP_BUILD = "wi-chequamegon-nct-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.375";
+window.CAMPING_DATA_BUILD = "wi-chequamegon-nct-shelters";
+window.CAMPING_VERSION = "v23.1.375";
 window.CAMPING_BUILD = {
-  version: "v23.1.374",
-  build: "wi-chequamegon-nct-campsites",
-  dataVersion: "v23.1.374",
-  dataBuild: "wi-chequamegon-nct-campsites",
+  version: "v23.1.375",
+  build: "wi-chequamegon-nct-shelters",
+  dataVersion: "v23.1.375",
+  dataBuild: "wi-chequamegon-nct-shelters",
   released: "2026-12-19",
-  label: "Add three Chequamegon North Country Trail campsites"
+  label: "Add Lake Three backpack campsite and two Chequamegon trail shelters"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
