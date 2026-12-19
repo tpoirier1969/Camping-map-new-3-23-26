@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.404";
-window.CAMPING_APP_BUILD = "wi-mississippi-refuge-area";
-window.CAMPING_DATA_VERSION = "v23.1.404";
-window.CAMPING_DATA_BUILD = "wi-mississippi-refuge-area";
-window.CAMPING_VERSION = "v23.1.404";
+window.CAMPING_APP_VERSION = "v23.1.405";
+window.CAMPING_APP_BUILD = "wi-trempealeau-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.405";
+window.CAMPING_DATA_BUILD = "wi-trempealeau-campgrounds";
+window.CAMPING_VERSION = "v23.1.405";
 window.CAMPING_BUILD = {
-  version: "v23.1.404",
-  build: "wi-mississippi-refuge-area",
-  dataVersion: "v23.1.404",
-  dataBuild: "wi-mississippi-refuge-area",
+  version: "v23.1.405",
+  build: "wi-trempealeau-campgrounds",
+  dataVersion: "v23.1.405",
+  dataBuild: "wi-trempealeau-campgrounds",
   released: "2026-12-19",
-  label: "Map free eligible Mississippi River refuge island camping"
+  label: "Restore Blair and Perrot family campground references"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

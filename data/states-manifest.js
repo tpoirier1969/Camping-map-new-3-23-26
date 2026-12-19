@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 636,
+    "count": 638,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",
@@ -674,7 +674,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-bruce-village-park-v23.1.401.js",
       "data/supplements/wi-pepin-morsbach-area-v23.1.402.js",
       "data/supplements/wi-western-river-camping-v23.1.403.js",
-      "data/supplements/wi-mississippi-refuge-area-v23.1.404.js"
+      "data/supplements/wi-mississippi-refuge-area-v23.1.404.js",
+      "data/supplements/wi-trempealeau-campgrounds-v23.1.405.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -719,7 +720,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.394: Adds one nonrouting area reference for official seasonal pull-in camping at Ackley Wildlife Area.",
       "v23.1.402: Adds a free camping area guide at Morsbach Landing near Ella, with no verified individual site, vehicle camping or navigation.",
       "v23.1.403: Adds Kinnickinnic Delta overnight mooring and Myran Park campground; corrects the existing Lower Chippewa sandbar guide.",
-      "v23.1.404: Adds a nonrouting guide to qualifying free refuge island camping in Buffalo County, with pool maps and seasonal rules."
+      "v23.1.404: Adds a nonrouting guide to qualifying free refuge island camping in Buffalo County, with pool maps and seasonal rules.",
+      "v23.1.405: Restores two previously inactive Trempealeau County campground references after owner verification: Blair Riverside and Perrot family campground."
     ]
   },
   "WY": {
