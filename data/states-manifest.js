@@ -721,7 +721,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.402: Adds a free camping area guide at Morsbach Landing near Ella, with no verified individual site, vehicle camping or navigation.",
       "v23.1.403: Adds Kinnickinnic Delta overnight mooring and Myran Park campground; corrects the existing Lower Chippewa sandbar guide.",
       "v23.1.404: Adds a nonrouting guide to qualifying free refuge island camping in Buffalo County, with pool maps and seasonal rules.",
-      "v23.1.405: Restores two previously inactive Trempealeau County campground references after owner verification: Blair Riverside and Perrot family campground."
+      "v23.1.405: Restores two previously inactive Trempealeau County campground references after owner verification: Blair Riverside and Perrot family campground.",
+      "v23.1.406: Places Perrot family camping in the Modern layer with verified electric service and amenities; preserves the walk-in group record."
     ]
   },
   "WY": {
