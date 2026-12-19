@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.399";
-window.CAMPING_APP_BUILD = "wi-wood-forest-dispersed-outline";
-window.CAMPING_DATA_VERSION = "v23.1.399";
-window.CAMPING_DATA_BUILD = "wi-wood-forest-dispersed-outline";
-window.CAMPING_VERSION = "v23.1.399";
+window.CAMPING_APP_VERSION = "v23.1.400";
+window.CAMPING_APP_BUILD = "wi-wood-forest-guide-reconciled";
+window.CAMPING_DATA_VERSION = "v23.1.400";
+window.CAMPING_DATA_BUILD = "wi-wood-forest-guide-reconciled";
+window.CAMPING_VERSION = "v23.1.400";
 window.CAMPING_BUILD = {
-  version: "v23.1.399",
-  build: "wi-wood-forest-dispersed-outline",
-  dataVersion: "v23.1.399",
-  dataBuild: "wi-wood-forest-dispersed-outline",
+  version: "v23.1.400",
+  build: "wi-wood-forest-guide-reconciled",
+  dataVersion: "v23.1.400",
+  dataBuild: "wi-wood-forest-guide-reconciled",
   released: "2026-12-19",
-  label: "Map Wood County Forest dispersed camping"
+  label: "Reconcile Wood County Forest camping reference"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
