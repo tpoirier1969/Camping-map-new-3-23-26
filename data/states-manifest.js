@@ -676,7 +676,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-western-river-camping-v23.1.403.js",
       "data/supplements/wi-mississippi-refuge-area-v23.1.404.js",
       "data/supplements/wi-trempealeau-campgrounds-v23.1.405.js",
-      "data/supplements/wi-monroe-walk-in-v23.1.407.js"
+      "data/supplements/wi-monroe-walk-in-v23.1.407.js",
+      "data/supplements/wi-jackson-clark-forest-guides-v23.1.408.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
