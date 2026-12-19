@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.401";
-window.CAMPING_APP_BUILD = "wi-bruce-village-park";
-window.CAMPING_DATA_VERSION = "v23.1.401";
-window.CAMPING_DATA_BUILD = "wi-bruce-village-park";
-window.CAMPING_VERSION = "v23.1.401";
+window.CAMPING_APP_VERSION = "v23.1.402";
+window.CAMPING_APP_BUILD = "wi-pepin-morsbach-area";
+window.CAMPING_DATA_VERSION = "v23.1.402";
+window.CAMPING_DATA_BUILD = "wi-pepin-morsbach-area";
+window.CAMPING_VERSION = "v23.1.402";
 window.CAMPING_BUILD = {
-  version: "v23.1.401",
-  build: "wi-bruce-village-park",
-  dataVersion: "v23.1.401",
-  dataBuild: "wi-bruce-village-park",
+  version: "v23.1.402",
+  build: "wi-pepin-morsbach-area",
+  dataVersion: "v23.1.402",
+  dataBuild: "wi-pepin-morsbach-area",
   released: "2026-12-19",
-  label: "Map Bruce Village Park primitive camping"
+  label: "Map Morsbach Landing camping area guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
