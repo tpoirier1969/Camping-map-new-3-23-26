@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.378";
-window.CAMPING_APP_BUILD = "wi-price-county-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.378";
-window.CAMPING_DATA_BUILD = "wi-price-county-campgrounds";
-window.CAMPING_VERSION = "v23.1.378";
+window.CAMPING_APP_VERSION = "v23.1.379";
+window.CAMPING_APP_BUILD = "wi-flambeau-hervas-canoe";
+window.CAMPING_DATA_VERSION = "v23.1.379";
+window.CAMPING_DATA_BUILD = "wi-flambeau-hervas-canoe";
+window.CAMPING_VERSION = "v23.1.379";
 window.CAMPING_BUILD = {
-  version: "v23.1.378",
-  build: "wi-price-county-campgrounds",
-  dataVersion: "v23.1.378",
-  dataBuild: "wi-price-county-campgrounds",
+  version: "v23.1.379",
+  build: "wi-flambeau-hervas-canoe",
+  dataVersion: "v23.1.379",
+  dataBuild: "wi-flambeau-hervas-canoe",
   released: "2026-12-19",
-  label: "Add three paid Price County campground references"
+  label: "Locate three free Hervas canoe campsites as one group"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
