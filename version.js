@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.395";
-window.CAMPING_APP_BUILD = "wi-juneau-forest-permit-outline";
-window.CAMPING_DATA_VERSION = "v23.1.395";
-window.CAMPING_DATA_BUILD = "wi-juneau-forest-permit-outline";
-window.CAMPING_VERSION = "v23.1.395";
+window.CAMPING_APP_VERSION = "v23.1.396";
+window.CAMPING_APP_BUILD = "wi-chippewa-forest-dispersed-outline";
+window.CAMPING_DATA_VERSION = "v23.1.396";
+window.CAMPING_DATA_BUILD = "wi-chippewa-forest-dispersed-outline";
+window.CAMPING_VERSION = "v23.1.396";
 window.CAMPING_BUILD = {
-  version: "v23.1.395",
-  build: "wi-juneau-forest-permit-outline",
-  dataVersion: "v23.1.395",
-  dataBuild: "wi-juneau-forest-permit-outline",
+  version: "v23.1.396",
+  build: "wi-chippewa-forest-dispersed-outline",
+  dataVersion: "v23.1.396",
+  dataBuild: "wi-chippewa-forest-dispersed-outline",
   released: "2026-12-19",
-  label: "Map Juneau County Forest permit camping"
+  label: "Map Chippewa County Forest dispersed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
