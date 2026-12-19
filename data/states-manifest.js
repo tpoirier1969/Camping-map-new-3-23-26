@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 607,
+    "count": 608,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",
@@ -649,7 +649,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-tiffany-bottoms-permit-area-v23.1.368.js",
       "data/supplements/wi-washburn-sawmill-park-v23.1.369.js",
       "data/supplements/wi-langlade-antigo-heights-dca-v23.1.370.js",
-      "data/supplements/wi-lincoln-underdown-dca-v23.1.371.js"
+      "data/supplements/wi-lincoln-underdown-dca-v23.1.371.js",
+      "data/supplements/wi-douglas-rovers-lake-v23.1.372.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -670,7 +671,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.368: Adds one nonrouting permit camping guide for Tiffany Bottoms; no exact pad, parking, drive-in site or blanket property-wide permission.",
       "v23.1.369: Adds Sawmill Park, one nonrouting 25-site rustic county campground reference in Washburn County.",
       "v23.1.370: Adds one nonrouting Antigo Heights DCA hiking area guide on National Park Service land at Mueller Lake, Langlade County.",
-      "v23.1.371: Adds one nonrouting Underdown DCA hiking area guide at Parallel Ridges State Ice Age Trail Area, Lincoln County."
+      "v23.1.371: Adds one nonrouting Underdown DCA hiking area guide at Parallel Ridges State Ice Age Trail Area, Lincoln County.",
+      "v23.1.372: Adds one nonrouting, permit-required Rovers Lake primitive North Country Trail hike-in campsite in Douglas County."
     ]
   },
   "WY": {
