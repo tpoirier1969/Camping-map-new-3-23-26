@@ -665,7 +665,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-flambeau-bear-run-v23.1.384.js",
       "data/supplements/wi-flambeau-camp-41-v23.1.385.js",
       "data/supplements/wi-flambeau-wannigan-v23.1.386.js",
-      "data/supplements/wi-burnett-forest-permit-v23.1.387.js"
+      "data/supplements/wi-burnett-forest-permit-v23.1.387.js",
+      "data/supplements/wi-rusk-forest-permit-v23.1.388.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -702,7 +703,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.384: Adds one approximate nonrouting reference for two designated Bear Run canoe campsites in Sawyer County.",
       "v23.1.385: Adds one approximate nonrouting reference for the three designated Camp 41 canoe campsites in Sawyer County, separate from the launch.",
       "v23.1.386: Adds an approximate nonrouting reference for Wannigan Group Camp in Sawyer County.",
-      "v23.1.387: Adds a nonrouting Burnett County Forest dispersed camping permit guide; retains the full-geometry follow-up."
+      "v23.1.387: Adds a nonrouting Burnett County Forest dispersed camping permit guide; retains the full-geometry follow-up.",
+      "v23.1.388: Updates the existing Rusk County Forest guide with the official $25 permit and access rules; removes navigation to the representative point."
     ]
   },
   "WY": {

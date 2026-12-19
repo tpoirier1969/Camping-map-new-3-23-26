@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.387";
-window.CAMPING_APP_BUILD = "wi-flambeau-wannigan";
-window.CAMPING_DATA_VERSION = "v23.1.387";
-window.CAMPING_DATA_BUILD = "wi-flambeau-wannigan";
-window.CAMPING_VERSION = "v23.1.387";
+window.CAMPING_APP_VERSION = "v23.1.388";
+window.CAMPING_APP_BUILD = "wi-rusk-forest-permit";
+window.CAMPING_DATA_VERSION = "v23.1.388";
+window.CAMPING_DATA_BUILD = "wi-rusk-forest-permit";
+window.CAMPING_VERSION = "v23.1.388";
 window.CAMPING_BUILD = {
-  version: "v23.1.387",
-  build: "wi-flambeau-wannigan",
-  dataVersion: "v23.1.387",
-  dataBuild: "wi-flambeau-wannigan",
+  version: "v23.1.388",
+  build: "wi-rusk-forest-permit",
+  dataVersion: "v23.1.388",
+  dataBuild: "wi-rusk-forest-permit",
   released: "2026-12-19",
-  label: "Map the Wannigan canoe camp group"
+  label: "Verify Rusk County Forest permit and access rules"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
