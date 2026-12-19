@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.406";
-window.CAMPING_APP_BUILD = "wi-trempealeau-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.406";
-window.CAMPING_DATA_BUILD = "wi-trempealeau-campgrounds";
-window.CAMPING_VERSION = "v23.1.406";
+window.CAMPING_APP_VERSION = "v23.1.407";
+window.CAMPING_APP_BUILD = "wi-monroe-walk-in";
+window.CAMPING_DATA_VERSION = "v23.1.407";
+window.CAMPING_DATA_BUILD = "wi-monroe-walk-in";
+window.CAMPING_VERSION = "v23.1.407";
 window.CAMPING_BUILD = {
-  version: "v23.1.406",
-  build: "wi-trempealeau-campgrounds",
-  dataVersion: "v23.1.406",
-  dataBuild: "wi-trempealeau-campgrounds",
+  version: "v23.1.407",
+  build: "wi-monroe-walk-in",
+  dataVersion: "v23.1.407",
+  dataBuild: "wi-monroe-walk-in",
   released: "2026-12-19",
-  label: "Show Perrot family campground in Modern with verified hookups"
+  label: "Restore Sparta and McMullen camping in Monroe County"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
