@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.398";
-window.CAMPING_APP_BUILD = "wi-barron-polk-forest-camping-outlines";
-window.CAMPING_DATA_VERSION = "v23.1.398";
-window.CAMPING_DATA_BUILD = "wi-barron-polk-forest-camping-outlines";
-window.CAMPING_VERSION = "v23.1.398";
+window.CAMPING_APP_VERSION = "v23.1.399";
+window.CAMPING_APP_BUILD = "wi-wood-forest-dispersed-outline";
+window.CAMPING_DATA_VERSION = "v23.1.399";
+window.CAMPING_DATA_BUILD = "wi-wood-forest-dispersed-outline";
+window.CAMPING_VERSION = "v23.1.399";
 window.CAMPING_BUILD = {
-  version: "v23.1.398",
-  build: "wi-barron-polk-forest-camping-outlines",
-  dataVersion: "v23.1.398",
-  dataBuild: "wi-barron-polk-forest-camping-outlines",
+  version: "v23.1.399",
+  build: "wi-wood-forest-dispersed-outline",
+  dataVersion: "v23.1.399",
+  dataBuild: "wi-wood-forest-dispersed-outline",
   released: "2026-12-19",
-  label: "Map Barron and Polk county forest camping"
+  label: "Map Wood County Forest dispersed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
