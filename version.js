@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.384";
-window.CAMPING_APP_BUILD = "wi-flambeau-bear-run";
-window.CAMPING_DATA_VERSION = "v23.1.384";
-window.CAMPING_DATA_BUILD = "wi-flambeau-bear-run";
-window.CAMPING_VERSION = "v23.1.384";
+window.CAMPING_APP_VERSION = "v23.1.385";
+window.CAMPING_APP_BUILD = "wi-flambeau-camp-41";
+window.CAMPING_DATA_VERSION = "v23.1.385";
+window.CAMPING_DATA_BUILD = "wi-flambeau-camp-41";
+window.CAMPING_VERSION = "v23.1.385";
 window.CAMPING_BUILD = {
-  version: "v23.1.384",
-  build: "wi-flambeau-bear-run",
-  dataVersion: "v23.1.384",
-  dataBuild: "wi-flambeau-bear-run",
+  version: "v23.1.385",
+  build: "wi-flambeau-camp-41",
+  dataVersion: "v23.1.385",
+  dataBuild: "wi-flambeau-camp-41",
   released: "2026-12-19",
-  label: "Map the Bear Run canoe camp group"
+  label: "Map the Camp 41 canoe camp group"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
