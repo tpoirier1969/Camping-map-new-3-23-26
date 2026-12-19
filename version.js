@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.379";
-window.CAMPING_APP_BUILD = "wi-flambeau-hervas-canoe";
-window.CAMPING_DATA_VERSION = "v23.1.379";
-window.CAMPING_DATA_BUILD = "wi-flambeau-hervas-canoe";
-window.CAMPING_VERSION = "v23.1.379";
+window.CAMPING_APP_VERSION = "v23.1.380";
+window.CAMPING_APP_BUILD = "wi-flambeau-forks-canoe";
+window.CAMPING_DATA_VERSION = "v23.1.380";
+window.CAMPING_DATA_BUILD = "wi-flambeau-forks-canoe";
+window.CAMPING_VERSION = "v23.1.380";
 window.CAMPING_BUILD = {
-  version: "v23.1.379",
-  build: "wi-flambeau-hervas-canoe",
-  dataVersion: "v23.1.379",
-  dataBuild: "wi-flambeau-hervas-canoe",
+  version: "v23.1.380",
+  build: "wi-flambeau-forks-canoe",
+  dataVersion: "v23.1.380",
+  dataBuild: "wi-flambeau-forks-canoe",
   released: "2026-12-19",
-  label: "Locate three free Hervas canoe campsites as one group"
+  label: "Add a confluence reference for two free Forks canoe campsites"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

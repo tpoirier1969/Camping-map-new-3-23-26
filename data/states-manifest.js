@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 621,
+    "count": 622,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",
@@ -657,7 +657,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-clark-knobby-ridge-v23.1.376.js",
       "data/supplements/wi-price-smith-lake-canoe-v23.1.377.js",
       "data/supplements/wi-price-county-campgrounds-v23.1.378.js",
-      "data/supplements/wi-flambeau-hervas-canoe-v23.1.379.js"
+      "data/supplements/wi-flambeau-hervas-canoe-v23.1.379.js",
+      "data/supplements/wi-flambeau-forks-canoe-v23.1.380.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
@@ -686,7 +687,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.376: Adds one nonrouting area reference for paid on-site camping at Knobby Ridge in Clark County. No trailhead-as-campsite pin or current winter access claim.",
       "v23.1.377: Adds one nonrouting Boat / Backpack reference for the two free Smith Lake County Park canoe-in campsites in Price County.",
       "v23.1.378: Adds three paid Price County campground references, distinct from the existing free Smith Lake canoe sites.",
-      "v23.1.379: Locates Hervas Landing Canoe Camp as one nonrouting group for three existing free paddle-in campsites."
+      "v23.1.379: Locates Hervas Landing Canoe Camp as one nonrouting group for three existing free paddle-in campsites.",
+      "v23.1.380: Adds a nonrouting reference at the fork junction to orient paddlers to two free Forks Camp sites on the nearby downstream left bank."
     ]
   },
   "WY": {
