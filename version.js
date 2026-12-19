@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.382";
-window.CAMPING_APP_BUILD = "wi-eau-claire-forest-permit";
-window.CAMPING_DATA_VERSION = "v23.1.382";
-window.CAMPING_DATA_BUILD = "wi-eau-claire-forest-permit";
-window.CAMPING_VERSION = "v23.1.382";
+window.CAMPING_APP_VERSION = "v23.1.383";
+window.CAMPING_APP_BUILD = "wi-flambeau-cedar-rapids";
+window.CAMPING_DATA_VERSION = "v23.1.383";
+window.CAMPING_DATA_BUILD = "wi-flambeau-cedar-rapids";
+window.CAMPING_VERSION = "v23.1.383";
 window.CAMPING_BUILD = {
-  version: "v23.1.382",
-  build: "wi-eau-claire-forest-permit",
-  dataVersion: "v23.1.382",
-  dataBuild: "wi-eau-claire-forest-permit",
+  version: "v23.1.383",
+  build: "wi-flambeau-cedar-rapids",
+  dataVersion: "v23.1.383",
+  dataBuild: "wi-flambeau-cedar-rapids",
   released: "2026-12-19",
-  label: "Restore the Eau Claire County Forest seasonal camping guide"
+  label: "Map the Cedar Rapids canoe camp group"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
