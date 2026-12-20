@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.444";
-window.CAMPING_APP_BUILD = "wi-langlade-moraine-outwash-dca";
-window.CAMPING_DATA_VERSION = "v23.1.444";
-window.CAMPING_DATA_BUILD = "wi-langlade-moraine-outwash-dca";
-window.CAMPING_VERSION = "v23.1.444";
+window.CAMPING_APP_VERSION = "v23.1.445";
+window.CAMPING_APP_BUILD = "wi-langlade-jack-lake-outposts";
+window.CAMPING_DATA_VERSION = "v23.1.445";
+window.CAMPING_DATA_BUILD = "wi-langlade-jack-lake-outposts";
+window.CAMPING_VERSION = "v23.1.445";
 window.CAMPING_BUILD = {
-  version: "v23.1.444",
-  build: "wi-langlade-moraine-outwash-dca",
-  dataVersion: "v23.1.444",
-  dataBuild: "wi-langlade-moraine-outwash-dca",
+  version: "v23.1.445",
+  build: "wi-langlade-jack-lake-outposts",
+  dataVersion: "v23.1.445",
+  dataBuild: "wi-langlade-jack-lake-outposts",
   released: "2026-12-20",
-  label: "Add the Moraine Outwash Preserve hike-in camping guide"
+  label: "Add Loon Cry and Game Lake primitive outpost guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
