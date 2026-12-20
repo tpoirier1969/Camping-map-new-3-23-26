@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.442";
-window.CAMPING_APP_BUILD = "wi-price-forest-permit";
-window.CAMPING_DATA_VERSION = "v23.1.442";
-window.CAMPING_DATA_BUILD = "wi-price-forest-permit";
-window.CAMPING_VERSION = "v23.1.442";
+window.CAMPING_APP_VERSION = "v23.1.443";
+window.CAMPING_APP_BUILD = "wi-sawyer-forest-permit";
+window.CAMPING_DATA_VERSION = "v23.1.443";
+window.CAMPING_DATA_BUILD = "wi-sawyer-forest-permit";
+window.CAMPING_VERSION = "v23.1.443";
 window.CAMPING_BUILD = {
-  version: "v23.1.442",
-  build: "wi-price-forest-permit",
-  dataVersion: "v23.1.442",
-  dataBuild: "wi-price-forest-permit",
+  version: "v23.1.443",
+  build: "wi-sawyer-forest-permit",
+  dataVersion: "v23.1.443",
+  dataBuild: "wi-sawyer-forest-permit",
   released: "2026-12-20",
-  label: "Verify Price County Forest dispersed camping permits and prevent false routing"
+  label: "Clarify Sawyer County Forest camping permits and prevent false routing"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -707,7 +707,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-barron-kirby-lake-primitive-v23.1.439.js",
       "data/supplements/wi-barron-kelly-kirby-rules-v23.1.440.js",
       "data/supplements/wi-florence-spread-eagle-barrens-v23.1.441.js",
-      "data/supplements/wi-price-forest-permit-v23.1.442.js"
+      "data/supplements/wi-price-forest-permit-v23.1.442.js",
+      "data/supplements/wi-sawyer-forest-permit-v23.1.443.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
