@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.436";
-window.CAMPING_APP_BUILD = "wi-chippewa-flowage-operator-closure";
-window.CAMPING_DATA_VERSION = "v23.1.436";
-window.CAMPING_DATA_BUILD = "wi-chippewa-flowage-operator-closure";
-window.CAMPING_VERSION = "v23.1.436";
+window.CAMPING_APP_VERSION = "v23.1.437";
+window.CAMPING_APP_BUILD = "wi-bucks-lake-trailhead-access";
+window.CAMPING_DATA_VERSION = "v23.1.437";
+window.CAMPING_DATA_BUILD = "wi-bucks-lake-trailhead-access";
+window.CAMPING_VERSION = "v23.1.437";
 window.CAMPING_BUILD = {
-  version: "v23.1.436",
-  build: "wi-chippewa-flowage-operator-closure",
-  dataVersion: "v23.1.436",
-  dataBuild: "wi-chippewa-flowage-operator-closure",
+  version: "v23.1.437",
+  build: "wi-bucks-lake-trailhead-access",
+  dataVersion: "v23.1.437",
+  dataBuild: "wi-bucks-lake-trailhead-access",
   released: "2026-12-20",
-  label: "Clarify Marinette County Forest dispersed camping access"
+  label: "Document Bucks Lake Trailhead dispersed camping access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
