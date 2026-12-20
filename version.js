@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.441";
-window.CAMPING_APP_BUILD = "wi-florence-spread-eagle-barrens";
-window.CAMPING_DATA_VERSION = "v23.1.441";
-window.CAMPING_DATA_BUILD = "wi-florence-spread-eagle-barrens";
-window.CAMPING_VERSION = "v23.1.441";
+window.CAMPING_APP_VERSION = "v23.1.442";
+window.CAMPING_APP_BUILD = "wi-price-forest-permit";
+window.CAMPING_DATA_VERSION = "v23.1.442";
+window.CAMPING_DATA_BUILD = "wi-price-forest-permit";
+window.CAMPING_VERSION = "v23.1.442";
 window.CAMPING_BUILD = {
-  version: "v23.1.441",
-  build: "wi-florence-spread-eagle-barrens",
-  dataVersion: "v23.1.441",
-  dataBuild: "wi-florence-spread-eagle-barrens",
+  version: "v23.1.442",
+  build: "wi-price-forest-permit",
+  dataVersion: "v23.1.442",
+  dataBuild: "wi-price-forest-permit",
   released: "2026-12-20",
-  label: "Map the designated Spread Eagle Barrens rustic campsite"
+  label: "Verify Price County Forest dispersed camping permits and prevent false routing"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
