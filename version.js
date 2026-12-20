@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.427";
-window.CAMPING_APP_BUILD = "wi-nicolet-primitive-fees";
-window.CAMPING_DATA_VERSION = "v23.1.427";
-window.CAMPING_DATA_BUILD = "wi-nicolet-primitive-fees";
-window.CAMPING_VERSION = "v23.1.427";
+window.CAMPING_APP_VERSION = "v23.1.428";
+window.CAMPING_APP_BUILD = "wi-governor-knowles-backpack";
+window.CAMPING_DATA_VERSION = "v23.1.428";
+window.CAMPING_DATA_BUILD = "wi-governor-knowles-backpack";
+window.CAMPING_VERSION = "v23.1.428";
 window.CAMPING_BUILD = {
-  version: "v23.1.427",
-  build: "wi-nicolet-primitive-fees",
-  dataVersion: "v23.1.427",
-  dataBuild: "wi-nicolet-primitive-fees",
+  version: "v23.1.428",
+  build: "wi-governor-knowles-backpack",
+  dataVersion: "v23.1.428",
+  dataBuild: "wi-governor-knowles-backpack",
   released: "2026-12-20",
-  label: "Correct Farr Lake and Mountain Lakes camping fees"
+  label: "Add Governor Knowles backpack camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
