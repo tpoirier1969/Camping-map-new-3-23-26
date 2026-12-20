@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.428";
-window.CAMPING_APP_BUILD = "wi-governor-knowles-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.428";
-window.CAMPING_DATA_BUILD = "wi-governor-knowles-backpack";
-window.CAMPING_VERSION = "v23.1.428";
+window.CAMPING_APP_VERSION = "v23.1.429";
+window.CAMPING_APP_BUILD = "wi-old-veterans-lake-backpack";
+window.CAMPING_DATA_VERSION = "v23.1.429";
+window.CAMPING_DATA_BUILD = "wi-old-veterans-lake-backpack";
+window.CAMPING_VERSION = "v23.1.429";
 window.CAMPING_BUILD = {
-  version: "v23.1.428",
-  build: "wi-governor-knowles-backpack",
-  dataVersion: "v23.1.428",
-  dataBuild: "wi-governor-knowles-backpack",
+  version: "v23.1.429",
+  build: "wi-old-veterans-lake-backpack",
+  dataVersion: "v23.1.429",
+  dataBuild: "wi-old-veterans-lake-backpack",
   released: "2026-12-20",
-  label: "Add Governor Knowles backpack camping guide"
+  label: "Add Old Veteran’s Lake remote backpack camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
