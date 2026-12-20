@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.430";
-window.CAMPING_APP_BUILD = "wi-lapham-peak-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.430";
-window.CAMPING_DATA_BUILD = "wi-lapham-peak-backpack";
-window.CAMPING_VERSION = "v23.1.430";
+window.CAMPING_APP_VERSION = "v23.1.431";
+window.CAMPING_APP_BUILD = "wi-pike-lake-backpack";
+window.CAMPING_DATA_VERSION = "v23.1.431";
+window.CAMPING_DATA_BUILD = "wi-pike-lake-backpack";
+window.CAMPING_VERSION = "v23.1.431";
 window.CAMPING_BUILD = {
-  version: "v23.1.430",
-  build: "wi-lapham-peak-backpack",
-  dataVersion: "v23.1.430",
-  dataBuild: "wi-lapham-peak-backpack",
+  version: "v23.1.431",
+  build: "wi-pike-lake-backpack",
+  dataVersion: "v23.1.431",
+  dataBuild: "wi-pike-lake-backpack",
   released: "2026-12-20",
-  label: "Add Lapham Peak backpack campsite"
+  label: "Add Pike Lake Unit backpack campsite group"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

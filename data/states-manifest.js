@@ -695,7 +695,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-nicolet-primitive-fees-v23.1.427.js",
       "data/supplements/wi-governor-knowles-backpack-v23.1.428.js",
       "data/supplements/wi-old-veterans-lake-backpack-v23.1.429.js",
-      "data/supplements/wi-lapham-peak-backpack-v23.1.430.js"
+      "data/supplements/wi-lapham-peak-backpack-v23.1.430.js",
+      "data/supplements/wi-pike-lake-backpack-v23.1.431.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
