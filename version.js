@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.435";
-window.CAMPING_APP_BUILD = "wi-douglas-forest-permit";
-window.CAMPING_DATA_VERSION = "v23.1.435";
-window.CAMPING_DATA_BUILD = "wi-douglas-forest-permit";
-window.CAMPING_VERSION = "v23.1.435";
+window.CAMPING_APP_VERSION = "v23.1.436";
+window.CAMPING_APP_BUILD = "wi-chippewa-flowage-operator-closure";
+window.CAMPING_DATA_VERSION = "v23.1.436";
+window.CAMPING_DATA_BUILD = "wi-chippewa-flowage-operator-closure";
+window.CAMPING_VERSION = "v23.1.436";
 window.CAMPING_BUILD = {
-  version: "v23.1.435",
-  build: "wi-douglas-forest-permit",
-  dataVersion: "v23.1.435",
-  dataBuild: "wi-douglas-forest-permit",
+  version: "v23.1.436",
+  build: "wi-chippewa-flowage-operator-closure",
+  dataVersion: "v23.1.436",
+  dataBuild: "wi-chippewa-flowage-operator-closure",
   released: "2026-12-20",
   label: "Clarify Marinette County Forest dispersed camping access"
 };
