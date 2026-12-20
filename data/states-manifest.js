@@ -683,7 +683,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-lincoln-forest-area-v23.1.411.js",
       "data/supplements/wi-oneida-county-camping-v23.1.412.js",
       "data/supplements/wi-langlade-forest-guide-v23.1.413.js",
-      "data/supplements/wi-polk-forest-guide-v23.1.414.js"
+      "data/supplements/wi-polk-forest-guide-v23.1.414.js",
+      "data/supplements/wi-murphy-flowage-v23.1.415.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",

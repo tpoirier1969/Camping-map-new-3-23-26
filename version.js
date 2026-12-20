@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.414";
-window.CAMPING_APP_BUILD = "wi-polk-forest-guide";
-window.CAMPING_DATA_VERSION = "v23.1.414";
-window.CAMPING_DATA_BUILD = "wi-polk-forest-guide";
-window.CAMPING_VERSION = "v23.1.414";
+window.CAMPING_APP_VERSION = "v23.1.415";
+window.CAMPING_APP_BUILD = "wi-murphy-flowage-campground";
+window.CAMPING_DATA_VERSION = "v23.1.415";
+window.CAMPING_DATA_BUILD = "wi-murphy-flowage-campground";
+window.CAMPING_VERSION = "v23.1.415";
 window.CAMPING_BUILD = {
-  version: "v23.1.414",
-  build: "wi-polk-forest-guide",
-  dataVersion: "v23.1.414",
-  dataBuild: "wi-polk-forest-guide",
+  version: "v23.1.415",
+  build: "wi-murphy-flowage-campground",
+  dataVersion: "v23.1.415",
+  dataBuild: "wi-murphy-flowage-campground",
   released: "2026-12-19",
-  label: "Add Polk County Forest seasonal dispersed camping guide"
+  label: "Add Murphy Flowage County Campground and walk-in site"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
