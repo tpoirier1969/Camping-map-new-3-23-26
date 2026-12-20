@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.446";
-window.CAMPING_APP_BUILD = "wi-dane-ice-age-camping";
-window.CAMPING_DATA_VERSION = "v23.1.446";
-window.CAMPING_DATA_BUILD = "wi-dane-ice-age-camping";
-window.CAMPING_VERSION = "v23.1.446";
+window.CAMPING_APP_VERSION = "v23.1.447";
+window.CAMPING_APP_BUILD = "wi-east-ice-age-dcas";
+window.CAMPING_DATA_VERSION = "v23.1.447";
+window.CAMPING_DATA_BUILD = "wi-east-ice-age-dcas";
+window.CAMPING_VERSION = "v23.1.447";
 window.CAMPING_BUILD = {
-  version: "v23.1.446",
-  build: "wi-dane-ice-age-camping",
-  dataVersion: "v23.1.446",
-  dataBuild: "wi-dane-ice-age-camping",
+  version: "v23.1.447",
+  build: "wi-east-ice-age-dcas",
+  dataVersion: "v23.1.447",
+  dataBuild: "wi-east-ice-age-dcas",
   released: "2026-12-20",
-  label: "Add two Dane County Ice Age Trail camping areas"
+  label: "Add four eastern Ice Age Trail camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
