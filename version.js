@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.431";
-window.CAMPING_APP_BUILD = "wi-pike-lake-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.431";
-window.CAMPING_DATA_BUILD = "wi-pike-lake-backpack";
-window.CAMPING_VERSION = "v23.1.431";
+window.CAMPING_APP_VERSION = "v23.1.432";
+window.CAMPING_APP_BUILD = "wi-kettle-moraine-backpack-routing";
+window.CAMPING_DATA_VERSION = "v23.1.432";
+window.CAMPING_DATA_BUILD = "wi-kettle-moraine-backpack-routing";
+window.CAMPING_VERSION = "v23.1.432";
 window.CAMPING_BUILD = {
-  version: "v23.1.431",
-  build: "wi-pike-lake-backpack",
-  dataVersion: "v23.1.431",
-  dataBuild: "wi-pike-lake-backpack",
+  version: "v23.1.432",
+  build: "wi-kettle-moraine-backpack-routing",
+  dataVersion: "v23.1.432",
+  dataBuild: "wi-kettle-moraine-backpack-routing",
   released: "2026-12-20",
-  label: "Add Pike Lake Unit backpack campsite group"
+  label: "Clarify Kettle Moraine backpack shelter access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
