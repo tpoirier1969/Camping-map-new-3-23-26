@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.419";
-window.CAMPING_APP_BUILD = "wi-taylor-east-lake-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.419";
-window.CAMPING_DATA_BUILD = "wi-taylor-east-lake-backpack";
-window.CAMPING_VERSION = "v23.1.419";
+window.CAMPING_APP_VERSION = "v23.1.420";
+window.CAMPING_APP_BUILD = "wi-taylor-wood-lake-backpack";
+window.CAMPING_DATA_VERSION = "v23.1.420";
+window.CAMPING_DATA_BUILD = "wi-taylor-wood-lake-backpack";
+window.CAMPING_VERSION = "v23.1.420";
 window.CAMPING_BUILD = {
-  version: "v23.1.419",
-  build: "wi-taylor-east-lake-backpack",
-  dataVersion: "v23.1.419",
-  dataBuild: "wi-taylor-east-lake-backpack",
+  version: "v23.1.420",
+  build: "wi-taylor-wood-lake-backpack",
+  dataVersion: "v23.1.420",
+  dataBuild: "wi-taylor-wood-lake-backpack",
   released: "2026-12-20",
-  label: "Add East Lake primitive backpacking area guide"
+  label: "Add Wood Lake primitive backpacking area guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
