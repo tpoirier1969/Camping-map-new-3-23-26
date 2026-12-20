@@ -703,7 +703,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-douglas-forest-permit-v23.1.435.js",
       "data/supplements/wi-chippewa-flowage-operator-closure-v23.1.436.js",
       "data/supplements/wi-bucks-lake-trailhead-access-v23.1.437.js",
-      "data/supplements/wi-bucks-lake-dispersed-area-v23.1.438.js"
+      "data/supplements/wi-bucks-lake-dispersed-area-v23.1.438.js",
+      "data/supplements/wi-barron-kirby-lake-primitive-v23.1.439.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",

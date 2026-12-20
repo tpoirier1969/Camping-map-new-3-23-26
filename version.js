@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.438";
-window.CAMPING_APP_BUILD = "wi-bucks-lake-dispersed-area";
-window.CAMPING_DATA_VERSION = "v23.1.438";
-window.CAMPING_DATA_BUILD = "wi-bucks-lake-dispersed-area";
-window.CAMPING_VERSION = "v23.1.438";
+window.CAMPING_APP_VERSION = "v23.1.439";
+window.CAMPING_APP_BUILD = "wi-barron-kirby-lake-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.439";
+window.CAMPING_DATA_BUILD = "wi-barron-kirby-lake-primitive";
+window.CAMPING_VERSION = "v23.1.439";
 window.CAMPING_BUILD = {
-  version: "v23.1.438",
-  build: "wi-bucks-lake-dispersed-area",
-  dataVersion: "v23.1.438",
-  dataBuild: "wi-bucks-lake-dispersed-area",
+  version: "v23.1.439",
+  build: "wi-barron-kirby-lake-primitive",
+  dataVersion: "v23.1.439",
+  dataBuild: "wi-barron-kirby-lake-primitive",
   released: "2026-12-20",
-  label: "Map Bucks Lake Trailhead dispersed camping area"
+  label: "Map Kirby Lake primitive tent camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
