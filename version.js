@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.443";
-window.CAMPING_APP_BUILD = "wi-sawyer-forest-permit";
-window.CAMPING_DATA_VERSION = "v23.1.443";
-window.CAMPING_DATA_BUILD = "wi-sawyer-forest-permit";
-window.CAMPING_VERSION = "v23.1.443";
+window.CAMPING_APP_VERSION = "v23.1.444";
+window.CAMPING_APP_BUILD = "wi-langlade-moraine-outwash-dca";
+window.CAMPING_DATA_VERSION = "v23.1.444";
+window.CAMPING_DATA_BUILD = "wi-langlade-moraine-outwash-dca";
+window.CAMPING_VERSION = "v23.1.444";
 window.CAMPING_BUILD = {
-  version: "v23.1.443",
-  build: "wi-sawyer-forest-permit",
-  dataVersion: "v23.1.443",
-  dataBuild: "wi-sawyer-forest-permit",
+  version: "v23.1.444",
+  build: "wi-langlade-moraine-outwash-dca",
+  dataVersion: "v23.1.444",
+  dataBuild: "wi-langlade-moraine-outwash-dca",
   released: "2026-12-20",
-  label: "Clarify Sawyer County Forest camping permits and prevent false routing"
+  label: "Add the Moraine Outwash Preserve hike-in camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
