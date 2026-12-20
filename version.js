@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.423";
-window.CAMPING_APP_BUILD = "wi-langlade-ice-age-trail-access";
-window.CAMPING_DATA_VERSION = "v23.1.423";
-window.CAMPING_DATA_BUILD = "wi-langlade-ice-age-trail-access";
-window.CAMPING_VERSION = "v23.1.423";
+window.CAMPING_APP_VERSION = "v23.1.424";
+window.CAMPING_APP_BUILD = "wi-washburn-davis-flowage-status";
+window.CAMPING_DATA_VERSION = "v23.1.424";
+window.CAMPING_DATA_BUILD = "wi-washburn-davis-flowage-status";
+window.CAMPING_VERSION = "v23.1.424";
 window.CAMPING_BUILD = {
-  version: "v23.1.423",
-  build: "wi-langlade-ice-age-trail-access",
-  dataVersion: "v23.1.423",
-  dataBuild: "wi-langlade-ice-age-trail-access",
+  version: "v23.1.424",
+  build: "wi-washburn-davis-flowage-status",
+  dataVersion: "v23.1.424",
+  dataBuild: "wi-washburn-davis-flowage-status",
   released: "2026-12-20",
-  label: "Add Ice Age Trail hike-in access to Langlade County Forest guide"
+  label: "Clarify the status of Davis Flowage campsites"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
