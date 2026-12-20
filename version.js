@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.445";
-window.CAMPING_APP_BUILD = "wi-langlade-jack-lake-outposts";
-window.CAMPING_DATA_VERSION = "v23.1.445";
-window.CAMPING_DATA_BUILD = "wi-langlade-jack-lake-outposts";
-window.CAMPING_VERSION = "v23.1.445";
+window.CAMPING_APP_VERSION = "v23.1.446";
+window.CAMPING_APP_BUILD = "wi-dane-ice-age-camping";
+window.CAMPING_DATA_VERSION = "v23.1.446";
+window.CAMPING_DATA_BUILD = "wi-dane-ice-age-camping";
+window.CAMPING_VERSION = "v23.1.446";
 window.CAMPING_BUILD = {
-  version: "v23.1.445",
-  build: "wi-langlade-jack-lake-outposts",
-  dataVersion: "v23.1.445",
-  dataBuild: "wi-langlade-jack-lake-outposts",
+  version: "v23.1.446",
+  build: "wi-dane-ice-age-camping",
+  dataVersion: "v23.1.446",
+  dataBuild: "wi-dane-ice-age-camping",
   released: "2026-12-20",
-  label: "Add Loon Cry and Game Lake primitive outpost guides"
+  label: "Add two Dane County Ice Age Trail camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
