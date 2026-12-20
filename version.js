@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.424";
-window.CAMPING_APP_BUILD = "wi-washburn-davis-flowage-status";
-window.CAMPING_DATA_VERSION = "v23.1.424";
-window.CAMPING_DATA_BUILD = "wi-washburn-davis-flowage-status";
-window.CAMPING_VERSION = "v23.1.424";
+window.CAMPING_APP_VERSION = "v23.1.425";
+window.CAMPING_APP_BUILD = "wi-langlade-old-grave-area";
+window.CAMPING_DATA_VERSION = "v23.1.425";
+window.CAMPING_DATA_BUILD = "wi-langlade-old-grave-area";
+window.CAMPING_VERSION = "v23.1.425";
 window.CAMPING_BUILD = {
-  version: "v23.1.424",
-  build: "wi-washburn-davis-flowage-status",
-  dataVersion: "v23.1.424",
-  dataBuild: "wi-washburn-davis-flowage-status",
+  version: "v23.1.425",
+  build: "wi-langlade-old-grave-area",
+  dataVersion: "v23.1.425",
+  dataBuild: "wi-langlade-old-grave-area",
   released: "2026-12-20",
-  label: "Clarify the status of Davis Flowage campsites"
+  label: "Add Old Grave Road primitive camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

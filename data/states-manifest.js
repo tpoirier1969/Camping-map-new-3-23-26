@@ -689,7 +689,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-narrow-gauge-horse-camp-v23.1.417.js",
       "data/supplements/wi-taylor-county-campgrounds-v23.1.418.js",
       "data/supplements/wi-taylor-east-lake-backpack-v23.1.419.js",
-      "data/supplements/wi-taylor-wood-lake-backpack-v23.1.420.js"
+      "data/supplements/wi-taylor-wood-lake-backpack-v23.1.420.js",
+      "data/supplements/wi-langlade-old-grave-v23.1.425.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
