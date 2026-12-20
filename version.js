@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.422";
-window.CAMPING_APP_BUILD = "wi-washburn-grassy-lake-trail-access";
-window.CAMPING_DATA_VERSION = "v23.1.422";
-window.CAMPING_DATA_BUILD = "wi-washburn-grassy-lake-trail-access";
-window.CAMPING_VERSION = "v23.1.422";
+window.CAMPING_APP_VERSION = "v23.1.423";
+window.CAMPING_APP_BUILD = "wi-langlade-ice-age-trail-access";
+window.CAMPING_DATA_VERSION = "v23.1.423";
+window.CAMPING_DATA_BUILD = "wi-langlade-ice-age-trail-access";
+window.CAMPING_VERSION = "v23.1.423";
 window.CAMPING_BUILD = {
-  version: "v23.1.422",
-  build: "wi-washburn-grassy-lake-trail-access",
-  dataVersion: "v23.1.422",
-  dataBuild: "wi-washburn-grassy-lake-trail-access",
+  version: "v23.1.423",
+  build: "wi-langlade-ice-age-trail-access",
+  dataVersion: "v23.1.423",
+  dataBuild: "wi-langlade-ice-age-trail-access",
   released: "2026-12-20",
-  label: "Add Grassy Lake hike-in access to Washburn County Forest guide"
+  label: "Add Ice Age Trail hike-in access to Langlade County Forest guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
