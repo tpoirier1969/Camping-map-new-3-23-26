@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.417";
-window.CAMPING_APP_BUILD = "wi-narrow-gauge-horse-camp";
-window.CAMPING_DATA_VERSION = "v23.1.417";
-window.CAMPING_DATA_BUILD = "wi-narrow-gauge-horse-camp";
-window.CAMPING_VERSION = "v23.1.417";
+window.CAMPING_APP_VERSION = "v23.1.418";
+window.CAMPING_APP_BUILD = "wi-taylor-county-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.418";
+window.CAMPING_DATA_BUILD = "wi-taylor-county-campgrounds";
+window.CAMPING_VERSION = "v23.1.418";
 window.CAMPING_BUILD = {
-  version: "v23.1.417",
-  build: "wi-narrow-gauge-horse-camp",
-  dataVersion: "v23.1.417",
-  dataBuild: "wi-narrow-gauge-horse-camp",
+  version: "v23.1.418",
+  build: "wi-taylor-county-campgrounds",
+  dataVersion: "v23.1.418",
+  dataBuild: "wi-taylor-county-campgrounds",
   released: "2026-12-20",
-  label: "Add Narrow Gauge primitive horse camping area guide"
+  label: "Add Wood Lake and Camp 8 county forest campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
