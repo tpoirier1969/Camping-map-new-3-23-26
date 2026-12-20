@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.410";
-window.CAMPING_APP_BUILD = "wi-juneau-forest-permit";
-window.CAMPING_DATA_VERSION = "v23.1.410";
-window.CAMPING_DATA_BUILD = "wi-juneau-forest-permit";
-window.CAMPING_VERSION = "v23.1.410";
+window.CAMPING_APP_VERSION = "v23.1.411";
+window.CAMPING_APP_BUILD = "wi-lincoln-forest-area";
+window.CAMPING_DATA_VERSION = "v23.1.411";
+window.CAMPING_DATA_BUILD = "wi-lincoln-forest-area";
+window.CAMPING_VERSION = "v23.1.411";
 window.CAMPING_BUILD = {
-  version: "v23.1.410",
-  build: "wi-juneau-forest-permit",
-  dataVersion: "v23.1.410",
-  dataBuild: "wi-juneau-forest-permit",
+  version: "v23.1.411",
+  build: "wi-lincoln-forest-area",
+  dataVersion: "v23.1.411",
+  dataBuild: "wi-lincoln-forest-area",
   released: "2026-12-19",
-  label: "Add Juneau County Forest dispersed permit guide"
+  label: "Add free Lincoln County Forest dispersed camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
