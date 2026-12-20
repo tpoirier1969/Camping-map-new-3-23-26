@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.437";
-window.CAMPING_APP_BUILD = "wi-bucks-lake-trailhead-access";
-window.CAMPING_DATA_VERSION = "v23.1.437";
-window.CAMPING_DATA_BUILD = "wi-bucks-lake-trailhead-access";
-window.CAMPING_VERSION = "v23.1.437";
+window.CAMPING_APP_VERSION = "v23.1.438";
+window.CAMPING_APP_BUILD = "wi-bucks-lake-dispersed-area";
+window.CAMPING_DATA_VERSION = "v23.1.438";
+window.CAMPING_DATA_BUILD = "wi-bucks-lake-dispersed-area";
+window.CAMPING_VERSION = "v23.1.438";
 window.CAMPING_BUILD = {
-  version: "v23.1.437",
-  build: "wi-bucks-lake-trailhead-access",
-  dataVersion: "v23.1.437",
-  dataBuild: "wi-bucks-lake-trailhead-access",
+  version: "v23.1.438",
+  build: "wi-bucks-lake-dispersed-area",
+  dataVersion: "v23.1.438",
+  dataBuild: "wi-bucks-lake-dispersed-area",
   released: "2026-12-20",
-  label: "Document Bucks Lake Trailhead dispersed camping access"
+  label: "Map Bucks Lake Trailhead dispersed camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
