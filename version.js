@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.434";
-window.CAMPING_APP_BUILD = "wi-florence-oconto-forest-guides";
-window.CAMPING_DATA_VERSION = "v23.1.434";
-window.CAMPING_DATA_BUILD = "wi-florence-oconto-forest-guides";
-window.CAMPING_VERSION = "v23.1.434";
+window.CAMPING_APP_VERSION = "v23.1.435";
+window.CAMPING_APP_BUILD = "wi-douglas-forest-permit";
+window.CAMPING_DATA_VERSION = "v23.1.435";
+window.CAMPING_DATA_BUILD = "wi-douglas-forest-permit";
+window.CAMPING_VERSION = "v23.1.435";
 window.CAMPING_BUILD = {
-  version: "v23.1.434",
-  build: "wi-florence-oconto-forest-guides",
-  dataVersion: "v23.1.434",
-  dataBuild: "wi-florence-oconto-forest-guides",
+  version: "v23.1.435",
+  build: "wi-douglas-forest-permit",
+  dataVersion: "v23.1.435",
+  dataBuild: "wi-douglas-forest-permit",
   released: "2026-12-20",
   label: "Clarify Marinette County Forest dispersed camping access"
 };
