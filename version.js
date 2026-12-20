@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.449";
-window.CAMPING_APP_BUILD = "wi-north-central-ice-age-dcas";
-window.CAMPING_DATA_VERSION = "v23.1.449";
-window.CAMPING_DATA_BUILD = "wi-north-central-ice-age-dcas";
-window.CAMPING_VERSION = "v23.1.449";
+window.CAMPING_APP_VERSION = "v23.1.450";
+window.CAMPING_APP_BUILD = "wi-western-ice-age-dcas";
+window.CAMPING_DATA_VERSION = "v23.1.450";
+window.CAMPING_DATA_BUILD = "wi-western-ice-age-dcas";
+window.CAMPING_VERSION = "v23.1.450";
 window.CAMPING_BUILD = {
-  version: "v23.1.449",
-  build: "wi-north-central-ice-age-dcas",
-  dataVersion: "v23.1.449",
-  dataBuild: "wi-north-central-ice-age-dcas",
+  version: "v23.1.450",
+  build: "wi-western-ice-age-dcas",
+  dataVersion: "v23.1.450",
+  dataBuild: "wi-western-ice-age-dcas",
   released: "2026-12-20",
-  label: "Add seven north-central Ice Age Trail camping guides"
+  label: "Add seven western Ice Age Trail camping guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
