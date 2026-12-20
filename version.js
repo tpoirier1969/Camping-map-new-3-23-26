@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.440";
-window.CAMPING_APP_BUILD = "wi-barron-kelly-kirby-rules";
-window.CAMPING_DATA_VERSION = "v23.1.440";
-window.CAMPING_DATA_BUILD = "wi-barron-kelly-kirby-rules";
-window.CAMPING_VERSION = "v23.1.440";
+window.CAMPING_APP_VERSION = "v23.1.441";
+window.CAMPING_APP_BUILD = "wi-florence-spread-eagle-barrens";
+window.CAMPING_DATA_VERSION = "v23.1.441";
+window.CAMPING_DATA_BUILD = "wi-florence-spread-eagle-barrens";
+window.CAMPING_VERSION = "v23.1.441";
 window.CAMPING_BUILD = {
-  version: "v23.1.440",
-  build: "wi-barron-kelly-kirby-rules",
-  dataVersion: "v23.1.440",
-  dataBuild: "wi-barron-kelly-kirby-rules",
+  version: "v23.1.441",
+  build: "wi-florence-spread-eagle-barrens",
+  dataVersion: "v23.1.441",
+  dataBuild: "wi-florence-spread-eagle-barrens",
   released: "2026-12-20",
-  label: "Map Kelly Lake and verify Barron tent camping rules"
+  label: "Map the designated Spread Eagle Barrens rustic campsite"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
