@@ -20,11 +20,13 @@ const changes=[
    userFacingCaution:"Area reference only; not a pad, parking space or driving destination. Meadow Valley rules do not apply to neighboring Necedah National Wildlife Refuge."
  }],
  ["wi-chippewa-county-forest-camping-area-v23113",{
-   sourceUrl:chippewa,website:chippewa,officialRulesUrl:chippewaRules,sources:[chippewa,chippewaRules],
+   sourceUrl:chippewa,website:chippewa,officialRulesUrl:chippewaRules,
+   officialMapUrl:"https://www.arcgis.com/home/item.html?id=a6ee245eb85a4caa9c540c30fdbc5ecd",
+   sources:[chippewa,chippewaRules,"https://www.arcgis.com/home/item.html?id=a6ee245eb85a4caa9c540c30fdbc5ecd","https://www.iceagetrail.org/wp-content/uploads/Cornell_Itinerary_withMaps.pdf"],
    cost:"Free on eligible county forest land",costDisplay:"Free on eligible forest land; developed campgrounds may charge.",
    stayLimit:"Up to 14 days. Leave the county forest for at least 24 hours after a full stay before setting up elsewhere. An unattended camp may be treated as abandoned after 48 hours.",
    description:"The county allows free overnight camping on eligible county forest land, including tents, trailers and vehicles where legally accessible. Posted no-camping areas and developed campgrounds are excluded.",
-   access:"Use the official county parcel boundaries and road maps. Some roads in the Ruby section allow vehicles only when the ground is frozen. Follow closures and signs, and respect private land.",
+   access:"Use the official county parcel boundaries and road maps. Some roads in the Ruby section allow vehicles only when the ground is frozen. Follow closures and signs, and respect private land. For hike-in access, the Ice Age Trail Alliance maps eligible county-forest parcels along Harwood Lakes and Firth Lake segments. Use Deer Fly Trail parking for Harwood Lakes or the 250th Avenue parking area for Firth Lake, then hike to eligible parcels shown on the Alliance map. Neither trailhead is a campsite, and overnight parking is not verified.",
    userFacingCaution:"Area guide, not a campsite or driving destination. No exact vehicle approach or parking spot is verified at this marker."
  }]
 ];
@@ -33,7 +35,7 @@ for (const [id,patch] of changes) {
  if(row)Object.assign(row,patch,{
    nonRoutingReference:true,exactCampsiteLocation:false,
    locationPrecision:"General orientation only. Use the manager’s map for access and camping limits.",
-   lastChecked:"2026-12-19",dataCorrectionDate:"2026-12-19",dataCorrectionVersion:"v23.1.409"
+   lastChecked:"2026-12-19",dataCorrectionDate:"2026-12-19",dataCorrectionVersion:id==="wi-chippewa-county-forest-camping-area-v23113"?"v23.1.421":"v23.1.409"
  });
 }
 })();

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.420";
-window.CAMPING_APP_BUILD = "wi-taylor-wood-lake-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.420";
-window.CAMPING_DATA_BUILD = "wi-taylor-wood-lake-backpack";
-window.CAMPING_VERSION = "v23.1.420";
+window.CAMPING_APP_VERSION = "v23.1.421";
+window.CAMPING_APP_BUILD = "wi-chippewa-dispersed-trail-access";
+window.CAMPING_DATA_VERSION = "v23.1.421";
+window.CAMPING_DATA_BUILD = "wi-chippewa-dispersed-trail-access";
+window.CAMPING_VERSION = "v23.1.421";
 window.CAMPING_BUILD = {
-  version: "v23.1.420",
-  build: "wi-taylor-wood-lake-backpack",
-  dataVersion: "v23.1.420",
-  dataBuild: "wi-taylor-wood-lake-backpack",
+  version: "v23.1.421",
+  build: "wi-chippewa-dispersed-trail-access",
+  dataVersion: "v23.1.421",
+  dataBuild: "wi-chippewa-dispersed-trail-access",
   released: "2026-12-20",
-  label: "Add Wood Lake primitive backpacking area guide"
+  label: "Add hike-in access to Chippewa County Forest guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
