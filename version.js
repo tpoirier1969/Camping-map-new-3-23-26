@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.433";
-window.CAMPING_APP_BUILD = "wi-marinette-forest-permit-guide";
-window.CAMPING_DATA_VERSION = "v23.1.433";
-window.CAMPING_DATA_BUILD = "wi-marinette-forest-permit-guide";
-window.CAMPING_VERSION = "v23.1.433";
+window.CAMPING_APP_VERSION = "v23.1.434";
+window.CAMPING_APP_BUILD = "wi-florence-oconto-forest-guides";
+window.CAMPING_DATA_VERSION = "v23.1.434";
+window.CAMPING_DATA_BUILD = "wi-florence-oconto-forest-guides";
+window.CAMPING_VERSION = "v23.1.434";
 window.CAMPING_BUILD = {
-  version: "v23.1.433",
-  build: "wi-marinette-forest-permit-guide",
-  dataVersion: "v23.1.433",
-  dataBuild: "wi-marinette-forest-permit-guide",
+  version: "v23.1.434",
+  build: "wi-florence-oconto-forest-guides",
+  dataVersion: "v23.1.434",
+  dataBuild: "wi-florence-oconto-forest-guides",
   released: "2026-12-20",
   label: "Clarify Marinette County Forest dispersed camping access"
 };
