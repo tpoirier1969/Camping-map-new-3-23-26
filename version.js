@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.489";
-window.CAMPING_APP_BUILD = "wi-langlade-fairview";
-window.CAMPING_DATA_VERSION = "v23.1.489";
-window.CAMPING_DATA_BUILD = "wi-langlade-fairview";
-window.CAMPING_VERSION = "v23.1.489";
+window.CAMPING_APP_VERSION = "v23.1.490";
+window.CAMPING_APP_BUILD = "wi-ledge-muscoda-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.490";
+window.CAMPING_DATA_BUILD = "wi-ledge-muscoda-campgrounds";
+window.CAMPING_VERSION = "v23.1.490";
 window.CAMPING_BUILD = {
-  version: "v23.1.489",
-  build: "wi-langlade-fairview",
-  dataVersion: "v23.1.489",
-  dataBuild: "wi-langlade-fairview",
+  version: "v23.1.490",
+  build: "wi-ledge-muscoda-campgrounds",
+  dataVersion: "v23.1.490",
+  dataBuild: "wi-ledge-muscoda-campgrounds",
   released: "2026-12-21",
-  label: "Add Langlade County Fairview camping"
+  label: "Add Ledge Park and Victora Riverside campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
