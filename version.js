@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.484";
-window.CAMPING_APP_BUILD = "wi-elroy-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.484";
-window.CAMPING_DATA_BUILD = "wi-elroy-campgrounds";
-window.CAMPING_VERSION = "v23.1.484";
+window.CAMPING_APP_VERSION = "v23.1.485";
+window.CAMPING_APP_BUILD = "wi-vernon-pietrek-parks";
+window.CAMPING_DATA_VERSION = "v23.1.485";
+window.CAMPING_DATA_BUILD = "wi-vernon-pietrek-parks";
+window.CAMPING_VERSION = "v23.1.485";
 window.CAMPING_BUILD = {
-  version: "v23.1.484",
-  build: "wi-elroy-campgrounds",
-  dataVersion: "v23.1.484",
-  dataBuild: "wi-elroy-campgrounds",
+  version: "v23.1.485",
+  build: "wi-vernon-pietrek-parks",
+  dataVersion: "v23.1.485",
+  dataBuild: "wi-vernon-pietrek-parks",
   released: "2026-12-21",
-  label: "Add distinct Elroy city and trail campgrounds"
+  label: "Add Vernon and Trempealeau county campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
