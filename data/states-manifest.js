@@ -715,7 +715,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wi-east-ice-age-dcas-v23.1.447.js",
     "data/supplements/wi-south-central-ice-age-dcas-v23.1.448.js",
     "data/supplements/wi-north-central-ice-age-dcas-v23.1.449.js",
-    "data/supplements/wi-western-ice-age-dcas-v23.1.450.js"
+    "data/supplements/wi-western-ice-age-dcas-v23.1.450.js",
+    "data/supplements/wi-firth-lake-dca-guides-v23.1.451.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
