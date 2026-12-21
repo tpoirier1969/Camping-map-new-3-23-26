@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.495";
-window.CAMPING_APP_BUILD = "wi-horn-lake-area";
-window.CAMPING_DATA_VERSION = "v23.1.495";
-window.CAMPING_DATA_BUILD = "wi-horn-lake-area";
-window.CAMPING_VERSION = "v23.1.495";
+window.CAMPING_APP_VERSION = "v23.1.496";
+window.CAMPING_APP_BUILD = "wi-four-public-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.496";
+window.CAMPING_DATA_BUILD = "wi-four-public-campgrounds";
+window.CAMPING_VERSION = "v23.1.496";
 window.CAMPING_BUILD = {
-  version: "v23.1.495",
-  build: "wi-horn-lake-area",
-  dataVersion: "v23.1.495",
-  dataBuild: "wi-horn-lake-area",
+  version: "v23.1.496",
+  build: "wi-four-public-campgrounds",
+  dataVersion: "v23.1.496",
+  dataBuild: "wi-four-public-campgrounds",
   released: "2026-12-21",
-  label: "Verify Horn Lake area without campsite routing"
+  label: "Add four established Wisconsin public campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
