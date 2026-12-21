@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.483";
-window.CAMPING_APP_BUILD = "wi-juneau-county-parks";
-window.CAMPING_DATA_VERSION = "v23.1.483";
-window.CAMPING_DATA_BUILD = "wi-juneau-county-parks";
-window.CAMPING_VERSION = "v23.1.483";
+window.CAMPING_APP_VERSION = "v23.1.484";
+window.CAMPING_APP_BUILD = "wi-elroy-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.484";
+window.CAMPING_DATA_BUILD = "wi-elroy-campgrounds";
+window.CAMPING_VERSION = "v23.1.484";
 window.CAMPING_BUILD = {
-  version: "v23.1.483",
-  build: "wi-juneau-county-parks",
-  dataVersion: "v23.1.483",
-  dataBuild: "wi-juneau-county-parks",
+  version: "v23.1.484",
+  build: "wi-elroy-campgrounds",
+  dataVersion: "v23.1.484",
+  dataBuild: "wi-elroy-campgrounds",
   released: "2026-12-21",
-  label: "Add two Juneau County campgrounds with 2027 fees"
+  label: "Add distinct Elroy city and trail campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

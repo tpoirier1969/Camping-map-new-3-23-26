@@ -747,7 +747,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-richland-center-municipal-v23.1.480.js",
     "data/supplements/wi-great-river-municipal-v23.1.481.js",
     "data/supplements/wi-lacrosse-wonewoc-v23.1.482.js",
-    "data/supplements/wi-juneau-county-parks-v23.1.483.js"
+    "data/supplements/wi-juneau-county-parks-v23.1.483.js",
+    "data/supplements/wi-elroy-campgrounds-v23.1.484.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
