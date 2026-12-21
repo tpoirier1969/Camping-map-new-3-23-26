@@ -740,7 +740,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-langlade-moccasin-horse-camping-v23.1.473.js",
     "data/supplements/wi-langlade-peters-marsh-v23.1.474.js",
     "data/supplements/wi-langlade-crocker-hills-v23.1.475.js",
-    "data/supplements/wi-crawford-la-riviere-v23.1.476.js"
+    "data/supplements/wi-crawford-la-riviere-v23.1.476.js",
+    "data/supplements/wi-kickapoo-municipal-camping-v23.1.477.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",

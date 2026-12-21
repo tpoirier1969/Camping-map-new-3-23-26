@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.476";
-window.CAMPING_APP_BUILD = "wi-crawford-la-riviere";
-window.CAMPING_DATA_VERSION = "v23.1.476";
-window.CAMPING_DATA_BUILD = "wi-crawford-la-riviere";
-window.CAMPING_VERSION = "v23.1.476";
+window.CAMPING_APP_VERSION = "v23.1.477";
+window.CAMPING_APP_BUILD = "wi-kickapoo-municipal-camping";
+window.CAMPING_DATA_VERSION = "v23.1.477";
+window.CAMPING_DATA_BUILD = "wi-kickapoo-municipal-camping";
+window.CAMPING_VERSION = "v23.1.477";
 window.CAMPING_BUILD = {
-  version: "v23.1.476",
-  build: "wi-crawford-la-riviere",
-  dataVersion: "v23.1.476",
-  dataBuild: "wi-crawford-la-riviere",
+  version: "v23.1.477",
+  build: "wi-kickapoo-municipal-camping",
+  dataVersion: "v23.1.477",
+  dataBuild: "wi-kickapoo-municipal-camping",
   released: "2026-12-21",
-  label: "Add walk-in and equestrian camping at La Riviere Park"
+  label: "Add three Kickapoo River municipal camping guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
