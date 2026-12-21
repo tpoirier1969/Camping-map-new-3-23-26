@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.492";
-window.CAMPING_APP_BUILD = "wi-racine-sanders-campground";
-window.CAMPING_DATA_VERSION = "v23.1.492";
-window.CAMPING_DATA_BUILD = "wi-racine-sanders-campground";
-window.CAMPING_VERSION = "v23.1.492";
+window.CAMPING_APP_VERSION = "v23.1.493";
+window.CAMPING_APP_BUILD = "wi-bayfield-forest-area";
+window.CAMPING_DATA_VERSION = "v23.1.493";
+window.CAMPING_DATA_BUILD = "wi-bayfield-forest-area";
+window.CAMPING_VERSION = "v23.1.493";
 window.CAMPING_BUILD = {
-  version: "v23.1.492",
-  build: "wi-racine-sanders-campground",
-  dataVersion: "v23.1.492",
-  dataBuild: "wi-racine-sanders-campground",
+  version: "v23.1.493",
+  build: "wi-bayfield-forest-area",
+  dataVersion: "v23.1.493",
+  dataBuild: "wi-bayfield-forest-area",
   released: "2026-12-21",
-  label: "Add Sanders Park Campground"
+  label: "Add Bayfield County Forest dispersed camping area guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

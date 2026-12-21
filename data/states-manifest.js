@@ -756,7 +756,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-langlade-fairview-v23.1.489.js",
     "data/supplements/wi-ledge-muscoda-campgrounds-v23.1.490.js",
     "data/supplements/wi-dodge-racine-campgrounds-v23.1.491.js",
-    "data/supplements/wi-racine-sanders-campground-v23.1.492.js"
+    "data/supplements/wi-racine-sanders-campground-v23.1.492.js",
+    "data/supplements/wi-bayfield-forest-area-v23.1.493.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
