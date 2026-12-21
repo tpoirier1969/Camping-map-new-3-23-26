@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.488";
-window.CAMPING_APP_BUILD = "wi-lacrosse-fairgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.488";
-window.CAMPING_DATA_BUILD = "wi-lacrosse-fairgrounds";
-window.CAMPING_VERSION = "v23.1.488";
+window.CAMPING_APP_VERSION = "v23.1.489";
+window.CAMPING_APP_BUILD = "wi-langlade-fairview";
+window.CAMPING_DATA_VERSION = "v23.1.489";
+window.CAMPING_DATA_BUILD = "wi-langlade-fairview";
+window.CAMPING_VERSION = "v23.1.489";
 window.CAMPING_BUILD = {
-  version: "v23.1.488",
-  build: "wi-lacrosse-fairgrounds",
-  dataVersion: "v23.1.488",
-  dataBuild: "wi-lacrosse-fairgrounds",
+  version: "v23.1.489",
+  build: "wi-langlade-fairview",
+  dataVersion: "v23.1.489",
+  dataBuild: "wi-langlade-fairview",
   released: "2026-12-21",
-  label: "Restore conditional La Crosse Fairgrounds camping"
+  label: "Add Langlade County Fairview camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

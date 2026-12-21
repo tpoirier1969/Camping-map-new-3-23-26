@@ -752,7 +752,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-vernon-pietrek-parks-v23.1.485.js",
     "data/supplements/wi-pier-pine-view-v23.1.486.js",
     "data/supplements/wi-richland-fairgrounds-v23.1.487.js",
-    "data/supplements/wi-lacrosse-fairgrounds-v23.1.488.js"
+    "data/supplements/wi-lacrosse-fairgrounds-v23.1.488.js",
+    "data/supplements/wi-langlade-fairview-v23.1.489.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
