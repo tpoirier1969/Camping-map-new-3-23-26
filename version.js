@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.496";
-window.CAMPING_APP_BUILD = "wi-four-public-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.496";
-window.CAMPING_DATA_BUILD = "wi-four-public-campgrounds";
-window.CAMPING_VERSION = "v23.1.496";
+window.CAMPING_APP_VERSION = "v23.1.497";
+window.CAMPING_APP_BUILD = "wi-three-dnr-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.497";
+window.CAMPING_DATA_BUILD = "wi-three-dnr-campgrounds";
+window.CAMPING_VERSION = "v23.1.497";
 window.CAMPING_BUILD = {
-  version: "v23.1.496",
-  build: "wi-four-public-campgrounds",
-  dataVersion: "v23.1.496",
-  dataBuild: "wi-four-public-campgrounds",
+  version: "v23.1.497",
+  build: "wi-three-dnr-campgrounds",
+  dataVersion: "v23.1.497",
+  dataBuild: "wi-three-dnr-campgrounds",
   released: "2026-12-21",
-  label: "Add four established Wisconsin public campgrounds"
+  label: "Add three Wisconsin DNR campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
