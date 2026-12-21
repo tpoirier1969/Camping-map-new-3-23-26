@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.457";
-window.CAMPING_APP_BUILD = "wi-oconto-lincoln-lake";
-window.CAMPING_DATA_VERSION = "v23.1.457";
-window.CAMPING_DATA_BUILD = "wi-oconto-lincoln-lake";
-window.CAMPING_VERSION = "v23.1.457";
+window.CAMPING_APP_VERSION = "v23.1.458";
+window.CAMPING_APP_BUILD = "wi-hidden-lakes-road-guides";
+window.CAMPING_DATA_VERSION = "v23.1.458";
+window.CAMPING_DATA_BUILD = "wi-hidden-lakes-road-guides";
+window.CAMPING_VERSION = "v23.1.458";
 window.CAMPING_BUILD = {
-  version: "v23.1.457",
-  build: "wi-oconto-lincoln-lake",
-  dataVersion: "v23.1.457",
-  dataBuild: "wi-oconto-lincoln-lake",
+  version: "v23.1.458",
+  build: "wi-hidden-lakes-road-guides",
+  dataVersion: "v23.1.458",
+  dataBuild: "wi-hidden-lakes-road-guides",
   released: "2026-12-20",
-  label: "Add a nonrouting dispersed camping guide for Lincoln Lake near Townsend"
+  label: "Clarify road access at two existing Hidden Lakes dispersed camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
