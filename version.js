@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.463";
-window.CAMPING_APP_BUILD = "wi-norway-point-tent-camping";
-window.CAMPING_DATA_VERSION = "v23.1.463";
-window.CAMPING_DATA_BUILD = "wi-norway-point-tent-camping";
-window.CAMPING_VERSION = "v23.1.463";
+window.CAMPING_APP_VERSION = "v23.1.464";
+window.CAMPING_APP_BUILD = "wi-blm-wisconsin-river-islands";
+window.CAMPING_DATA_VERSION = "v23.1.464";
+window.CAMPING_DATA_BUILD = "wi-blm-wisconsin-river-islands";
+window.CAMPING_VERSION = "v23.1.464";
 window.CAMPING_BUILD = {
-  version: "v23.1.463",
-  build: "wi-norway-point-tent-camping",
-  dataVersion: "v23.1.463",
-  dataBuild: "wi-norway-point-tent-camping",
+  version: "v23.1.464",
+  build: "wi-blm-wisconsin-river-islands",
+  dataVersion: "v23.1.464",
+  dataBuild: "wi-blm-wisconsin-river-islands",
   released: "2026-12-21",
-  label: "Add the free Norway Point walk-in camping guide"
+  label: "Add free BLM island camping guidance between Stevens Point and Nekoosa"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
