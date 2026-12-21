@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.478";
-window.CAMPING_APP_BUILD = "wi-banker-sugar-creek";
-window.CAMPING_DATA_VERSION = "v23.1.478";
-window.CAMPING_DATA_BUILD = "wi-banker-sugar-creek";
-window.CAMPING_VERSION = "v23.1.478";
+window.CAMPING_APP_VERSION = "v23.1.479";
+window.CAMPING_APP_BUILD = "wi-la-farge-medford";
+window.CAMPING_DATA_VERSION = "v23.1.479";
+window.CAMPING_DATA_BUILD = "wi-la-farge-medford";
+window.CAMPING_VERSION = "v23.1.479";
 window.CAMPING_BUILD = {
-  version: "v23.1.478",
-  build: "wi-banker-sugar-creek",
-  dataVersion: "v23.1.478",
-  dataBuild: "wi-banker-sugar-creek",
+  version: "v23.1.479",
+  build: "wi-la-farge-medford",
+  dataVersion: "v23.1.479",
+  dataBuild: "wi-la-farge-medford",
   released: "2026-12-21",
-  label: "Restore Banker Park and Sugar Creek Park to Wisconsin"
+  label: "Restore La Farge and Medford municipal campground listings"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
