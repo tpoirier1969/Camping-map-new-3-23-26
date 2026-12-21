@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.501";
-window.CAMPING_APP_BUILD = "wi-peninsula-group-campground";
-window.CAMPING_DATA_VERSION = "v23.1.501";
-window.CAMPING_DATA_BUILD = "wi-peninsula-group-campground";
-window.CAMPING_VERSION = "v23.1.501";
+window.CAMPING_APP_VERSION = "v23.1.502";
+window.CAMPING_APP_BUILD = "wi-iron-county-forest-area";
+window.CAMPING_DATA_VERSION = "v23.1.502";
+window.CAMPING_DATA_BUILD = "wi-iron-county-forest-area";
+window.CAMPING_VERSION = "v23.1.502";
 window.CAMPING_BUILD = {
-  version: "v23.1.501",
-  build: "wi-peninsula-group-campground",
-  dataVersion: "v23.1.501",
-  dataBuild: "wi-peninsula-group-campground",
+  version: "v23.1.502",
+  build: "wi-iron-county-forest-area",
+  dataVersion: "v23.1.502",
+  dataBuild: "wi-iron-county-forest-area",
   released: "2026-12-21",
-  label: "Add the Peninsula State Park tent-only group campground"
+  label: "Add the Iron County Forest dispersed camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
