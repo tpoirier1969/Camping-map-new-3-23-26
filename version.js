@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.481";
-window.CAMPING_APP_BUILD = "wi-great-river-municipal";
-window.CAMPING_DATA_VERSION = "v23.1.481";
-window.CAMPING_DATA_BUILD = "wi-great-river-municipal";
-window.CAMPING_VERSION = "v23.1.481";
+window.CAMPING_APP_VERSION = "v23.1.482";
+window.CAMPING_APP_BUILD = "wi-lacrosse-wonewoc";
+window.CAMPING_DATA_VERSION = "v23.1.482";
+window.CAMPING_DATA_BUILD = "wi-lacrosse-wonewoc";
+window.CAMPING_VERSION = "v23.1.482";
 window.CAMPING_BUILD = {
-  version: "v23.1.481",
-  build: "wi-great-river-municipal",
-  dataVersion: "v23.1.481",
-  dataBuild: "wi-great-river-municipal",
+  version: "v23.1.482",
+  build: "wi-lacrosse-wonewoc",
+  dataVersion: "v23.1.482",
+  dataBuild: "wi-lacrosse-wonewoc",
   released: "2026-12-21",
-  label: "Add Maiden Rock, Stockholm and Rieck municipal campgrounds"
+  label: "Restore La Crosse County and Wonewoc camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
