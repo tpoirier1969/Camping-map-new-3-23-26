@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.490";
-window.CAMPING_APP_BUILD = "wi-ledge-muscoda-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.490";
-window.CAMPING_DATA_BUILD = "wi-ledge-muscoda-campgrounds";
-window.CAMPING_VERSION = "v23.1.490";
+window.CAMPING_APP_VERSION = "v23.1.491";
+window.CAMPING_APP_BUILD = "wi-dodge-racine-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.491";
+window.CAMPING_DATA_BUILD = "wi-dodge-racine-campgrounds";
+window.CAMPING_VERSION = "v23.1.491";
 window.CAMPING_BUILD = {
-  version: "v23.1.490",
-  build: "wi-ledge-muscoda-campgrounds",
-  dataVersion: "v23.1.490",
-  dataBuild: "wi-ledge-muscoda-campgrounds",
+  version: "v23.1.491",
+  build: "wi-dodge-racine-campgrounds",
+  dataVersion: "v23.1.491",
+  dataBuild: "wi-dodge-racine-campgrounds",
   released: "2026-12-21",
-  label: "Add Ledge Park and Victora Riverside campgrounds"
+  label: "Add Dodge and Racine county camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
