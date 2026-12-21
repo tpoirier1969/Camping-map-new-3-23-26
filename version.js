@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.498";
-window.CAMPING_APP_BUILD = "wi-two-lake-michigan-parks";
-window.CAMPING_DATA_VERSION = "v23.1.498";
-window.CAMPING_DATA_BUILD = "wi-two-lake-michigan-parks";
-window.CAMPING_VERSION = "v23.1.498";
+window.CAMPING_APP_VERSION = "v23.1.499";
+window.CAMPING_APP_BUILD = "wi-peninsula-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.499";
+window.CAMPING_DATA_BUILD = "wi-peninsula-campgrounds";
+window.CAMPING_VERSION = "v23.1.499";
 window.CAMPING_BUILD = {
-  version: "v23.1.498",
-  build: "wi-two-lake-michigan-parks",
-  dataVersion: "v23.1.498",
-  dataBuild: "wi-two-lake-michigan-parks",
+  version: "v23.1.499",
+  build: "wi-peninsula-campgrounds",
+  dataVersion: "v23.1.499",
+  dataBuild: "wi-peninsula-campgrounds",
   released: "2026-12-21",
-  label: "Add two Wisconsin Lake Michigan state campgrounds"
+  label: "Add four Wisconsin Peninsula State Park campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
