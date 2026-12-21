@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.477";
-window.CAMPING_APP_BUILD = "wi-kickapoo-municipal-camping";
-window.CAMPING_DATA_VERSION = "v23.1.477";
-window.CAMPING_DATA_BUILD = "wi-kickapoo-municipal-camping";
-window.CAMPING_VERSION = "v23.1.477";
+window.CAMPING_APP_VERSION = "v23.1.478";
+window.CAMPING_APP_BUILD = "wi-banker-sugar-creek";
+window.CAMPING_DATA_VERSION = "v23.1.478";
+window.CAMPING_DATA_BUILD = "wi-banker-sugar-creek";
+window.CAMPING_VERSION = "v23.1.478";
 window.CAMPING_BUILD = {
-  version: "v23.1.477",
-  build: "wi-kickapoo-municipal-camping",
-  dataVersion: "v23.1.477",
-  dataBuild: "wi-kickapoo-municipal-camping",
+  version: "v23.1.478",
+  build: "wi-banker-sugar-creek",
+  dataVersion: "v23.1.478",
+  dataBuild: "wi-banker-sugar-creek",
   released: "2026-12-21",
-  label: "Add three Kickapoo River municipal camping guides"
+  label: "Restore Banker Park and Sugar Creek Park to Wisconsin"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
