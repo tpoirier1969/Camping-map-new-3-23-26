@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.461";
-window.CAMPING_APP_BUILD = "wi-st-croix-walk-in-camps";
-window.CAMPING_DATA_VERSION = "v23.1.461";
-window.CAMPING_DATA_BUILD = "wi-st-croix-walk-in-camps";
-window.CAMPING_VERSION = "v23.1.461";
+window.CAMPING_APP_VERSION = "v23.1.462";
+window.CAMPING_APP_BUILD = "wi-burnt-bridge-approach";
+window.CAMPING_DATA_VERSION = "v23.1.462";
+window.CAMPING_DATA_BUILD = "wi-burnt-bridge-approach";
+window.CAMPING_VERSION = "v23.1.462";
 window.CAMPING_BUILD = {
-  version: "v23.1.461",
-  build: "wi-st-croix-walk-in-camps",
-  dataVersion: "v23.1.461",
-  dataBuild: "wi-st-croix-walk-in-camps",
+  version: "v23.1.462",
+  build: "wi-burnt-bridge-approach",
+  dataVersion: "v23.1.462",
+  dataBuild: "wi-burnt-bridge-approach",
   released: "2026-12-21",
-  label: "Add two free St. Croix walk-in camping guides"
+  label: "Clarify Burnt Bridge dispersed camping access"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

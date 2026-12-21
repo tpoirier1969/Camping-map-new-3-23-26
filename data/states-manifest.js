@@ -726,7 +726,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-hidden-lakes-road-guides-v23.1.458.js",
     "data/supplements/wi-bucks-lake-parking-boundary-v23.1.459.js",
     "data/supplements/wi-namekagon-riverway-rules-v23.1.460.js",
-    "data/supplements/wi-st-croix-walk-in-camps-v23.1.461.js"
+    "data/supplements/wi-st-croix-walk-in-camps-v23.1.461.js",
+    "data/supplements/wi-burnt-bridge-approach-v23.1.462.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
