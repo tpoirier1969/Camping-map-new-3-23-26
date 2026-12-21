@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.453";
-window.CAMPING_APP_BUILD = "wi-forest-scott-lake-walk-in";
-window.CAMPING_DATA_VERSION = "v23.1.453";
-window.CAMPING_DATA_BUILD = "wi-forest-scott-lake-walk-in";
-window.CAMPING_VERSION = "v23.1.453";
+window.CAMPING_APP_VERSION = "v23.1.454";
+window.CAMPING_APP_BUILD = "wi-cnf-current-dispersed-order";
+window.CAMPING_DATA_VERSION = "v23.1.454";
+window.CAMPING_DATA_BUILD = "wi-cnf-current-dispersed-order";
+window.CAMPING_VERSION = "v23.1.454";
 window.CAMPING_BUILD = {
-  version: "v23.1.453",
-  build: "wi-forest-scott-lake-walk-in",
-  dataVersion: "v23.1.453",
-  dataBuild: "wi-forest-scott-lake-walk-in",
+  version: "v23.1.454",
+  build: "wi-cnf-current-dispersed-order",
+  dataVersion: "v23.1.454",
+  dataBuild: "wi-cnf-current-dispersed-order",
   released: "2026-12-20",
-  label: "Add Scott Lake walk-in tent camping guide"
+  label: "Link current Chequamegon-Nicolet dispersed camping rules"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
