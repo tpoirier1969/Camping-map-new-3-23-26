@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.452";
-window.CAMPING_APP_BUILD = "wi-forest-quartz-lake-walk-in";
-window.CAMPING_DATA_VERSION = "v23.1.452";
-window.CAMPING_DATA_BUILD = "wi-forest-quartz-lake-walk-in";
-window.CAMPING_VERSION = "v23.1.452";
+window.CAMPING_APP_VERSION = "v23.1.453";
+window.CAMPING_APP_BUILD = "wi-forest-scott-lake-walk-in";
+window.CAMPING_DATA_VERSION = "v23.1.453";
+window.CAMPING_DATA_BUILD = "wi-forest-scott-lake-walk-in";
+window.CAMPING_VERSION = "v23.1.453";
 window.CAMPING_BUILD = {
-  version: "v23.1.452",
-  build: "wi-forest-quartz-lake-walk-in",
-  dataVersion: "v23.1.452",
-  dataBuild: "wi-forest-quartz-lake-walk-in",
+  version: "v23.1.453",
+  build: "wi-forest-scott-lake-walk-in",
+  dataVersion: "v23.1.453",
+  dataBuild: "wi-forest-scott-lake-walk-in",
   released: "2026-12-20",
-  label: "Add Quartz Lake walk-in tent camping guide"
+  label: "Add Scott Lake walk-in tent camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
