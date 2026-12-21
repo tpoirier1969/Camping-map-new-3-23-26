@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.487";
-window.CAMPING_APP_BUILD = "wi-richland-fairgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.487";
-window.CAMPING_DATA_BUILD = "wi-richland-fairgrounds";
-window.CAMPING_VERSION = "v23.1.487";
+window.CAMPING_APP_VERSION = "v23.1.488";
+window.CAMPING_APP_BUILD = "wi-lacrosse-fairgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.488";
+window.CAMPING_DATA_BUILD = "wi-lacrosse-fairgrounds";
+window.CAMPING_VERSION = "v23.1.488";
 window.CAMPING_BUILD = {
-  version: "v23.1.487",
-  build: "wi-richland-fairgrounds",
-  dataVersion: "v23.1.487",
-  dataBuild: "wi-richland-fairgrounds",
+  version: "v23.1.488",
+  build: "wi-lacrosse-fairgrounds",
+  dataVersion: "v23.1.488",
+  dataBuild: "wi-lacrosse-fairgrounds",
   released: "2026-12-21",
-  label: "Restore Richland County Fairgrounds camping"
+  label: "Restore conditional La Crosse Fairgrounds camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
