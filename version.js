@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.491";
-window.CAMPING_APP_BUILD = "wi-dodge-racine-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.491";
-window.CAMPING_DATA_BUILD = "wi-dodge-racine-campgrounds";
-window.CAMPING_VERSION = "v23.1.491";
+window.CAMPING_APP_VERSION = "v23.1.492";
+window.CAMPING_APP_BUILD = "wi-racine-sanders-campground";
+window.CAMPING_DATA_VERSION = "v23.1.492";
+window.CAMPING_DATA_BUILD = "wi-racine-sanders-campground";
+window.CAMPING_VERSION = "v23.1.492";
 window.CAMPING_BUILD = {
-  version: "v23.1.491",
-  build: "wi-dodge-racine-campgrounds",
-  dataVersion: "v23.1.491",
-  dataBuild: "wi-dodge-racine-campgrounds",
+  version: "v23.1.492",
+  build: "wi-racine-sanders-campground",
+  dataVersion: "v23.1.492",
+  dataBuild: "wi-racine-sanders-campground",
   released: "2026-12-21",
-  label: "Add Dodge and Racine county camping"
+  label: "Add Sanders Park Campground"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
