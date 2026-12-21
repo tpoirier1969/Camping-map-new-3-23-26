@@ -731,7 +731,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-norway-point-tent-camping-v23.1.463.js",
     "data/supplements/wi-blm-wisconsin-river-islands-v23.1.464.js",
     "data/supplements/wi-ogema-pioneer-v23.1.465.js",
-    "data/supplements/wi-flambeau-forest-camping-rules-v23.1.466.js"
+    "data/supplements/wi-flambeau-forest-camping-rules-v23.1.466.js",
+    "data/supplements/wi-price-big-falls-v23.1.468.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",

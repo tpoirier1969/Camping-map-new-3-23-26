@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.467";
-window.CAMPING_APP_BUILD = "wi-ogema-pioneer-capacity";
-window.CAMPING_DATA_VERSION = "v23.1.467";
-window.CAMPING_DATA_BUILD = "wi-ogema-pioneer-capacity";
-window.CAMPING_VERSION = "v23.1.467";
+window.CAMPING_APP_VERSION = "v23.1.468";
+window.CAMPING_APP_BUILD = "wi-price-big-falls";
+window.CAMPING_DATA_VERSION = "v23.1.468";
+window.CAMPING_DATA_BUILD = "wi-price-big-falls";
+window.CAMPING_VERSION = "v23.1.468";
 window.CAMPING_BUILD = {
-  version: "v23.1.467",
-  build: "wi-ogema-pioneer-capacity",
-  dataVersion: "v23.1.467",
-  dataBuild: "wi-ogema-pioneer-capacity",
+  version: "v23.1.468",
+  build: "wi-price-big-falls",
+  dataVersion: "v23.1.468",
+  dataBuild: "wi-price-big-falls",
   released: "2026-12-21",
-  label: "Distinguish Ogema Pioneer Park campsites from open-area camping capacity"
+  label: "Add the paid rustic Big Falls County Campground in Price County"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
