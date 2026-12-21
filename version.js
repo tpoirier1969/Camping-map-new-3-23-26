@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.460";
-window.CAMPING_APP_BUILD = "wi-namekagon-riverway-rules";
-window.CAMPING_DATA_VERSION = "v23.1.460";
-window.CAMPING_DATA_BUILD = "wi-namekagon-riverway-rules";
-window.CAMPING_VERSION = "v23.1.460";
+window.CAMPING_APP_VERSION = "v23.1.461";
+window.CAMPING_APP_BUILD = "wi-st-croix-walk-in-camps";
+window.CAMPING_DATA_VERSION = "v23.1.461";
+window.CAMPING_DATA_BUILD = "wi-st-croix-walk-in-camps";
+window.CAMPING_VERSION = "v23.1.461";
 window.CAMPING_BUILD = {
-  version: "v23.1.460",
-  build: "wi-namekagon-riverway-rules",
-  dataVersion: "v23.1.460",
-  dataBuild: "wi-namekagon-riverway-rules",
+  version: "v23.1.461",
+  build: "wi-st-croix-walk-in-camps",
+  dataVersion: "v23.1.461",
+  dataBuild: "wi-st-croix-walk-in-camps",
   released: "2026-12-21",
-  label: "Clarify Namekagon and St. Croix river camping zones"
+  label: "Add two free St. Croix walk-in camping guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
