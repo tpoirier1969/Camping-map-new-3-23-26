@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.451";
-window.CAMPING_APP_BUILD = "wi-firth-lake-dca-guides";
-window.CAMPING_DATA_VERSION = "v23.1.451";
-window.CAMPING_DATA_BUILD = "wi-firth-lake-dca-guides";
-window.CAMPING_VERSION = "v23.1.451";
+window.CAMPING_APP_VERSION = "v23.1.452";
+window.CAMPING_APP_BUILD = "wi-forest-quartz-lake-walk-in";
+window.CAMPING_DATA_VERSION = "v23.1.452";
+window.CAMPING_DATA_BUILD = "wi-forest-quartz-lake-walk-in";
+window.CAMPING_VERSION = "v23.1.452";
 window.CAMPING_BUILD = {
-  version: "v23.1.451",
-  build: "wi-firth-lake-dca-guides",
-  dataVersion: "v23.1.451",
-  dataBuild: "wi-firth-lake-dca-guides",
+  version: "v23.1.452",
+  build: "wi-forest-quartz-lake-walk-in",
+  dataVersion: "v23.1.452",
+  dataBuild: "wi-forest-quartz-lake-walk-in",
   released: "2026-12-20",
-  label: "Cover three Firth Lake camping areas and clarify two existing guides"
+  label: "Add Quartz Lake walk-in tent camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
