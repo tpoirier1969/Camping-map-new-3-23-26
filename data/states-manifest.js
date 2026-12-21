@@ -734,7 +734,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-flambeau-forest-camping-rules-v23.1.466.js",
     "data/supplements/wi-price-big-falls-v23.1.468.js",
     "data/supplements/wi-hawk-island-canoe-guidance-v23.1.469.js",
-    "data/supplements/wi-hillsboro-albert-field-v23.1.470.js"
+    "data/supplements/wi-hillsboro-albert-field-v23.1.470.js",
+    "data/supplements/wi-rib-lake-pine-island-v23.1.471.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
