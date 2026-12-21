@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.486";
-window.CAMPING_APP_BUILD = "wi-pier-pine-view";
-window.CAMPING_DATA_VERSION = "v23.1.486";
-window.CAMPING_DATA_BUILD = "wi-pier-pine-view";
-window.CAMPING_VERSION = "v23.1.486";
+window.CAMPING_APP_VERSION = "v23.1.487";
+window.CAMPING_APP_BUILD = "wi-richland-fairgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.487";
+window.CAMPING_DATA_BUILD = "wi-richland-fairgrounds";
+window.CAMPING_VERSION = "v23.1.487";
 window.CAMPING_BUILD = {
-  version: "v23.1.486",
-  build: "wi-pier-pine-view",
-  dataVersion: "v23.1.486",
-  dataBuild: "wi-pier-pine-view",
+  version: "v23.1.487",
+  build: "wi-richland-fairgrounds",
+  dataVersion: "v23.1.487",
+  dataBuild: "wi-richland-fairgrounds",
   released: "2026-12-21",
-  label: "Restore Pier Natural Bridge and Pine View campgrounds"
+  label: "Restore Richland County Fairgrounds camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
