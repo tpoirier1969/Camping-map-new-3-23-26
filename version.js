@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.468";
-window.CAMPING_APP_BUILD = "wi-price-big-falls";
-window.CAMPING_DATA_VERSION = "v23.1.468";
-window.CAMPING_DATA_BUILD = "wi-price-big-falls";
-window.CAMPING_VERSION = "v23.1.468";
+window.CAMPING_APP_VERSION = "v23.1.469";
+window.CAMPING_APP_BUILD = "wi-hawk-island-canoe-guidance";
+window.CAMPING_DATA_VERSION = "v23.1.469";
+window.CAMPING_DATA_BUILD = "wi-hawk-island-canoe-guidance";
+window.CAMPING_VERSION = "v23.1.469";
 window.CAMPING_BUILD = {
-  version: "v23.1.468",
-  build: "wi-price-big-falls",
-  dataVersion: "v23.1.468",
-  dataBuild: "wi-price-big-falls",
+  version: "v23.1.469",
+  build: "wi-hawk-island-canoe-guidance",
+  dataVersion: "v23.1.469",
+  dataBuild: "wi-hawk-island-canoe-guidance",
   released: "2026-12-21",
-  label: "Add the paid rustic Big Falls County Campground in Price County"
+  label: "Clarify Hawk Island paddle-in campsite access and limits"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
