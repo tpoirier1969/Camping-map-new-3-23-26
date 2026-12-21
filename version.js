@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.497";
-window.CAMPING_APP_BUILD = "wi-three-dnr-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.497";
-window.CAMPING_DATA_BUILD = "wi-three-dnr-campgrounds";
-window.CAMPING_VERSION = "v23.1.497";
+window.CAMPING_APP_VERSION = "v23.1.498";
+window.CAMPING_APP_BUILD = "wi-two-lake-michigan-parks";
+window.CAMPING_DATA_VERSION = "v23.1.498";
+window.CAMPING_DATA_BUILD = "wi-two-lake-michigan-parks";
+window.CAMPING_VERSION = "v23.1.498";
 window.CAMPING_BUILD = {
-  version: "v23.1.497",
-  build: "wi-three-dnr-campgrounds",
-  dataVersion: "v23.1.497",
-  dataBuild: "wi-three-dnr-campgrounds",
+  version: "v23.1.498",
+  build: "wi-two-lake-michigan-parks",
+  dataVersion: "v23.1.498",
+  dataBuild: "wi-two-lake-michigan-parks",
   released: "2026-12-21",
-  label: "Add three Wisconsin DNR campgrounds"
+  label: "Add two Wisconsin Lake Michigan state campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
