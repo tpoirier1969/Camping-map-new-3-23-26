@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.459";
-window.CAMPING_APP_BUILD = "wi-bucks-lake-parking-boundary";
-window.CAMPING_DATA_VERSION = "v23.1.459";
-window.CAMPING_DATA_BUILD = "wi-bucks-lake-parking-boundary";
-window.CAMPING_VERSION = "v23.1.459";
+window.CAMPING_APP_VERSION = "v23.1.460";
+window.CAMPING_APP_BUILD = "wi-namekagon-riverway-rules";
+window.CAMPING_DATA_VERSION = "v23.1.460";
+window.CAMPING_DATA_BUILD = "wi-namekagon-riverway-rules";
+window.CAMPING_VERSION = "v23.1.460";
 window.CAMPING_BUILD = {
-  version: "v23.1.459",
-  build: "wi-bucks-lake-parking-boundary",
-  dataVersion: "v23.1.459",
-  dataBuild: "wi-bucks-lake-parking-boundary",
-  released: "2026-12-20",
-  label: "Clarify the Bucks Lake camping boundary and parking restriction"
+  version: "v23.1.460",
+  build: "wi-namekagon-riverway-rules",
+  dataVersion: "v23.1.460",
+  dataBuild: "wi-namekagon-riverway-rules",
+  released: "2026-12-21",
+  label: "Clarify Namekagon and St. Croix river camping zones"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
