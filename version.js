@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.482";
-window.CAMPING_APP_BUILD = "wi-lacrosse-wonewoc";
-window.CAMPING_DATA_VERSION = "v23.1.482";
-window.CAMPING_DATA_BUILD = "wi-lacrosse-wonewoc";
-window.CAMPING_VERSION = "v23.1.482";
+window.CAMPING_APP_VERSION = "v23.1.483";
+window.CAMPING_APP_BUILD = "wi-juneau-county-parks";
+window.CAMPING_DATA_VERSION = "v23.1.483";
+window.CAMPING_DATA_BUILD = "wi-juneau-county-parks";
+window.CAMPING_VERSION = "v23.1.483";
 window.CAMPING_BUILD = {
-  version: "v23.1.482",
-  build: "wi-lacrosse-wonewoc",
-  dataVersion: "v23.1.482",
-  dataBuild: "wi-lacrosse-wonewoc",
+  version: "v23.1.483",
+  build: "wi-juneau-county-parks",
+  dataVersion: "v23.1.483",
+  dataBuild: "wi-juneau-county-parks",
   released: "2026-12-21",
-  label: "Restore La Crosse County and Wonewoc camping"
+  label: "Add two Juneau County campgrounds with 2027 fees"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
