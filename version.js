@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.455";
-window.CAMPING_APP_BUILD = "wi-taylor-chippewa-trail-advisory";
-window.CAMPING_DATA_VERSION = "v23.1.455";
-window.CAMPING_DATA_BUILD = "wi-taylor-chippewa-trail-advisory";
-window.CAMPING_VERSION = "v23.1.455";
+window.CAMPING_APP_VERSION = "v23.1.456";
+window.CAMPING_APP_BUILD = "wi-oconto-perch-lake";
+window.CAMPING_DATA_VERSION = "v23.1.456";
+window.CAMPING_DATA_BUILD = "wi-oconto-perch-lake";
+window.CAMPING_VERSION = "v23.1.456";
 window.CAMPING_BUILD = {
-  version: "v23.1.455",
-  build: "wi-taylor-chippewa-trail-advisory",
-  dataVersion: "v23.1.455",
-  dataBuild: "wi-taylor-chippewa-trail-advisory",
+  version: "v23.1.456",
+  build: "wi-oconto-perch-lake",
+  dataVersion: "v23.1.456",
+  dataBuild: "wi-oconto-perch-lake",
   released: "2026-12-20",
-  label: "Add the Perkinstown trail closure to the Chippewa campground guide"
+  label: "Add a nonrouting dispersed camping guide for Perch Lake near Townsend"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
