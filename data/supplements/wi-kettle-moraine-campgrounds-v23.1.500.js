@@ -7,7 +7,7 @@
     {id:'wi-kettle-moraine-mauthe-lake',name:'Mauthe Lake Campground — Kettle Moraine Northern Unit',park:'kmn',county:'Fond du Lac',nearestTown:'Campbellsport',lat:43.603154,lng:-88.175310,
       description:'135 reservable campsites, including 51 with electricity. Normally open year-round. DNR plans construction closure starting September 6, 2027 through spring 2028; check current conditions before booking.',
       access:'N1490 County Road GGG. Approximate campground reference only; follow the DNR campground map. Conditions: https://dnr.wisconsin.gov/topic/parks/kmn/conditions'},
-    {id:'wi-kettle-moraine-long-lake',name:'Long Lake Campground — Kettle Moraine Northern Unit',park:'kmn',county:'Sheboygan',nearestTown:'Cascade',lat:43.662001,lng:-88.165001,
+    {id:'wi-kettle-moraine-long-lake',name:'Long Lake Campground — Kettle Moraine Northern Unit',park:'kmn',county:'Fond du Lac',nearestTown:'Cascade',lat:43.662001,lng:-88.165001,
       description:'200 reservable campsites with showers and toilets. Normally open from the first weekend in May through mid-October. DNR plans construction closure starting September 6, 2027 through spring 2028; confirm dates before booking.',
       access:'N3450 Division Road. Approximate campground reference only; follow the DNR campground map. Conditions: https://dnr.wisconsin.gov/topic/parks/kmn/conditions'},
     {id:'wi-kettle-moraine-ottawa-lake',name:'Ottawa Lake Campground — Kettle Moraine Southern Unit',park:'kms',county:'Waukesha',nearestTown:'Dousman',lat:42.938850,lng:-88.476540,
@@ -26,3 +26,4 @@
       verificationStatus:'verified-public-overnight-operator',lastChecked:'2026-12-21',dataCorrectionVersion:'v23.1.500',...row});
   }
 })();
+
