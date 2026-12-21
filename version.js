@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.456";
-window.CAMPING_APP_BUILD = "wi-oconto-perch-lake";
-window.CAMPING_DATA_VERSION = "v23.1.456";
-window.CAMPING_DATA_BUILD = "wi-oconto-perch-lake";
-window.CAMPING_VERSION = "v23.1.456";
+window.CAMPING_APP_VERSION = "v23.1.457";
+window.CAMPING_APP_BUILD = "wi-oconto-lincoln-lake";
+window.CAMPING_DATA_VERSION = "v23.1.457";
+window.CAMPING_DATA_BUILD = "wi-oconto-lincoln-lake";
+window.CAMPING_VERSION = "v23.1.457";
 window.CAMPING_BUILD = {
-  version: "v23.1.456",
-  build: "wi-oconto-perch-lake",
-  dataVersion: "v23.1.456",
-  dataBuild: "wi-oconto-perch-lake",
+  version: "v23.1.457",
+  build: "wi-oconto-lincoln-lake",
+  dataVersion: "v23.1.457",
+  dataBuild: "wi-oconto-lincoln-lake",
   released: "2026-12-20",
-  label: "Add a nonrouting dispersed camping guide for Perch Lake near Townsend"
+  label: "Add a nonrouting dispersed camping guide for Lincoln Lake near Townsend"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
