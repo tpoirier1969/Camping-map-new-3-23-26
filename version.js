@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.475";
-window.CAMPING_APP_BUILD = "wi-langlade-crocker-hills";
-window.CAMPING_DATA_VERSION = "v23.1.475";
-window.CAMPING_DATA_BUILD = "wi-langlade-crocker-hills";
-window.CAMPING_VERSION = "v23.1.475";
+window.CAMPING_APP_VERSION = "v23.1.476";
+window.CAMPING_APP_BUILD = "wi-crawford-la-riviere";
+window.CAMPING_DATA_VERSION = "v23.1.476";
+window.CAMPING_DATA_BUILD = "wi-crawford-la-riviere";
+window.CAMPING_VERSION = "v23.1.476";
 window.CAMPING_BUILD = {
-  version: "v23.1.475",
-  build: "wi-langlade-crocker-hills",
-  dataVersion: "v23.1.475",
-  dataBuild: "wi-langlade-crocker-hills",
+  version: "v23.1.476",
+  build: "wi-crawford-la-riviere",
+  dataVersion: "v23.1.476",
+  dataBuild: "wi-crawford-la-riviere",
   released: "2026-12-21",
-  label: "Add Crocker Hills equestrian camping in Langlade County"
+  label: "Add walk-in and equestrian camping at La Riviere Park"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
