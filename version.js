@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.494";
-window.CAMPING_APP_BUILD = "wi-vilas-forest-seasonal-area";
-window.CAMPING_DATA_VERSION = "v23.1.494";
-window.CAMPING_DATA_BUILD = "wi-vilas-forest-seasonal-area";
-window.CAMPING_VERSION = "v23.1.494";
+window.CAMPING_APP_VERSION = "v23.1.495";
+window.CAMPING_APP_BUILD = "wi-horn-lake-area";
+window.CAMPING_DATA_VERSION = "v23.1.495";
+window.CAMPING_DATA_BUILD = "wi-horn-lake-area";
+window.CAMPING_VERSION = "v23.1.495";
 window.CAMPING_BUILD = {
-  version: "v23.1.494",
-  build: "wi-vilas-forest-seasonal-area",
-  dataVersion: "v23.1.494",
-  dataBuild: "wi-vilas-forest-seasonal-area",
+  version: "v23.1.495",
+  build: "wi-horn-lake-area",
+  dataVersion: "v23.1.495",
+  dataBuild: "wi-horn-lake-area",
   released: "2026-12-21",
-  label: "Add Vilas County Forest seasonal permit camping guide"
+  label: "Verify Horn Lake area without campsite routing"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
