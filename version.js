@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.500";
-window.CAMPING_APP_BUILD = "wi-kettle-moraine-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.500";
-window.CAMPING_DATA_BUILD = "wi-kettle-moraine-campgrounds";
-window.CAMPING_VERSION = "v23.1.500";
+window.CAMPING_APP_VERSION = "v23.1.501";
+window.CAMPING_APP_BUILD = "wi-peninsula-group-campground";
+window.CAMPING_DATA_VERSION = "v23.1.501";
+window.CAMPING_DATA_BUILD = "wi-peninsula-group-campground";
+window.CAMPING_VERSION = "v23.1.501";
 window.CAMPING_BUILD = {
-  version: "v23.1.500",
-  build: "wi-kettle-moraine-campgrounds",
-  dataVersion: "v23.1.500",
-  dataBuild: "wi-kettle-moraine-campgrounds",
+  version: "v23.1.501",
+  build: "wi-peninsula-group-campground",
+  dataVersion: "v23.1.501",
+  dataBuild: "wi-peninsula-group-campground",
   released: "2026-12-21",
-  label: "Add three Wisconsin Kettle Moraine campgrounds"
+  label: "Add the Peninsula State Park tent-only group campground"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
