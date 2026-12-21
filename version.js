@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.479";
-window.CAMPING_APP_BUILD = "wi-la-farge-medford";
-window.CAMPING_DATA_VERSION = "v23.1.479";
-window.CAMPING_DATA_BUILD = "wi-la-farge-medford";
-window.CAMPING_VERSION = "v23.1.479";
+window.CAMPING_APP_VERSION = "v23.1.480";
+window.CAMPING_APP_BUILD = "wi-richland-center-municipal";
+window.CAMPING_DATA_VERSION = "v23.1.480";
+window.CAMPING_DATA_BUILD = "wi-richland-center-municipal";
+window.CAMPING_VERSION = "v23.1.480";
 window.CAMPING_BUILD = {
-  version: "v23.1.479",
-  build: "wi-la-farge-medford",
-  dataVersion: "v23.1.479",
-  dataBuild: "wi-la-farge-medford",
+  version: "v23.1.480",
+  build: "wi-richland-center-municipal",
+  dataVersion: "v23.1.480",
+  dataBuild: "wi-richland-center-municipal",
   released: "2026-12-21",
-  label: "Restore La Farge and Medford municipal campground listings"
+  label: "Restore three Richland Center municipal RV camping listings"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
