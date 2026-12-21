@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.499";
-window.CAMPING_APP_BUILD = "wi-peninsula-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.499";
-window.CAMPING_DATA_BUILD = "wi-peninsula-campgrounds";
-window.CAMPING_VERSION = "v23.1.499";
+window.CAMPING_APP_VERSION = "v23.1.500";
+window.CAMPING_APP_BUILD = "wi-kettle-moraine-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.500";
+window.CAMPING_DATA_BUILD = "wi-kettle-moraine-campgrounds";
+window.CAMPING_VERSION = "v23.1.500";
 window.CAMPING_BUILD = {
-  version: "v23.1.499",
-  build: "wi-peninsula-campgrounds",
-  dataVersion: "v23.1.499",
-  dataBuild: "wi-peninsula-campgrounds",
+  version: "v23.1.500",
+  build: "wi-kettle-moraine-campgrounds",
+  dataVersion: "v23.1.500",
+  dataBuild: "wi-kettle-moraine-campgrounds",
   released: "2026-12-21",
-  label: "Add four Wisconsin Peninsula State Park campgrounds"
+  label: "Add three Wisconsin Kettle Moraine campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

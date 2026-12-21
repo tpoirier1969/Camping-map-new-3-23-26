@@ -763,7 +763,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-four-public-campgrounds-v23.1.496.js",
     "data/supplements/wi-three-dnr-campgrounds-v23.1.497.js",
     "data/supplements/wi-two-lake-michigan-parks-v23.1.498.js",
-    "data/supplements/wi-peninsula-campgrounds-v23.1.499.js"
+    "data/supplements/wi-peninsula-campgrounds-v23.1.499.js",
+    "data/supplements/wi-kettle-moraine-campgrounds-v23.1.500.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
