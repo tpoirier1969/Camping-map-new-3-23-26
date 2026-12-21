@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.458";
-window.CAMPING_APP_BUILD = "wi-hidden-lakes-road-guides";
-window.CAMPING_DATA_VERSION = "v23.1.458";
-window.CAMPING_DATA_BUILD = "wi-hidden-lakes-road-guides";
-window.CAMPING_VERSION = "v23.1.458";
+window.CAMPING_APP_VERSION = "v23.1.459";
+window.CAMPING_APP_BUILD = "wi-bucks-lake-parking-boundary";
+window.CAMPING_DATA_VERSION = "v23.1.459";
+window.CAMPING_DATA_BUILD = "wi-bucks-lake-parking-boundary";
+window.CAMPING_VERSION = "v23.1.459";
 window.CAMPING_BUILD = {
-  version: "v23.1.458",
-  build: "wi-hidden-lakes-road-guides",
-  dataVersion: "v23.1.458",
-  dataBuild: "wi-hidden-lakes-road-guides",
+  version: "v23.1.459",
+  build: "wi-bucks-lake-parking-boundary",
+  dataVersion: "v23.1.459",
+  dataBuild: "wi-bucks-lake-parking-boundary",
   released: "2026-12-20",
-  label: "Clarify road access at two existing Hidden Lakes dispersed camping areas"
+  label: "Clarify the Bucks Lake camping boundary and parking restriction"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

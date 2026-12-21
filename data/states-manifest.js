@@ -723,7 +723,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-taylor-chippewa-trail-advisory-v23.1.455.js",
     "data/supplements/wi-oconto-perch-lake-v23.1.456.js",
     "data/supplements/wi-oconto-lincoln-lake-v23.1.457.js",
-    "data/supplements/wi-hidden-lakes-road-guides-v23.1.458.js"
+    "data/supplements/wi-hidden-lakes-road-guides-v23.1.458.js",
+    "data/supplements/wi-bucks-lake-parking-boundary-v23.1.459.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
