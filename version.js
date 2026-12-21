@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.493";
-window.CAMPING_APP_BUILD = "wi-bayfield-forest-area";
-window.CAMPING_DATA_VERSION = "v23.1.493";
-window.CAMPING_DATA_BUILD = "wi-bayfield-forest-area";
-window.CAMPING_VERSION = "v23.1.493";
+window.CAMPING_APP_VERSION = "v23.1.494";
+window.CAMPING_APP_BUILD = "wi-vilas-forest-seasonal-area";
+window.CAMPING_DATA_VERSION = "v23.1.494";
+window.CAMPING_DATA_BUILD = "wi-vilas-forest-seasonal-area";
+window.CAMPING_VERSION = "v23.1.494";
 window.CAMPING_BUILD = {
-  version: "v23.1.493",
-  build: "wi-bayfield-forest-area",
-  dataVersion: "v23.1.493",
-  dataBuild: "wi-bayfield-forest-area",
+  version: "v23.1.494",
+  build: "wi-vilas-forest-seasonal-area",
+  dataVersion: "v23.1.494",
+  dataBuild: "wi-vilas-forest-seasonal-area",
   released: "2026-12-21",
-  label: "Add Bayfield County Forest dispersed camping area guide"
+  label: "Add Vilas County Forest seasonal permit camping guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
