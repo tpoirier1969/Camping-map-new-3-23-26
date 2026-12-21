@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.471";
-window.CAMPING_APP_BUILD = "wi-rib-lake-pine-island";
-window.CAMPING_DATA_VERSION = "v23.1.471";
-window.CAMPING_DATA_BUILD = "wi-rib-lake-pine-island";
-window.CAMPING_VERSION = "v23.1.471";
+window.CAMPING_APP_VERSION = "v23.1.472";
+window.CAMPING_APP_BUILD = "wi-rib-lake-lakeview-park";
+window.CAMPING_DATA_VERSION = "v23.1.472";
+window.CAMPING_DATA_BUILD = "wi-rib-lake-lakeview-park";
+window.CAMPING_VERSION = "v23.1.472";
 window.CAMPING_BUILD = {
-  version: "v23.1.471",
-  build: "wi-rib-lake-pine-island",
-  dataVersion: "v23.1.471",
-  dataBuild: "wi-rib-lake-pine-island",
+  version: "v23.1.472",
+  build: "wi-rib-lake-lakeview-park",
+  dataVersion: "v23.1.472",
+  dataBuild: "wi-rib-lake-lakeview-park",
   released: "2026-12-21",
-  label: "Add free boat-in tent camping at Pine Island on Rib Lake"
+  label: "Add Lakeview Park municipal campground at Rib Lake"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
