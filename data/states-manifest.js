@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 675,
+    "count": 687,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -702,7 +702,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-bookable-rustic-camping-v23.1.579.js",
       "data/supplements/vt-booked-tent-seasonal-camping-v23.1.580.js",
       "data/supplements/vt-three-bookable-rustic-camps-v23.1.581.js",
-      "data/supplements/vt-four-reserved-primitive-event-camps-v23.1.582.js"
+      "data/supplements/vt-four-reserved-primitive-event-camps-v23.1.582.js",
+      "data/supplements/vt-twelve-bookable-primitive-and-tent-camps-v23.1.583.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -775,7 +776,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.579: 20 distinct named bookable rustic camping locations.",
       "v23.1.580: seven booked tent, rustic and seasonal RV camps.",
       "v23.1.581: three named bookable rustic tent and RV camps.",
-      "v23.1.582: five verified booked primitive and event camps."
+      "v23.1.582: five verified booked primitive and event camps.",
+      "v23.1.583: twelve named reservation-only primitive and tent camps."
     ]
   },
   "WI": {

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.582";
-window.CAMPING_APP_BUILD = "vermont-four-reserved-primitive-event-camps";
-window.CAMPING_DATA_VERSION = "v23.1.582";
-window.CAMPING_DATA_BUILD = "vermont-four-reserved-primitive-event-camps";
-window.CAMPING_VERSION = "v23.1.582";
+window.CAMPING_APP_VERSION = "v23.1.583";
+window.CAMPING_APP_BUILD = "vermont-twelve-bookable-primitive-and-tent-camps";
+window.CAMPING_DATA_VERSION = "v23.1.583";
+window.CAMPING_DATA_BUILD = "vermont-twelve-bookable-primitive-and-tent-camps";
+window.CAMPING_VERSION = "v23.1.583";
 window.CAMPING_BUILD = {
-  version: "v23.1.582",
-  build: "vermont-four-reserved-primitive-event-camps",
-  dataVersion: "v23.1.582",
-  dataBuild: "vermont-four-reserved-primitive-event-camps",
+  version: "v23.1.583",
+  build: "vermont-twelve-bookable-primitive-and-tent-camps",
+  dataVersion: "v23.1.583",
+  dataBuild: "vermont-twelve-bookable-primitive-and-tent-camps",
   released: "2026-12-22",
-  label: "Vermont reserved primitive and event camps"
+  label: "Vermont booked primitive and tent camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
