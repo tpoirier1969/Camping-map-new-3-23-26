@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.525";
-window.CAMPING_APP_BUILD = "vermont-central-north-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.525";
-window.CAMPING_DATA_BUILD = "vermont-central-north-shelters";
-window.CAMPING_VERSION = "v23.1.525";
+window.CAMPING_APP_VERSION = "v23.1.526";
+window.CAMPING_APP_BUILD = "vermont-northern-long-trail";
+window.CAMPING_DATA_VERSION = "v23.1.526";
+window.CAMPING_DATA_BUILD = "vermont-northern-long-trail";
+window.CAMPING_VERSION = "v23.1.526";
 window.CAMPING_BUILD = {
-  version: "v23.1.525",
-  build: "vermont-central-north-shelters",
-  dataVersion: "v23.1.525",
-  dataBuild: "vermont-central-north-shelters",
+  version: "v23.1.526",
+  build: "vermont-northern-long-trail",
+  dataVersion: "v23.1.526",
+  dataBuild: "vermont-northern-long-trail",
   released: "2026-12-22",
-  label: "Add nine central and northern Long Trail camping facilities"
+  label: "Add four northern Long Trail overnight shelters"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
