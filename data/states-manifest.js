@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 392,
+    "count": 393,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -653,7 +653,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-trailside-private-v23.1.530.js",
       "data/supplements/vt-pinnacle-indian-brook-v23.1.531.js",
       "data/supplements/vt-shrine-hogback-v23.1.532.js",
-      "data/supplements/vt-tunbridge-royalton-v23.1.533.js"
+      "data/supplements/vt-tunbridge-royalton-v23.1.533.js",
+      "data/supplements/vt-romance-header-v23.1.534.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -677,7 +678,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.530: four operator-advertised private camping options near cycling trails; nonrouting campground references.",
       "v23.1.531: Pinnacle Meadow primitive area and Indian Brook municipal tent platforms; corrected four mismatched operator-rule links from .530.",
       "v23.1.532: seasonal reserved shrine RV camping and community-supported private Hogback overnight vehicle parking; no directions to conflicting marker.",
-      "v23.1.533: two private White River camping properties, one with 2027 event camping confirmed; ordinary access conditional."
+      "v23.1.533: two private White River camping properties, one with 2027 event camping confirmed; ordinary access conditional.",
+      "v23.1.534: add Romance Header FR224 forest camping area reference; no verified vehicle access."
     ]
   },
   "WI": {
