@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.568";
-window.CAMPING_APP_BUILD = "vermont-retreat-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.568";
-window.CAMPING_DATA_BUILD = "vermont-retreat-shelters";
-window.CAMPING_VERSION = "v23.1.568";
+window.CAMPING_APP_VERSION = "v23.1.569";
+window.CAMPING_APP_BUILD = "vermont-group-tent-camps";
+window.CAMPING_DATA_VERSION = "v23.1.569";
+window.CAMPING_DATA_BUILD = "vermont-group-tent-camps";
+window.CAMPING_VERSION = "v23.1.569";
 window.CAMPING_BUILD = {
-  version: "v23.1.568",
-  build: "vermont-retreat-shelters",
-  dataVersion: "v23.1.568",
-  dataBuild: "vermont-retreat-shelters",
+  version: "v23.1.569",
+  build: "vermont-group-tent-camps",
+  dataVersion: "v23.1.569",
+  dataBuild: "vermont-group-tent-camps",
   released: "2026-12-22",
-  label: "Vermont rustic shelters and retreat camping"
+  label: "Vermont group and tent camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

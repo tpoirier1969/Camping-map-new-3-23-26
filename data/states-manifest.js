@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 560,
+    "count": 565,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -688,7 +688,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-remote-ponds-v23.1.565.js",
       "data/supplements/vt-trail-group-camping-v23.1.566.js",
       "data/supplements/vt-rustic-tent-yurt-v23.1.567.js",
-      "data/supplements/vt-retreat-shelters-v23.1.568.js"
+      "data/supplements/vt-retreat-shelters-v23.1.568.js",
+      "data/supplements/vt-group-tent-camps-v23.1.569.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -747,7 +748,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.565: two state-reserved remote pond camping areas and one rustic private camp; clarify Steam Mill Brook Flagg Pond parcel exclusion.",
       "v23.1.566: conditional free trailhead camping and a group rental camping facility; nonrouting.",
       "v23.1.567: additional primitive, furnished tent, and hike-in yurt providers; nonrouting.",
-      "v23.1.568: three rustic shelter, campus and conditional retreat camping areas; nonrouting."
+      "v23.1.568: three rustic shelter, campus and conditional retreat camping areas; nonrouting.",
+      "v23.1.569: five group, programmed and furnished-tent camping options; nonrouting."
     ]
   },
   "WI": {
