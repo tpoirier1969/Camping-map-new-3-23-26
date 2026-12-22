@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.551";
-window.CAMPING_APP_BUILD = "vermont-extra-camps";
-window.CAMPING_DATA_VERSION = "v23.1.551";
-window.CAMPING_DATA_BUILD = "vermont-extra-camps";
-window.CAMPING_VERSION = "v23.1.551";
+window.CAMPING_APP_VERSION = "v23.1.552";
+window.CAMPING_APP_BUILD = "vermont-monastery-camping";
+window.CAMPING_DATA_VERSION = "v23.1.552";
+window.CAMPING_DATA_BUILD = "vermont-monastery-camping";
+window.CAMPING_VERSION = "v23.1.552";
 window.CAMPING_BUILD = {
-  version: "v23.1.551",
-  build: "vermont-extra-camps",
-  dataVersion: "v23.1.551",
-  dataBuild: "vermont-extra-camps",
+  version: "v23.1.552",
+  build: "vermont-monastery-camping",
+  dataVersion: "v23.1.552",
+  dataBuild: "vermont-monastery-camping",
   released: "2026-12-22",
-  label: "Vermont additional tent and farm camping"
+  label: "Vermont monastery and museum camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
