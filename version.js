@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.506";
-window.CAMPING_APP_BUILD = "wi-jerry-lake-walk-in";
-window.CAMPING_DATA_VERSION = "v23.1.506";
-window.CAMPING_DATA_BUILD = "wi-jerry-lake-walk-in";
-window.CAMPING_VERSION = "v23.1.506";
+window.CAMPING_APP_VERSION = "v23.1.507";
+window.CAMPING_APP_BUILD = "wi-pine-line-walk-in";
+window.CAMPING_DATA_VERSION = "v23.1.507";
+window.CAMPING_DATA_BUILD = "wi-pine-line-walk-in";
+window.CAMPING_VERSION = "v23.1.507";
 window.CAMPING_BUILD = {
-  version: "v23.1.506",
-  build: "wi-jerry-lake-walk-in",
-  dataVersion: "v23.1.506",
-  dataBuild: "wi-jerry-lake-walk-in",
+  version: "v23.1.507",
+  build: "wi-pine-line-walk-in",
+  dataVersion: "v23.1.507",
+  dataBuild: "wi-pine-line-walk-in",
   released: "2026-12-21",
-  label: "Add the Jerry Lake northeast walk-in camping guide"
+  label: "Add the Pine Line Segment walk-in campsite guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
