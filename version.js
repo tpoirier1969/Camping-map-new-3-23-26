@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.577";
-window.CAMPING_APP_BUILD = "vermont-fairground-registered-event-camping";
-window.CAMPING_DATA_VERSION = "v23.1.577";
-window.CAMPING_DATA_BUILD = "vermont-fairground-registered-event-camping";
-window.CAMPING_VERSION = "v23.1.577";
+window.CAMPING_APP_VERSION = "v23.1.578";
+window.CAMPING_APP_BUILD = "vermont-verified-rustic-reservation-event-camping";
+window.CAMPING_DATA_VERSION = "v23.1.578";
+window.CAMPING_DATA_BUILD = "vermont-verified-rustic-reservation-event-camping";
+window.CAMPING_VERSION = "v23.1.578";
 window.CAMPING_BUILD = {
-  version: "v23.1.577",
-  build: "vermont-fairground-registered-event-camping",
-  dataVersion: "v23.1.577",
-  dataBuild: "vermont-fairground-registered-event-camping",
+  version: "v23.1.578",
+  build: "vermont-verified-rustic-reservation-event-camping",
+  dataVersion: "v23.1.578",
+  dataBuild: "vermont-verified-rustic-reservation-event-camping",
   released: "2026-12-22",
-  label: "Vermont reserved fairground and rally camping"
+  label: "Vermont rustic and conditional camping batch"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
