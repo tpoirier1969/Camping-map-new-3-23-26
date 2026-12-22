@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.513";
-window.CAMPING_APP_BUILD = "vermont-public-camping-wma";
-window.CAMPING_DATA_VERSION = "v23.1.513";
-window.CAMPING_DATA_BUILD = "vermont-public-camping-wma";
-window.CAMPING_VERSION = "v23.1.513";
+window.CAMPING_APP_VERSION = "v23.1.514";
+window.CAMPING_APP_BUILD = "vermont-community-boondocking";
+window.CAMPING_DATA_VERSION = "v23.1.514";
+window.CAMPING_DATA_BUILD = "vermont-community-boondocking";
+window.CAMPING_VERSION = "v23.1.514";
 window.CAMPING_BUILD = {
-  version: "v23.1.513",
-  build: "vermont-public-camping-wma",
-  dataVersion: "v23.1.513",
-  dataBuild: "vermont-public-camping-wma",
+  version: "v23.1.514",
+  build: "vermont-community-boondocking",
+  dataVersion: "v23.1.514",
+  dataBuild: "vermont-community-boondocking",
   released: "2026-12-22",
-  label: "Add 49 Vermont public camping listings and area guides"
+  label: "Corroborate three Vermont dispersed corridors and add Camp Kelly"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
