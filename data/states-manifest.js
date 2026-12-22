@@ -769,7 +769,8 @@ window.CAMPING_STATES_MANIFEST = {
     "data/supplements/wi-iron-county-forest-area-v23.1.502.js",
     "data/supplements/wi-forest-county-forest-area-v23.1.503.js",
     "data/supplements/wi-vernon-county-forest-area-v23.1.504.js",
-    "data/supplements/wi-ashland-county-forest-area-v23.1.505.js"
+    "data/supplements/wi-ashland-county-forest-area-v23.1.505.js",
+    "data/supplements/wi-jerry-lake-walk-in-v23.1.506.js"
     ],
     "dynamicSources": [
       "v23.1.48: Wisconsin consolidation cleanup folds all active Wisconsin runtime supplements through v23.1.24 into data/states/WI.js. Final loaded Wisconsin count remains 621; historical supplement files are retired from active manifest loading.",
