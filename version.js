@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.558";
-window.CAMPING_APP_BUILD = "vermont-laurelin-camping";
-window.CAMPING_DATA_VERSION = "v23.1.558";
-window.CAMPING_DATA_BUILD = "vermont-laurelin-camping";
-window.CAMPING_VERSION = "v23.1.558";
+window.CAMPING_APP_VERSION = "v23.1.559";
+window.CAMPING_APP_BUILD = "vermont-roaring-brook-private";
+window.CAMPING_DATA_VERSION = "v23.1.559";
+window.CAMPING_DATA_BUILD = "vermont-roaring-brook-private";
+window.CAMPING_VERSION = "v23.1.559";
 window.CAMPING_BUILD = {
-  version: "v23.1.558",
-  build: "vermont-laurelin-camping",
-  dataVersion: "v23.1.558",
-  dataBuild: "vermont-laurelin-camping",
+  version: "v23.1.559",
+  build: "vermont-roaring-brook-private",
+  dataVersion: "v23.1.559",
+  dataBuild: "vermont-roaring-brook-private",
   released: "2026-12-22",
-  label: "Vermont reservable tent and private camping"
+  label: "Vermont paddle and private camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
