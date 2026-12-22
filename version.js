@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.562";
-window.CAMPING_APP_BUILD = "vermont-reservable-conditional";
-window.CAMPING_DATA_VERSION = "v23.1.562";
-window.CAMPING_DATA_BUILD = "vermont-reservable-conditional";
-window.CAMPING_VERSION = "v23.1.562";
+window.CAMPING_APP_VERSION = "v23.1.563";
+window.CAMPING_APP_BUILD = "vermont-tent-camping";
+window.CAMPING_DATA_VERSION = "v23.1.563";
+window.CAMPING_DATA_BUILD = "vermont-tent-camping";
+window.CAMPING_VERSION = "v23.1.563";
 window.CAMPING_BUILD = {
-  version: "v23.1.562",
-  build: "vermont-reservable-conditional",
-  dataVersion: "v23.1.562",
-  dataBuild: "vermont-reservable-conditional",
+  version: "v23.1.563",
+  build: "vermont-tent-camping",
+  dataVersion: "v23.1.563",
+  dataBuild: "vermont-tent-camping",
   released: "2026-12-22",
-  label: "Vermont reservation and conditional camping"
+  label: "Vermont rustic and furnished tent camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
