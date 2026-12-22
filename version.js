@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.543";
-window.CAMPING_APP_BUILD = "vermont-richford-paddler";
-window.CAMPING_DATA_VERSION = "v23.1.543";
-window.CAMPING_DATA_BUILD = "vermont-richford-paddler";
-window.CAMPING_VERSION = "v23.1.543";
+window.CAMPING_APP_VERSION = "v23.1.544";
+window.CAMPING_APP_BUILD = "vermont-thornhill-farm";
+window.CAMPING_DATA_VERSION = "v23.1.544";
+window.CAMPING_DATA_BUILD = "vermont-thornhill-farm";
+window.CAMPING_VERSION = "v23.1.544";
 window.CAMPING_BUILD = {
-  version: "v23.1.543",
-  build: "vermont-richford-paddler",
-  dataVersion: "v23.1.543",
-  dataBuild: "vermont-richford-paddler",
+  version: "v23.1.544",
+  build: "vermont-thornhill-farm",
+  dataVersion: "v23.1.544",
+  dataBuild: "vermont-thornhill-farm",
   released: "2026-12-22",
-  label: "Vermont Richford Ledges paddler camping"
+  label: "Vermont Thornhill Farm camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
