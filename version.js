@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.557";
-window.CAMPING_APP_BUILD = "vermont-conditional-camps";
-window.CAMPING_DATA_VERSION = "v23.1.557";
-window.CAMPING_DATA_BUILD = "vermont-conditional-camps";
-window.CAMPING_VERSION = "v23.1.557";
+window.CAMPING_APP_VERSION = "v23.1.558";
+window.CAMPING_APP_BUILD = "vermont-laurelin-camping";
+window.CAMPING_DATA_VERSION = "v23.1.558";
+window.CAMPING_DATA_BUILD = "vermont-laurelin-camping";
+window.CAMPING_VERSION = "v23.1.558";
 window.CAMPING_BUILD = {
-  version: "v23.1.557",
-  build: "vermont-conditional-camps",
-  dataVersion: "v23.1.557",
-  dataBuild: "vermont-conditional-camps",
+  version: "v23.1.558",
+  build: "vermont-laurelin-camping",
+  dataVersion: "v23.1.558",
+  dataBuild: "vermont-laurelin-camping",
   released: "2026-12-22",
-  label: "Vermont conditional guest and event camps"
+  label: "Vermont reservable tent and private camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
