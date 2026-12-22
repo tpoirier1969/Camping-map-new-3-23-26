@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.541";
-window.CAMPING_APP_BUILD = "vermont-brooks-road";
-window.CAMPING_DATA_VERSION = "v23.1.541";
-window.CAMPING_DATA_BUILD = "vermont-brooks-road";
-window.CAMPING_VERSION = "v23.1.541";
+window.CAMPING_APP_VERSION = "v23.1.542";
+window.CAMPING_APP_BUILD = "vermont-wilderness-guides";
+window.CAMPING_DATA_VERSION = "v23.1.542";
+window.CAMPING_DATA_BUILD = "vermont-wilderness-guides";
+window.CAMPING_VERSION = "v23.1.542";
 window.CAMPING_BUILD = {
-  version: "v23.1.541",
-  build: "vermont-brooks-road",
-  dataVersion: "v23.1.541",
-  dataBuild: "vermont-brooks-road",
+  version: "v23.1.542",
+  build: "vermont-wilderness-guides",
+  dataVersion: "v23.1.542",
+  dataBuild: "vermont-wilderness-guides",
   released: "2026-12-22",
-  label: "Vermont Brooks Road primitive camping area"
+  label: "Vermont wilderness camping area guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
