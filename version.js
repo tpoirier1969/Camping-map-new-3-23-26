@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.542";
-window.CAMPING_APP_BUILD = "vermont-wilderness-guides";
-window.CAMPING_DATA_VERSION = "v23.1.542";
-window.CAMPING_DATA_BUILD = "vermont-wilderness-guides";
-window.CAMPING_VERSION = "v23.1.542";
+window.CAMPING_APP_VERSION = "v23.1.543";
+window.CAMPING_APP_BUILD = "vermont-richford-paddler";
+window.CAMPING_DATA_VERSION = "v23.1.543";
+window.CAMPING_DATA_BUILD = "vermont-richford-paddler";
+window.CAMPING_VERSION = "v23.1.543";
 window.CAMPING_BUILD = {
-  version: "v23.1.542",
-  build: "vermont-wilderness-guides",
-  dataVersion: "v23.1.542",
-  dataBuild: "vermont-wilderness-guides",
+  version: "v23.1.543",
+  build: "vermont-richford-paddler",
+  dataVersion: "v23.1.543",
+  dataBuild: "vermont-richford-paddler",
   released: "2026-12-22",
-  label: "Vermont wilderness camping area guides"
+  label: "Vermont Richford Ledges paddler camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
