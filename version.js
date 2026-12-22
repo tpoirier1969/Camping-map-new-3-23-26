@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.565";
-window.CAMPING_APP_BUILD = "vermont-remote-ponds";
-window.CAMPING_DATA_VERSION = "v23.1.565";
-window.CAMPING_DATA_BUILD = "vermont-remote-ponds";
-window.CAMPING_VERSION = "v23.1.565";
+window.CAMPING_APP_VERSION = "v23.1.566";
+window.CAMPING_APP_BUILD = "vermont-trail-group";
+window.CAMPING_DATA_VERSION = "v23.1.566";
+window.CAMPING_DATA_BUILD = "vermont-trail-group";
+window.CAMPING_VERSION = "v23.1.566";
 window.CAMPING_BUILD = {
-  version: "v23.1.565",
-  build: "vermont-remote-ponds",
-  dataVersion: "v23.1.565",
-  dataBuild: "vermont-remote-ponds",
+  version: "v23.1.566",
+  build: "vermont-trail-group",
+  dataVersion: "v23.1.566",
+  dataBuild: "vermont-trail-group",
   released: "2026-12-22",
-  label: "Vermont remote pond camping"
+  label: "Vermont trail-user and group camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
