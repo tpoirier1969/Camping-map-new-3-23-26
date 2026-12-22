@@ -1,0 +1,107 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.576",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "subtype": "registered event camping",
+    "cost": "Paid or donation",
+    "costDisplay": "Check future event registration and camping terms.",
+    "access": "Registered event attendees only; no ordinary campground access.",
+    "legalityStatus": "Organizer explicitly authorizes overnight camping during annual event; check future event date.",
+    "userFacingCaution": "Approximate area only, no road routing, no camping outside event.",
+    "locationPrecision": "General published venue area, not individual campsite.",
+    "id": "vt-camp-thorpe-rally",
+    "name": "Camp Thorpe — Green Mountain BMW Rally Camping",
+    "lat": 43.85,
+    "lng": -73.01,
+    "owner": "Event organizer / venue",
+    "description": "Annual 2025 and 2026 BMW rally organization advertises tent camping as part of event. Future event date not verified.",
+    "website": "https://bmwmov.club/green-mountain-rally/",
+    "sourceUrl": "https://bmwmov.club/green-mountain-rally/",
+    "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=680%20Capen%20Hill%20Rd%20Goshen%20VT%2005733&benchmark=Public_AR_Current&format=json",
+    "officialRulesUrl": "https://bmwmov.club/green-mountain-rally/",
+    "sources": [
+      "https://bmwmov.club/green-mountain-rally/",
+      "https://bmwmov.club/event/green-mountain-rally-2025/",
+      "https://www.campthorpe.org/aboutus/maps-and-driving-directions/"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.576",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "subtype": "registered event camping",
+    "cost": "Paid or donation",
+    "costDisplay": "Check future event registration and camping terms.",
+    "access": "Registered event attendees only; no ordinary campground access.",
+    "legalityStatus": "Organizer explicitly authorizes overnight camping during annual event; check future event date.",
+    "userFacingCaution": "Approximate area only, no road routing, no camping outside event.",
+    "locationPrecision": "General published venue area, not individual campsite.",
+    "id": "vt-chester-pinnacle-rally",
+    "name": "Chester Pinnacle Recreation Area — Wheels in the Field Camping",
+    "lat": 43.269,
+    "lng": -72.608,
+    "owner": "Town recreation site / event organizer",
+    "description": "2025 and 2026 recurring dual-sport motorcycle event offers overnight camping at Pinnacle Field Friday and Saturday. Future date not verified; no RV or normal camping entitlement.",
+    "website": "https://www.maxbmw.com/events/2026/10/3/wheels-in-the-field-2026",
+    "sourceUrl": "https://www.maxbmw.com/events/2026/10/3/wheels-in-the-field-2026",
+    "coordinateSourceUrl": "https://www.chestervt.gov/recreation.html",
+    "officialRulesUrl": "https://www.maxbmw.com/events/2026/10/3/wheels-in-the-field-2026",
+    "sources": [
+      "https://www.maxbmw.com/events/2026/10/3/wheels-in-the-field-2026",
+      "https://www.maxbmw.com/witf2025files",
+      "https://www.chestervt.gov/recreation.html",
+      "https://www.chestertelegraph.org/2021/09/08/chester-board-mulls-cost-of-fire-ambulance-coverage-for-andover/"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.576",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "subtype": "registered event camping",
+    "cost": "Paid or donation",
+    "costDisplay": "Check future event registration and camping terms.",
+    "access": "Registered event attendees only; no ordinary campground access.",
+    "legalityStatus": "Organizer explicitly authorizes overnight camping during annual event; check future event date.",
+    "userFacingCaution": "Approximate area only, no road routing, no camping outside event.",
+    "locationPrecision": "General published venue area, not individual campsite.",
+    "id": "vt-post-mills-airport-balloon-meet",
+    "name": "Post Mills Airport — Experimental Balloon & Airship Meet Camping",
+    "lat": 43.88,
+    "lng": -72.25,
+    "owner": "Event organizer / airport",
+    "description": "Recurring balloon and airship meet operator explicitly advertises onsite camping during event; fee and hookup terms vary, check current registration. No airfield access or ordinary camping implied.",
+    "website": "https://www.brianbolandfoundation.org/events/ebaa-2026",
+    "sourceUrl": "https://www.brianbolandfoundation.org/events/ebaa-2026",
+    "coordinateSourceUrl": "https://flypmsc.org/airport/",
+    "officialRulesUrl": "https://www.brianbolandfoundation.org/events/ebaa-2026",
+    "sources": [
+      "https://www.brianbolandfoundation.org/events/ebaa-2026",
+      "https://www.brianbolandfoundation.org/events/ebaa2025",
+      "https://www.sidenote.news/come-to-post-mills-for-hot-air-balloons-and-more/"
+    ]
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
