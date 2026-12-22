@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.588";
-window.CAMPING_APP_BUILD = "vermont-seven-rustic-yurt-camps";
-window.CAMPING_DATA_VERSION = "v23.1.588";
-window.CAMPING_DATA_BUILD = "vermont-seven-rustic-yurt-camps";
-window.CAMPING_VERSION = "v23.1.588";
+window.CAMPING_APP_VERSION = "v23.1.589";
+window.CAMPING_APP_BUILD = "vermont-six-host-and-event-camps";
+window.CAMPING_DATA_VERSION = "v23.1.589";
+window.CAMPING_DATA_BUILD = "vermont-six-host-and-event-camps";
+window.CAMPING_VERSION = "v23.1.589";
 window.CAMPING_BUILD = {
-  version: "v23.1.588",
-  build: "vermont-seven-rustic-yurt-camps",
-  dataVersion: "v23.1.588",
-  dataBuild: "vermont-seven-rustic-yurt-camps",
+  version: "v23.1.589",
+  build: "vermont-six-host-and-event-camps",
+  dataVersion: "v23.1.589",
+  dataBuild: "vermont-six-host-and-event-camps",
   released: "2026-12-22",
-  label: "Vermont seven rustic yurt camps"
+  label: "Vermont host and event camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
