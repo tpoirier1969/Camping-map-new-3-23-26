@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.510";
+window.CAMPING_APP_VERSION = "v23.1.511";
 window.CAMPING_APP_BUILD = "wi-primitive-camping-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.510";
+window.CAMPING_DATA_VERSION = "v23.1.511";
 window.CAMPING_DATA_BUILD = "wi-primitive-camping-gaps";
-window.CAMPING_VERSION = "v23.1.510";
+window.CAMPING_VERSION = "v23.1.511";
 window.CAMPING_BUILD = {
-  version: "v23.1.510",
+  version: "v23.1.511",
   build: "wi-primitive-camping-gaps",
-  dataVersion: "v23.1.510",
+  dataVersion: "v23.1.511",
   dataBuild: "wi-primitive-camping-gaps",
   released: "2026-12-22",
-  label: "Add 18 verified Wisconsin camp listings and refine Pine Island reference"
+  label: "Add six verified Wisconsin tent camping locations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
