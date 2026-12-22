@@ -1,0 +1,106 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "id": "vt-mount-norris-scout",
+    "name": "Mount Norris Scout Reservation — Family / Group Camping",
+    "lat": 44.7239382,
+    "lng": -72.4953886,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Mount Norris Scout Reservation",
+    "subtype": "paid reservation-only group/family rustic camping",
+    "cost": "Paid",
+    "costDisplay": "Request current site fee and reservation availability.",
+    "description": "Public state tourism listing and booking page offer family and group camping, bring-your-own tent sites and lean-to bunks. Advance reservation and substance-free property rules.",
+    "website": "https://plan.vermontvacation.com/listings/1641",
+    "sourceUrl": "https://plan.vermontvacation.com/listings/1641",
+    "coordinateSourceUrl": "https://www.anyplaceamerica.com/directory/vt/lamoille-county-50015/locales/mount-norris-boy-scout-reservation-1918419/",
+    "officialRulesUrl": "https://www.hipcamp.com/en-US/land/vermont-mount-norris-scout-reservation-v1qhpyro",
+    "sources": [
+      "https://plan.vermontvacation.com/listings/1641",
+      "https://www.anyplaceamerica.com/directory/vt/lamoille-county-50015/locales/mount-norris-boy-scout-reservation-1918419/",
+      "https://www.hipcamp.com/en-US/land/vermont-mount-norris-scout-reservation-v1qhpyro"
+    ],
+    "access": "Reserve in advance through operator; public property reference only, confirm eligibility and directions. No RV access claimed.",
+    "legalityStatus": "Operator or state tourism explicitly offers family/group reservation-based camping, not unrestricted access.",
+    "userFacingCaution": "Not generally open to unregistered campers. Nonrouting approximate property marker only.",
+    "locationPrecision": "Named public camp property or E911 gathering place, not individual pad.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.555",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  },
+  {
+    "id": "vt-camp-farnsworth",
+    "name": "Camp Farnsworth — Group / Family Camping",
+    "lat": 43.82568,
+    "lng": -72.23823,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Girl Scouts of the Green and White Mountains",
+    "subtype": "paid reservation-only group/family rustic camping",
+    "cost": "Paid",
+    "costDisplay": "Request current site fee and reservation availability.",
+    "description": "Operator invites non-Girl Scout groups and families to reserve property; platform tents and Adirondack shelters, seasonal drinking water reported. Confirm availability and eligibility.",
+    "website": "https://www.girlscoutsgwm.org/en/activities/camp-and-outdoors/farnsworth.html",
+    "sourceUrl": "https://www.girlscoutsgwm.org/en/activities/camp-and-outdoors/farnsworth.html",
+    "coordinateSourceUrl": "https://mapcarta.com/N9074846395",
+    "officialRulesUrl": "https://www.girlscoutsgwm.org/en/members/for-volunteers/property-reservations.html",
+    "sources": [
+      "https://www.girlscoutsgwm.org/en/activities/camp-and-outdoors/farnsworth.html",
+      "https://mapcarta.com/N9074846395",
+      "https://www.girlscoutsgwm.org/en/members/for-volunteers/property-reservations.html"
+    ],
+    "access": "Reserve in advance through operator; public property reference only, confirm eligibility and directions. No RV access claimed.",
+    "legalityStatus": "Operator or state tourism explicitly offers family/group reservation-based camping, not unrestricted access.",
+    "userFacingCaution": "Not generally open to unregistered campers. Nonrouting approximate property marker only.",
+    "locationPrecision": "Named public camp property or E911 gathering place, not individual pad.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.555",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  },
+  {
+    "id": "vt-camp-twin-hills",
+    "name": "Camp Twin Hills — Group / Family Camping",
+    "lat": 44.35582591875849,
+    "lng": -72.9658691004946,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Girl Scouts of the Green and White Mountains",
+    "subtype": "paid reservation-only group/family rustic camping",
+    "cost": "Paid",
+    "costDisplay": "Request current site fee and reservation availability.",
+    "description": "Operator invites families and non-Girl Scout groups via reservation. Tent fields and Adirondack shelters; seasonal water. Confirm current access and which fire facilities are available.",
+    "website": "https://www.girlscoutsgwm.org/en/activities/camp-and-outdoors/twin-hills.html",
+    "sourceUrl": "https://www.girlscoutsgwm.org/en/activities/camp-and-outdoors/twin-hills.html",
+    "coordinateSourceUrl": "https://maps.vtrans.vermont.gov/arcgis/rest/services/ROW/ParcelsExternal/MapServer/1",
+    "officialRulesUrl": "https://www.girlscoutsgwm.org/en/members/for-volunteers/property-reservations.html",
+    "sources": [
+      "https://www.girlscoutsgwm.org/en/activities/camp-and-outdoors/twin-hills.html",
+      "https://maps.vtrans.vermont.gov/arcgis/rest/services/ROW/ParcelsExternal/MapServer/1",
+      "https://www.girlscoutsgwm.org/en/members/for-volunteers/property-reservations.html"
+    ],
+    "access": "Reserve in advance through operator; public property reference only, confirm eligibility and directions. No RV access claimed.",
+    "legalityStatus": "Operator or state tourism explicitly offers family/group reservation-based camping, not unrestricted access.",
+    "userFacingCaution": "Not generally open to unregistered campers. Nonrouting approximate property marker only.",
+    "locationPrecision": "Named public camp property or E911 gathering place, not individual pad.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.555",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
