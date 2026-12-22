@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.560";
-window.CAMPING_APP_BUILD = "vermont-private-camp-batch";
-window.CAMPING_DATA_VERSION = "v23.1.560";
-window.CAMPING_DATA_BUILD = "vermont-private-camp-batch";
-window.CAMPING_VERSION = "v23.1.560";
+window.CAMPING_APP_VERSION = "v23.1.561";
+window.CAMPING_APP_BUILD = "vermont-rustic-private";
+window.CAMPING_DATA_VERSION = "v23.1.561";
+window.CAMPING_DATA_BUILD = "vermont-rustic-private";
+window.CAMPING_VERSION = "v23.1.561";
 window.CAMPING_BUILD = {
-  version: "v23.1.560",
-  build: "vermont-private-camp-batch",
-  dataVersion: "v23.1.560",
-  dataBuild: "vermont-private-camp-batch",
+  version: "v23.1.561",
+  build: "vermont-rustic-private",
+  dataVersion: "v23.1.561",
+  dataBuild: "vermont-rustic-private",
   released: "2026-12-22",
-  label: "Vermont reservable private camping"
+  label: "Vermont rustic shelters and private camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

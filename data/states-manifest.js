@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 510,
+    "count": 527,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -680,7 +680,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-conditional-camps-v23.1.557.js",
       "data/supplements/vt-laurelin-camping-v23.1.558.js",
       "data/supplements/vt-roaring-brook-private-v23.1.559.js",
-      "data/supplements/vt-private-camp-batch-v23.1.560.js"
+      "data/supplements/vt-private-camp-batch-v23.1.560.js",
+      "data/supplements/vt-rustic-private-v23.1.561.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -731,7 +732,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.557: adds two conditional operator-advertised guest/event camping references, nonrouting.",
       "v23.1.558: adds Laurelin low-cost tent camp and fourteen booking-only private camps, rounded public listing area references, nonrouting.",
       "v23.1.559: adds land trust free paddle campsite and nine reservable private camps, nonrouting.",
-      "v23.1.560: thirteen reservable private camping business listings, rounded area references, nonrouting."
+      "v23.1.560: thirteen reservable private camping business listings, rounded area references, nonrouting.",
+      "v23.1.561: seventeen reservable private, rustic shelter and group camping references; nonrouting."
     ]
   },
   "WI": {
