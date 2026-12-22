@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.589";
-window.CAMPING_APP_BUILD = "vermont-six-host-and-event-camps";
-window.CAMPING_DATA_VERSION = "v23.1.589";
-window.CAMPING_DATA_BUILD = "vermont-six-host-and-event-camps";
-window.CAMPING_VERSION = "v23.1.589";
+window.CAMPING_APP_VERSION = "v23.1.590";
+window.CAMPING_APP_BUILD = "vermont-six-rustic-and-group-camps";
+window.CAMPING_DATA_VERSION = "v23.1.590";
+window.CAMPING_DATA_BUILD = "vermont-six-rustic-and-group-camps";
+window.CAMPING_VERSION = "v23.1.590";
 window.CAMPING_BUILD = {
-  version: "v23.1.589",
-  build: "vermont-six-host-and-event-camps",
-  dataVersion: "v23.1.589",
-  dataBuild: "vermont-six-host-and-event-camps",
+  version: "v23.1.590",
+  build: "vermont-six-rustic-and-group-camps",
+  dataVersion: "v23.1.590",
+  dataBuild: "vermont-six-rustic-and-group-camps",
   released: "2026-12-22",
-  label: "Vermont host and event camping"
+  label: "Vermont rustic and state park group camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
