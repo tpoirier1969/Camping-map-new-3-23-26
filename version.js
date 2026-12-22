@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.585";
-window.CAMPING_APP_BUILD = "vermont-thirteen-bookable-tent-and-yurt-camps";
-window.CAMPING_DATA_VERSION = "v23.1.585";
-window.CAMPING_DATA_BUILD = "vermont-thirteen-bookable-tent-and-yurt-camps";
-window.CAMPING_VERSION = "v23.1.585";
+window.CAMPING_APP_VERSION = "v23.1.586";
+window.CAMPING_APP_BUILD = "vermont-booked-camping-dedup";
+window.CAMPING_DATA_VERSION = "v23.1.586";
+window.CAMPING_DATA_BUILD = "vermont-booked-camping-dedup";
+window.CAMPING_VERSION = "v23.1.586";
 window.CAMPING_BUILD = {
-  version: "v23.1.585",
-  build: "vermont-thirteen-bookable-tent-and-yurt-camps",
-  dataVersion: "v23.1.585",
-  dataBuild: "vermont-thirteen-bookable-tent-and-yurt-camps",
+  version: "v23.1.586",
+  build: "vermont-booked-camping-dedup",
+  dataVersion: "v23.1.586",
+  dataBuild: "vermont-booked-camping-dedup",
   released: "2026-12-22",
-  label: "Vermont booked tent and yurt camps"
+  label: "Vermont booked camping and duplicate cleanup"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
