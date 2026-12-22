@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.555";
-window.CAMPING_APP_BUILD = "vermont-family-group-camps";
-window.CAMPING_DATA_VERSION = "v23.1.555";
-window.CAMPING_DATA_BUILD = "vermont-family-group-camps";
-window.CAMPING_VERSION = "v23.1.555";
+window.CAMPING_APP_VERSION = "v23.1.556";
+window.CAMPING_APP_BUILD = "vermont-group-rental-camps";
+window.CAMPING_DATA_VERSION = "v23.1.556";
+window.CAMPING_DATA_BUILD = "vermont-group-rental-camps";
+window.CAMPING_VERSION = "v23.1.556";
 window.CAMPING_BUILD = {
-  version: "v23.1.555",
-  build: "vermont-family-group-camps",
-  dataVersion: "v23.1.555",
-  dataBuild: "vermont-family-group-camps",
+  version: "v23.1.556",
+  build: "vermont-group-rental-camps",
+  dataVersion: "v23.1.556",
+  dataBuild: "vermont-group-rental-camps",
   released: "2026-12-22",
-  label: "Vermont family and group camps"
+  label: "Vermont group rental camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

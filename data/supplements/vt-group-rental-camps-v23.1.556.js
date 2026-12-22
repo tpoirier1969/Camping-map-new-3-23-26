@@ -1,0 +1,107 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "id": "vt-camp-abnaki",
+    "name": "Camp Abnaki — Group Rental Tent Camping",
+    "lat": 44.7663,
+    "lng": -73.3099,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "YMCA Camp Abnaki",
+    "subtype": "reservation-only group rental camping",
+    "cost": "Paid",
+    "costDisplay": "Request current group rental rate.",
+    "description": "YMCA advertises on-site tenting for qualifying group rentals at reduced group rate. Seasonal rental dates and prior arrangement apply.",
+    "website": "https://campabnaki.org/rentals-families/group-rentals/",
+    "sourceUrl": "https://campabnaki.org/rentals-families/group-rentals/",
+    "coordinateSourceUrl": "https://campabnaki.org/about-us/camp-map-location/",
+    "officialRulesUrl": "https://campabnaki.org/rentals-families/group-rentals/",
+    "sources": [
+      "https://campabnaki.org/rentals-families/group-rentals/",
+      "https://campabnaki.org/about-us/camp-map-location/",
+      "https://nominatim.openstreetmap.org/"
+    ],
+    "access": "Reserve group rental with operator before visiting. Approximate published public camp property address via OpenStreetMap geocoder, not exact pitch; no large vehicle promise.",
+    "legalityStatus": "Operator explicitly permits camping as part of prior group rental only.",
+    "userFacingCaution": "Not standalone or unrestricted overnight camping. Nonrouting public facility reference.",
+    "locationPrecision": "Approximate public operator address, not exact tent location.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.556",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  },
+  {
+    "id": "vt-common-ground-center",
+    "name": "Common Ground Center — Group Rental Camping",
+    "lat": 44.2150944,
+    "lng": -73.0645173,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Common Ground Center",
+    "subtype": "reservation-only group rental camping",
+    "cost": "Paid",
+    "costDisplay": "Request current group rental rate.",
+    "description": "Operator invites family and organizational group reservations, including small nonexclusive events, with tent platforms and meadow camping. Check current package and eligibility.",
+    "website": "https://cgcvt.org/weddings-retreats/retreats-conferences/",
+    "sourceUrl": "https://cgcvt.org/weddings-retreats/retreats-conferences/",
+    "coordinateSourceUrl": "https://cgcvt.org/wp-content/uploads/2025/06/CCG-Camper-Packet-2025.pdf#page=4",
+    "officialRulesUrl": "https://cgcvt.org/weddings-retreats/retreats-conferences/",
+    "sources": [
+      "https://cgcvt.org/weddings-retreats/retreats-conferences/",
+      "https://cgcvt.org/wp-content/uploads/2025/06/CCG-Camper-Packet-2025.pdf#page=4",
+      "https://nominatim.openstreetmap.org/"
+    ],
+    "access": "Reserve group rental with operator before visiting. Approximate published public camp property address via OpenStreetMap geocoder, not exact pitch; no large vehicle promise.",
+    "legalityStatus": "Operator explicitly permits camping as part of prior group rental only.",
+    "userFacingCaution": "Not standalone or unrestricted overnight camping. Nonrouting public facility reference.",
+    "locationPrecision": "Approximate public operator address, not exact tent location.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.556",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  },
+  {
+    "id": "vt-metta-earth-institute",
+    "name": "Metta Earth Institute — Tent Camping",
+    "lat": 44.0750942,
+    "lng": -72.9669207,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Metta Earth Institute",
+    "subtype": "paid reservation-based rustic tent camping",
+    "cost": "Paid",
+    "costDisplay": "Operator advertises $35/person/night; verify current rate and availability.",
+    "description": "Operator offers bring-your-own tent camping in glades, meadows and fields; composting toilets and outdoor shower in warm season.",
+    "website": "https://mettaearth.org/metta-earth-institute-2/stay/",
+    "sourceUrl": "https://mettaearth.org/metta-earth-institute-2/stay/",
+    "coordinateSourceUrl": "https://mettaearth.org/home/contact/contact-directions/",
+    "officialRulesUrl": "https://mettaearth.org/metta-earth-institute-2/stay/",
+    "sources": [
+      "https://mettaearth.org/metta-earth-institute-2/stay/",
+      "https://mettaearth.org/home/contact/contact-directions/",
+      "https://www.hipcamp.com/en-US/land/vermont-metta-earth-farm-stay-88lhmyvj",
+      "https://nominatim.openstreetmap.org/"
+    ],
+    "access": "Reserve through host; 334 Geary Road SOUTH public visitor address geocoded (not North). No vehicle camping promised.",
+    "legalityStatus": "Owner expressly offers reservable tent camping.",
+    "userFacingCaution": "Nonrouting public facility location only, not exact site or road instructions.",
+    "locationPrecision": "Approximate public operator address reference.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.556",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
