@@ -1,0 +1,106 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.594",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "id": "vt-beer-naked-brewery-seasonal-marlboro",
+    "name": "Beer Naked Brewery — Seasonal Tent/Small RV Camping",
+    "lat": 42.86,
+    "lng": -72.79,
+    "owner": "Beer Naked Brewery",
+    "subtype": "seasonal tent/small RV campground",
+    "cost": "Paid",
+    "costDisplay": "Check current seasonal booking and rates. Not currently accepting bookings.",
+    "access": "Reserve with host after reopening; public venue location only. Do not arrive unbooked.",
+    "legalityStatus": "Current operator markets seasonal camping, prior guest stays documented; booking currently closed.",
+    "userFacingCaution": "Confirm seasonal reopening and reservations, no unsolicited overnight parking. Distinct from opposite distillery lot.",
+    "locationPrecision": "General public locality, not exact pad or route.",
+    "website": "https://www.beernakedvt.com/",
+    "sourceUrl": "https://www.beernakedvt.com/",
+    "officialRulesUrl": "https://www.hipcamp.com/en-US/land/vermont-beer-naked-brewery-v1qhdy9r",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/",
+    "sources": [
+      "https://www.beernakedvt.com/",
+      "https://www.valleyviewvt.com/beer-naked-brewery-hogback-mountain-vermont/",
+      "https://www.hipcamp.com/en-US/land/vermont-beer-naked-brewery-v1qhdy9r"
+    ],
+    "description": "Seasonal campground with actual tent/small RV stays and fire pits adjacent to brewery. Booking currently inactive, verify reopening. Not free parking across road."
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.594",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "id": "vt-champlain-valley-campground-seasonal-swanton",
+    "name": "Champlain Valley Campground — Seasonal RV Leases",
+    "lat": 44.87306,
+    "lng": -73.17822,
+    "owner": "Champlain Valley Campground",
+    "subtype": "seasonal-only leased RV campground",
+    "cost": "Paid",
+    "costDisplay": "Seasonal lease only; inquire about owner and current availability.",
+    "access": "Confirmed seasonal lease holder only; no transient/drop-in RV camping offered.",
+    "legalityStatus": "2026 brokerage markets an established 76-site seasonal campground; 2023 operator statement indicates seasonal-only.",
+    "userFacingCaution": "Property for sale; confirm operator/current lease terms before visiting. No transient stays or boondocking.",
+    "locationPrecision": "Mapped campground polygon reference; no exact pad or route.",
+    "website": "https://www.broderickvt.com/champlain-valley-campground",
+    "sourceUrl": "https://www.broderickvt.com/champlain-valley-campground",
+    "officialRulesUrl": "https://maps.campendium.com/us/swanton-vt/camping-rv/champlain-valley-campground",
+    "coordinateSourceUrl": "https://mapcarta.com/W1043589845",
+    "sources": [
+      "https://www.broderickvt.com/champlain-valley-campground",
+      "https://maps.campendium.com/us/swanton-vt/camping-rv/champlain-valley-campground",
+      "https://mapcarta.com/W1043589845"
+    ],
+    "description": "Established 76 leased seasonal RV sites, bathhouse, dock and pavilion; no day-to-day bookings implied; current sale/ownership status must be checked."
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.594",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "id": "vt-silver-hill-meadow-endurance-event",
+    "name": "Silver Hill Meadow — Vermont 100 Endurance Race Tent Camping",
+    "lat": 43.5,
+    "lng": -72.44,
+    "owner": "Vermont 100 Endurance Race",
+    "subtype": "free eligible-participant event tent camping",
+    "cost": "Free",
+    "costDisplay": "Free field tent camping for eligible participants; race registration conditions apply.",
+    "access": "Event-only, runners, crews/pacers and volunteers; organizer instructions required. No RV, trailer or campervan.",
+    "legalityStatus": "Official 2027 event scheduled July 16–18, and FAQ expressly offers participant tent camping.",
+    "userFacingCaution": "Private property; no ordinary camping, no navigation to approximate locality. Follow event directions and road closures.",
+    "locationPrecision": "Coarse West Windsor/Hartland corridor only, not private property pin.",
+    "website": "https://vermont100.com/",
+    "sourceUrl": "https://vermont100.com/faqs/",
+    "officialRulesUrl": "https://vermont100.com/race-details/",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/",
+    "sources": [
+      "https://vermont100.com/",
+      "https://vermont100.com/faqs/",
+      "https://vermont100.com/race-details/"
+    ],
+    "description": "Free Friday/Saturday tent camping for eligible race participants and volunteers; 2027 race July 16–18. No RV, trailer or campervan. Not openly available generally."
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
