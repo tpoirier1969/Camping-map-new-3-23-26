@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.515";
-window.CAMPING_APP_BUILD = "vermont-campgrounds-paddlers";
-window.CAMPING_DATA_VERSION = "v23.1.515";
-window.CAMPING_DATA_BUILD = "vermont-campgrounds-paddlers";
-window.CAMPING_VERSION = "v23.1.515";
+window.CAMPING_APP_VERSION = "v23.1.516";
+window.CAMPING_APP_BUILD = "vermont-trail-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.516";
+window.CAMPING_DATA_BUILD = "vermont-trail-shelters";
+window.CAMPING_VERSION = "v23.1.516";
 window.CAMPING_BUILD = {
-  version: "v23.1.515",
-  build: "vermont-campgrounds-paddlers",
-  dataVersion: "v23.1.515",
-  dataBuild: "vermont-campgrounds-paddlers",
+  version: "v23.1.516",
+  build: "vermont-trail-shelters",
+  dataVersion: "v23.1.516",
+  dataBuild: "vermont-trail-shelters",
   released: "2026-12-22",
-  label: "Add 53 Vermont campground and paddling listings"
+  label: "Add 46 free Vermont trail shelters and tenting areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
