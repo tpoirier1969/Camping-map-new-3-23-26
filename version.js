@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.547";
-window.CAMPING_APP_BUILD = "vermont-living-tree";
-window.CAMPING_DATA_VERSION = "v23.1.547";
-window.CAMPING_DATA_BUILD = "vermont-living-tree";
-window.CAMPING_VERSION = "v23.1.547";
+window.CAMPING_APP_VERSION = "v23.1.548";
+window.CAMPING_APP_BUILD = "vermont-path-of-life";
+window.CAMPING_DATA_VERSION = "v23.1.548";
+window.CAMPING_DATA_BUILD = "vermont-path-of-life";
+window.CAMPING_VERSION = "v23.1.548";
 window.CAMPING_BUILD = {
-  version: "v23.1.547",
-  build: "vermont-living-tree",
-  dataVersion: "v23.1.547",
-  dataBuild: "vermont-living-tree",
+  version: "v23.1.548",
+  build: "vermont-path-of-life",
+  dataVersion: "v23.1.548",
+  dataBuild: "vermont-path-of-life",
   released: "2026-12-22",
-  label: "Vermont Living Tree Alliance seasonal tent camping"
+  label: "Vermont Path of Life Garden camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

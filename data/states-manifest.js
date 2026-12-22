@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 418,
+    "count": 419,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -667,7 +667,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-thornhill-farm-v23.1.544.js",
       "data/supplements/vt-branch-pond-fr70-v23.1.545.js",
       "data/supplements/vt-moosalamoo-nra-v23.1.546.js",
-      "data/supplements/vt-living-tree-v23.1.547.js"
+      "data/supplements/vt-living-tree-v23.1.547.js",
+      "data/supplements/vt-path-of-life-v23.1.548.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -705,7 +706,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.544: Thornhill Farm paid, reservation-based camping; operator advertises via Hipcamp, nonrouting reference.",
       "v23.1.545: Branch Pond FR70 community-reported dispersed corridor, three independent overnight accounts and federal ownership/MVUM verified, nonrouting.",
       "v23.1.546: Moosalamoo NRA legal general-forest primitive camping area reference; no routing, posted restrictions.",
-      "v23.1.547: Living Tree Alliance seasonal tent sites by inquiry; public operator address reference only."
+      "v23.1.547: Living Tree Alliance seasonal tent sites by inquiry; public operator address reference only.",
+      "v23.1.548: Great River Outfitters Path of Life Sculpture Garden bookable tent camping; no driving within garden, nonrouting."
     ]
   },
   "WI": {
