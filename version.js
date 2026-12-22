@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.549";
-window.CAMPING_APP_BUILD = "vermont-farm-camping";
-window.CAMPING_DATA_VERSION = "v23.1.549";
-window.CAMPING_DATA_BUILD = "vermont-farm-camping";
-window.CAMPING_VERSION = "v23.1.549";
+window.CAMPING_APP_VERSION = "v23.1.550";
+window.CAMPING_APP_BUILD = "vermont-designated-wma-camps";
+window.CAMPING_DATA_VERSION = "v23.1.550";
+window.CAMPING_DATA_BUILD = "vermont-designated-wma-camps";
+window.CAMPING_VERSION = "v23.1.550";
 window.CAMPING_BUILD = {
-  version: "v23.1.549",
-  build: "vermont-farm-camping",
-  dataVersion: "v23.1.549",
-  dataBuild: "vermont-farm-camping",
+  version: "v23.1.550",
+  build: "vermont-designated-wma-camps",
+  dataVersion: "v23.1.550",
+  dataBuild: "vermont-designated-wma-camps",
   released: "2026-12-22",
-  label: "Vermont farm and field camping"
+  label: "Vermont designated WMA camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
