@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.587";
-window.CAMPING_APP_BUILD = "vermont-five-host-camps";
-window.CAMPING_DATA_VERSION = "v23.1.587";
-window.CAMPING_DATA_BUILD = "vermont-five-host-camps";
-window.CAMPING_VERSION = "v23.1.587";
+window.CAMPING_APP_VERSION = "v23.1.588";
+window.CAMPING_APP_BUILD = "vermont-seven-rustic-yurt-camps";
+window.CAMPING_DATA_VERSION = "v23.1.588";
+window.CAMPING_DATA_BUILD = "vermont-seven-rustic-yurt-camps";
+window.CAMPING_VERSION = "v23.1.588";
 window.CAMPING_BUILD = {
-  version: "v23.1.587",
-  build: "vermont-five-host-camps",
-  dataVersion: "v23.1.587",
-  dataBuild: "vermont-five-host-camps",
+  version: "v23.1.588",
+  build: "vermont-seven-rustic-yurt-camps",
+  dataVersion: "v23.1.588",
+  dataBuild: "vermont-seven-rustic-yurt-camps",
   released: "2026-12-22",
-  label: "Vermont five host camping locations"
+  label: "Vermont seven rustic yurt camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
