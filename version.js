@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.517";
-window.CAMPING_APP_BUILD = "vermont-county-campgrounds-wma";
-window.CAMPING_DATA_VERSION = "v23.1.517";
-window.CAMPING_DATA_BUILD = "vermont-county-campgrounds-wma";
-window.CAMPING_VERSION = "v23.1.517";
+window.CAMPING_APP_VERSION = "v23.1.518";
+window.CAMPING_APP_BUILD = "vermont-nfct-paddlers";
+window.CAMPING_DATA_VERSION = "v23.1.518";
+window.CAMPING_DATA_BUILD = "vermont-nfct-paddlers";
+window.CAMPING_VERSION = "v23.1.518";
 window.CAMPING_BUILD = {
-  version: "v23.1.517",
-  build: "vermont-county-campgrounds-wma",
-  dataVersion: "v23.1.517",
-  dataBuild: "vermont-county-campgrounds-wma",
+  version: "v23.1.518",
+  build: "vermont-nfct-paddlers",
+  dataVersion: "v23.1.518",
+  dataBuild: "vermont-nfct-paddlers",
   released: "2026-12-22",
-  label: "Add 43 Vermont campground and conditional WMA listings"
+  label: "Add 19 Vermont paddling and camping listings"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
