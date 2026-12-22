@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 588,
+    "count": 593,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -696,7 +696,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-babcock-retreat-v23.1.573.js",
       "data/supplements/vt-cheney-event-camping-v23.1.574.js",
       "data/supplements/vt-reserved-campgrounds-v23.1.575.js",
-      "data/supplements/vt-recurring-event-camps-v23.1.576.js"
+      "data/supplements/vt-recurring-event-camps-v23.1.576.js",
+      "data/supplements/vt-fairground-registered-event-camping-v23.1.577.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -763,7 +764,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.573: documented Babcock primitive shelter and two booking-only camping locations.",
       "v23.1.574: approved group field camping and recurring event venue.",
       "v23.1.575: three conditional reservation camping facilities.",
-      "v23.1.576: three recurring registered-event camping locations."
+      "v23.1.576: three recurring registered-event camping locations.",
+      "v23.1.577: four fairgrounds and one registered rally event camping location."
     ]
   },
   "WI": {
