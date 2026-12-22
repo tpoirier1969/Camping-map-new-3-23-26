@@ -1,0 +1,106 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "id": "vt-crows-nest-dark-star",
+    "name": "Crow’s Nest Yurt / Dark Star — Nordic Trail Camping Area",
+    "lat": 44.33,
+    "lng": -72.93,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "owner": "Private booking operator",
+    "subtype": "reservation hike-in rustic shelter area",
+    "cost": "Paid",
+    "costDisplay": "Current rate and availability through booking operator.",
+    "description": "Reserved hike/ski-in rustic yurt and adjacent backcountry cabin; wood stove/privy, no running water. Coarse area near Nordic trail; directions furnished by operator.",
+    "website": "https://vermonthuts.org/huts/crows-nest-yurt/",
+    "sourceUrl": "https://vermonthuts.org/huts/crows-nest-yurt/",
+    "coordinateSourceUrl": "https://camelshumpskiers.org/documents/CHNSA-map-24.pdf",
+    "officialRulesUrl": "https://vermonthuts.org/huts/crows-nest-yurt/",
+    "sources": [
+      "https://vermonthuts.org/huts/crows-nest-yurt/",
+      "https://vermonthuts.org/huts/dark-star-cabin/",
+      "https://camelshumpskiers.org/documents/CHNSA-map-24.pdf",
+      "https://catamounttrail.org/wp-content/uploads/SECTION20_writtenDescription.pdf#page=3"
+    ],
+    "access": "Reserve first and obtain directions from host. Broad approximate locality from publicly displayed listing; not a private address or exact site.",
+    "legalityStatus": "Host publicly advertises camping via reservation.",
+    "userFacingCaution": "Nonrouting planning area, book and obtain official approach.",
+    "locationPrecision": "Coarse area derived from public Nordic trail plan; not exact campsite or approach.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.568",
+    "markerType": "rule_area",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  },
+  {
+    "id": "vt-northwoods-forest-edge",
+    "name": "NorthWoods Stewardship Center — Forest Edge Camping",
+    "lat": 44.828586,
+    "lng": -71.948043,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Private booking operator",
+    "subtype": "paid advance-reservation private camping",
+    "cost": "Paid",
+    "costDisplay": "Current rate and availability through booking operator.",
+    "description": "Separate campus lean-to, tent platforms, canvas tents and meadow, by reservation; distinct from NorthWoods Landing paddler camp.",
+    "website": "https://www.hipcamp.com/en-US/land/vermont-forest-edge-lean-to-306yh2mk",
+    "sourceUrl": "https://www.hipcamp.com/en-US/land/vermont-forest-edge-lean-to-306yh2mk",
+    "coordinateSourceUrl": "https://www.northwoodscenter.org/wordpress/about-northwoods-stewardship-center/contact-us/",
+    "officialRulesUrl": "https://www.hipcamp.com/en-US/land/vermont-forest-edge-lean-to-306yh2mk",
+    "sources": [
+      "https://www.hipcamp.com/en-US/land/vermont-forest-edge-lean-to-306yh2mk",
+      "https://www.northwoodscenter.org/wordpress/about-northwoods-stewardship-center/contact-us/",
+      "https://www.northwoodscenter.org/wordpress/trails/westmore-mountain-challenge-18/"
+    ],
+    "access": "Reserve first and obtain directions from host. Broad approximate locality from publicly displayed listing; not a private address or exact site.",
+    "legalityStatus": "Host publicly advertises camping via reservation.",
+    "userFacingCaution": "Approximate nonrouting marker only; do not enter without reservation and host directions.",
+    "locationPrecision": "Published operator campus address reference, not exact campsite.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.568",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  },
+  {
+    "id": "vt-sunray-peace-village",
+    "name": "Sunray Peace Village — Program Camping",
+    "lat": 44.14,
+    "lng": -72.97,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Private booking operator",
+    "subtype": "conditional participant-only retreat camping",
+    "cost": "Unknown",
+    "costDisplay": "Confirm program fee and camping approval.",
+    "description": "Seasonal camping only for accepted retreat/program participants or students; application and approval required. Not a general public campground.",
+    "website": "https://sunray.org/peace-village/visitors/",
+    "sourceUrl": "https://sunray.org/peace-village/visitors/",
+    "coordinateSourceUrl": "https://sunray.org/camping-application/",
+    "officialRulesUrl": "https://sunray.org/peace-village/visitors/",
+    "sources": [
+      "https://sunray.org/peace-village/visitors/",
+      "https://sunray.org/camping-application/"
+    ],
+    "access": "Apply and receive program/camping approval first.",
+    "legalityStatus": "Operator provides camping to accepted retreat/program participants, not general public.",
+    "userFacingCaution": "Not public unarranged overnight access; nonrouting event/program reference.",
+    "locationPrecision": "Public listing location rounded to two decimal degrees; no exact campsite.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.568",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
