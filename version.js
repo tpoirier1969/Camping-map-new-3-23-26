@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.519";
-window.CAMPING_APP_BUILD = "vermont-community-fr273-fr83";
-window.CAMPING_DATA_VERSION = "v23.1.519";
-window.CAMPING_DATA_BUILD = "vermont-community-fr273-fr83";
-window.CAMPING_VERSION = "v23.1.519";
+window.CAMPING_APP_VERSION = "v23.1.520";
+window.CAMPING_APP_BUILD = "vermont-traveler-rest";
+window.CAMPING_DATA_VERSION = "v23.1.520";
+window.CAMPING_DATA_BUILD = "vermont-traveler-rest";
+window.CAMPING_VERSION = "v23.1.520";
 window.CAMPING_BUILD = {
-  version: "v23.1.519",
-  build: "vermont-community-fr273-fr83",
-  dataVersion: "v23.1.519",
-  dataBuild: "vermont-community-fr273-fr83",
+  version: "v23.1.520",
+  build: "vermont-traveler-rest",
+  dataVersion: "v23.1.520",
+  dataBuild: "vermont-traveler-rest",
   released: "2026-12-22",
-  label: "Add two Vermont community camping corridors"
+  label: "Add 37 official Vermont traveler stops; no camping claim"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
