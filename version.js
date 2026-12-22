@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.556";
-window.CAMPING_APP_BUILD = "vermont-group-rental-camps";
-window.CAMPING_DATA_VERSION = "v23.1.556";
-window.CAMPING_DATA_BUILD = "vermont-group-rental-camps";
-window.CAMPING_VERSION = "v23.1.556";
+window.CAMPING_APP_VERSION = "v23.1.557";
+window.CAMPING_APP_BUILD = "vermont-conditional-camps";
+window.CAMPING_DATA_VERSION = "v23.1.557";
+window.CAMPING_DATA_BUILD = "vermont-conditional-camps";
+window.CAMPING_VERSION = "v23.1.557";
 window.CAMPING_BUILD = {
-  version: "v23.1.556",
-  build: "vermont-group-rental-camps",
-  dataVersion: "v23.1.556",
-  dataBuild: "vermont-group-rental-camps",
+  version: "v23.1.557",
+  build: "vermont-conditional-camps",
+  dataVersion: "v23.1.557",
+  dataBuild: "vermont-conditional-camps",
   released: "2026-12-22",
-  label: "Vermont group rental camps"
+  label: "Vermont conditional guest and event camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
