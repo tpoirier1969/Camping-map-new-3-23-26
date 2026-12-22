@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.592";
-window.CAMPING_APP_BUILD = "vermont-five-conditional-host-camps";
-window.CAMPING_DATA_VERSION = "v23.1.592";
-window.CAMPING_DATA_BUILD = "vermont-five-conditional-host-camps";
-window.CAMPING_VERSION = "v23.1.592";
+window.CAMPING_APP_VERSION = "v23.1.593";
+window.CAMPING_APP_BUILD = "vermont-three-paddle-event-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.593";
+window.CAMPING_DATA_BUILD = "vermont-three-paddle-event-primitive";
+window.CAMPING_VERSION = "v23.1.593";
 window.CAMPING_BUILD = {
-  version: "v23.1.592",
-  build: "vermont-five-conditional-host-camps",
-  dataVersion: "v23.1.592",
-  dataBuild: "vermont-five-conditional-host-camps",
+  version: "v23.1.593",
+  build: "vermont-three-paddle-event-primitive",
+  dataVersion: "v23.1.593",
+  dataBuild: "vermont-three-paddle-event-primitive",
   released: "2026-12-22",
-  label: "Vermont host camps and official access updates"
+  label: "Vermont paddle, event and primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

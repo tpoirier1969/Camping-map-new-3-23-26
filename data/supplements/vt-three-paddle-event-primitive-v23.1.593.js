@@ -1,0 +1,106 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.593",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-mccuin-island-paddlers-johnson",
+    "name": "McCuin Island — Lamoille River Paddle Camping Area",
+    "lat": 44.61,
+    "lng": -72.66,
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "owner": "Lamoille River Paddlers Trail",
+    "subtype": "designated paddle-in conservation area",
+    "cost": "Check operator",
+    "costDisplay": "Verify current permission, rules and any fee before travel.",
+    "access": "Paddle-in only; current operator lists one-night maximum. Use alternative sites when possible. No road routing.",
+    "legalityStatus": "Trail operator lists camp; town plan seeks future relocation to reduce disturbance, not confirmed closure.",
+    "userFacingCaution": "Sensitive floodplain flora and butterflies. Keep small footprint, one night maximum, confirm current permission; prefer another camping site if available.",
+    "locationPrecision": "Coarse river area, not exact site or routable landing.",
+    "website": "https://www.lamoilleriverpaddlerstrail.org/recommended-trips/",
+    "sourceUrl": "https://www.lamoilleriverpaddlerstrail.org/recommended-trips/",
+    "officialRulesUrl": "https://www.lamoilleriverpaddlerstrail.org/recommended-trips/",
+    "coordinateSourceUrl": "https://www.townofjohnson.com/conservation-commission/",
+    "sources": [
+      "https://www.lamoilleriverpaddlerstrail.org/recommended-trips/",
+      "https://www.lamoilleriverpaddlerstrail.org/wp-content/uploads/2018/07/LRPT_Maps_v5.pdf#page=4",
+      "https://www.lcbp.org/wp-content/uploads/2024/06/LCBP-Annual-Report-FY-2023-1.pdf#page=152",
+      "https://outside.vermont.gov/agency/ACCD/bylaws/Bylaws%20and%20Plans%20Approved/Johnson_Adopted_MunicipalPlan_December_2024.pdf#page=35",
+      "https://www.townofjohnson.com/conservation-commission/"
+    ],
+    "description": "Designated trail camping historically and currently listed by operator, within sensitive preserve. Respect one-night limit and ecological restrictions; check current permission and consider alternate camping."
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.593",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-grafton-gran-fondo-event-camping",
+    "name": "Grafton Gran Fondo — Windham Foundation Event Car Camping",
+    "lat": 43.17,
+    "lng": -72.61,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Grafton Gran Fondo / Windham Foundation",
+    "subtype": "event-only car camping",
+    "cost": "Check event",
+    "costDisplay": "Confirm event registration and camping fees.",
+    "access": "Only for event participants when organizer explicitly offers camping. Public event venue reference; not regular overnight access.",
+    "legalityStatus": "Organizer explicitly offered overnight car camping October 3, 2026. Future date/program unconfirmed.",
+    "userFacingCaution": "Event-only; no ordinary camping or boondocking. Confirm before travel; no routing to marker.",
+    "locationPrecision": "Municipality reference only.",
+    "website": "https://www.graftongranfondo.com/eventandregistration",
+    "sourceUrl": "https://www.graftongranfondo.com/eventandregistration",
+    "officialRulesUrl": "https://www.graftongranfondo.com/eventandregistration",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/",
+    "sources": [
+      "https://www.graftongranfondo.com/eventandregistration"
+    ],
+    "description": "Annual cycling event documented overnight car camping at Windham Foundation parking; confirm future event rules."
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.593",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-millstone-hill-lodge-primitive-websterville",
+    "name": "Millstone Hill — The Lodge Primitive Campsites",
+    "lat": 44.16,
+    "lng": -72.48,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Millstone Hill",
+    "subtype": "primitive drive-up tent/RV campground",
+    "cost": "Paid",
+    "costDisplay": "Check current rates and availability before travel.",
+    "access": "Operator advertises first-come primitive camping behind Lodge at 59 Little John Rd. Confirm access and event schedule.",
+    "legalityStatus": "Operator advertises drive-up primitive tent and RV campsites; tourism source corroborates.",
+    "userFacingCaution": "General area marker not exact campsite; no routing. No hookups, facilities may vary with events.",
+    "locationPrecision": "Public locality reference only; operator gives approach.",
+    "website": "https://millstonehill.com/types/campsite/",
+    "sourceUrl": "https://millstonehill.com/types/campsite/",
+    "officialRulesUrl": "https://millstonehill.com/types/campsite/",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/",
+    "sources": [
+      "https://millstonehill.com/types/campsite/",
+      "https://plan.vermontvacation.com/listings/1268",
+      "https://www.grindstonegravel.com/faq/"
+    ],
+    "description": "Drive-up primitive tent and RV sites behind Lodge, fire pit/table, no hookups, temporary toilets and outdoor shower availability varies. Separate from Camping Near Millstone Trails."
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
