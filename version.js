@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.564";
-window.CAMPING_APP_BUILD = "vermont-conditional-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.564";
-window.CAMPING_DATA_BUILD = "vermont-conditional-primitive";
-window.CAMPING_VERSION = "v23.1.564";
+window.CAMPING_APP_VERSION = "v23.1.565";
+window.CAMPING_APP_BUILD = "vermont-remote-ponds";
+window.CAMPING_DATA_VERSION = "v23.1.565";
+window.CAMPING_DATA_BUILD = "vermont-remote-ponds";
+window.CAMPING_VERSION = "v23.1.565";
 window.CAMPING_BUILD = {
-  version: "v23.1.564",
-  build: "vermont-conditional-primitive",
-  dataVersion: "v23.1.564",
-  dataBuild: "vermont-conditional-primitive",
+  version: "v23.1.565",
+  build: "vermont-remote-ponds",
+  dataVersion: "v23.1.565",
+  dataBuild: "vermont-remote-ponds",
   released: "2026-12-22",
-  label: "Vermont primitive and conditional camping"
+  label: "Vermont remote pond camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
