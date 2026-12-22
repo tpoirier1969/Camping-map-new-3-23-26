@@ -1,0 +1,106 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.573",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-babcock-nature-preserve",
+    "name": "Babcock Nature Preserve — Primitive Shelter",
+    "lat": 44.7465,
+    "lng": -72.59776,
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "owner": "Vermont State University",
+    "subtype": "conditional hike-in lean-to",
+    "cost": "Unknown",
+    "costDisplay": "Confirm current university permission and use rules before camping.",
+    "description": "Town plan explicitly documents lean-to for primitive camping and nonmotorized public recreation. Separate from Spruce Ledge. Prior organized event described overnight shelters only, not tent camping; verify current overnight permission with owner.",
+    "website": "https://www.edenvt.org/recreation/babcock-nature-preserve/",
+    "sourceUrl": "https://www.edenvt.org/wp-content/uploads/2026/02/Eden_Town_Plan2025-2033.pdf#page=37",
+    "coordinateSourceUrl": "https://mapcarta.com/N12734548377",
+    "officialRulesUrl": "https://www.edenvt.org/recreation/babcock-nature-preserve/",
+    "sources": [
+      "https://www.edenvt.org/wp-content/uploads/2026/02/Eden_Town_Plan2025-2033.pdf#page=37",
+      "https://www.edenvt.org/recreation/babcock-nature-preserve/",
+      "https://www.inaturalist.org/projects/babcock-nature-preserve-bioblitz-2017",
+      "https://mapcarta.com/N12734548377"
+    ],
+    "access": "Hike in via nonmotorized access; no public vehicle camping.",
+    "legalityStatus": "Current draft municipal plan identifies a primitive camping shelter; confirm active owner rules before overnight visit.",
+    "userFacingCaution": "Shelter only, no route or implied unrestricted camping.",
+    "locationPrecision": "Published shelter point, not tent pad."
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.573",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-huntington-howl-retreat",
+    "name": "HOWL Women & Gender Justice Retreat — Bookable Tent Camping",
+    "lat": 44.3,
+    "lng": -72.95,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Booking operator",
+    "subtype": "reservation-only community retreat",
+    "cost": "Paid",
+    "costDisplay": "Check booking terms and eligibility.",
+    "description": "Publicly advertised reservation-only seasonal tent camping at community retreat for eligible guests. Review operator guidelines and arrange actual location through operator.",
+    "website": "https://www.howlvt.org/",
+    "sourceUrl": "https://www.hipcamp.com/en-US/land/vermont-howl-women-gender-justice-retreat-88lho0l9",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/1462121",
+    "officialRulesUrl": "https://www.howlvt.org/",
+    "sources": [
+      "https://www.howlvt.org/",
+      "https://www.hipcamp.com/en-US/land/vermont-howl-women-gender-justice-retreat-88lho0l9"
+    ],
+    "access": "Reservation and community eligibility required; operator supplies location.",
+    "legalityStatus": "Operator advertises tent camping by booking only.",
+    "userFacingCaution": "Municipality reference only; no routing, no property address, no drop-in camping.",
+    "locationPrecision": "Approximate Huntington town reference only."
+  },
+  {
+    "id": "vt-squier-family-farm",
+    "name": "Squier Family Farm — Bookable Camping",
+    "lat": 43.48,
+    "lng": -73.08,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Private booking operator",
+    "subtype": "reservation-only farm camping",
+    "cost": "Paid",
+    "costDisplay": "Paid; confirm current booking terms.",
+    "description": "Publicly marketed working farm RV and tent camping near Tinmouth/Wallingford; reserve directly. Not public boondocking.",
+    "website": "https://www.hipcamp.com/en-US/land/vermont-squier-family-farm-9mxhj9dq",
+    "sourceUrl": "https://www.hipcamp.com/en-US/land/vermont-squier-family-farm-9mxhj9dq",
+    "coordinateSourceUrl": "https://realorganicproject.org/directory/squier-family-farm/",
+    "officialRulesUrl": "https://www.hipcamp.com/en-US/land/vermont-squier-family-farm-9mxhj9dq",
+    "sources": [
+      "https://www.hipcamp.com/en-US/land/vermont-squier-family-farm-9mxhj9dq",
+      "https://realorganicproject.org/directory/squier-family-farm/",
+      "https://squierfamilyfarm.com/"
+    ],
+    "access": "Reservation required; host supplies actual camping location.",
+    "legalityStatus": "Operator advertises overnight camping by booking.",
+    "userFacingCaution": "Approximate area reference, no road routing or drop-in.",
+    "locationPrecision": "Rounded general public farm business area, not campsite or exact address.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.573",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
