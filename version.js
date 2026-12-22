@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.571";
-window.CAMPING_APP_BUILD = "vermont-shelter-group-venues";
-window.CAMPING_DATA_VERSION = "v23.1.571";
-window.CAMPING_DATA_BUILD = "vermont-shelter-group-venues";
-window.CAMPING_VERSION = "v23.1.571";
+window.CAMPING_APP_VERSION = "v23.1.572";
+window.CAMPING_APP_BUILD = "vermont-pierce-mills-bookable-camping";
+window.CAMPING_DATA_VERSION = "v23.1.572";
+window.CAMPING_DATA_BUILD = "vermont-pierce-mills-bookable-camping";
+window.CAMPING_VERSION = "v23.1.572";
 window.CAMPING_BUILD = {
-  version: "v23.1.571",
-  build: "vermont-shelter-group-venues",
-  dataVersion: "v23.1.571",
-  dataBuild: "vermont-shelter-group-venues",
+  version: "v23.1.572",
+  build: "vermont-pierce-mills-bookable-camping",
+  dataVersion: "v23.1.572",
+  dataBuild: "vermont-pierce-mills-bookable-camping",
   released: "2026-12-22",
-  label: "Vermont public shelter and group venues"
+  label: "Vermont paddler camping and booked sites"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
