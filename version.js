@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.512";
-window.CAMPING_APP_BUILD = "vermont-initial-public-camping";
-window.CAMPING_DATA_VERSION = "v23.1.512";
-window.CAMPING_DATA_BUILD = "vermont-initial-public-camping";
-window.CAMPING_VERSION = "v23.1.512";
+window.CAMPING_APP_VERSION = "v23.1.513";
+window.CAMPING_APP_BUILD = "vermont-public-camping-wma";
+window.CAMPING_DATA_VERSION = "v23.1.513";
+window.CAMPING_DATA_BUILD = "vermont-public-camping-wma";
+window.CAMPING_VERSION = "v23.1.513";
 window.CAMPING_BUILD = {
-  version: "v23.1.512",
-  build: "vermont-initial-public-camping",
-  dataVersion: "v23.1.512",
-  dataBuild: "vermont-initial-public-camping",
+  version: "v23.1.513",
+  build: "vermont-public-camping-wma",
+  dataVersion: "v23.1.513",
+  dataBuild: "vermont-public-camping-wma",
   released: "2026-12-22",
-  label: "Initial Vermont benchmark: 93 public camping locations and area guides"
+  label: "Add 49 Vermont public camping listings and area guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
