@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 370,
+    "count": 374,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -646,7 +646,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-winhall-eden-v23.1.523.js",
       "data/supplements/vt-jay-arlington-v23.1.524.js",
       "data/supplements/vt-central-north-shelters-v23.1.525.js",
-      "data/supplements/vt-northern-long-trail-v23.1.526.js"
+      "data/supplements/vt-northern-long-trail-v23.1.526.js",
+      "data/supplements/vt-state-lean-tos-v23.1.527.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -663,7 +664,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.523: add two established federal and municipal developed campgrounds, including 2027 Eden rates.",
       "v23.1.524: two privately operated commercial campgrounds with municipal or current-year corroboration.",
       "v23.1.525: nine additional named Long Trail shelters and tenting facilities, stewardship and FPR GIS crosscheck.",
-      "v23.1.526: four northern Long Trail shelters with named OSM structures and current itinerary corroboration."
+      "v23.1.526: four northern Long Trail shelters with named OSM structures and current itinerary corroboration.",
+      "v23.1.527: four additional state hike-in lean-to facilities and refine Amity Pond shelter to named facility point."
     ]
   },
   "WI": {
