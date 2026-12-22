@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.544";
-window.CAMPING_APP_BUILD = "vermont-thornhill-farm";
-window.CAMPING_DATA_VERSION = "v23.1.544";
-window.CAMPING_DATA_BUILD = "vermont-thornhill-farm";
-window.CAMPING_VERSION = "v23.1.544";
+window.CAMPING_APP_VERSION = "v23.1.545";
+window.CAMPING_APP_BUILD = "vermont-branch-pond";
+window.CAMPING_DATA_VERSION = "v23.1.545";
+window.CAMPING_DATA_BUILD = "vermont-branch-pond";
+window.CAMPING_VERSION = "v23.1.545";
 window.CAMPING_BUILD = {
-  version: "v23.1.544",
-  build: "vermont-thornhill-farm",
-  dataVersion: "v23.1.544",
-  dataBuild: "vermont-thornhill-farm",
+  version: "v23.1.545",
+  build: "vermont-branch-pond",
+  dataVersion: "v23.1.545",
+  dataBuild: "vermont-branch-pond",
   released: "2026-12-22",
-  label: "Vermont Thornhill Farm camping"
+  label: "Vermont Branch Pond FR70 dispersed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
