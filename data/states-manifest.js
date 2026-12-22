@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 439,
+    "count": 445,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -670,7 +670,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-living-tree-v23.1.547.js",
       "data/supplements/vt-path-of-life-v23.1.548.js",
       "data/supplements/vt-farm-camping-v23.1.549.js",
-      "data/supplements/vt-designated-wma-camps-v23.1.550.js"
+      "data/supplements/vt-designated-wma-camps-v23.1.550.js",
+      "data/supplements/vt-extra-camps-v23.1.551.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -711,7 +712,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.547: Living Tree Alliance seasonal tent sites by inquiry; public operator address reference only.",
       "v23.1.548: Great River Outfitters Path of Life Sculpture Garden bookable tent camping; no driving within garden, nonrouting.",
       "v23.1.549: six distinct operator-advertised paid farm/field camping references; nonrouting E911 addresses.",
-      "v23.1.550: 14 designated Fish & Wildlife conditional camps, separate from area guides and five existing site duplicates; no general boondocking."
+      "v23.1.550: 14 designated Fish & Wildlife conditional camps, separate from area guides and five existing site duplicates; no general boondocking.",
+      "v23.1.551: seven source-backed camping links including Bourn Pond, hold Arthur Davis north pending parcel confirmation."
     ]
   },
   "WI": {
