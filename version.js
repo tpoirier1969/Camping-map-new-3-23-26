@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.584";
-window.CAMPING_APP_BUILD = "vermont-eleven-verified-booked-camping-sites";
-window.CAMPING_DATA_VERSION = "v23.1.584";
-window.CAMPING_DATA_BUILD = "vermont-eleven-verified-booked-camping-sites";
-window.CAMPING_VERSION = "v23.1.584";
+window.CAMPING_APP_VERSION = "v23.1.585";
+window.CAMPING_APP_BUILD = "vermont-thirteen-bookable-tent-and-yurt-camps";
+window.CAMPING_DATA_VERSION = "v23.1.585";
+window.CAMPING_DATA_BUILD = "vermont-thirteen-bookable-tent-and-yurt-camps";
+window.CAMPING_VERSION = "v23.1.585";
 window.CAMPING_BUILD = {
-  version: "v23.1.584",
-  build: "vermont-eleven-verified-booked-camping-sites",
-  dataVersion: "v23.1.584",
-  dataBuild: "vermont-eleven-verified-booked-camping-sites",
+  version: "v23.1.585",
+  build: "vermont-thirteen-bookable-tent-and-yurt-camps",
+  dataVersion: "v23.1.585",
+  dataBuild: "vermont-thirteen-bookable-tent-and-yurt-camps",
   released: "2026-12-22",
-  label: "Vermont booked camping site additions"
+  label: "Vermont booked tent and yurt camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
