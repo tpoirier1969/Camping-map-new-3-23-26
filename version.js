@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.507";
-window.CAMPING_APP_BUILD = "wi-pine-line-walk-in";
-window.CAMPING_DATA_VERSION = "v23.1.507";
-window.CAMPING_DATA_BUILD = "wi-pine-line-walk-in";
-window.CAMPING_VERSION = "v23.1.507";
+window.CAMPING_APP_VERSION = "v23.1.508";
+window.CAMPING_APP_BUILD = "wi-chippewa-moraine-outposts";
+window.CAMPING_DATA_VERSION = "v23.1.508";
+window.CAMPING_DATA_BUILD = "wi-chippewa-moraine-outposts";
+window.CAMPING_VERSION = "v23.1.508";
 window.CAMPING_BUILD = {
-  version: "v23.1.507",
-  build: "wi-pine-line-walk-in",
-  dataVersion: "v23.1.507",
-  dataBuild: "wi-pine-line-walk-in",
+  version: "v23.1.508",
+  build: "wi-chippewa-moraine-outposts",
+  dataVersion: "v23.1.508",
+  dataBuild: "wi-chippewa-moraine-outposts",
   released: "2026-12-21",
-  label: "Add the Pine Line Segment walk-in campsite guide"
+  label: "Add three Chippewa Moraine outpost campsites"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
