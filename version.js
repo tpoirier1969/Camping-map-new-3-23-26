@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.531";
-window.CAMPING_APP_BUILD = "vermont-pinnacle-indian-brook";
-window.CAMPING_DATA_VERSION = "v23.1.531";
-window.CAMPING_DATA_BUILD = "vermont-pinnacle-indian-brook";
-window.CAMPING_VERSION = "v23.1.531";
+window.CAMPING_APP_VERSION = "v23.1.532";
+window.CAMPING_APP_BUILD = "vermont-shrine-hogback";
+window.CAMPING_DATA_VERSION = "v23.1.532";
+window.CAMPING_DATA_BUILD = "vermont-shrine-hogback";
+window.CAMPING_VERSION = "v23.1.532";
 window.CAMPING_BUILD = {
-  version: "v23.1.531",
-  build: "vermont-pinnacle-indian-brook",
-  dataVersion: "v23.1.531",
-  dataBuild: "vermont-pinnacle-indian-brook",
+  version: "v23.1.532",
+  build: "vermont-shrine-hogback",
+  dataVersion: "v23.1.532",
+  dataBuild: "vermont-shrine-hogback",
   released: "2026-12-22",
-  label: "Vermont conserved primitive camping and municipal tent platforms"
+  label: "Vermont shrine RV camping and Hogback overnight parking"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 388,
+    "count": 390,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -651,7 +651,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-randolph-town-forests-v23.1.528.js",
       "data/supplements/vt-calais-farm-camping-v23.1.529.js",
       "data/supplements/vt-trailside-private-v23.1.530.js",
-      "data/supplements/vt-pinnacle-indian-brook-v23.1.531.js"
+      "data/supplements/vt-pinnacle-indian-brook-v23.1.531.js",
+      "data/supplements/vt-shrine-hogback-v23.1.532.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -673,7 +674,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.528: four municipal overnight camping areas under Randolph Town Forest Policy plus Tucker Mountain permit-only area under June 2026 ordinance; nonrouting references.",
       "v23.1.529: resident-sponsored Curtis Pond Island camping and two advertised private farm campgrounds.",
       "v23.1.530: four operator-advertised private camping options near cycling trails; nonrouting campground references.",
-      "v23.1.531: Pinnacle Meadow primitive area and Indian Brook municipal tent platforms; corrected four mismatched operator-rule links from .530."
+      "v23.1.531: Pinnacle Meadow primitive area and Indian Brook municipal tent platforms; corrected four mismatched operator-rule links from .530.",
+      "v23.1.532: seasonal reserved shrine RV camping and community-supported private Hogback overnight vehicle parking; no directions to conflicting marker."
     ]
   },
   "WI": {
