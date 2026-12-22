@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 382,
+    "count": 386,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -649,7 +649,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-northern-long-trail-v23.1.526.js",
       "data/supplements/vt-state-lean-tos-v23.1.527.js",
       "data/supplements/vt-randolph-town-forests-v23.1.528.js",
-      "data/supplements/vt-calais-farm-camping-v23.1.529.js"
+      "data/supplements/vt-calais-farm-camping-v23.1.529.js",
+      "data/supplements/vt-trailside-private-v23.1.530.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -669,7 +670,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.526: four northern Long Trail shelters with named OSM structures and current itinerary corroboration.",
       "v23.1.527: four additional state hike-in lean-to facilities and refine Amity Pond shelter to named facility point.",
       "v23.1.528: four municipal overnight camping areas under Randolph Town Forest Policy plus Tucker Mountain permit-only area under June 2026 ordinance; nonrouting references.",
-      "v23.1.529: resident-sponsored Curtis Pond Island camping and two advertised private farm campgrounds."
+      "v23.1.529: resident-sponsored Curtis Pond Island camping and two advertised private farm campgrounds.",
+      "v23.1.530: four operator-advertised private camping options near cycling trails; nonrouting campground references."
     ]
   },
   "WI": {
