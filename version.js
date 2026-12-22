@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.511";
-window.CAMPING_APP_BUILD = "wi-primitive-camping-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.511";
-window.CAMPING_DATA_BUILD = "wi-primitive-camping-gaps";
-window.CAMPING_VERSION = "v23.1.511";
+window.CAMPING_APP_VERSION = "v23.1.512";
+window.CAMPING_APP_BUILD = "vermont-initial-public-camping";
+window.CAMPING_DATA_VERSION = "v23.1.512";
+window.CAMPING_DATA_BUILD = "vermont-initial-public-camping";
+window.CAMPING_VERSION = "v23.1.512";
 window.CAMPING_BUILD = {
-  version: "v23.1.511",
-  build: "wi-primitive-camping-gaps",
-  dataVersion: "v23.1.511",
-  dataBuild: "wi-primitive-camping-gaps",
+  version: "v23.1.512",
+  build: "vermont-initial-public-camping",
+  dataVersion: "v23.1.512",
+  dataBuild: "vermont-initial-public-camping",
   released: "2026-12-22",
-  label: "Add six verified Wisconsin tent camping locations"
+  label: "Initial Vermont benchmark: 93 public camping locations and area guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

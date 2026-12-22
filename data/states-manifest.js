@@ -626,6 +626,18 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.21: Modern criteria audit cleanup supplement applied; moves proven non-Modern rows out of Modern and sends unproven rows to Needs Verification."
     ]
   },
+  "VT": {
+    "code": "VT",
+    "name": "Vermont",
+    "file": "data/states/VT.js",
+    "count": 93,
+    "files": [
+      "data/states/VT.js"
+    ],
+    "notes": [
+      "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references."
+    ]
+  },
   "WI": {
     "code": "WI",
     "name": "Wisconsin",
