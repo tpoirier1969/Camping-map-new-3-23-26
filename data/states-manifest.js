@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 416,
+    "count": 417,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -665,7 +665,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-wilderness-area-guides-v23.1.542.js",
       "data/supplements/vt-richford-paddler-v23.1.543.js",
       "data/supplements/vt-thornhill-farm-v23.1.544.js",
-      "data/supplements/vt-branch-pond-fr70-v23.1.545.js"
+      "data/supplements/vt-branch-pond-fr70-v23.1.545.js",
+      "data/supplements/vt-moosalamoo-nra-v23.1.546.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -701,7 +702,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.542: seven federal wilderness primitive camping area guides, official boundaries; no routing, current restrictions apply. Joseph Battell held for partial closure verification.",
       "v23.1.543: NFCT published permission for Richford Ledges paddler camping with registration; nonrouting portage-area reference.",
       "v23.1.544: Thornhill Farm paid, reservation-based camping; operator advertises via Hipcamp, nonrouting reference.",
-      "v23.1.545: Branch Pond FR70 community-reported dispersed corridor, three independent overnight accounts and federal ownership/MVUM verified, nonrouting."
+      "v23.1.545: Branch Pond FR70 community-reported dispersed corridor, three independent overnight accounts and federal ownership/MVUM verified, nonrouting.",
+      "v23.1.546: Moosalamoo NRA legal general-forest primitive camping area reference; no routing, posted restrictions."
     ]
   },
   "WI": {
