@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.540";
-window.CAMPING_APP_BUILD = "vermont-basin-om-event-camping";
-window.CAMPING_DATA_VERSION = "v23.1.540";
-window.CAMPING_DATA_BUILD = "vermont-basin-om-event-camping";
-window.CAMPING_VERSION = "v23.1.540";
+window.CAMPING_APP_VERSION = "v23.1.541";
+window.CAMPING_APP_BUILD = "vermont-brooks-road";
+window.CAMPING_DATA_VERSION = "v23.1.541";
+window.CAMPING_DATA_BUILD = "vermont-brooks-road";
+window.CAMPING_VERSION = "v23.1.541";
 window.CAMPING_BUILD = {
-  version: "v23.1.540",
-  build: "vermont-basin-om-event-camping",
-  dataVersion: "v23.1.540",
-  dataBuild: "vermont-basin-om-event-camping",
+  version: "v23.1.541",
+  build: "vermont-brooks-road",
+  dataVersion: "v23.1.541",
+  dataBuild: "vermont-brooks-road",
   released: "2026-12-22",
-  label: "Vermont Basin and OM event camping"
+  label: "Vermont Brooks Road primitive camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
