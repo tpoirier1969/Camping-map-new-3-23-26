@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.591";
-window.CAMPING_APP_BUILD = "vermont-remote-and-group-camps";
-window.CAMPING_DATA_VERSION = "v23.1.591";
-window.CAMPING_DATA_BUILD = "vermont-remote-and-group-camps";
-window.CAMPING_VERSION = "v23.1.591";
+window.CAMPING_APP_VERSION = "v23.1.592";
+window.CAMPING_APP_BUILD = "vermont-five-conditional-host-camps";
+window.CAMPING_DATA_VERSION = "v23.1.592";
+window.CAMPING_DATA_BUILD = "vermont-five-conditional-host-camps";
+window.CAMPING_VERSION = "v23.1.592";
 window.CAMPING_BUILD = {
-  version: "v23.1.591",
-  build: "vermont-remote-and-group-camps",
-  dataVersion: "v23.1.591",
-  dataBuild: "vermont-remote-and-group-camps",
+  version: "v23.1.592",
+  build: "vermont-five-conditional-host-camps",
+  dataVersion: "v23.1.592",
+  dataBuild: "vermont-five-conditional-host-camps",
   released: "2026-12-22",
-  label: "Vermont remote and group camping"
+  label: "Vermont host camps and official access updates"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
