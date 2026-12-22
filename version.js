@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.532";
-window.CAMPING_APP_BUILD = "vermont-shrine-hogback";
-window.CAMPING_DATA_VERSION = "v23.1.532";
-window.CAMPING_DATA_BUILD = "vermont-shrine-hogback";
-window.CAMPING_VERSION = "v23.1.532";
+window.CAMPING_APP_VERSION = "v23.1.533";
+window.CAMPING_APP_BUILD = "vermont-tunbridge-royalton";
+window.CAMPING_DATA_VERSION = "v23.1.533";
+window.CAMPING_DATA_BUILD = "vermont-tunbridge-royalton";
+window.CAMPING_VERSION = "v23.1.533";
 window.CAMPING_BUILD = {
-  version: "v23.1.532",
-  build: "vermont-shrine-hogback",
-  dataVersion: "v23.1.532",
-  dataBuild: "vermont-shrine-hogback",
+  version: "v23.1.533",
+  build: "vermont-tunbridge-royalton",
+  dataVersion: "v23.1.533",
+  dataBuild: "vermont-tunbridge-royalton",
   released: "2026-12-22",
-  label: "Vermont shrine RV camping and Hogback overnight parking"
+  label: "Vermont White River private camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
