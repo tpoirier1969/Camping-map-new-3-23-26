@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.504";
-window.CAMPING_APP_BUILD = "wi-vernon-county-forest-area";
-window.CAMPING_DATA_VERSION = "v23.1.504";
-window.CAMPING_DATA_BUILD = "wi-vernon-county-forest-area";
-window.CAMPING_VERSION = "v23.1.504";
+window.CAMPING_APP_VERSION = "v23.1.505";
+window.CAMPING_APP_BUILD = "wi-ashland-county-forest-area";
+window.CAMPING_DATA_VERSION = "v23.1.505";
+window.CAMPING_DATA_BUILD = "wi-ashland-county-forest-area";
+window.CAMPING_VERSION = "v23.1.505";
 window.CAMPING_BUILD = {
-  version: "v23.1.504",
-  build: "wi-vernon-county-forest-area",
-  dataVersion: "v23.1.504",
-  dataBuild: "wi-vernon-county-forest-area",
+  version: "v23.1.505",
+  build: "wi-ashland-county-forest-area",
+  dataVersion: "v23.1.505",
+  dataBuild: "wi-ashland-county-forest-area",
   released: "2026-12-21",
-  label: "Add the Vernon County Forest dispersed camping permit guide"
+  label: "Add the Ashland County Forest dispersed camping area guide"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
