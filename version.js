@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.548";
-window.CAMPING_APP_BUILD = "vermont-path-of-life";
-window.CAMPING_DATA_VERSION = "v23.1.548";
-window.CAMPING_DATA_BUILD = "vermont-path-of-life";
-window.CAMPING_VERSION = "v23.1.548";
+window.CAMPING_APP_VERSION = "v23.1.549";
+window.CAMPING_APP_BUILD = "vermont-farm-camping";
+window.CAMPING_DATA_VERSION = "v23.1.549";
+window.CAMPING_DATA_BUILD = "vermont-farm-camping";
+window.CAMPING_VERSION = "v23.1.549";
 window.CAMPING_BUILD = {
-  version: "v23.1.548",
-  build: "vermont-path-of-life",
-  dataVersion: "v23.1.548",
-  dataBuild: "vermont-path-of-life",
+  version: "v23.1.549",
+  build: "vermont-farm-camping",
+  dataVersion: "v23.1.549",
+  dataBuild: "vermont-farm-camping",
   released: "2026-12-22",
-  label: "Vermont Path of Life Garden camping"
+  label: "Vermont farm and field camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
