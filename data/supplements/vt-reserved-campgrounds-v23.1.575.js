@@ -1,0 +1,105 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.575",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "id": "vt-camp-joseph",
+    "name": "Camp Joseph — Member & Guest Camping",
+    "lat": 43.82726,
+    "lng": -72.47551,
+    "owner": "Church recreation camp",
+    "subtype": "member reservation camping",
+    "cost": "Unknown",
+    "costDisplay": "Check operator terms and eligibility.",
+    "description": "Church-operated recreation camp; church members may reserve and invite nonmember guests. No drop-in public use, no pets, Sunday closure generally applies.",
+    "website": "https://www.churchofjesuschrist.org/learn/church-recreation-camps?lang=eng",
+    "sourceUrl": "https://www.churchofjesuschrist.org/learn/church-recreation-camps?lang=eng",
+    "coordinateSourceUrl": "https://camplore.co/us/vt/camp-joseph",
+    "officialRulesUrl": "https://www.churchofjesuschrist.org/bc/content/ldsorg/locations/camping/camp-joseph-vermont/camp-joseph-vt-rules.pdf",
+    "sources": [
+      "https://www.churchofjesuschrist.org/learn/church-recreation-camps?lang=eng",
+      "https://www.churchofjesuschrist.org/bc/content/ldsorg/locations/camping/camp-joseph-vermont/camp-joseph-vt-rules.pdf",
+      "https://www.churchofjesuschrist.org/bc/content/ldsorg/locations/camping/camp-joseph-vermont/camp-joseph-vt-directions.pdf",
+      "https://camplore.co/us/vt/camp-joseph"
+    ],
+    "access": "Member reservation and invited guests only; confirm with operator.",
+    "legalityStatus": "Official recreation camp directory confirms conditional overnight access.",
+    "userFacingCaution": "Not a public campground; no road routing.",
+    "locationPrecision": "Published campground facility reference, not campsite."
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.575",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "id": "vt-river-of-life-riverside-family",
+    "name": "Riverside Family Campground at River of Life",
+    "lat": 44.843476,
+    "lng": -72.275806,
+    "owner": "River of Life Camp",
+    "subtype": "booked program-oriented RV camping",
+    "cost": "Paid",
+    "costDisplay": "Published weekly RV rate $350; verify current terms.",
+    "description": "Christian family campground advertises full hookups (water/electric/sewer), prebooked weekly programs. No ordinary drop-in or confirmed tent site.",
+    "website": "https://riveroflifecamp.com/riverside-campground/",
+    "sourceUrl": "https://riveroflifecamp.com/riverside-campground/",
+    "coordinateSourceUrl": "https://anrweb.vt.gov/ANR/Act250/Details.aspx?Num=7R1088",
+    "officialRulesUrl": "https://riveroflifecamp.com/riverside-campground/",
+    "sources": [
+      "https://riveroflifecamp.com/riverside-campground/",
+      "https://anrweb.vt.gov/ANR/Act250/Details.aspx?Num=7R1088"
+    ],
+    "access": "Book family program directly with operator.",
+    "legalityStatus": "Operator advertises reservation RV camping.",
+    "userFacingCaution": "Confirm program and availability; no road routing.",
+    "locationPrecision": "Public facility project reference, not individual RV site."
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.575",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "id": "vt-hochelaga-group-rental",
+    "name": "Camp Hochelaga — Reserved Group Rental Camping",
+    "lat": 44.63,
+    "lng": -73.31,
+    "owner": "YWCA Vermont",
+    "subtype": "advance group rental",
+    "cost": "Paid",
+    "costDisplay": "Group rental fees apply; contact operator directly.",
+    "description": "Overnight group/event rental options include tent platforms and bathhouses, offered outside ordinary youth camp programming. No drop-in camping.",
+    "website": "https://ywcavt.org/rentals",
+    "sourceUrl": "https://ywcavt.org/rentals",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1462213",
+    "officialRulesUrl": "https://ywcavt.org/rentals",
+    "sources": [
+      "https://ywcavt.org/rentals",
+      "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1462213"
+    ],
+    "access": "Advance group event rental only; contact operator; no access to youth programming.",
+    "legalityStatus": "Operator explicitly advertises overnight group rentals with tent platforms.",
+    "userFacingCaution": "Town reference only, no route or exact camp location.",
+    "locationPrecision": "General South Hero municipality reference."
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
