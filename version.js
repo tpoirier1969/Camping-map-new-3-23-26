@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.570";
-window.CAMPING_APP_BUILD = "vermont-program-camping";
-window.CAMPING_DATA_VERSION = "v23.1.570";
-window.CAMPING_DATA_BUILD = "vermont-program-camping";
-window.CAMPING_VERSION = "v23.1.570";
+window.CAMPING_APP_VERSION = "v23.1.571";
+window.CAMPING_APP_BUILD = "vermont-shelter-group-venues";
+window.CAMPING_DATA_VERSION = "v23.1.571";
+window.CAMPING_DATA_BUILD = "vermont-shelter-group-venues";
+window.CAMPING_VERSION = "v23.1.571";
 window.CAMPING_BUILD = {
-  version: "v23.1.570",
-  build: "vermont-program-camping",
-  dataVersion: "v23.1.570",
-  dataBuild: "vermont-program-camping",
+  version: "v23.1.571",
+  build: "vermont-shelter-group-venues",
+  dataVersion: "v23.1.571",
+  dataBuild: "vermont-shelter-group-venues",
   released: "2026-12-22",
-  label: "Vermont program camping and corridor evidence"
+  label: "Vermont public shelter and group venues"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
