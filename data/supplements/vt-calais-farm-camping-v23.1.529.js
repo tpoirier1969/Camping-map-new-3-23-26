@@ -1,0 +1,105 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "owner": "Town of Calais",
+    "subtype": "resident-sponsored permit-only paddle-in lean-to area",
+    "cost": "Free",
+    "costDisplay": "Free reservation; Calais resident must obtain permit.",
+    "markerType": "rule_area",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.529",
+    "legalityStatus": "Resident-sponsored camping expressly authorized by municipal ordinance",
+    "access": "Paddle in with resident permit holder; ask town for designated island and parking instructions. Do not camp at the boat ramp.",
+    "userFacingCaution": "Resident or invited guest with resident present; no camping without permit. No directions to this marker.",
+    "id": "vt-calais-curtis-pond-island",
+    "name": "Curtis Pond Island Permit Camping (Resident or Invited Guest)",
+    "lat": 44.376532,
+    "lng": -72.500748,
+    "description": "Municipal ordinance limits island overnight use to a single group of up to six, max three consecutive days, only in designated lean-to area. Resident permit holder must camp with invited guests. Marker is public launch reference, not the island or campsite.",
+    "website": "https://calaisvermont.gov/camping-season/",
+    "sourceUrl": "https://calaisvermont.gov/camping-season/",
+    "coordinateSourceUrl": "https://www.howsyourriver.com/access_sites/curtis-pond",
+    "sources": [
+      "https://calaisvermont.gov/camping-season/",
+      "https://healthandlearning.org/wp-content/uploads/2016/05/Ordinance_Curtis_Pond_Island_adopted_5-20-15.pdf",
+      "https://calaisvermont.gov/town-office/resident-services/",
+      "https://www.howsyourriver.com/access_sites/curtis-pond"
+    ],
+    "locationPrecision": "Public boat launch reference only; campsite location not mapped.",
+    "officialRulesUrl": "https://healthandlearning.org/wp-content/uploads/2016/05/Ordinance_Curtis_Pond_Island_adopted_5-20-15.pdf"
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Private campground operator",
+    "subtype": "paid private farm camping",
+    "cost": "Paid",
+    "costDisplay": "Advertised $30/night; confirm with operator.",
+    "markerType": "system",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.529",
+    "legalityStatus": "Advertised private campground; booking and operator permission required",
+    "access": "Contact or reserve first; follow operator directions, not this approximate marker.",
+    "userFacingCaution": "Paid private camping, not free boondocking; no unannounced arrival.",
+    "id": "vt-private-socks-family",
+    "name": "Socks Family Farm Camping",
+    "lat": 44.394596,
+    "lng": -72.27471,
+    "description": "Operator offers three quiet tent camps on working farm in Cabot; reserve first, water and toilets advertised.",
+    "website": "https://socksfamilyfarm.weebly.com/camping.html",
+    "sourceUrl": "https://thedyrt.com/camping/vermont/socks-family-farm",
+    "coordinateSourceUrl": "https://thedyrt.com/camping/vermont/socks-family-farm",
+    "sources": [
+      "https://socksfamilyfarm.weebly.com/camping.html",
+      "https://thedyrt.com/camping/vermont/socks-family-farm"
+    ],
+    "locationPrecision": "Advertised campground map reference only; confirm arrival with operator.",
+    "officialRulesUrl": "https://socksfamilyfarm.weebly.com/camping.html"
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Private campground operator",
+    "subtype": "paid private farm camping",
+    "cost": "Paid",
+    "costDisplay": "Advertised $25–40/night; call to confirm current rates and opening.",
+    "markerType": "system",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.529",
+    "legalityStatus": "Advertised private campground; booking and operator permission required",
+    "access": "Contact or reserve first; follow operator directions, not this approximate marker.",
+    "userFacingCaution": "Paid private camping, not free boondocking; no unannounced arrival.",
+    "id": "vt-private-happy-hill",
+    "name": "Happy Hill Maple Farms Dry Camping",
+    "lat": 44.537315,
+    "lng": -72.074339,
+    "description": "Booking listing describes dry RV sites and brookside camping; 2025 overnight review corroborates. Coordinates are camping listing, not farm storefront; confirm with operator before travel.",
+    "website": "https://www.happyhillmaplefarms.com/visit-us",
+    "sourceUrl": "https://thedyrt.com/camping/vermont/happy-hill-maple-farms",
+    "coordinateSourceUrl": "https://thedyrt.com/camping/vermont/happy-hill-maple-farms",
+    "sources": [
+      "https://www.happyhillmaplefarms.com/visit-us",
+      "https://thedyrt.com/camping/vermont/happy-hill-maple-farms"
+    ],
+    "locationPrecision": "Advertised campground map reference only; confirm arrival with operator.",
+    "officialRulesUrl": "https://www.happyhillmaplefarms.com/visit-us"
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
