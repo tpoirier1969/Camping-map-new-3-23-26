@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 580,
+    "count": 582,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -693,7 +693,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-program-camping-v23.1.570.js",
       "data/supplements/vt-shelter-group-venues-v23.1.571.js",
       "data/supplements/vt-pierce-mills-bookable-camping-v23.1.572.js",
-      "data/supplements/vt-babcock-retreat-v23.1.573.js"
+      "data/supplements/vt-babcock-retreat-v23.1.573.js",
+      "data/supplements/vt-cheney-event-camping-v23.1.574.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -757,7 +758,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.570: conditional free soaring pilot camping, Wright’s Mountain free walk-in shelter and existing FR207 corridor source refinement.",
       "v23.1.571: free first-come public shelter and three conditional booked group/event camping venues.",
       "v23.1.572: free Pierce Mills paddle-in camping and two bookable private camping locations and three member-only Elks RV facilities.",
-      "v23.1.573: documented Babcock primitive shelter and two booking-only camping locations."
+      "v23.1.573: documented Babcock primitive shelter and two booking-only camping locations.",
+      "v23.1.574: approved group field camping and recurring event venue."
     ]
   },
   "WI": {
