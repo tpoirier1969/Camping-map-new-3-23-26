@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.563";
-window.CAMPING_APP_BUILD = "vermont-tent-camping";
-window.CAMPING_DATA_VERSION = "v23.1.563";
-window.CAMPING_DATA_BUILD = "vermont-tent-camping";
-window.CAMPING_VERSION = "v23.1.563";
+window.CAMPING_APP_VERSION = "v23.1.564";
+window.CAMPING_APP_BUILD = "vermont-conditional-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.564";
+window.CAMPING_DATA_BUILD = "vermont-conditional-primitive";
+window.CAMPING_VERSION = "v23.1.564";
 window.CAMPING_BUILD = {
-  version: "v23.1.563",
-  build: "vermont-tent-camping",
-  dataVersion: "v23.1.563",
-  dataBuild: "vermont-tent-camping",
+  version: "v23.1.564",
+  build: "vermont-conditional-primitive",
+  dataVersion: "v23.1.564",
+  dataBuild: "vermont-conditional-primitive",
   released: "2026-12-22",
-  label: "Vermont rustic and furnished tent camping"
+  label: "Vermont primitive and conditional camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
