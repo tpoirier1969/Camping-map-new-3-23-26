@@ -630,16 +630,18 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 143,
+    "count": 196,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
-      "data/supplements/vt-community-boondocking-v23.1.514.js"
+      "data/supplements/vt-community-boondocking-v23.1.514.js",
+      "data/supplements/vt-campgrounds-paddlers-v23.1.515.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
       "v23.1.513: 49 additional WMA, FPR, developed USFS, remote and trail shelter listings.",
-      "v23.1.514: three existing corridors gain independent community reports; add Camp Kelly FR74."
+      "v23.1.514: three existing corridors gain independent community reports; add Camp Kelly FR74.",
+      "v23.1.515: 53 additional municipal/private, paddler and conditional designated WMA camping listings."
     ]
   },
   "WI": {
