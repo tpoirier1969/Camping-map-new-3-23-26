@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 461,
+    "count": 464,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -673,7 +673,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-designated-wma-camps-v23.1.550.js",
       "data/supplements/vt-extra-camps-v23.1.551.js",
       "data/supplements/vt-monastery-camping-v23.1.552.js",
-      "data/supplements/vt-farm-shelter-event-camps-v23.1.553.js"
+      "data/supplements/vt-farm-shelter-event-camps-v23.1.553.js",
+      "data/supplements/vt-event-camps-v23.1.554.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -717,7 +718,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.550: 14 designated Fish & Wildlife conditional camps, separate from area guides and five existing site duplicates; no general boondocking.",
       "v23.1.551: seven source-backed camping links including Bourn Pond, hold Arthur Davis north pending parcel confirmation.",
       "v23.1.552: adds monastery and historic village reservable tent/car camping at public institutional addresses, nonrouting.",
-      "v23.1.553: 14 source-backed municipal, hike-in, commercial, farm, and event-only camping references, all nonrouting."
+      "v23.1.553: 14 source-backed municipal, hike-in, commercial, farm, and event-only camping references, all nonrouting.",
+      "v23.1.554: three event-specific campsite references, no general overnight camping or directions."
     ]
   },
   "WI": {

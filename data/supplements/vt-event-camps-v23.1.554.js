@@ -1,0 +1,106 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "id": "vt-silver-towers-event-camp",
+    "name": "Silver Towers Camp — Endurance Society Event Camping",
+    "lat": 43.956451,
+    "lng": -73.025947,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Endurance Society",
+    "subtype": "conditional event-only camping",
+    "cost": "Paid",
+    "costDisplay": "Current event fee or donation through organizer.",
+    "description": "Organizer offers event camping with paid registration at this nonprofit camp, including the May 20–30 2027 INFINITUS event. Check event-specific booking and fee. Camp ordinarily serves specialized groups and no ordinary overnight camping is promised.",
+    "website": "https://www.endurancesociety.org/infinitus",
+    "sourceUrl": "https://www.endurancesociety.org/infinitus",
+    "coordinateSourceUrl": "https://topoquest.com/place/vermont/civil/town-of-ripton/1462187",
+    "officialRulesUrl": "https://www.endurancesociety.org/infinitus",
+    "sources": [
+      "https://www.endurancesociety.org/infinitus",
+      "https://topoquest.com/place/vermont/civil/town-of-ripton/1462187",
+      "https://www.endurancesociety.org/crazy-eight"
+    ],
+    "access": "Public camp property reference only. Follow event organizer; no RV guarantee.",
+    "legalityStatus": "Published organizer event-only overnight camping; valid registration and current terms apply.",
+    "userFacingCaution": "Not general recreational camping; nonrouting approximate event-area marker, not a pad. Confirm dates and terms with organizer.",
+    "locationPrecision": "Approximate public event facility/area reference only.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.554",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  },
+  {
+    "id": "vt-vermont-50-ascutney",
+    "name": "Vermont 50 MTB / Ultra Run — Ascutney Event Camping",
+    "lat": 43.46415523,
+    "lng": -72.46716982,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Vermont 50 / Ascutney Outdoors",
+    "subtype": "conditional event-only camping",
+    "cost": "Paid",
+    "costDisplay": "Current event fee or donation through organizer.",
+    "description": "Organizer advertises bare field camping during race, tents and small van/car campers only, no large RV or fires, requested donation. 2027 race Sep 26 announced; confirm overnight offering.",
+    "website": "https://vermont50.com/area-lodging/",
+    "sourceUrl": "https://vermont50.com/area-lodging/",
+    "coordinateSourceUrl": "https://maps.vtrans.vermont.gov/arcgis/rest/services/ROW/ParcelsExternal/MapServer/1",
+    "officialRulesUrl": "https://vermont50.com/area-lodging/",
+    "sources": [
+      "https://vermont50.com/area-lodging/",
+      "https://maps.vtrans.vermont.gov/arcgis/rest/services/ROW/ParcelsExternal/MapServer/1",
+      "https://vermont50.com/faqs/"
+    ],
+    "access": "Public event meeting property reference only, not campsite field or precise route; obtain organizer directions and registration.",
+    "legalityStatus": "Published organizer event-only overnight camping; valid registration and current terms apply.",
+    "userFacingCaution": "Not general recreational camping; nonrouting approximate event-area marker, not a pad. Confirm dates and terms with organizer.",
+    "locationPrecision": "Approximate public event facility/area reference only.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.554",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  },
+  {
+    "id": "vt-concord-jerry-jam-moore-dam",
+    "name": "Concord — Jerry Jam / Moore Dam Bluegrass Event Camping",
+    "lat": 44.395,
+    "lng": -71.851,
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "owner": "Jerry Jam / Moore Dam Bluegrass Festival",
+    "subtype": "conditional event-only camping",
+    "cost": "Paid",
+    "costDisplay": "Current event fee or donation through organizer.",
+    "description": "Two separate ticketed events advertise tent camping at this shared venue: Jerry Jam Jul 23–25 and Moore Dam Bluegrass Aug 27–29 2027. Verify specific ticket terms. One facility reference, not two pins.",
+    "website": "https://www.jerryjam.com/faq-2",
+    "sourceUrl": "https://www.jerryjam.com/faq-2",
+    "coordinateSourceUrl": "https://www.mooredamblugrass.com/faq",
+    "officialRulesUrl": "https://www.jerryjam.com/faq-2",
+    "sources": [
+      "https://www.jerryjam.com/faq-2",
+      "https://www.mooredamblugrass.com/faq",
+      "https://www.sevendaystickets.com/e/jerry-jam-23-25-2027"
+    ],
+    "access": "Approximate event area only (rounded public event venue reference), not exact pitch or private residence. Follow organizer directions; no ordinary camping.",
+    "legalityStatus": "Published organizer event-only overnight camping; valid registration and current terms apply.",
+    "userFacingCaution": "Not general recreational camping; nonrouting approximate event-area marker, not a pad. Confirm dates and terms with organizer.",
+    "locationPrecision": "Approximate public event facility/area reference only.",
+    "lastChecked": "2026-12-22",
+    "dataCorrectionVersion": "v23.1.554",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();

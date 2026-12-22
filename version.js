@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.553";
-window.CAMPING_APP_BUILD = "vermont-farm-shelter-event-camps";
-window.CAMPING_DATA_VERSION = "v23.1.553";
-window.CAMPING_DATA_BUILD = "vermont-farm-shelter-event-camps";
-window.CAMPING_VERSION = "v23.1.553";
+window.CAMPING_APP_VERSION = "v23.1.554";
+window.CAMPING_APP_BUILD = "vermont-event-camp-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.554";
+window.CAMPING_DATA_BUILD = "vermont-event-camp-gaps";
+window.CAMPING_VERSION = "v23.1.554";
 window.CAMPING_BUILD = {
-  version: "v23.1.553",
-  build: "vermont-farm-shelter-event-camps",
-  dataVersion: "v23.1.553",
-  dataBuild: "vermont-farm-shelter-event-camps",
+  version: "v23.1.554",
+  build: "vermont-event-camp-gaps",
+  dataVersion: "v23.1.554",
+  dataBuild: "vermont-event-camp-gaps",
   released: "2026-12-22",
-  label: "Vermont farm, shelter, and event camping"
+  label: "Vermont event camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
