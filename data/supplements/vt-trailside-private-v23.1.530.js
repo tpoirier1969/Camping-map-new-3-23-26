@@ -33,7 +33,7 @@ const rows=[
       "https://maps.campendium.com/us/east-calais-vt/camping-rv/woodbury-meadows"
     ],
     "locationPrecision": "Published campground-area reference, not individual pad; use operator directions.",
-    "officialRulesUrl": "https://socksfamilyfarm.weebly.com/camping.html"
+    "officialRulesUrl": "https://www.woodburymeadows.org/book-online.html"
   },
   {
     "stateCode": "VT",
@@ -66,7 +66,7 @@ const rows=[
       "https://www.campkikivt.com/"
     ],
     "locationPrecision": "Published campground-area reference, not individual pad; use operator directions.",
-    "officialRulesUrl": "https://socksfamilyfarm.weebly.com/camping.html"
+    "officialRulesUrl": "https://www.campkikivt.com/"
   },
   {
     "stateCode": "VT",
@@ -99,7 +99,7 @@ const rows=[
       "https://www.bikereg.com/CommonFiles/CustomControls/Registration/RegNotes.aspx?eventID=69123"
     ],
     "locationPrecision": "Published campground-area reference, not individual pad; use operator directions.",
-    "officialRulesUrl": "https://socksfamilyfarm.weebly.com/camping.html"
+    "officialRulesUrl": "https://analogcycles.com/pages/camping-at-analogs-meadow-lane-campground"
   },
   {
     "stateCode": "VT",
@@ -132,7 +132,7 @@ const rows=[
       "https://www.hipcamp.com/en-US/land/vermont-the-trailhouse-xryhm857"
     ],
     "locationPrecision": "Published campground-area reference, not individual pad; use operator directions.",
-    "officialRulesUrl": "https://socksfamilyfarm.weebly.com/camping.html"
+    "officialRulesUrl": "https://www.trailhousevt.com/about-us"
   }
 ];
 const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
