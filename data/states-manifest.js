@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 357,
+    "count": 366,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -644,7 +644,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-fairground-camping-v23.1.521.js",
       "data/supplements/vt-merck-forest-v23.1.522.js",
       "data/supplements/vt-winhall-eden-v23.1.523.js",
-      "data/supplements/vt-jay-arlington-v23.1.524.js"
+      "data/supplements/vt-jay-arlington-v23.1.524.js",
+      "data/supplements/vt-central-north-shelters-v23.1.525.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -659,7 +660,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.521: two paid fairground campgrounds plus four explicitly authorized, conditional resorts camping facilities.",
       "v23.1.522: Merck Forest permit-based dispersed hiking camping and three distinct lean-to/tent facilities, georeferenced operator map.",
       "v23.1.523: add two established federal and municipal developed campgrounds, including 2027 Eden rates.",
-      "v23.1.524: two privately operated commercial campgrounds with municipal or current-year corroboration."
+      "v23.1.524: two privately operated commercial campgrounds with municipal or current-year corroboration.",
+      "v23.1.525: nine additional named Long Trail shelters and tenting facilities, stewardship and FPR GIS crosscheck."
     ]
   },
   "WI": {

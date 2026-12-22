@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.524";
-window.CAMPING_APP_BUILD = "vermont-jay-arlington";
-window.CAMPING_DATA_VERSION = "v23.1.524";
-window.CAMPING_DATA_BUILD = "vermont-jay-arlington";
-window.CAMPING_VERSION = "v23.1.524";
+window.CAMPING_APP_VERSION = "v23.1.525";
+window.CAMPING_APP_BUILD = "vermont-central-north-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.525";
+window.CAMPING_DATA_BUILD = "vermont-central-north-shelters";
+window.CAMPING_VERSION = "v23.1.525";
 window.CAMPING_BUILD = {
-  version: "v23.1.524",
-  build: "vermont-jay-arlington",
-  dataVersion: "v23.1.524",
-  dataBuild: "vermont-jay-arlington",
+  version: "v23.1.525",
+  build: "vermont-central-north-shelters",
+  dataVersion: "v23.1.525",
+  dataBuild: "vermont-central-north-shelters",
   released: "2026-12-22",
-  label: "Add Jay and Arlington commercial campgrounds"
+  label: "Add nine central and northern Long Trail camping facilities"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
