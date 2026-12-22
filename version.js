@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.520";
-window.CAMPING_APP_BUILD = "vermont-traveler-rest";
-window.CAMPING_DATA_VERSION = "v23.1.520";
-window.CAMPING_DATA_BUILD = "vermont-traveler-rest";
-window.CAMPING_VERSION = "v23.1.520";
+window.CAMPING_APP_VERSION = "v23.1.521";
+window.CAMPING_APP_BUILD = "vermont-fairground-camping";
+window.CAMPING_DATA_VERSION = "v23.1.521";
+window.CAMPING_DATA_BUILD = "vermont-fairground-camping";
+window.CAMPING_VERSION = "v23.1.521";
 window.CAMPING_BUILD = {
-  version: "v23.1.520",
-  build: "vermont-traveler-rest",
-  dataVersion: "v23.1.520",
-  dataBuild: "vermont-traveler-rest",
+  version: "v23.1.521",
+  build: "vermont-fairground-camping",
+  dataVersion: "v23.1.521",
+  dataBuild: "vermont-fairground-camping",
   released: "2026-12-22",
-  label: "Add 37 official Vermont traveler stops; no camping claim"
+  label: "Add six authorized Vermont event and resort camping facilities"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

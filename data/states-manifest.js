@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 343,
+    "count": 349,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -640,7 +640,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-county-campgrounds-wma-v23.1.517.js",
       "data/supplements/vt-nfct-paddlers-v23.1.518.js",
       "data/supplements/vt-community-fr273-fr83-v23.1.519.js",
-      "data/supplements/vt-traveler-rest-v23.1.520.js"
+      "data/supplements/vt-traveler-rest-v23.1.520.js",
+      "data/supplements/vt-fairground-camping-v23.1.521.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -651,7 +652,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.517: 37 paid private campground references, six conditional WMA area guides.",
       "v23.1.518: 19 Northern Forest Canoe Trail, Lake Champlain and Lamoille paddling or camping references.",
       "v23.1.519: two community-documented dispersed camping areas with federal ownership and seasonal road checks.",
-      "v23.1.520: 37 official open VTrans traveler stops; no overnight camping authorization."
+      "v23.1.520: 37 official open VTrans traveler stops; no overnight camping authorization.",
+      "v23.1.521: two paid fairground campgrounds plus four explicitly authorized, conditional resorts camping facilities."
     ]
   },
   "WI": {
