@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.580";
-window.CAMPING_APP_BUILD = "vermont-booked-tent-seasonal-camping";
-window.CAMPING_DATA_VERSION = "v23.1.580";
-window.CAMPING_DATA_BUILD = "vermont-booked-tent-seasonal-camping";
-window.CAMPING_VERSION = "v23.1.580";
+window.CAMPING_APP_VERSION = "v23.1.581";
+window.CAMPING_APP_BUILD = "vermont-three-bookable-rustic-camps";
+window.CAMPING_DATA_VERSION = "v23.1.581";
+window.CAMPING_DATA_BUILD = "vermont-three-bookable-rustic-camps";
+window.CAMPING_VERSION = "v23.1.581";
 window.CAMPING_BUILD = {
-  version: "v23.1.580",
-  build: "vermont-booked-tent-seasonal-camping",
-  dataVersion: "v23.1.580",
-  dataBuild: "vermont-booked-tent-seasonal-camping",
+  version: "v23.1.581",
+  build: "vermont-three-bookable-rustic-camps",
+  dataVersion: "v23.1.581",
+  dataBuild: "vermont-three-bookable-rustic-camps",
   released: "2026-12-22",
-  label: "Vermont booked tent and seasonal camps"
+  label: "Vermont rustic camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
