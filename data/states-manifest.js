@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 398,
+    "count": 401,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -657,7 +657,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-romance-header-v23.1.534.js",
       "data/supplements/vt-danby-corridor-v23.1.535.js",
       "data/supplements/vt-otter-creek-v23.1.536.js",
-      "data/supplements/vt-three-commercial-v23.1.537.js"
+      "data/supplements/vt-three-commercial-v23.1.537.js",
+      "data/supplements/vt-three-campgrounds-v23.1.538.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",
@@ -685,7 +686,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.534: add Romance Header FR224 forest camping area reference; no verified vehicle access.",
       "v23.1.535: add Forest Road 10 corridor reference with official dispersed camping evidence.",
       "v23.1.536: add Otter Creek Campground with 2026 state water monitoring and address corroboration.",
-      "v23.1.537: three commercial campgrounds corroborated by state water records and operator or chamber listings."
+      "v23.1.537: three commercial campgrounds corroborated by state water records and operator or chamber listings.",
+      "v23.1.538: three further private campgrounds verified by operator and active state water records."
     ]
   },
   "WI": {
