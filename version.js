@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.552";
-window.CAMPING_APP_BUILD = "vermont-monastery-camping";
-window.CAMPING_DATA_VERSION = "v23.1.552";
-window.CAMPING_DATA_BUILD = "vermont-monastery-camping";
-window.CAMPING_VERSION = "v23.1.552";
+window.CAMPING_APP_VERSION = "v23.1.553";
+window.CAMPING_APP_BUILD = "vermont-farm-shelter-event-camps";
+window.CAMPING_DATA_VERSION = "v23.1.553";
+window.CAMPING_DATA_BUILD = "vermont-farm-shelter-event-camps";
+window.CAMPING_VERSION = "v23.1.553";
 window.CAMPING_BUILD = {
-  version: "v23.1.552",
-  build: "vermont-monastery-camping",
-  dataVersion: "v23.1.552",
-  dataBuild: "vermont-monastery-camping",
+  version: "v23.1.553",
+  build: "vermont-farm-shelter-event-camps",
+  dataVersion: "v23.1.553",
+  dataBuild: "vermont-farm-shelter-event-camps",
   released: "2026-12-22",
-  label: "Vermont monastery and museum camping"
+  label: "Vermont farm, shelter, and event camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
