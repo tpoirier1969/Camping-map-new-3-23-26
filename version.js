@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.518";
-window.CAMPING_APP_BUILD = "vermont-nfct-paddlers";
-window.CAMPING_DATA_VERSION = "v23.1.518";
-window.CAMPING_DATA_BUILD = "vermont-nfct-paddlers";
-window.CAMPING_VERSION = "v23.1.518";
+window.CAMPING_APP_VERSION = "v23.1.519";
+window.CAMPING_APP_BUILD = "vermont-community-fr273-fr83";
+window.CAMPING_DATA_VERSION = "v23.1.519";
+window.CAMPING_DATA_BUILD = "vermont-community-fr273-fr83";
+window.CAMPING_VERSION = "v23.1.519";
 window.CAMPING_BUILD = {
-  version: "v23.1.518",
-  build: "vermont-nfct-paddlers",
-  dataVersion: "v23.1.518",
-  dataBuild: "vermont-nfct-paddlers",
+  version: "v23.1.519",
+  build: "vermont-community-fr273-fr83",
+  dataVersion: "v23.1.519",
+  dataBuild: "vermont-community-fr273-fr83",
   released: "2026-12-22",
-  label: "Add 19 Vermont paddling and camping listings"
+  label: "Add two Vermont community camping corridors"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
