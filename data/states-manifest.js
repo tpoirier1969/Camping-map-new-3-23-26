@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1690,
+    "count": 1693,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -150,7 +150,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-panhandle-and-smith-ridge-gaps-v23.1.646.js",
       "data/supplements/id-conditional-horse-and-fly-in-camps-v23.1.647.js",
       "data/supplements/id-group-camp-and-campground-refinements-v23.1.648.js",
-      "data/supplements/id-yellowstone-and-tailwaters-camp-gaps-v23.1.649.js"
+      "data/supplements/id-yellowstone-and-tailwaters-camp-gaps-v23.1.649.js",
+      "data/supplements/id-wilderness-and-event-camp-gaps-v23.1.650.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
