@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.678";
-window.CAMPING_APP_BUILD = "idaho-event-and-county-camps";
-window.CAMPING_DATA_VERSION = "v23.1.678";
-window.CAMPING_DATA_BUILD = "idaho-event-and-county-camps";
-window.CAMPING_VERSION = "v23.1.678";
+window.CAMPING_APP_VERSION = "v23.1.679";
+window.CAMPING_APP_BUILD = "idaho-fall-creek-and-primitive-camps";
+window.CAMPING_DATA_VERSION = "v23.1.679";
+window.CAMPING_DATA_BUILD = "idaho-fall-creek-and-primitive-camps";
+window.CAMPING_VERSION = "v23.1.679";
 window.CAMPING_BUILD = {
-  version: "v23.1.678",
-  build: "idaho-event-and-county-camps",
-  dataVersion: "v23.1.678",
-  dataBuild: "idaho-event-and-county-camps",
+  version: "v23.1.679",
+  build: "idaho-fall-creek-and-primitive-camps",
+  dataVersion: "v23.1.679",
+  dataBuild: "idaho-fall-creek-and-primitive-camps",
   released: "2026-12-23",
-  label: "Idaho Event and county camps"
+  label: "Idaho Fall Creek and primitive camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
