@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.654";
-window.CAMPING_APP_BUILD = "idaho-seven-devils-garden-valley-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.654";
-window.CAMPING_DATA_BUILD = "idaho-seven-devils-garden-valley-gaps";
-window.CAMPING_VERSION = "v23.1.654";
+window.CAMPING_APP_VERSION = "v23.1.655";
+window.CAMPING_APP_BUILD = "idaho-remote-lake-camping-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.655";
+window.CAMPING_DATA_BUILD = "idaho-remote-lake-camping-gaps";
+window.CAMPING_VERSION = "v23.1.655";
 window.CAMPING_BUILD = {
-  version: "v23.1.654",
-  build: "idaho-seven-devils-garden-valley-gaps",
-  dataVersion: "v23.1.654",
-  dataBuild: "idaho-seven-devils-garden-valley-gaps",
+  version: "v23.1.655",
+  build: "idaho-remote-lake-camping-gaps",
+  dataVersion: "v23.1.655",
+  dataBuild: "idaho-remote-lake-camping-gaps",
   released: "2026-12-23",
-  label: "Idaho Seven Devils and Garden Valley camping gaps"
+  label: "Idaho remote public lake camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
