@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.684";
-window.CAMPING_APP_BUILD = "idaho-north-idaho-and-rv-camps";
-window.CAMPING_DATA_VERSION = "v23.1.684";
-window.CAMPING_DATA_BUILD = "idaho-north-idaho-and-rv-camps";
-window.CAMPING_VERSION = "v23.1.684";
+window.CAMPING_APP_VERSION = "v23.1.685";
+window.CAMPING_APP_BUILD = "idaho-st-joe-and-horse-travel-camps";
+window.CAMPING_DATA_VERSION = "v23.1.685";
+window.CAMPING_DATA_BUILD = "idaho-st-joe-and-horse-travel-camps";
+window.CAMPING_VERSION = "v23.1.685";
 window.CAMPING_BUILD = {
-  version: "v23.1.684",
-  build: "idaho-north-idaho-and-rv-camps",
-  dataVersion: "v23.1.684",
-  dataBuild: "idaho-north-idaho-and-rv-camps",
+  version: "v23.1.685",
+  build: "idaho-st-joe-and-horse-travel-camps",
+  dataVersion: "v23.1.685",
+  dataBuild: "idaho-st-joe-and-horse-travel-camps",
   released: "2026-12-23",
-  label: "Idaho North Idaho and RV camps"
+  label: "Idaho St Joe and horse travel camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
