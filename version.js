@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.697";
-window.CAMPING_APP_BUILD = "idaho-blaine-great-rift-crags-camps";
-window.CAMPING_DATA_VERSION = "v23.1.697";
-window.CAMPING_DATA_BUILD = "idaho-blaine-great-rift-crags-camps";
-window.CAMPING_VERSION = "v23.1.697";
+window.CAMPING_APP_VERSION = "v23.1.698";
+window.CAMPING_APP_BUILD = "idaho-ridge-crater-worswick-camps";
+window.CAMPING_DATA_VERSION = "v23.1.698";
+window.CAMPING_DATA_BUILD = "idaho-ridge-crater-worswick-camps";
+window.CAMPING_VERSION = "v23.1.698";
 window.CAMPING_BUILD = {
-  version: "v23.1.697",
-  build: "idaho-blaine-great-rift-crags-camps",
-  dataVersion: "v23.1.697",
-  dataBuild: "idaho-blaine-great-rift-crags-camps",
+  version: "v23.1.698",
+  build: "idaho-ridge-crater-worswick-camps",
+  dataVersion: "v23.1.698",
+  dataBuild: "idaho-ridge-crater-worswick-camps",
   released: "2026-12-23",
-  label: "Idaho Blaine, Great Rift and Crags camps"
+  label: "Idaho ridge, crater and Worswick camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
