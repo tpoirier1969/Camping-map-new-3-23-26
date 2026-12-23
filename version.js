@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.633";
-window.CAMPING_APP_BUILD = "idaho-resort-licensed-and-primitive-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.633";
-window.CAMPING_DATA_BUILD = "idaho-resort-licensed-and-primitive-gaps";
-window.CAMPING_VERSION = "v23.1.633";
+window.CAMPING_APP_VERSION = "v23.1.634";
+window.CAMPING_APP_BUILD = "idaho-community-and-blm-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.634";
+window.CAMPING_DATA_BUILD = "idaho-community-and-blm-gaps";
+window.CAMPING_VERSION = "v23.1.634";
 window.CAMPING_BUILD = {
-  version: "v23.1.633",
-  build: "idaho-resort-licensed-and-primitive-gaps",
-  dataVersion: "v23.1.633",
-  dataBuild: "idaho-resort-licensed-and-primitive-gaps",
+  version: "v23.1.634",
+  build: "idaho-community-and-blm-gaps",
+  dataVersion: "v23.1.634",
+  dataBuild: "idaho-community-and-blm-gaps",
   released: "2026-12-23",
-  label: "Idaho group, licensed and primitive camping gaps"
+  label: "Idaho community and public-land camping area gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
