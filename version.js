@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.670";
-window.CAMPING_APP_BUILD = "idaho-sawtooth-private-monument-camps";
-window.CAMPING_DATA_VERSION = "v23.1.670";
-window.CAMPING_DATA_BUILD = "idaho-sawtooth-private-monument-camps";
-window.CAMPING_VERSION = "v23.1.670";
+window.CAMPING_APP_VERSION = "v23.1.671";
+window.CAMPING_APP_BUILD = "idaho-field-inventory-ridge-and-kelly-camps";
+window.CAMPING_DATA_VERSION = "v23.1.671";
+window.CAMPING_DATA_BUILD = "idaho-field-inventory-ridge-and-kelly-camps";
+window.CAMPING_VERSION = "v23.1.671";
 window.CAMPING_BUILD = {
-  version: "v23.1.670",
-  build: "idaho-sawtooth-private-monument-camps",
-  dataVersion: "v23.1.670",
-  dataBuild: "idaho-sawtooth-private-monument-camps",
+  version: "v23.1.671",
+  build: "idaho-field-inventory-ridge-and-kelly-camps",
+  dataVersion: "v23.1.671",
+  dataBuild: "idaho-field-inventory-ridge-and-kelly-camps",
   released: "2026-12-23",
-  label: "Idaho Sawtooth, private and monument camps"
+  label: "Idaho Field inventory, ridge and Kelly Creek camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
