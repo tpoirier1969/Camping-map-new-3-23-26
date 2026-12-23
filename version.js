@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.603";
-window.CAMPING_APP_BUILD = "idaho-usfs-first-pass";
-window.CAMPING_DATA_VERSION = "v23.1.603";
-window.CAMPING_DATA_BUILD = "idaho-usfs-first-pass";
-window.CAMPING_VERSION = "v23.1.603";
+window.CAMPING_APP_VERSION = "v23.1.604";
+window.CAMPING_APP_BUILD = "idaho-idfg-state-and-water-camps";
+window.CAMPING_DATA_VERSION = "v23.1.604";
+window.CAMPING_DATA_BUILD = "idaho-idfg-state-and-water-camps";
+window.CAMPING_VERSION = "v23.1.604";
 window.CAMPING_BUILD = {
-  version: "v23.1.603",
-  build: "idaho-usfs-first-pass",
-  dataVersion: "v23.1.603",
-  dataBuild: "idaho-usfs-first-pass",
+  version: "v23.1.604",
+  build: "idaho-idfg-state-and-water-camps",
+  dataVersion: "v23.1.604",
+  dataBuild: "idaho-idfg-state-and-water-camps",
   released: "2026-12-23",
-  label: "Idaho Forest Service initial camping inventory"
+  label: "Idaho Fish and Game, state, and water recreation camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
