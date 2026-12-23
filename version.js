@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.691";
-window.CAMPING_APP_BUILD = "idaho-priest-lake-primitive-camps";
-window.CAMPING_DATA_VERSION = "v23.1.691";
-window.CAMPING_DATA_BUILD = "idaho-priest-lake-primitive-camps";
-window.CAMPING_VERSION = "v23.1.691";
+window.CAMPING_APP_VERSION = "v23.1.692";
+window.CAMPING_APP_BUILD = "idaho-loon-creek-and-franklin-camps";
+window.CAMPING_DATA_VERSION = "v23.1.692";
+window.CAMPING_DATA_BUILD = "idaho-loon-creek-and-franklin-camps";
+window.CAMPING_VERSION = "v23.1.692";
 window.CAMPING_BUILD = {
-  version: "v23.1.691",
-  build: "idaho-priest-lake-primitive-camps",
-  dataVersion: "v23.1.691",
-  dataBuild: "idaho-priest-lake-primitive-camps",
+  version: "v23.1.692",
+  build: "idaho-loon-creek-and-franklin-camps",
+  dataVersion: "v23.1.692",
+  dataBuild: "idaho-loon-creek-and-franklin-camps",
   released: "2026-12-23",
-  label: "Idaho Priest Lake primitive camps"
+  label: "Idaho Loon Creek and Franklin camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
