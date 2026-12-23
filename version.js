@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.606";
-window.CAMPING_APP_BUILD = "idaho-county-dispersed-and-rest";
-window.CAMPING_DATA_VERSION = "v23.1.606";
-window.CAMPING_DATA_BUILD = "idaho-county-dispersed-and-rest";
-window.CAMPING_VERSION = "v23.1.606";
+window.CAMPING_APP_VERSION = "v23.1.607";
+window.CAMPING_APP_BUILD = "idaho-wilderness-municipal-camping";
+window.CAMPING_DATA_VERSION = "v23.1.607";
+window.CAMPING_DATA_BUILD = "idaho-wilderness-municipal-camping";
+window.CAMPING_VERSION = "v23.1.607";
 window.CAMPING_BUILD = {
-  version: "v23.1.606",
-  build: "idaho-county-dispersed-and-rest",
-  dataVersion: "v23.1.606",
-  dataBuild: "idaho-county-dispersed-and-rest",
+  version: "v23.1.607",
+  build: "idaho-wilderness-municipal-camping",
+  dataVersion: "v23.1.607",
+  dataBuild: "idaho-wilderness-municipal-camping",
   released: "2026-12-23",
-  label: "Idaho rural campgrounds, dispersed areas, and travel rest"
+  label: "Idaho wilderness and municipal camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
