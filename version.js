@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.660";
-window.CAMPING_APP_BUILD = "idaho-panhandle-primitive-trail-camps";
-window.CAMPING_DATA_VERSION = "v23.1.660";
-window.CAMPING_DATA_BUILD = "idaho-panhandle-primitive-trail-camps";
-window.CAMPING_VERSION = "v23.1.660";
+window.CAMPING_APP_VERSION = "v23.1.661";
+window.CAMPING_APP_BUILD = "idaho-selway-seven-devils-backpack-camps";
+window.CAMPING_DATA_VERSION = "v23.1.661";
+window.CAMPING_DATA_BUILD = "idaho-selway-seven-devils-backpack-camps";
+window.CAMPING_VERSION = "v23.1.661";
 window.CAMPING_BUILD = {
-  version: "v23.1.660",
-  build: "idaho-panhandle-primitive-trail-camps",
-  dataVersion: "v23.1.660",
-  dataBuild: "idaho-panhandle-primitive-trail-camps",
+  version: "v23.1.661",
+  build: "idaho-selway-seven-devils-backpack-camps",
+  dataVersion: "v23.1.661",
+  dataBuild: "idaho-selway-seven-devils-backpack-camps",
   released: "2026-12-23",
-  label: "Idaho Panhandle primitive trail camps"
+  label: "Idaho Selway and Seven Devils backpack camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
