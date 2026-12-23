@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.661";
-window.CAMPING_APP_BUILD = "idaho-selway-seven-devils-backpack-camps";
-window.CAMPING_DATA_VERSION = "v23.1.661";
-window.CAMPING_DATA_BUILD = "idaho-selway-seven-devils-backpack-camps";
-window.CAMPING_VERSION = "v23.1.661";
+window.CAMPING_APP_VERSION = "v23.1.662";
+window.CAMPING_APP_BUILD = "idaho-snow-creek-and-operator-camps";
+window.CAMPING_DATA_VERSION = "v23.1.662";
+window.CAMPING_DATA_BUILD = "idaho-snow-creek-and-operator-camps";
+window.CAMPING_VERSION = "v23.1.662";
 window.CAMPING_BUILD = {
-  version: "v23.1.661",
-  build: "idaho-selway-seven-devils-backpack-camps",
-  dataVersion: "v23.1.661",
-  dataBuild: "idaho-selway-seven-devils-backpack-camps",
+  version: "v23.1.662",
+  build: "idaho-snow-creek-and-operator-camps",
+  dataVersion: "v23.1.662",
+  dataBuild: "idaho-snow-creek-and-operator-camps",
   released: "2026-12-23",
-  label: "Idaho Selway and Seven Devils backpack camps"
+  label: "Idaho Snow Creek and operator camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
