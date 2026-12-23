@@ -1,0 +1,107 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.599",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "owner": "Aloha Foundation",
+    "cost": "Paid",
+    "subtype": "reservation-only platform tent group/family camp",
+    "locationPrecision": "Census geocoded published public venue address, not individual tent location or route.",
+    "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/geographies/address?form",
+    "userFacingCaution": "Reservation/program only. Not ordinary transient camping or boondocking; follow operator directions.",
+    "access": "Register or arrange group event with Aloha Foundation before visiting; no drop-in access.",
+    "id": "vt-ohana-family-camp-post-mills-platform-tents",
+    "name": "Ohana Family Camp — Platform Tent Camping",
+    "lat": 43.8911,
+    "lng": -72.2084,
+    "website": "https://alohafoundation.org/ohana-family-camp/",
+    "sourceUrl": "https://alohafoundation.org/ohana-family-camp/",
+    "officialRulesUrl": "https://alohafoundation.org/ohana-family-camp/",
+    "description": "2027 family camp registration open, furnished platform tents for up to four at Lake Fairlee/Post Mills campus, meals and program included. Venue 341 Quinibeck Rd. Also group bookings. Not nightly camping.",
+    "costDisplay": "Check session prices; published platform tent family camp package includes other services.",
+    "legalityStatus": "Operator explicitly offers platform tent accommodation for booked guests; confirm current event or session availability.",
+    "sources": [
+      "https://alohafoundation.org/ohana-family-camp/",
+      "https://alohafoundation.org/ohana-registration-handbook/",
+      "https://alohafoundation.org/wp-content/uploads/2025/04/Ohana-Packing-List.pdf",
+      "https://alohafoundation.org/weddings-events/meetings-conferences/",
+      "https://geocoding.geo.census.gov/geocoder/geographies/address?form"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.599",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "owner": "Aloha Foundation",
+    "cost": "Paid",
+    "subtype": "reservation-only platform tent group/family camp",
+    "locationPrecision": "Census geocoded published public venue address, not individual tent location or route.",
+    "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/geographies/address?form",
+    "userFacingCaution": "Reservation/program only. Not ordinary transient camping or boondocking; follow operator directions.",
+    "access": "Register or arrange group event with Aloha Foundation before visiting; no drop-in access.",
+    "id": "vt-aloha-campus-august-family-camp",
+    "name": "Aloha Campus — August Family Camp Platform Tents",
+    "lat": 43.9279,
+    "lng": -72.1558,
+    "website": "https://alohafoundation.org/hulbert-family-camp/",
+    "sourceUrl": "https://alohafoundation.org/hulbert-family-camp/",
+    "officialRulesUrl": "https://alohafoundation.org/hulbert-family-camp/",
+    "description": "Family camp Aug 15–21, 2027, registration opens January; platform tents with cots and shared bathhouse, no pets. Aloha campus at 2039 Lake Morey Rd, separate from other campuses.",
+    "costDisplay": "Check program fees, not ordinary campsite rate.",
+    "legalityStatus": "Operator explicitly offers platform tent accommodation for booked guests; confirm current event or session availability.",
+    "sources": [
+      "https://alohafoundation.org/hulbert-family-camp/",
+      "https://geocoding.geo.census.gov/geocoder/geographies/address?form"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.599",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "owner": "Aloha Foundation",
+    "cost": "Paid",
+    "subtype": "reservation-only platform tent group/family camp",
+    "locationPrecision": "Census geocoded published public venue address, not individual tent location or route.",
+    "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/geographies/address?form",
+    "userFacingCaution": "Reservation/program only. Not ordinary transient camping or boondocking; follow operator directions.",
+    "access": "Register or arrange group event with Aloha Foundation before visiting; no drop-in access.",
+    "id": "vt-hulbert-lanakila-event-platform-tents",
+    "name": "Hulbert Outdoor Center / Lanakila — Event Platform Tents",
+    "lat": 43.9352,
+    "lng": -72.1432,
+    "website": "https://alohafoundation.org/weddings-events/wedding-camp/",
+    "sourceUrl": "https://alohafoundation.org/weddings-events/wedding-camp/",
+    "officialRulesUrl": "https://alohafoundation.org/weddings-events/wedding-camp/",
+    "description": "Group venue at 2899 Lake Morey Rd offers canvas platform tents in warm weather for booked functions. 2026 events documented, event-booking program active. Not shared with Aloha family camp.",
+    "costDisplay": "Contact event program for fees and booking.",
+    "legalityStatus": "Operator explicitly offers platform tent accommodation for booked guests; confirm current event or session availability.",
+    "sources": [
+      "https://alohafoundation.org/weddings-events/wedding-camp/",
+      "https://alohafoundation.org/charlotte-best-and-eli-coniglio/",
+      "https://geocoding.geo.census.gov/geocoder/geographies/address?form"
+    ]
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();

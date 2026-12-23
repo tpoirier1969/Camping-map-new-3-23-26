@@ -630,7 +630,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "VT",
     "name": "Vermont",
     "file": "data/states/VT.js",
-    "count": 769,
+    "count": 772,
     "files": [
       "data/states/VT.js",
       "data/supplements/vt-public-camping-v23.1.513.js",
@@ -718,7 +718,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/vt-eight-bookable-camps-v23.1.595.js",
       "data/supplements/vt-four-rustic-and-area-camps-v23.1.596.js",
       "data/supplements/vt-three-group-event-camps-v23.1.597.js",
-      "data/supplements/vt-three-camps-and-duplicate-v23.1.598.js"
+      "data/supplements/vt-three-camps-and-duplicate-v23.1.598.js",
+      "data/supplements/vt-three-aloha-platform-tent-camps-v23.1.599.js"
     ],
     "notes": [
       "v23.1.512: initial statewide public camping batch. Official ANR park and remote-site GIS, FPR primitive areas, USFS dispersed corridors, conditional WMA camping. No routing to campsite references.",

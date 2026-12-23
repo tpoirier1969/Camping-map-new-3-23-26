@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.598";
-window.CAMPING_APP_BUILD = "vermont-three-camps-and-duplicate";
-window.CAMPING_DATA_VERSION = "v23.1.598";
-window.CAMPING_DATA_BUILD = "vermont-three-camps-and-duplicate";
-window.CAMPING_VERSION = "v23.1.598";
+window.CAMPING_APP_VERSION = "v23.1.599";
+window.CAMPING_APP_BUILD = "vermont-three-aloha-platform-tent-camps";
+window.CAMPING_DATA_VERSION = "v23.1.599";
+window.CAMPING_DATA_BUILD = "vermont-three-aloha-platform-tent-camps";
+window.CAMPING_VERSION = "v23.1.599";
 window.CAMPING_BUILD = {
-  version: "v23.1.598",
-  build: "vermont-three-camps-and-duplicate",
-  dataVersion: "v23.1.598",
-  dataBuild: "vermont-three-camps-and-duplicate",
+  version: "v23.1.599",
+  build: "vermont-three-aloha-platform-tent-camps",
+  dataVersion: "v23.1.599",
+  dataBuild: "vermont-three-aloha-platform-tent-camps",
   released: "2026-12-23",
-  label: "Vermont primitive and group camping"
+  label: "Vermont platform tent camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
