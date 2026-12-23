@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.704";
-window.CAMPING_APP_BUILD = "idaho-dworshak-and-sawtooth-camps";
-window.CAMPING_DATA_VERSION = "v23.1.704";
-window.CAMPING_DATA_BUILD = "idaho-dworshak-and-sawtooth-camps";
-window.CAMPING_VERSION = "v23.1.704";
+window.CAMPING_APP_VERSION = "v23.1.705";
+window.CAMPING_APP_BUILD = "idaho-verified-private-rustic-camps";
+window.CAMPING_DATA_VERSION = "v23.1.705";
+window.CAMPING_DATA_BUILD = "idaho-verified-private-rustic-camps";
+window.CAMPING_VERSION = "v23.1.705";
 window.CAMPING_BUILD = {
-  version: "v23.1.704",
-  build: "idaho-dworshak-and-sawtooth-camps",
-  dataVersion: "v23.1.704",
-  dataBuild: "idaho-dworshak-and-sawtooth-camps",
+  version: "v23.1.705",
+  build: "idaho-verified-private-rustic-camps",
+  dataVersion: "v23.1.705",
+  dataBuild: "idaho-verified-private-rustic-camps",
   released: "2026-12-23",
-  label: "Idaho Dworshak and Sawtooth camps"
+  label: "Idaho verified private rustic camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
