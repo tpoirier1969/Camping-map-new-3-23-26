@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.653";
-window.CAMPING_APP_BUILD = "idaho-hells-canyon-sawtooth-wilderness-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.653";
-window.CAMPING_DATA_BUILD = "idaho-hells-canyon-sawtooth-wilderness-gaps";
-window.CAMPING_VERSION = "v23.1.653";
+window.CAMPING_APP_VERSION = "v23.1.654";
+window.CAMPING_APP_BUILD = "idaho-seven-devils-garden-valley-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.654";
+window.CAMPING_DATA_BUILD = "idaho-seven-devils-garden-valley-gaps";
+window.CAMPING_VERSION = "v23.1.654";
 window.CAMPING_BUILD = {
-  version: "v23.1.653",
-  build: "idaho-hells-canyon-sawtooth-wilderness-gaps",
-  dataVersion: "v23.1.653",
-  dataBuild: "idaho-hells-canyon-sawtooth-wilderness-gaps",
+  version: "v23.1.654",
+  build: "idaho-seven-devils-garden-valley-gaps",
+  dataVersion: "v23.1.654",
+  dataBuild: "idaho-seven-devils-garden-valley-gaps",
   released: "2026-12-23",
-  label: "Idaho Hells Canyon and Sawtooth wilderness camping gaps"
+  label: "Idaho Seven Devils and Garden Valley camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
