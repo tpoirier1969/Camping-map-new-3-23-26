@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.637";
-window.CAMPING_APP_BUILD = "idaho-clearwater-and-wilderness-camp-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.637";
-window.CAMPING_DATA_BUILD = "idaho-clearwater-and-wilderness-camp-gaps";
-window.CAMPING_VERSION = "v23.1.637";
+window.CAMPING_APP_VERSION = "v23.1.638";
+window.CAMPING_APP_BUILD = "idaho-infra-and-mccall-backcountry-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.638";
+window.CAMPING_DATA_BUILD = "idaho-infra-and-mccall-backcountry-gaps";
+window.CAMPING_VERSION = "v23.1.638";
 window.CAMPING_BUILD = {
-  version: "v23.1.637",
-  build: "idaho-clearwater-and-wilderness-camp-gaps",
-  dataVersion: "v23.1.637",
-  dataBuild: "idaho-clearwater-and-wilderness-camp-gaps",
+  version: "v23.1.638",
+  build: "idaho-infra-and-mccall-backcountry-gaps",
+  dataVersion: "v23.1.638",
+  dataBuild: "idaho-infra-and-mccall-backcountry-gaps",
   released: "2026-12-23",
-  label: "Idaho Clearwater and wilderness camping gaps"
+  label: "Idaho named public camping and McCall backcountry gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
