@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.698";
-window.CAMPING_APP_BUILD = "idaho-ridge-crater-worswick-camps";
-window.CAMPING_DATA_VERSION = "v23.1.698";
-window.CAMPING_DATA_BUILD = "idaho-ridge-crater-worswick-camps";
-window.CAMPING_VERSION = "v23.1.698";
+window.CAMPING_APP_VERSION = "v23.1.699";
+window.CAMPING_APP_BUILD = "idaho-salmon-and-shoshone-formal-camps";
+window.CAMPING_DATA_VERSION = "v23.1.699";
+window.CAMPING_DATA_BUILD = "idaho-salmon-and-shoshone-formal-camps";
+window.CAMPING_VERSION = "v23.1.699";
 window.CAMPING_BUILD = {
-  version: "v23.1.698",
-  build: "idaho-ridge-crater-worswick-camps",
-  dataVersion: "v23.1.698",
-  dataBuild: "idaho-ridge-crater-worswick-camps",
+  version: "v23.1.699",
+  build: "idaho-salmon-and-shoshone-formal-camps",
+  dataVersion: "v23.1.699",
+  dataBuild: "idaho-salmon-and-shoshone-formal-camps",
   released: "2026-12-23",
-  label: "Idaho ridge, crater and Worswick camps"
+  label: "Idaho Salmon and Shoshone formal camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

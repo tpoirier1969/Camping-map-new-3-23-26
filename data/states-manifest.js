@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2007,
+    "count": 2012,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -199,7 +199,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-seven-forest-camping-areas-v23.1.695.js",
       "data/supplements/id-jackson-clearwater-dog-creek-v23.1.696.js",
       "data/supplements/id-blaine-great-rift-crags-camps-v23.1.697.js",
-      "data/supplements/id-ridge-crater-worswick-camps-v23.1.698.js"
+      "data/supplements/id-ridge-crater-worswick-camps-v23.1.698.js",
+      "data/supplements/id-salmon-and-shoshone-formal-camps-v23.1.699.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
