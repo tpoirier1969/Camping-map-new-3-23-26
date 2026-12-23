@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.636";
-window.CAMPING_APP_BUILD = "idaho-dunes-operator-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.636";
-window.CAMPING_DATA_BUILD = "idaho-dunes-operator-gaps";
-window.CAMPING_VERSION = "v23.1.636";
+window.CAMPING_APP_VERSION = "v23.1.637";
+window.CAMPING_APP_BUILD = "idaho-clearwater-and-wilderness-camp-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.637";
+window.CAMPING_DATA_BUILD = "idaho-clearwater-and-wilderness-camp-gaps";
+window.CAMPING_VERSION = "v23.1.637";
 window.CAMPING_BUILD = {
-  version: "v23.1.636",
-  build: "idaho-dunes-operator-gaps",
-  dataVersion: "v23.1.636",
-  dataBuild: "idaho-dunes-operator-gaps",
+  version: "v23.1.637",
+  build: "idaho-clearwater-and-wilderness-camp-gaps",
+  dataVersion: "v23.1.637",
+  dataBuild: "idaho-clearwater-and-wilderness-camp-gaps",
   released: "2026-12-23",
-  label: "Idaho dunes and operator campground gaps"
+  label: "Idaho Clearwater and wilderness camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
