@@ -97,6 +97,18 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.96: Integrates remaining lead rescue worker returns and correction-risk cleanup for IA; uses worker-return source trails, no fake coordinate upgrade."
     ]
   },
+  "ID": {
+    "code": "ID",
+    "name": "Idaho",
+    "file": "data/states/ID.js",
+    "count": 126,
+    "files": [
+      "data/states/ID.js"
+    ],
+    "notes": [
+      "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks."
+    ]
+  },
   "IL": {
     "code": "IL",
     "name": "Illinois",

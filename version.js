@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.601";
-window.CAMPING_APP_BUILD = "vermont-campground-deduplication";
-window.CAMPING_DATA_VERSION = "v23.1.601";
-window.CAMPING_DATA_BUILD = "vermont-campground-deduplication";
-window.CAMPING_VERSION = "v23.1.601";
+window.CAMPING_APP_VERSION = "v23.1.602";
+window.CAMPING_APP_BUILD = "idaho-blm-state-park-first-pass";
+window.CAMPING_DATA_VERSION = "v23.1.602";
+window.CAMPING_DATA_BUILD = "idaho-blm-state-park-first-pass";
+window.CAMPING_VERSION = "v23.1.602";
 window.CAMPING_BUILD = {
-  version: "v23.1.601",
-  build: "vermont-campground-deduplication",
-  dataVersion: "v23.1.601",
-  dataBuild: "vermont-campground-deduplication",
+  version: "v23.1.602",
+  build: "idaho-blm-state-park-first-pass",
+  dataVersion: "v23.1.602",
+  dataBuild: "idaho-blm-state-park-first-pass",
   released: "2026-12-23",
-  label: "Vermont campground duplicate correction"
+  label: "Idaho initial BLM and state park campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
