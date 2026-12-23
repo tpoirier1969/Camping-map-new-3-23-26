@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.635";
-window.CAMPING_APP_BUILD = "idaho-targhee-area-camp-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.635";
-window.CAMPING_DATA_BUILD = "idaho-targhee-area-camp-gaps";
-window.CAMPING_VERSION = "v23.1.635";
+window.CAMPING_APP_VERSION = "v23.1.636";
+window.CAMPING_APP_BUILD = "idaho-dunes-operator-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.636";
+window.CAMPING_DATA_BUILD = "idaho-dunes-operator-gaps";
+window.CAMPING_VERSION = "v23.1.636";
 window.CAMPING_BUILD = {
-  version: "v23.1.635",
-  build: "idaho-targhee-area-camp-gaps",
-  dataVersion: "v23.1.635",
-  dataBuild: "idaho-targhee-area-camp-gaps",
+  version: "v23.1.636",
+  build: "idaho-dunes-operator-gaps",
+  dataVersion: "v23.1.636",
+  dataBuild: "idaho-dunes-operator-gaps",
   released: "2026-12-23",
-  label: "Idaho Targhee public camping area gaps"
+  label: "Idaho dunes and operator campground gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
