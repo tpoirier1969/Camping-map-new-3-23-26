@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.621";
-window.CAMPING_APP_BUILD = "idaho-free-primitive-and-rustic-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.621";
-window.CAMPING_DATA_BUILD = "idaho-free-primitive-and-rustic-gaps";
-window.CAMPING_VERSION = "v23.1.621";
+window.CAMPING_APP_VERSION = "v23.1.622";
+window.CAMPING_APP_BUILD = "idaho-blm-aviation-and-campground-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.622";
+window.CAMPING_DATA_BUILD = "idaho-blm-aviation-and-campground-gaps";
+window.CAMPING_VERSION = "v23.1.622";
 window.CAMPING_BUILD = {
-  version: "v23.1.621",
-  build: "idaho-free-primitive-and-rustic-gaps",
-  dataVersion: "v23.1.621",
-  dataBuild: "idaho-free-primitive-and-rustic-gaps",
+  version: "v23.1.622",
+  build: "idaho-blm-aviation-and-campground-gaps",
+  dataVersion: "v23.1.622",
+  dataBuild: "idaho-blm-aviation-and-campground-gaps",
   released: "2026-12-23",
-  label: "Idaho free primitive, wilderness and rustic camping gaps"
+  label: "Idaho BLM, aviation, and campground gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
