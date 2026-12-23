@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.705";
-window.CAMPING_APP_BUILD = "idaho-verified-private-rustic-camps";
-window.CAMPING_DATA_VERSION = "v23.1.705";
-window.CAMPING_DATA_BUILD = "idaho-verified-private-rustic-camps";
-window.CAMPING_VERSION = "v23.1.705";
+window.CAMPING_APP_VERSION = "v23.1.706";
+window.CAMPING_APP_BUILD = "idaho-jarbidge-snowshoe-pole-camps";
+window.CAMPING_DATA_VERSION = "v23.1.706";
+window.CAMPING_DATA_BUILD = "idaho-jarbidge-snowshoe-pole-camps";
+window.CAMPING_VERSION = "v23.1.706";
 window.CAMPING_BUILD = {
-  version: "v23.1.705",
-  build: "idaho-verified-private-rustic-camps",
-  dataVersion: "v23.1.705",
-  dataBuild: "idaho-verified-private-rustic-camps",
+  version: "v23.1.706",
+  build: "idaho-jarbidge-snowshoe-pole-camps",
+  dataVersion: "v23.1.706",
+  dataBuild: "idaho-jarbidge-snowshoe-pole-camps",
   released: "2026-12-23",
-  label: "Idaho verified private rustic camps"
+  label: "Idaho Jarbidge, Snowshoe and Pole camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
