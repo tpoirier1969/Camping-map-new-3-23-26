@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.677";
-window.CAMPING_APP_BUILD = "idaho-primitive-lakes-and-trailheads";
-window.CAMPING_DATA_VERSION = "v23.1.677";
-window.CAMPING_DATA_BUILD = "idaho-primitive-lakes-and-trailheads";
-window.CAMPING_VERSION = "v23.1.677";
+window.CAMPING_APP_VERSION = "v23.1.678";
+window.CAMPING_APP_BUILD = "idaho-event-and-county-camps";
+window.CAMPING_DATA_VERSION = "v23.1.678";
+window.CAMPING_DATA_BUILD = "idaho-event-and-county-camps";
+window.CAMPING_VERSION = "v23.1.678";
 window.CAMPING_BUILD = {
-  version: "v23.1.677",
-  build: "idaho-primitive-lakes-and-trailheads",
-  dataVersion: "v23.1.677",
-  dataBuild: "idaho-primitive-lakes-and-trailheads",
+  version: "v23.1.678",
+  build: "idaho-event-and-county-camps",
+  dataVersion: "v23.1.678",
+  dataBuild: "idaho-event-and-county-camps",
   released: "2026-12-23",
-  label: "Idaho Primitive lakes and trailheads"
+  label: "Idaho Event and county camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
