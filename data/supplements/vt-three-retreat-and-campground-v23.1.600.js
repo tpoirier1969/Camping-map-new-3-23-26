@@ -1,0 +1,105 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.600",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "id": "vt-in-situ-polyculture-westminster-retreat-tenting",
+    "name": "In Situ Polyculture Commons — Hartley Hill Retreat Tenting",
+    "lat": 43.07,
+    "lng": -72.46,
+    "owner": "In Situ Polyculture Commons",
+    "subtype": "application/reservation-only retreat camping",
+    "cost": "Paid",
+    "costDisplay": "Sliding-scale retreat/residency fees; verify current booking.",
+    "description": "Operator offers wooded/meadow tent camping for self-directed artist/writer residencies and group retreats May–October; separate September 4–6 2027 class includes onsite camping. No ordinary drop-in.",
+    "access": "Apply or reserve with operator; exact directions upon approval.",
+    "legalityStatus": "Public program and retreat facility expressly advertise tent camping.",
+    "userFacingCaution": "General municipality reference only; no ordinary camping or navigation to private land.",
+    "locationPrecision": "Approximate Westminster locality.",
+    "website": "https://insitupolyculture.org/programs/",
+    "sourceUrl": "https://insitupolyculture.org/facilities/",
+    "officialRulesUrl": "https://insitupolyculture.org/programs/",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/",
+    "sources": [
+      "https://insitupolyculture.org/programs/",
+      "https://insitupolyculture.org/facilities/",
+      "https://www.theresaemmerich.com/event-details/deer-skin-tanning-vermont"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.600",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "id": "vt-sable-project-stockbridge-tent-platforms",
+    "name": "The Sable Project — Artist Residency Tent Platforms",
+    "lat": 43.78,
+    "lng": -72.78,
+    "owner": "The Sable Project",
+    "subtype": "seasonal application-only residency tent camping",
+    "cost": "Paid",
+    "costDisplay": "Check residency fees, scholarships and next application cycle.",
+    "description": "Off-grid woodland resident artist program expressly requires residents to sleep on tent platforms using their own camping equipment. 2026 application cycle closed; confirm next cycle. Not general camping.",
+    "access": "Apply for eligible artist residency; confirmed residents only.",
+    "legalityStatus": "Standing seasonal operator program includes actual platforms; 2027 dates not yet announced.",
+    "userFacingCaution": "No drop-in; approximate municipality, not property or driveway. Confirm active enrollment and dates.",
+    "locationPrecision": "Approximate Stockbridge locality.",
+    "website": "https://www.thesableproject.org/apply-summer",
+    "sourceUrl": "https://www.thesableproject.org/accessibility",
+    "officialRulesUrl": "https://www.thesableproject.org/apply-summer",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/",
+    "sources": [
+      "https://www.thesableproject.org/accessibility",
+      "https://www.thesableproject.org/apply-summer",
+      "https://www.thesableproject.org/the-sable-land"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.600",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "id": "vt-hazens-notch-campground-lowell",
+    "name": "Hazens Notch Campground — Lowell",
+    "lat": 44.825806,
+    "lng": -72.483317,
+    "owner": "Hazens Notch Campground",
+    "subtype": "traditional private tent and RV campground",
+    "cost": "Paid",
+    "costDisplay": "Operator advertises $50 daily, $2100 seasonal; confirm current fees, site and availability.",
+    "description": "Family campground at 185 Green Hill Road, Lowell, offering tent and RV campsites and hookups. Distinct from the remote Hazen’s Notch hiking shelter.",
+    "access": "Reserve or confirm availability with the campground directly; follow public operator directions to address.",
+    "legalityStatus": "Current operator advertises active camping, corroborated by independent listing.",
+    "userFacingCaution": "Mapped public campground reference, not specific pad. Confirm route, dates and vehicle suitability.",
+    "locationPrecision": "Independent campground reference, exact individual pad not verified.",
+    "website": "https://hazens-notch-campground.com/wp/",
+    "sourceUrl": "https://hazens-notch-campground.com/wp/",
+    "officialRulesUrl": "https://hazens-notch-campground.com/wp/",
+    "coordinateSourceUrl": "https://maps.campendium.com/us/lowell-vt/camping-rv/hazens-notch-campground",
+    "sources": [
+      "https://hazens-notch-campground.com/wp/",
+      "https://maps.campendium.com/us/lowell-vt/camping-rv/hazens-notch-campground"
+    ]
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();
