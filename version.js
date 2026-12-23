@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.659";
-window.CAMPING_APP_BUILD = "idaho-wilderness-and-booked-camp-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.659";
-window.CAMPING_DATA_BUILD = "idaho-wilderness-and-booked-camp-gaps";
-window.CAMPING_VERSION = "v23.1.659";
+window.CAMPING_APP_VERSION = "v23.1.660";
+window.CAMPING_APP_BUILD = "idaho-panhandle-primitive-trail-camps";
+window.CAMPING_DATA_VERSION = "v23.1.660";
+window.CAMPING_DATA_BUILD = "idaho-panhandle-primitive-trail-camps";
+window.CAMPING_VERSION = "v23.1.660";
 window.CAMPING_BUILD = {
-  version: "v23.1.659",
-  build: "idaho-wilderness-and-booked-camp-gaps",
-  dataVersion: "v23.1.659",
-  dataBuild: "idaho-wilderness-and-booked-camp-gaps",
+  version: "v23.1.660",
+  build: "idaho-panhandle-primitive-trail-camps",
+  dataVersion: "v23.1.660",
+  dataBuild: "idaho-panhandle-primitive-trail-camps",
   released: "2026-12-23",
-  label: "Idaho wilderness and booked camp gaps"
+  label: "Idaho Panhandle primitive trail camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

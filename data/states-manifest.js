@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1768,
+    "count": 1774,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -160,7 +160,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-rapid-river-and-selkirk-camping-gaps-v23.1.656.js",
       "data/supplements/id-snake-and-salmon-river-camping-gaps-v23.1.657.js",
       "data/supplements/id-dubois-and-tenmile-camping-gaps-v23.1.658.js",
-      "data/supplements/id-wilderness-and-booked-camp-gaps-v23.1.659.js"
+      "data/supplements/id-wilderness-and-booked-camp-gaps-v23.1.659.js",
+      "data/supplements/id-panhandle-primitive-trail-camps-v23.1.660.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
