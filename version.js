@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.676";
-window.CAMPING_APP_BUILD = "idaho-equestrian-and-victor-camps";
-window.CAMPING_DATA_VERSION = "v23.1.676";
-window.CAMPING_DATA_BUILD = "idaho-equestrian-and-victor-camps";
-window.CAMPING_VERSION = "v23.1.676";
+window.CAMPING_APP_VERSION = "v23.1.677";
+window.CAMPING_APP_BUILD = "idaho-primitive-lakes-and-trailheads";
+window.CAMPING_DATA_VERSION = "v23.1.677";
+window.CAMPING_DATA_BUILD = "idaho-primitive-lakes-and-trailheads";
+window.CAMPING_VERSION = "v23.1.677";
 window.CAMPING_BUILD = {
-  version: "v23.1.676",
-  build: "idaho-equestrian-and-victor-camps",
-  dataVersion: "v23.1.676",
-  dataBuild: "idaho-equestrian-and-victor-camps",
+  version: "v23.1.677",
+  build: "idaho-primitive-lakes-and-trailheads",
+  dataVersion: "v23.1.677",
+  dataBuild: "idaho-primitive-lakes-and-trailheads",
   released: "2026-12-23",
-  label: "Idaho Equestrian and Victor camps"
+  label: "Idaho Primitive lakes and trailheads"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
