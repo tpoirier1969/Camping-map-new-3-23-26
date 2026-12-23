@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.687";
-window.CAMPING_APP_BUILD = "idaho-seven-devils-and-private-camps";
-window.CAMPING_DATA_VERSION = "v23.1.687";
-window.CAMPING_DATA_BUILD = "idaho-seven-devils-and-private-camps";
-window.CAMPING_VERSION = "v23.1.687";
+window.CAMPING_APP_VERSION = "v23.1.688";
+window.CAMPING_APP_BUILD = "idaho-accessyes-and-blue-lake-camps";
+window.CAMPING_DATA_VERSION = "v23.1.688";
+window.CAMPING_DATA_BUILD = "idaho-accessyes-and-blue-lake-camps";
+window.CAMPING_VERSION = "v23.1.688";
 window.CAMPING_BUILD = {
-  version: "v23.1.687",
-  build: "idaho-seven-devils-and-private-camps",
-  dataVersion: "v23.1.687",
-  dataBuild: "idaho-seven-devils-and-private-camps",
+  version: "v23.1.688",
+  build: "idaho-accessyes-and-blue-lake-camps",
+  dataVersion: "v23.1.688",
+  dataBuild: "idaho-accessyes-and-blue-lake-camps",
   released: "2026-12-23",
-  label: "Idaho Seven Devils and private camps"
+  label: "Idaho AccessYes and Blue Lake camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
