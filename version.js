@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.607";
-window.CAMPING_APP_BUILD = "idaho-wilderness-municipal-camping";
-window.CAMPING_DATA_VERSION = "v23.1.607";
-window.CAMPING_DATA_BUILD = "idaho-wilderness-municipal-camping";
-window.CAMPING_VERSION = "v23.1.607";
+window.CAMPING_APP_VERSION = "v23.1.608";
+window.CAMPING_APP_BUILD = "idaho-private-and-park-units";
+window.CAMPING_DATA_VERSION = "v23.1.608";
+window.CAMPING_DATA_BUILD = "idaho-private-and-park-units";
+window.CAMPING_VERSION = "v23.1.608";
 window.CAMPING_BUILD = {
-  version: "v23.1.607",
-  build: "idaho-wilderness-municipal-camping",
-  dataVersion: "v23.1.607",
-  dataBuild: "idaho-wilderness-municipal-camping",
+  version: "v23.1.608",
+  build: "idaho-private-and-park-units",
+  dataVersion: "v23.1.608",
+  dataBuild: "idaho-private-and-park-units",
   released: "2026-12-23",
-  label: "Idaho wilderness and municipal camping"
+  label: "Idaho private, state park units, and dispersed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -101,14 +101,15 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 798,
+    "count": 857,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
       "data/supplements/id-idfg-state-and-water-v23.1.604.js",
       "data/supplements/id-local-and-community-v23.1.605.js",
       "data/supplements/id-county-dispersed-and-rest-v23.1.606.js",
-      "data/supplements/id-wilderness-and-municipal-v23.1.607.js"
+      "data/supplements/id-wilderness-and-municipal-v23.1.607.js",
+      "data/supplements/id-private-and-park-units-v23.1.608.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
@@ -116,7 +117,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.604: 116 official Idaho Fish and Game access camping references plus 39 agency/operator campgrounds and area guides, duplicate sites/closed or contradictory access held, no individual routes inferred.",
       "v23.1.605: 16 new community-verified area, national park, county and municipal camping listings; four existing access updates with county sources.",
       "v23.1.606: 16 local and designated dispersed camping references and 28 separate ITD travel rest areas (not camping); enrich Riverwood duplicate rather than adding.",
-      "v23.1.607: 45 new federal wilderness/WSA nonrouting backcountry area and county/municipal campsite guides; Elk Creek existing facility enriched."
+      "v23.1.607: 45 new federal wilderness/WSA nonrouting backcountry area and county/municipal campsite guides; Elk Creek existing facility enriched.",
+      "v23.1.608: 61 operator-confirmed private, backcountry, community and named state park campground units; replace two general park guide duplicates with named unit references (net 59 camping additions)."
     ]
   },
   "IL": {
