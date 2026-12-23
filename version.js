@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.689";
-window.CAMPING_APP_BUILD = "idaho-lochsa-and-alpine-camps";
-window.CAMPING_DATA_VERSION = "v23.1.689";
-window.CAMPING_DATA_BUILD = "idaho-lochsa-and-alpine-camps";
-window.CAMPING_VERSION = "v23.1.689";
+window.CAMPING_APP_VERSION = "v23.1.690";
+window.CAMPING_APP_BUILD = "idaho-stanley-designated-and-wilderness-camps";
+window.CAMPING_DATA_VERSION = "v23.1.690";
+window.CAMPING_DATA_BUILD = "idaho-stanley-designated-and-wilderness-camps";
+window.CAMPING_VERSION = "v23.1.690";
 window.CAMPING_BUILD = {
-  version: "v23.1.689",
-  build: "idaho-lochsa-and-alpine-camps",
-  dataVersion: "v23.1.689",
-  dataBuild: "idaho-lochsa-and-alpine-camps",
+  version: "v23.1.690",
+  build: "idaho-stanley-designated-and-wilderness-camps",
+  dataVersion: "v23.1.690",
+  dataBuild: "idaho-stanley-designated-and-wilderness-camps",
   released: "2026-12-23",
-  label: "Idaho Lochsa and alpine camps"
+  label: "Idaho Stanley and wilderness camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
