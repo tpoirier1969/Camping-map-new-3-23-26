@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.628";
-window.CAMPING_APP_BUILD = "idaho-designated-corridor-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.628";
-window.CAMPING_DATA_BUILD = "idaho-designated-corridor-gaps";
-window.CAMPING_VERSION = "v23.1.628";
+window.CAMPING_APP_VERSION = "v23.1.629";
+window.CAMPING_APP_BUILD = "idaho-caribou-sawtooth-public-camp-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.629";
+window.CAMPING_DATA_BUILD = "idaho-caribou-sawtooth-public-camp-gaps";
+window.CAMPING_VERSION = "v23.1.629";
 window.CAMPING_BUILD = {
-  version: "v23.1.628",
-  build: "idaho-designated-corridor-gaps",
-  dataVersion: "v23.1.628",
-  dataBuild: "idaho-designated-corridor-gaps",
+  version: "v23.1.629",
+  build: "idaho-caribou-sawtooth-public-camp-gaps",
+  dataVersion: "v23.1.629",
+  dataBuild: "idaho-caribou-sawtooth-public-camp-gaps",
   released: "2026-12-23",
-  label: "Idaho designated public camping areas and Pass Creek correction"
+  label: "Idaho Caribou and Sawtooth public camping area gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
