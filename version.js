@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.671";
-window.CAMPING_APP_BUILD = "idaho-field-inventory-ridge-and-kelly-camps";
-window.CAMPING_DATA_VERSION = "v23.1.671";
-window.CAMPING_DATA_BUILD = "idaho-field-inventory-ridge-and-kelly-camps";
-window.CAMPING_VERSION = "v23.1.671";
+window.CAMPING_APP_VERSION = "v23.1.672";
+window.CAMPING_APP_BUILD = "idaho-selway-river-and-private-camps";
+window.CAMPING_DATA_VERSION = "v23.1.672";
+window.CAMPING_DATA_BUILD = "idaho-selway-river-and-private-camps";
+window.CAMPING_VERSION = "v23.1.672";
 window.CAMPING_BUILD = {
-  version: "v23.1.671",
-  build: "idaho-field-inventory-ridge-and-kelly-camps",
-  dataVersion: "v23.1.671",
-  dataBuild: "idaho-field-inventory-ridge-and-kelly-camps",
+  version: "v23.1.672",
+  build: "idaho-selway-river-and-private-camps",
+  dataVersion: "v23.1.672",
+  dataBuild: "idaho-selway-river-and-private-camps",
   released: "2026-12-23",
-  label: "Idaho Field inventory, ridge and Kelly Creek camps"
+  label: "Idaho Selway river and private camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
