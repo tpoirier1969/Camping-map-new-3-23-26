@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.681";
-window.CAMPING_APP_BUILD = "idaho-lucky-peak-and-salmon-camps";
-window.CAMPING_DATA_VERSION = "v23.1.681";
-window.CAMPING_DATA_BUILD = "idaho-lucky-peak-and-salmon-camps";
-window.CAMPING_VERSION = "v23.1.681";
+window.CAMPING_APP_VERSION = "v23.1.682";
+window.CAMPING_APP_BUILD = "idaho-upper-boise-dispersed-camps";
+window.CAMPING_DATA_VERSION = "v23.1.682";
+window.CAMPING_DATA_BUILD = "idaho-upper-boise-dispersed-camps";
+window.CAMPING_VERSION = "v23.1.682";
 window.CAMPING_BUILD = {
-  version: "v23.1.681",
-  build: "idaho-lucky-peak-and-salmon-camps",
-  dataVersion: "v23.1.681",
-  dataBuild: "idaho-lucky-peak-and-salmon-camps",
+  version: "v23.1.682",
+  build: "idaho-upper-boise-dispersed-camps",
+  dataVersion: "v23.1.682",
+  dataBuild: "idaho-upper-boise-dispersed-camps",
   released: "2026-12-23",
-  label: "Idaho Lucky Peak and Salmon camps"
+  label: "Idaho Upper Boise dispersed camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
