@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 857,
+    "count": 923,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -109,7 +109,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-local-and-community-v23.1.605.js",
       "data/supplements/id-county-dispersed-and-rest-v23.1.606.js",
       "data/supplements/id-wilderness-and-municipal-v23.1.607.js",
-      "data/supplements/id-private-and-park-units-v23.1.608.js"
+      "data/supplements/id-private-and-park-units-v23.1.608.js",
+      "data/supplements/id-operator-river-and-trail-v23.1.609.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
@@ -118,7 +119,8 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.605: 16 new community-verified area, national park, county and municipal camping listings; four existing access updates with county sources.",
       "v23.1.606: 16 local and designated dispersed camping references and 28 separate ITD travel rest areas (not camping); enrich Riverwood duplicate rather than adding.",
       "v23.1.607: 45 new federal wilderness/WSA nonrouting backcountry area and county/municipal campsite guides; Elk Creek existing facility enriched.",
-      "v23.1.608: 61 operator-confirmed private, backcountry, community and named state park campground units; replace two general park guide duplicates with named unit references (net 59 camping additions)."
+      "v23.1.608: 61 operator-confirmed private, backcountry, community and named state park campground units; replace two general park guide duplicates with named unit references (net 59 camping additions).",
+      "v23.1.609: 66 additional river permit, trail, local and operator-confirmed camping listings, one travel rest; retire general Heyburn park duplicate (65 net camping)."
     ]
   },
   "IL": {

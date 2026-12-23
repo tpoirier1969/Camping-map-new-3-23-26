@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.608";
-window.CAMPING_APP_BUILD = "idaho-private-and-park-units";
-window.CAMPING_DATA_VERSION = "v23.1.608";
-window.CAMPING_DATA_BUILD = "idaho-private-and-park-units";
-window.CAMPING_VERSION = "v23.1.608";
+window.CAMPING_APP_VERSION = "v23.1.609";
+window.CAMPING_APP_BUILD = "idaho-operator-river-and-trail";
+window.CAMPING_DATA_VERSION = "v23.1.609";
+window.CAMPING_DATA_BUILD = "idaho-operator-river-and-trail";
+window.CAMPING_VERSION = "v23.1.609";
 window.CAMPING_BUILD = {
-  version: "v23.1.608",
-  build: "idaho-private-and-park-units",
-  dataVersion: "v23.1.608",
-  dataBuild: "idaho-private-and-park-units",
+  version: "v23.1.609",
+  build: "idaho-operator-river-and-trail",
+  dataVersion: "v23.1.609",
+  dataBuild: "idaho-operator-river-and-trail",
   released: "2026-12-23",
-  label: "Idaho private, state park units, and dispersed camping"
+  label: "Idaho river, trail and formal camping inventory"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
