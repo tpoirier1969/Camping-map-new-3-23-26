@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1794,
+    "count": 1797,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -164,7 +164,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-panhandle-primitive-trail-camps-v23.1.660.js",
       "data/supplements/id-selway-seven-devils-backpack-camps-v23.1.661.js",
       "data/supplements/id-snow-creek-and-operator-camps-v23.1.662.js",
-      "data/supplements/id-access-yes-and-blm-area-camps-v23.1.663.js"
+      "data/supplements/id-access-yes-and-blm-area-camps-v23.1.663.js",
+      "data/supplements/id-pioneer-backpack-camps-v23.1.664.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.663";
-window.CAMPING_APP_BUILD = "idaho-access-yes-and-blm-area-camps";
-window.CAMPING_DATA_VERSION = "v23.1.663";
-window.CAMPING_DATA_BUILD = "idaho-access-yes-and-blm-area-camps";
-window.CAMPING_VERSION = "v23.1.663";
+window.CAMPING_APP_VERSION = "v23.1.664";
+window.CAMPING_APP_BUILD = "idaho-pioneer-backpack-camps";
+window.CAMPING_DATA_VERSION = "v23.1.664";
+window.CAMPING_DATA_BUILD = "idaho-pioneer-backpack-camps";
+window.CAMPING_VERSION = "v23.1.664";
 window.CAMPING_BUILD = {
-  version: "v23.1.663",
-  build: "idaho-access-yes-and-blm-area-camps",
-  dataVersion: "v23.1.663",
-  dataBuild: "idaho-access-yes-and-blm-area-camps",
+  version: "v23.1.664",
+  build: "idaho-pioneer-backpack-camps",
+  dataVersion: "v23.1.664",
+  dataBuild: "idaho-pioneer-backpack-camps",
   released: "2026-12-23",
-  label: "Idaho Access Yes and BLM area camps"
+  label: "Idaho Pioneer backpack camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
