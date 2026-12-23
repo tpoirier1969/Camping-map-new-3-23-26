@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.679";
-window.CAMPING_APP_BUILD = "idaho-fall-creek-and-primitive-camps";
-window.CAMPING_DATA_VERSION = "v23.1.679";
-window.CAMPING_DATA_BUILD = "idaho-fall-creek-and-primitive-camps";
-window.CAMPING_VERSION = "v23.1.679";
+window.CAMPING_APP_VERSION = "v23.1.680";
+window.CAMPING_APP_BUILD = "idaho-panhandle-shoreline-and-rustic-camps";
+window.CAMPING_DATA_VERSION = "v23.1.680";
+window.CAMPING_DATA_BUILD = "idaho-panhandle-shoreline-and-rustic-camps";
+window.CAMPING_VERSION = "v23.1.680";
 window.CAMPING_BUILD = {
-  version: "v23.1.679",
-  build: "idaho-fall-creek-and-primitive-camps",
-  dataVersion: "v23.1.679",
-  dataBuild: "idaho-fall-creek-and-primitive-camps",
+  version: "v23.1.680",
+  build: "idaho-panhandle-shoreline-and-rustic-camps",
+  dataVersion: "v23.1.680",
+  dataBuild: "idaho-panhandle-shoreline-and-rustic-camps",
   released: "2026-12-23",
-  label: "Idaho Fall Creek and primitive camps"
+  label: "Idaho Panhandle shoreline and rustic camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
