@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.629";
-window.CAMPING_APP_BUILD = "idaho-caribou-sawtooth-public-camp-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.629";
-window.CAMPING_DATA_BUILD = "idaho-caribou-sawtooth-public-camp-gaps";
-window.CAMPING_VERSION = "v23.1.629";
+window.CAMPING_APP_VERSION = "v23.1.630";
+window.CAMPING_APP_BUILD = "idaho-panhandle-camps-and-silver-fire";
+window.CAMPING_DATA_VERSION = "v23.1.630";
+window.CAMPING_DATA_BUILD = "idaho-panhandle-camps-and-silver-fire";
+window.CAMPING_VERSION = "v23.1.630";
 window.CAMPING_BUILD = {
-  version: "v23.1.629",
-  build: "idaho-caribou-sawtooth-public-camp-gaps",
-  dataVersion: "v23.1.629",
-  dataBuild: "idaho-caribou-sawtooth-public-camp-gaps",
+  version: "v23.1.630",
+  build: "idaho-panhandle-camps-and-silver-fire",
+  dataVersion: "v23.1.630",
+  dataBuild: "idaho-panhandle-camps-and-silver-fire",
   released: "2026-12-23",
-  label: "Idaho Caribou and Sawtooth public camping area gaps"
+  label: "Idaho Panhandle camp gaps and Beehive trail closure"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
