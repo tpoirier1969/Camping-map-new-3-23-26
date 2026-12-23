@@ -1,0 +1,112 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.598",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-pownal-town-forest-strobridge-area",
+    "name": "Pownal Town Forest / Strobridge — Primitive Camping Area",
+    "lat": 42.797,
+    "lng": -73.2652,
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "markerType": "rule-area",
+    "siteGeometryType": "Area / Rule Marker",
+    "owner": "Town of Pownal",
+    "ownerLevel": "Municipal",
+    "subtype": "municipal short-term dispersed walk-in tent camping",
+    "cost": "Free",
+    "costDisplay": "Check current restrictions; separate authorization for overnight parking.",
+    "description": "Adopted municipal management plan permits short-term leave-no-trace recreational camping outside ecological protection zones and posted areas, at least 200 feet from rivers, streams and trails. Only designated fire pits in low/moderate danger. No car camping.",
+    "access": "Verify legal walk-in access and separate overnight parking authorization with town; general Strobridge recreation reference only.",
+    "legalityStatus": "Municipal plan explicitly permits short-term camping subject to restrictions.",
+    "userFacingCaution": "No exact site or overnight vehicle access. Check posted closures, fire rules, and parking authorization.",
+    "locationPrecision": "Approximate forest entrance reference, not designated tent pad or route.",
+    "website": "https://www.townofpownal.org/helpful-links.html",
+    "sourceUrl": "https://www.townofpownal.org/uploads/1/3/7/4/137413037/final_integrated_plan_with_appendixes.pdf",
+    "officialRulesUrl": "https://www.townofpownal.org/uploads/1/3/7/4/137413037/final_integrated_plan_with_appendixes.pdf",
+    "coordinateSourceUrl": "https://www.hmdb.org/m.asp?m=284045",
+    "sources": [
+      "https://www.townofpownal.org/uploads/1/3/7/4/137413037/final_integrated_plan_with_appendixes.pdf",
+      "https://www.townofpownal.org/helpful-links.html",
+      "https://www.hmdb.org/m.asp?m=284045",
+      "https://vlt.org/newsroom/partnership-effort-grows-pownal-town-forest-to-over-1000-acres/"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.598",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-burke-mountain-west-peak-lean-tos",
+    "name": "Burke Mountain — Red / West Peak Trail Lean-tos",
+    "lat": 44.57,
+    "lng": -71.91,
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "markerType": "campground_reference",
+    "owner": "Vermont FPR / Darling and Victory state lands",
+    "ownerLevel": "State",
+    "subtype": "hike-in remote shelter camping",
+    "cost": "Paid permit",
+    "costDisplay": "Confirm current remote-camping permit, fees and lean-to status.",
+    "description": "Two maintained historic hike-in lean-tos on Red and West Peak trails are described for overnight hikers. The state manual permits remote camping in Darling/Victory with fees/permit; verify current shelter occupancy and access. Excludes damaged abandoned third shelter.",
+    "access": "Hike in, consult current trail map and state permit rules. No drive-in camping or routing to this approximate reference.",
+    "legalityStatus": "Tourism and state plans document maintained overnight shelters; current permission, availability and permit conditions require confirmation.",
+    "userFacingCaution": "Combined reference for two shelters, not exact pad or summit directions. No abandoned shelter use.",
+    "locationPrecision": "Approximate trail-area reference, not actual lean-to or vehicle approach.",
+    "website": "https://www.northeastkingdom.com/hiking",
+    "sourceUrl": "https://fpr.vermont.gov/sites/fpr/files/State_Lands_Administration/Lands_Management_Planning/Library/Victory%20LMRP%20FINAL%20APPROVED%206-1-2017.pdf#page=81",
+    "officialRulesUrl": "https://www.vtstateparks.com/sites/stateparks/files/documents/ManagementManual-Portal-20260604_1.pdf#page=78",
+    "coordinateSourceUrl": "https://www.trailforks.com/trails/west-peak-trail-684703/",
+    "sources": [
+      "https://www.vtstateparks.com/sites/stateparks/files/documents/ManagementManual-Portal-20260604_1.pdf#page=78",
+      "https://fpr.vermont.gov/sites/fpr/files/State_Lands_Administration/Lands_Management_Planning/Library/Victory%20LMRP%20FINAL%20APPROVED%206-1-2017.pdf#page=81",
+      "https://www.northwoodscenter.org/wordpress/wp-content/uploads/2020/06/burke.pdf#page=6",
+      "https://www.northeastkingdom.com/hiking",
+      "https://www.trailforks.com/trails/west-peak-trail-684703/"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.598",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-worcester-weaver-camp-retreat",
+    "name": "Weaver Camp — Worcester Retreat Tent Camping",
+    "lat": 44.37,
+    "lng": -72.55,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "owner": "Way of the Weaver",
+    "subtype": "registered adult retreat tent/hammock camping",
+    "cost": "Paid",
+    "costDisplay": "Check 2027 enrollment, dates and retreat fee.",
+    "description": "Recurring adult retreat offers included tent/hammock camping space. Organizer announces enrollment opens in spring 2027; exact dates and property directions not public. No ordinary camping.",
+    "access": "Registered participants only; confirm dates, permission and directions with organizer.",
+    "legalityStatus": "Operator expressly advertises retreat camping and forthcoming enrollment; current schedule and booking required.",
+    "userFacingCaution": "Municipality reference, not exact property; no drop-in or navigation.",
+    "locationPrecision": "Approximate Worcester municipality.",
+    "website": "https://www.wayoftheweaver.com/weavercamp",
+    "sourceUrl": "https://www.wayoftheweaver.com/weavercamp",
+    "officialRulesUrl": "https://www.wayoftheweaver.com/accessinfo?itemId=407kqix3x8fm0tyv4eregri5r3wblk",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/",
+    "sources": [
+      "https://www.wayoftheweaver.com/weavercamp",
+      "https://www.wayoftheweaver.com/accessinfo?itemId=407kqix3x8fm0tyv4eregri5r3wblk"
+    ]
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+const old=vt.find(r=>r.id==='vt-basecamp-beaver-falls'),dup=vt.findIndex(r=>r.id==='vt-beaver-falls-venture-out-halifax');if(old){const d=dup>=0?vt[dup]:null;old.sources=[...new Set([...(old.sources||[]),...(d?.sources||[]),'https://www.ventureoutproject.com/trip-sign-up/suts-summer-kickoff-2026','https://www.ventureoutproject.com/aota','https://theventureoutproject.squarespace.com/trip-sign-up'])];old.description='Seasonal booked group tent camping and furnished tents, May–October, showers/toilets; also organizer-led Venture Out Project registered tent events. Group rental or program booking only, not unrestricted camping. For events, check vehicle/tent restrictions.';old.legacyIds=[...new Set([...(old.legacyIds||[]),'vt-beaver-falls-venture-out-halifax'])];old.dataCorrectionVersion='v23.1.598';old.lastChecked='2026-12-23';if(dup>=0)vt.splice(dup,1);}
+})();

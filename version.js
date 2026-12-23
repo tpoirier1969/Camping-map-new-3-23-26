@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.597";
-window.CAMPING_APP_BUILD = "vermont-three-group-event-camps";
-window.CAMPING_DATA_VERSION = "v23.1.597";
-window.CAMPING_DATA_BUILD = "vermont-three-group-event-camps";
-window.CAMPING_VERSION = "v23.1.597";
+window.CAMPING_APP_VERSION = "v23.1.598";
+window.CAMPING_APP_BUILD = "vermont-three-camps-and-duplicate";
+window.CAMPING_DATA_VERSION = "v23.1.598";
+window.CAMPING_DATA_BUILD = "vermont-three-camps-and-duplicate";
+window.CAMPING_VERSION = "v23.1.598";
 window.CAMPING_BUILD = {
-  version: "v23.1.597",
-  build: "vermont-three-group-event-camps",
-  dataVersion: "v23.1.597",
-  dataBuild: "vermont-three-group-event-camps",
+  version: "v23.1.598",
+  build: "vermont-three-camps-and-duplicate",
+  dataVersion: "v23.1.598",
+  dataBuild: "vermont-three-camps-and-duplicate",
   released: "2026-12-23",
-  label: "Vermont group and event camping"
+  label: "Vermont primitive and group camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
