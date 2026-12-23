@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.702";
-window.CAMPING_APP_BUILD = "idaho-elk-river-and-payettes-camps";
-window.CAMPING_DATA_VERSION = "v23.1.702";
-window.CAMPING_DATA_BUILD = "idaho-elk-river-and-payettes-camps";
-window.CAMPING_VERSION = "v23.1.702";
+window.CAMPING_APP_VERSION = "v23.1.703";
+window.CAMPING_APP_BUILD = "idaho-north-idaho-and-buttes-camps";
+window.CAMPING_DATA_VERSION = "v23.1.703";
+window.CAMPING_DATA_BUILD = "idaho-north-idaho-and-buttes-camps";
+window.CAMPING_VERSION = "v23.1.703";
 window.CAMPING_BUILD = {
-  version: "v23.1.702",
-  build: "idaho-elk-river-and-payettes-camps",
-  dataVersion: "v23.1.702",
-  dataBuild: "idaho-elk-river-and-payettes-camps",
+  version: "v23.1.703",
+  build: "idaho-north-idaho-and-buttes-camps",
+  dataVersion: "v23.1.703",
+  dataBuild: "idaho-north-idaho-and-buttes-camps",
   released: "2026-12-23",
-  label: "Idaho Elk River and Payette camps"
+  label: "Idaho northern and buttes camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
