@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.668";
-window.CAMPING_APP_BUILD = "idaho-backcountry-and-carlson-camps";
-window.CAMPING_DATA_VERSION = "v23.1.668";
-window.CAMPING_DATA_BUILD = "idaho-backcountry-and-carlson-camps";
-window.CAMPING_VERSION = "v23.1.668";
+window.CAMPING_APP_VERSION = "v23.1.669";
+window.CAMPING_APP_BUILD = "idaho-white-clouds-selway-crags-camps";
+window.CAMPING_DATA_VERSION = "v23.1.669";
+window.CAMPING_DATA_BUILD = "idaho-white-clouds-selway-crags-camps";
+window.CAMPING_VERSION = "v23.1.669";
 window.CAMPING_BUILD = {
-  version: "v23.1.668",
-  build: "idaho-backcountry-and-carlson-camps",
-  dataVersion: "v23.1.668",
-  dataBuild: "idaho-backcountry-and-carlson-camps",
+  version: "v23.1.669",
+  build: "idaho-white-clouds-selway-crags-camps",
+  dataVersion: "v23.1.669",
+  dataBuild: "idaho-white-clouds-selway-crags-camps",
   released: "2026-12-23",
-  label: "Idaho Backcountry and Carlson camps"
+  label: "Idaho White Clouds, Selway and Crags camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
