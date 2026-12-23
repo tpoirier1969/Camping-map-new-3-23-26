@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.600";
-window.CAMPING_APP_BUILD = "vermont-three-retreat-and-campground";
-window.CAMPING_DATA_VERSION = "v23.1.600";
-window.CAMPING_DATA_BUILD = "vermont-three-retreat-and-campground";
-window.CAMPING_VERSION = "v23.1.600";
+window.CAMPING_APP_VERSION = "v23.1.601";
+window.CAMPING_APP_BUILD = "vermont-campground-deduplication";
+window.CAMPING_DATA_VERSION = "v23.1.601";
+window.CAMPING_DATA_BUILD = "vermont-campground-deduplication";
+window.CAMPING_VERSION = "v23.1.601";
 window.CAMPING_BUILD = {
-  version: "v23.1.600",
-  build: "vermont-three-retreat-and-campground",
-  dataVersion: "v23.1.600",
-  dataBuild: "vermont-three-retreat-and-campground",
+  version: "v23.1.601",
+  build: "vermont-campground-deduplication",
+  dataVersion: "v23.1.601",
+  dataBuild: "vermont-campground-deduplication",
   released: "2026-12-23",
-  label: "Vermont campground and retreat camping"
+  label: "Vermont campground duplicate correction"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
