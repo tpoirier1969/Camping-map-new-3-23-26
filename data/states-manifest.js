@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2025,
+    "count": 2028,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -202,7 +202,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-ridge-crater-worswick-camps-v23.1.698.js",
       "data/supplements/id-salmon-and-shoshone-formal-camps-v23.1.699.js",
       "data/supplements/id-central-and-owyhee-camps-v23.1.700.js",
-      "data/supplements/id-salmon-and-bruneau-camps-v23.1.701.js"
+      "data/supplements/id-salmon-and-bruneau-camps-v23.1.701.js",
+      "data/supplements/id-elk-river-and-payettes-camps-v23.1.702.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",

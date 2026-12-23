@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.701";
-window.CAMPING_APP_BUILD = "idaho-salmon-and-bruneau-camps";
-window.CAMPING_DATA_VERSION = "v23.1.701";
-window.CAMPING_DATA_BUILD = "idaho-salmon-and-bruneau-camps";
-window.CAMPING_VERSION = "v23.1.701";
+window.CAMPING_APP_VERSION = "v23.1.702";
+window.CAMPING_APP_BUILD = "idaho-elk-river-and-payettes-camps";
+window.CAMPING_DATA_VERSION = "v23.1.702";
+window.CAMPING_DATA_BUILD = "idaho-elk-river-and-payettes-camps";
+window.CAMPING_VERSION = "v23.1.702";
 window.CAMPING_BUILD = {
-  version: "v23.1.701",
-  build: "idaho-salmon-and-bruneau-camps",
-  dataVersion: "v23.1.701",
-  dataBuild: "idaho-salmon-and-bruneau-camps",
+  version: "v23.1.702",
+  build: "idaho-elk-river-and-payettes-camps",
+  dataVersion: "v23.1.702",
+  dataBuild: "idaho-elk-river-and-payettes-camps",
   released: "2026-12-23",
-  label: "Idaho Salmon and Bruneau camps"
+  label: "Idaho Elk River and Payette camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
