@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.620";
-window.CAMPING_APP_BUILD = "idaho-operator-and-wilderness-camps";
-window.CAMPING_DATA_VERSION = "v23.1.620";
-window.CAMPING_DATA_BUILD = "idaho-operator-and-wilderness-camps";
-window.CAMPING_VERSION = "v23.1.620";
+window.CAMPING_APP_VERSION = "v23.1.621";
+window.CAMPING_APP_BUILD = "idaho-free-primitive-and-rustic-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.621";
+window.CAMPING_DATA_BUILD = "idaho-free-primitive-and-rustic-gaps";
+window.CAMPING_VERSION = "v23.1.621";
 window.CAMPING_BUILD = {
-  version: "v23.1.620",
-  build: "idaho-operator-and-wilderness-camps",
-  dataVersion: "v23.1.620",
-  dataBuild: "idaho-operator-and-wilderness-camps",
+  version: "v23.1.621",
+  build: "idaho-free-primitive-and-rustic-gaps",
+  dataVersion: "v23.1.621",
+  dataBuild: "idaho-free-primitive-and-rustic-gaps",
   released: "2026-12-23",
-  label: "Idaho operator and wilderness camping additions"
+  label: "Idaho free primitive, wilderness and rustic camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
