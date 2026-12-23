@@ -1,0 +1,107 @@
+(function(){
+'use strict';
+const vt=window.CAMPING_STATE_DATA?.VT;if(!vt)return;
+const rows=[
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.597",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-wilson-castle-proctor-event-camping",
+    "name": "Wilson Castle — Ticketed Overnight Event Camping",
+    "lat": 43.6133,
+    "lng": -73.0295,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "owner": "Wilson Castle / event organizer",
+    "subtype": "event-only tent camping",
+    "cost": "Paid",
+    "costDisplay": "Confirm current rate and access terms with organizer.",
+    "description": "Scheduled overnight event July 31, 2027 expressly includes BYO tent camping for ticketed attendees, limited to 15; not ordinary camping.",
+    "access": "Only by prior booking or event registration; no ordinary drop-in camping. Follow organizer directions.",
+    "legalityStatus": "Operator or event organizer expressly documents camping; check current terms and availability.",
+    "userFacingCaution": "Conditional camping only. Do not navigate to this approximate reference or arrive without reservation.",
+    "locationPrecision": "Approximate public facility municipality, not campground pad.",
+    "website": "https://www.eventbrite.com/e/wilson-castle-overnight-camping-paranormal-experience-tickets-2006796868455",
+    "sourceUrl": "https://www.eventbrite.com/e/wilson-castle-overnight-camping-paranormal-experience-tickets-2006796868455",
+    "officialRulesUrl": "https://www.eventbrite.com/e/wilson-castle-overnight-camping-paranormal-experience-tickets-2006796868455",
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Wilson_Castle",
+    "sources": [
+      "https://www.eventbrite.com/e/wilson-castle-overnight-camping-paranormal-experience-tickets-2006796868455",
+      "https://www.wilsoncastle.com/tours",
+      "https://www.wilsoncastle.com/contact",
+      "https://en.wikipedia.org/wiki/Wilson_Castle"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.597",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-mary-theotokos-newark-group-camping",
+    "name": "Mary Theotokos Retreat Center — Group Camping",
+    "lat": 44.70444,
+    "lng": -72.00472,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "owner": "Mary Theotokos Monastic Retreat Center",
+    "subtype": "reserved larger-group tent camping",
+    "cost": "Check with operator",
+    "costDisplay": "Confirm current rate and access terms with organizer.",
+    "description": "Retreat center accommodation page explicitly offers outdoor camping for larger groups, weather permitting, on 280-acre retreat property. Booked retreat groups only, no drop-in.",
+    "access": "Only by prior booking or event registration; no ordinary drop-in camping. Follow organizer directions.",
+    "legalityStatus": "Operator or event organizer expressly documents camping; check current terms and availability.",
+    "userFacingCaution": "Conditional camping only. Do not navigate to this approximate reference or arrive without reservation.",
+    "locationPrecision": "Public retreat grounds reference, not camp or route.",
+    "website": "https://marytheotokosvt.org/accommodations",
+    "sourceUrl": "https://marytheotokosvt.org/accommodations",
+    "officialRulesUrl": "https://marytheotokosvt.org/accommodations",
+    "coordinateSourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Mother_of_God_statue_Mary_Theotokos_Center_Newark_VT_September_2016.jpg",
+    "sources": [
+      "https://marytheotokosvt.org/accommodations",
+      "https://burkevermont.com/mary-theotokos-monastic-retreat-center/",
+      "https://commons.wikimedia.org/wiki/File:Mary_Mother_of_God_statue_Mary_Theotokos_Center_Newark_VT_September_2016.jpg"
+    ]
+  },
+  {
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "lastChecked": "2026-12-23",
+    "dataCorrectionVersion": "v23.1.597",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "id": "vt-montpelier-gun-club-berlin-event-camping",
+    "name": "Montpelier Gun Club — Event Camping",
+    "lat": 44.25,
+    "lng": -72.55,
+    "layer": "private",
+    "categoryLabel": "Private Campground",
+    "markerType": "campground_reference",
+    "owner": "Montpelier Gun Club / Vermont state event organizer",
+    "subtype": "conditional event camping",
+    "cost": "Check with organizer",
+    "costDisplay": "Confirm current rate and access terms with organizer.",
+    "description": "2025 organizer program documented 25 camping units, hookups under reconstruction following flood, and primitive tent sites. 2027 event at same venue listed; confirm camping has reopened and whether hookups are functional before booking; no general camping established.",
+    "access": "Only by prior booking or event registration; no ordinary drop-in camping. Follow organizer directions.",
+    "legalityStatus": "Operator or event organizer expressly documents camping; check current terms and availability.",
+    "userFacingCaution": "Conditional camping only. Do not navigate to this approximate reference or arrive without reservation.",
+    "locationPrecision": "Approximate Berlin/Montpelier area, not event campground or private entrance.",
+    "website": "https://shootata.com/Portals/0/pdf/programs/U188251_ProgramFileName.pdf#page=5",
+    "sourceUrl": "https://shootata.com/Portals/0/pdf/programs/U188251_ProgramFileName.pdf#page=5",
+    "officialRulesUrl": "https://shootata.com/Portals/0/pdf/programs/U188251_ProgramFileName.pdf#page=5",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/",
+    "sources": [
+      "https://shootata.com/Portals/0/pdf/programs/U188251_ProgramFileName.pdf#page=5",
+      "https://shootata.com/Shoots-Clubs-States-Zones?clubID=530000",
+      "https://edits.nationalmap.gov/apps/gaz-domestic/public/"
+    ]
+  }
+];
+const ids=new Set(vt.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){vt.push(row);ids.add(row.id);}
+})();

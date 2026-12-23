@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.596";
-window.CAMPING_APP_BUILD = "vermont-four-rustic-and-area-camps";
-window.CAMPING_DATA_VERSION = "v23.1.596";
-window.CAMPING_DATA_BUILD = "vermont-four-rustic-and-area-camps";
-window.CAMPING_VERSION = "v23.1.596";
+window.CAMPING_APP_VERSION = "v23.1.597";
+window.CAMPING_APP_BUILD = "vermont-three-group-event-camps";
+window.CAMPING_DATA_VERSION = "v23.1.597";
+window.CAMPING_DATA_BUILD = "vermont-three-group-event-camps";
+window.CAMPING_VERSION = "v23.1.597";
 window.CAMPING_BUILD = {
-  version: "v23.1.596",
-  build: "vermont-four-rustic-and-area-camps",
-  dataVersion: "v23.1.596",
-  dataBuild: "vermont-four-rustic-and-area-camps",
-  released: "2026-12-22",
-  label: "Vermont rustic and area camping"
+  version: "v23.1.597",
+  build: "vermont-three-group-event-camps",
+  dataVersion: "v23.1.597",
+  dataBuild: "vermont-three-group-event-camps",
+  released: "2026-12-23",
+  label: "Vermont group and event camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
