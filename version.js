@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.624";
-window.CAMPING_APP_BUILD = "idaho-wilderness-lake-and-campground-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.624";
-window.CAMPING_DATA_BUILD = "idaho-wilderness-lake-and-campground-gaps";
-window.CAMPING_VERSION = "v23.1.624";
+window.CAMPING_APP_VERSION = "v23.1.625";
+window.CAMPING_APP_BUILD = "idaho-public-and-private-camp-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.625";
+window.CAMPING_DATA_BUILD = "idaho-public-and-private-camp-gaps";
+window.CAMPING_VERSION = "v23.1.625";
 window.CAMPING_BUILD = {
-  version: "v23.1.624",
-  build: "idaho-wilderness-lake-and-campground-gaps",
-  dataVersion: "v23.1.624",
-  dataBuild: "idaho-wilderness-lake-and-campground-gaps",
+  version: "v23.1.625",
+  build: "idaho-public-and-private-camp-gaps",
+  dataVersion: "v23.1.625",
+  dataBuild: "idaho-public-and-private-camp-gaps",
   released: "2026-12-23",
-  label: "Idaho named wilderness and private campground gaps"
+  label: "Idaho public primitive and private camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
