@@ -101,18 +101,20 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 709,
+    "count": 753,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
       "data/supplements/id-idfg-state-and-water-v23.1.604.js",
-      "data/supplements/id-local-and-community-v23.1.605.js"
+      "data/supplements/id-local-and-community-v23.1.605.js",
+      "data/supplements/id-county-dispersed-and-rest-v23.1.606.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
       "v23.1.603: adds 412 published USFS recreation camping records with agency source references, exact state boundary filtering, closed sites held, duplicate groups consolidated and no routing inferred.",
       "v23.1.604: 116 official Idaho Fish and Game access camping references plus 39 agency/operator campgrounds and area guides, duplicate sites/closed or contradictory access held, no individual routes inferred.",
-      "v23.1.605: 16 new community-verified area, national park, county and municipal camping listings; four existing access updates with county sources."
+      "v23.1.605: 16 new community-verified area, national park, county and municipal camping listings; four existing access updates with county sources.",
+      "v23.1.606: 16 local and designated dispersed camping references and 28 separate ITD travel rest areas (not camping); enrich Riverwood duplicate rather than adding."
     ]
   },
   "IL": {
