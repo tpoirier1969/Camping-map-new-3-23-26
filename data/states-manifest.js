@@ -101,12 +101,14 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 126,
+    "count": 538,
     "files": [
-      "data/states/ID.js"
+      "data/states/ID.js",
+      "data/supplements/id-usfs-initial-v23.1.603.js"
     ],
     "notes": [
-      "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks."
+      "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
+      "v23.1.603: adds 412 published USFS recreation camping records with agency source references, exact state boundary filtering, closed sites held, duplicate groups consolidated and no routing inferred."
     ]
   },
   "IL": {
