@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.638";
-window.CAMPING_APP_BUILD = "idaho-infra-and-mccall-backcountry-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.638";
-window.CAMPING_DATA_BUILD = "idaho-infra-and-mccall-backcountry-gaps";
-window.CAMPING_VERSION = "v23.1.638";
+window.CAMPING_APP_VERSION = "v23.1.639";
+window.CAMPING_APP_BUILD = "idaho-trail-panhandle-and-operator-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.639";
+window.CAMPING_DATA_BUILD = "idaho-trail-panhandle-and-operator-gaps";
+window.CAMPING_VERSION = "v23.1.639";
 window.CAMPING_BUILD = {
-  version: "v23.1.638",
-  build: "idaho-infra-and-mccall-backcountry-gaps",
-  dataVersion: "v23.1.638",
-  dataBuild: "idaho-infra-and-mccall-backcountry-gaps",
+  version: "v23.1.639",
+  build: "idaho-trail-panhandle-and-operator-gaps",
+  dataVersion: "v23.1.639",
+  dataBuild: "idaho-trail-panhandle-and-operator-gaps",
   released: "2026-12-23",
-  label: "Idaho named public camping and McCall backcountry gaps"
+  label: "Idaho public trail camping and operator gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
