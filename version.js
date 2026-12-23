@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.609";
-window.CAMPING_APP_BUILD = "idaho-operator-river-and-trail";
-window.CAMPING_DATA_VERSION = "v23.1.609";
-window.CAMPING_DATA_BUILD = "idaho-operator-river-and-trail";
-window.CAMPING_VERSION = "v23.1.609";
+window.CAMPING_APP_VERSION = "v23.1.610";
+window.CAMPING_APP_BUILD = "idaho-main-salmon-and-other-camps";
+window.CAMPING_DATA_VERSION = "v23.1.610";
+window.CAMPING_DATA_BUILD = "idaho-main-salmon-and-other-camps";
+window.CAMPING_VERSION = "v23.1.610";
 window.CAMPING_BUILD = {
-  version: "v23.1.609",
-  build: "idaho-operator-river-and-trail",
-  dataVersion: "v23.1.609",
-  dataBuild: "idaho-operator-river-and-trail",
+  version: "v23.1.610",
+  build: "idaho-main-salmon-and-other-camps",
+  dataVersion: "v23.1.610",
+  dataBuild: "idaho-main-salmon-and-other-camps",
   released: "2026-12-23",
-  label: "Idaho river, trail and formal camping inventory"
+  label: "Idaho named river camps, state parks and other camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
