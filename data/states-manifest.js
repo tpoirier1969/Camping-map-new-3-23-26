@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1655,
+    "count": 1664,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -145,7 +145,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-sawtooth-road-and-host-gaps-v23.1.641.js",
       "data/supplements/id-owyhee-bruneau-paddle-camp-areas-v23.1.642.js",
       "data/supplements/id-mccroskey-winter-camp-facilities-v23.1.643.js",
-      "data/supplements/id-municipal-rv-operator-gaps-v23.1.644.js"
+      "data/supplements/id-municipal-rv-operator-gaps-v23.1.644.js",
+      "data/supplements/id-southeast-municipal-and-rustic-operators-v23.1.645.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
