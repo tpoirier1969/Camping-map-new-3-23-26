@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1946,
+    "count": 1956,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -187,7 +187,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-stanley-and-yankee-fork-camps-v23.1.683.js",
       "data/supplements/id-north-idaho-and-rv-camps-v23.1.684.js",
       "data/supplements/id-st-joe-and-horse-travel-camps-v23.1.685.js",
-      "data/supplements/id-grave-meadow-and-family-camps-v23.1.686.js"
+      "data/supplements/id-grave-meadow-and-family-camps-v23.1.686.js",
+      "data/supplements/id-seven-devils-and-private-camps-v23.1.687.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",

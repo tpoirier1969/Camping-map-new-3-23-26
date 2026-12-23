@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.686";
-window.CAMPING_APP_BUILD = "idaho-grave-meadow-and-family-camps";
-window.CAMPING_DATA_VERSION = "v23.1.686";
-window.CAMPING_DATA_BUILD = "idaho-grave-meadow-and-family-camps";
-window.CAMPING_VERSION = "v23.1.686";
+window.CAMPING_APP_VERSION = "v23.1.687";
+window.CAMPING_APP_BUILD = "idaho-seven-devils-and-private-camps";
+window.CAMPING_DATA_VERSION = "v23.1.687";
+window.CAMPING_DATA_BUILD = "idaho-seven-devils-and-private-camps";
+window.CAMPING_VERSION = "v23.1.687";
 window.CAMPING_BUILD = {
-  version: "v23.1.686",
-  build: "idaho-grave-meadow-and-family-camps",
-  dataVersion: "v23.1.686",
-  dataBuild: "idaho-grave-meadow-and-family-camps",
+  version: "v23.1.687",
+  build: "idaho-seven-devils-and-private-camps",
+  dataVersion: "v23.1.687",
+  dataBuild: "idaho-seven-devils-and-private-camps",
   released: "2026-12-23",
-  label: "Idaho Grave Meadow and family camps"
+  label: "Idaho Seven Devils and private camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
