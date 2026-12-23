@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.685";
-window.CAMPING_APP_BUILD = "idaho-st-joe-and-horse-travel-camps";
-window.CAMPING_DATA_VERSION = "v23.1.685";
-window.CAMPING_DATA_BUILD = "idaho-st-joe-and-horse-travel-camps";
-window.CAMPING_VERSION = "v23.1.685";
+window.CAMPING_APP_VERSION = "v23.1.686";
+window.CAMPING_APP_BUILD = "idaho-grave-meadow-and-family-camps";
+window.CAMPING_DATA_VERSION = "v23.1.686";
+window.CAMPING_DATA_BUILD = "idaho-grave-meadow-and-family-camps";
+window.CAMPING_VERSION = "v23.1.686";
 window.CAMPING_BUILD = {
-  version: "v23.1.685",
-  build: "idaho-st-joe-and-horse-travel-camps",
-  dataVersion: "v23.1.685",
-  dataBuild: "idaho-st-joe-and-horse-travel-camps",
+  version: "v23.1.686",
+  build: "idaho-grave-meadow-and-family-camps",
+  dataVersion: "v23.1.686",
+  dataBuild: "idaho-grave-meadow-and-family-camps",
   released: "2026-12-23",
-  label: "Idaho St Joe and horse travel camps"
+  label: "Idaho Grave Meadow and family camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
