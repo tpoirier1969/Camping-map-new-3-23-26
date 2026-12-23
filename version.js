@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.647";
-window.CAMPING_APP_BUILD = "idaho-conditional-horse-and-fly-in-camps";
-window.CAMPING_DATA_VERSION = "v23.1.647";
-window.CAMPING_DATA_BUILD = "idaho-conditional-horse-and-fly-in-camps";
-window.CAMPING_VERSION = "v23.1.647";
+window.CAMPING_APP_VERSION = "v23.1.648";
+window.CAMPING_APP_BUILD = "idaho-group-camp-and-campground-refinements";
+window.CAMPING_DATA_VERSION = "v23.1.648";
+window.CAMPING_DATA_BUILD = "idaho-group-camp-and-campground-refinements";
+window.CAMPING_VERSION = "v23.1.648";
 window.CAMPING_BUILD = {
-  version: "v23.1.647",
-  build: "idaho-conditional-horse-and-fly-in-camps",
-  dataVersion: "v23.1.647",
-  dataBuild: "idaho-conditional-horse-and-fly-in-camps",
+  version: "v23.1.648",
+  build: "idaho-group-camp-and-campground-refinements",
+  dataVersion: "v23.1.648",
+  dataBuild: "idaho-group-camp-and-campground-refinements",
   released: "2026-12-23",
-  label: "Idaho equestrian traveler and fly-in camping gaps"
+  label: "Idaho group camping and campground refinements"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
