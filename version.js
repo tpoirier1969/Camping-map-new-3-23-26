@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.650";
-window.CAMPING_APP_BUILD = "idaho-wilderness-and-event-camp-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.650";
-window.CAMPING_DATA_BUILD = "idaho-wilderness-and-event-camp-gaps";
-window.CAMPING_VERSION = "v23.1.650";
+window.CAMPING_APP_VERSION = "v23.1.651";
+window.CAMPING_APP_BUILD = "idaho-backcountry-lake-camp-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.651";
+window.CAMPING_DATA_BUILD = "idaho-backcountry-lake-camp-gaps";
+window.CAMPING_VERSION = "v23.1.651";
 window.CAMPING_BUILD = {
-  version: "v23.1.650",
-  build: "idaho-wilderness-and-event-camp-gaps",
-  dataVersion: "v23.1.650",
-  dataBuild: "idaho-wilderness-and-event-camp-gaps",
+  version: "v23.1.651",
+  build: "idaho-backcountry-lake-camp-gaps",
+  dataVersion: "v23.1.651",
+  dataBuild: "idaho-backcountry-lake-camp-gaps",
   released: "2026-12-23",
-  label: "Idaho wilderness and event camping gaps"
+  label: "Idaho public backcountry lake camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
