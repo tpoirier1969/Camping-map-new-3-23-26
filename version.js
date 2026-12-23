@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.662";
-window.CAMPING_APP_BUILD = "idaho-snow-creek-and-operator-camps";
-window.CAMPING_DATA_VERSION = "v23.1.662";
-window.CAMPING_DATA_BUILD = "idaho-snow-creek-and-operator-camps";
-window.CAMPING_VERSION = "v23.1.662";
+window.CAMPING_APP_VERSION = "v23.1.663";
+window.CAMPING_APP_BUILD = "idaho-access-yes-and-blm-area-camps";
+window.CAMPING_DATA_VERSION = "v23.1.663";
+window.CAMPING_DATA_BUILD = "idaho-access-yes-and-blm-area-camps";
+window.CAMPING_VERSION = "v23.1.663";
 window.CAMPING_BUILD = {
-  version: "v23.1.662",
-  build: "idaho-snow-creek-and-operator-camps",
-  dataVersion: "v23.1.662",
-  dataBuild: "idaho-snow-creek-and-operator-camps",
+  version: "v23.1.663",
+  build: "idaho-access-yes-and-blm-area-camps",
+  dataVersion: "v23.1.663",
+  dataBuild: "idaho-access-yes-and-blm-area-camps",
   released: "2026-12-23",
-  label: "Idaho Snow Creek and operator camps"
+  label: "Idaho Access Yes and BLM area camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
