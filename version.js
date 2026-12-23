@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.642";
-window.CAMPING_APP_BUILD = "idaho-owyhee-bruneau-paddle-camp-areas";
-window.CAMPING_DATA_VERSION = "v23.1.642";
-window.CAMPING_DATA_BUILD = "idaho-owyhee-bruneau-paddle-camp-areas";
-window.CAMPING_VERSION = "v23.1.642";
+window.CAMPING_APP_VERSION = "v23.1.643";
+window.CAMPING_APP_BUILD = "idaho-mccroskey-winter-camp-facilities";
+window.CAMPING_DATA_VERSION = "v23.1.643";
+window.CAMPING_DATA_BUILD = "idaho-mccroskey-winter-camp-facilities";
+window.CAMPING_VERSION = "v23.1.643";
 window.CAMPING_BUILD = {
-  version: "v23.1.642",
-  build: "idaho-owyhee-bruneau-paddle-camp-areas",
-  dataVersion: "v23.1.642",
-  dataBuild: "idaho-owyhee-bruneau-paddle-camp-areas",
+  version: "v23.1.643",
+  build: "idaho-mccroskey-winter-camp-facilities",
+  dataVersion: "v23.1.643",
+  dataBuild: "idaho-mccroskey-winter-camp-facilities",
   released: "2026-12-23",
-  label: "Idaho Owyhee and Bruneau paddle camp areas"
+  label: "Idaho McCroskey campgrounds and winter huts"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
