@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.673";
-window.CAMPING_APP_BUILD = "idaho-selway-ridges-and-lakes";
-window.CAMPING_DATA_VERSION = "v23.1.673";
-window.CAMPING_DATA_BUILD = "idaho-selway-ridges-and-lakes";
-window.CAMPING_VERSION = "v23.1.673";
+window.CAMPING_APP_VERSION = "v23.1.674";
+window.CAMPING_APP_BUILD = "idaho-mallard-larkins-municipal-camps";
+window.CAMPING_DATA_VERSION = "v23.1.674";
+window.CAMPING_DATA_BUILD = "idaho-mallard-larkins-municipal-camps";
+window.CAMPING_VERSION = "v23.1.674";
 window.CAMPING_BUILD = {
-  version: "v23.1.673",
-  build: "idaho-selway-ridges-and-lakes",
-  dataVersion: "v23.1.673",
-  dataBuild: "idaho-selway-ridges-and-lakes",
+  version: "v23.1.674",
+  build: "idaho-mallard-larkins-municipal-camps",
+  dataVersion: "v23.1.674",
+  dataBuild: "idaho-mallard-larkins-municipal-camps",
   released: "2026-12-23",
-  label: "Idaho Selway ridges and lakes"
+  label: "Idaho Mallard Larkins and municipal camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
