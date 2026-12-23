@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.604";
-window.CAMPING_APP_BUILD = "idaho-idfg-state-and-water-camps";
-window.CAMPING_DATA_VERSION = "v23.1.604";
-window.CAMPING_DATA_BUILD = "idaho-idfg-state-and-water-camps";
-window.CAMPING_VERSION = "v23.1.604";
+window.CAMPING_APP_VERSION = "v23.1.605";
+window.CAMPING_APP_BUILD = "idaho-community-and-local-camping";
+window.CAMPING_DATA_VERSION = "v23.1.605";
+window.CAMPING_DATA_BUILD = "idaho-community-and-local-camping";
+window.CAMPING_VERSION = "v23.1.605";
 window.CAMPING_BUILD = {
-  version: "v23.1.604",
-  build: "idaho-idfg-state-and-water-camps",
-  dataVersion: "v23.1.604",
-  dataBuild: "idaho-idfg-state-and-water-camps",
+  version: "v23.1.605",
+  build: "idaho-community-and-local-camping",
+  dataVersion: "v23.1.605",
+  dataBuild: "idaho-community-and-local-camping",
   released: "2026-12-23",
-  label: "Idaho Fish and Game, state, and water recreation camping"
+  label: "Idaho community boondocking and local camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
