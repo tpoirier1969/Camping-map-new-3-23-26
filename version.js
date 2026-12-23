@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.683";
-window.CAMPING_APP_BUILD = "idaho-stanley-and-yankee-fork-camps";
-window.CAMPING_DATA_VERSION = "v23.1.683";
-window.CAMPING_DATA_BUILD = "idaho-stanley-and-yankee-fork-camps";
-window.CAMPING_VERSION = "v23.1.683";
+window.CAMPING_APP_VERSION = "v23.1.684";
+window.CAMPING_APP_BUILD = "idaho-north-idaho-and-rv-camps";
+window.CAMPING_DATA_VERSION = "v23.1.684";
+window.CAMPING_DATA_BUILD = "idaho-north-idaho-and-rv-camps";
+window.CAMPING_VERSION = "v23.1.684";
 window.CAMPING_BUILD = {
-  version: "v23.1.683",
-  build: "idaho-stanley-and-yankee-fork-camps",
-  dataVersion: "v23.1.683",
-  dataBuild: "idaho-stanley-and-yankee-fork-camps",
+  version: "v23.1.684",
+  build: "idaho-north-idaho-and-rv-camps",
+  dataVersion: "v23.1.684",
+  dataBuild: "idaho-north-idaho-and-rv-camps",
   released: "2026-12-23",
-  label: "Idaho Stanley and Yankee Fork camps"
+  label: "Idaho North Idaho and RV camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1935,
+    "count": 1942,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -184,7 +184,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-panhandle-shoreline-and-rustic-camps-v23.1.680.js",
       "data/supplements/id-lucky-peak-and-salmon-camps-v23.1.681.js",
       "data/supplements/id-upper-boise-dispersed-camps-v23.1.682.js",
-      "data/supplements/id-stanley-and-yankee-fork-camps-v23.1.683.js"
+      "data/supplements/id-stanley-and-yankee-fork-camps-v23.1.683.js",
+      "data/supplements/id-north-idaho-and-rv-camps-v23.1.684.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
