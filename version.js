@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.622";
-window.CAMPING_APP_BUILD = "idaho-blm-aviation-and-campground-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.622";
-window.CAMPING_DATA_BUILD = "idaho-blm-aviation-and-campground-gaps";
-window.CAMPING_VERSION = "v23.1.622";
+window.CAMPING_APP_VERSION = "v23.1.623";
+window.CAMPING_APP_BUILD = "idaho-operator-resort-and-campground-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.623";
+window.CAMPING_DATA_BUILD = "idaho-operator-resort-and-campground-gaps";
+window.CAMPING_VERSION = "v23.1.623";
 window.CAMPING_BUILD = {
-  version: "v23.1.622",
-  build: "idaho-blm-aviation-and-campground-gaps",
-  dataVersion: "v23.1.622",
-  dataBuild: "idaho-blm-aviation-and-campground-gaps",
+  version: "v23.1.623",
+  build: "idaho-operator-resort-and-campground-gaps",
+  dataVersion: "v23.1.623",
+  dataBuild: "idaho-operator-resort-and-campground-gaps",
   released: "2026-12-23",
-  label: "Idaho BLM, aviation, and campground gaps"
+  label: "Idaho operator-confirmed and primitive campground gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
