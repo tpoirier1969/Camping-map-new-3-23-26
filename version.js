@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.643";
-window.CAMPING_APP_BUILD = "idaho-mccroskey-winter-camp-facilities";
-window.CAMPING_DATA_VERSION = "v23.1.643";
-window.CAMPING_DATA_BUILD = "idaho-mccroskey-winter-camp-facilities";
-window.CAMPING_VERSION = "v23.1.643";
+window.CAMPING_APP_VERSION = "v23.1.644";
+window.CAMPING_APP_BUILD = "idaho-municipal-rv-operator-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.644";
+window.CAMPING_DATA_BUILD = "idaho-municipal-rv-operator-gaps";
+window.CAMPING_VERSION = "v23.1.644";
 window.CAMPING_BUILD = {
-  version: "v23.1.643",
-  build: "idaho-mccroskey-winter-camp-facilities",
-  dataVersion: "v23.1.643",
-  dataBuild: "idaho-mccroskey-winter-camp-facilities",
+  version: "v23.1.644",
+  build: "idaho-municipal-rv-operator-gaps",
+  dataVersion: "v23.1.644",
+  dataBuild: "idaho-municipal-rv-operator-gaps",
   released: "2026-12-23",
-  label: "Idaho McCroskey campgrounds and winter huts"
+  label: "Idaho municipal and operator campground gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
