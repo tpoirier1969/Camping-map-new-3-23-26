@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1749,
+    "count": 1752,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -157,7 +157,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-hells-canyon-sawtooth-wilderness-gaps-v23.1.653.js",
       "data/supplements/id-seven-devils-garden-valley-gaps-v23.1.654.js",
       "data/supplements/id-remote-lake-camping-gaps-v23.1.655.js",
-      "data/supplements/id-rapid-river-and-selkirk-camping-gaps-v23.1.656.js"
+      "data/supplements/id-rapid-river-and-selkirk-camping-gaps-v23.1.656.js",
+      "data/supplements/id-snake-and-salmon-river-camping-gaps-v23.1.657.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
