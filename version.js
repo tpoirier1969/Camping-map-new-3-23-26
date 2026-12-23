@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.703";
-window.CAMPING_APP_BUILD = "idaho-north-idaho-and-buttes-camps";
-window.CAMPING_DATA_VERSION = "v23.1.703";
-window.CAMPING_DATA_BUILD = "idaho-north-idaho-and-buttes-camps";
-window.CAMPING_VERSION = "v23.1.703";
+window.CAMPING_APP_VERSION = "v23.1.704";
+window.CAMPING_APP_BUILD = "idaho-dworshak-and-sawtooth-camps";
+window.CAMPING_DATA_VERSION = "v23.1.704";
+window.CAMPING_DATA_BUILD = "idaho-dworshak-and-sawtooth-camps";
+window.CAMPING_VERSION = "v23.1.704";
 window.CAMPING_BUILD = {
-  version: "v23.1.703",
-  build: "idaho-north-idaho-and-buttes-camps",
-  dataVersion: "v23.1.703",
-  dataBuild: "idaho-north-idaho-and-buttes-camps",
+  version: "v23.1.704",
+  build: "idaho-dworshak-and-sawtooth-camps",
+  dataVersion: "v23.1.704",
+  dataBuild: "idaho-dworshak-and-sawtooth-camps",
   released: "2026-12-23",
-  label: "Idaho northern and buttes camps"
+  label: "Idaho Dworshak and Sawtooth camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
