@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.646";
-window.CAMPING_APP_BUILD = "idaho-panhandle-and-smith-ridge-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.646";
-window.CAMPING_DATA_BUILD = "idaho-panhandle-and-smith-ridge-gaps";
-window.CAMPING_VERSION = "v23.1.646";
+window.CAMPING_APP_VERSION = "v23.1.647";
+window.CAMPING_APP_BUILD = "idaho-conditional-horse-and-fly-in-camps";
+window.CAMPING_DATA_VERSION = "v23.1.647";
+window.CAMPING_DATA_BUILD = "idaho-conditional-horse-and-fly-in-camps";
+window.CAMPING_VERSION = "v23.1.647";
 window.CAMPING_BUILD = {
-  version: "v23.1.646",
-  build: "idaho-panhandle-and-smith-ridge-gaps",
-  dataVersion: "v23.1.646",
-  dataBuild: "idaho-panhandle-and-smith-ridge-gaps",
+  version: "v23.1.647",
+  build: "idaho-conditional-horse-and-fly-in-camps",
+  dataVersion: "v23.1.647",
+  dataBuild: "idaho-conditional-horse-and-fly-in-camps",
   released: "2026-12-23",
-  label: "Idaho Panhandle and Smith Ridge campground gaps"
+  label: "Idaho equestrian traveler and fly-in camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
