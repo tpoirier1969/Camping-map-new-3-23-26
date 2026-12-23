@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.648";
-window.CAMPING_APP_BUILD = "idaho-group-camp-and-campground-refinements";
-window.CAMPING_DATA_VERSION = "v23.1.648";
-window.CAMPING_DATA_BUILD = "idaho-group-camp-and-campground-refinements";
-window.CAMPING_VERSION = "v23.1.648";
+window.CAMPING_APP_VERSION = "v23.1.649";
+window.CAMPING_APP_BUILD = "idaho-yellowstone-and-tailwaters-camp-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.649";
+window.CAMPING_DATA_BUILD = "idaho-yellowstone-and-tailwaters-camp-gaps";
+window.CAMPING_VERSION = "v23.1.649";
 window.CAMPING_BUILD = {
-  version: "v23.1.648",
-  build: "idaho-group-camp-and-campground-refinements",
-  dataVersion: "v23.1.648",
-  dataBuild: "idaho-group-camp-and-campground-refinements",
+  version: "v23.1.649",
+  build: "idaho-yellowstone-and-tailwaters-camp-gaps",
+  dataVersion: "v23.1.649",
+  dataBuild: "idaho-yellowstone-and-tailwaters-camp-gaps",
   released: "2026-12-23",
-  label: "Idaho group camping and campground refinements"
+  label: "Idaho Yellowstone and Tailwaters camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
