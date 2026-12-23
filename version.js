@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.666";
-window.CAMPING_APP_BUILD = "idaho-selway-sawtooth-salmon-lake-camps";
-window.CAMPING_DATA_VERSION = "v23.1.666";
-window.CAMPING_DATA_BUILD = "idaho-selway-sawtooth-salmon-lake-camps";
-window.CAMPING_VERSION = "v23.1.666";
+window.CAMPING_APP_VERSION = "v23.1.667";
+window.CAMPING_APP_BUILD = "idaho-eightmile-and-operator-camps";
+window.CAMPING_DATA_VERSION = "v23.1.667";
+window.CAMPING_DATA_BUILD = "idaho-eightmile-and-operator-camps";
+window.CAMPING_VERSION = "v23.1.667";
 window.CAMPING_BUILD = {
-  version: "v23.1.666",
-  build: "idaho-selway-sawtooth-salmon-lake-camps",
-  dataVersion: "v23.1.666",
-  dataBuild: "idaho-selway-sawtooth-salmon-lake-camps",
+  version: "v23.1.667",
+  build: "idaho-eightmile-and-operator-camps",
+  dataVersion: "v23.1.667",
+  dataBuild: "idaho-eightmile-and-operator-camps",
   released: "2026-12-23",
-  label: "Idaho Selway, Sawtooth and Salmon lake camps"
+  label: "Idaho Eightmile and operator camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
