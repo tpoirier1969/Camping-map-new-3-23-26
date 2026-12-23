@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1841,
+    "count": 1850,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -170,7 +170,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-selway-sawtooth-salmon-lake-camps-v23.1.666.js",
       "data/supplements/id-eightmile-and-operator-camps-v23.1.667.js",
       "data/supplements/id-backcountry-and-carlson-camps-v23.1.668.js",
-      "data/supplements/id-white-clouds-selway-crags-camps-v23.1.669.js"
+      "data/supplements/id-white-clouds-selway-crags-camps-v23.1.669.js",
+      "data/supplements/id-sawtooth-private-monument-camps-v23.1.670.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",

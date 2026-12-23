@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.669";
-window.CAMPING_APP_BUILD = "idaho-white-clouds-selway-crags-camps";
-window.CAMPING_DATA_VERSION = "v23.1.669";
-window.CAMPING_DATA_BUILD = "idaho-white-clouds-selway-crags-camps";
-window.CAMPING_VERSION = "v23.1.669";
+window.CAMPING_APP_VERSION = "v23.1.670";
+window.CAMPING_APP_BUILD = "idaho-sawtooth-private-monument-camps";
+window.CAMPING_DATA_VERSION = "v23.1.670";
+window.CAMPING_DATA_BUILD = "idaho-sawtooth-private-monument-camps";
+window.CAMPING_VERSION = "v23.1.670";
 window.CAMPING_BUILD = {
-  version: "v23.1.669",
-  build: "idaho-white-clouds-selway-crags-camps",
-  dataVersion: "v23.1.669",
-  dataBuild: "idaho-white-clouds-selway-crags-camps",
+  version: "v23.1.670",
+  build: "idaho-sawtooth-private-monument-camps",
+  dataVersion: "v23.1.670",
+  dataBuild: "idaho-sawtooth-private-monument-camps",
   released: "2026-12-23",
-  label: "Idaho White Clouds, Selway and Crags camps"
+  label: "Idaho Sawtooth, private and monument camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
