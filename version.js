@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.641";
-window.CAMPING_APP_BUILD = "idaho-sawtooth-road-and-host-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.641";
-window.CAMPING_DATA_BUILD = "idaho-sawtooth-road-and-host-gaps";
-window.CAMPING_VERSION = "v23.1.641";
+window.CAMPING_APP_VERSION = "v23.1.642";
+window.CAMPING_APP_BUILD = "idaho-owyhee-bruneau-paddle-camp-areas";
+window.CAMPING_DATA_VERSION = "v23.1.642";
+window.CAMPING_DATA_BUILD = "idaho-owyhee-bruneau-paddle-camp-areas";
+window.CAMPING_VERSION = "v23.1.642";
 window.CAMPING_BUILD = {
-  version: "v23.1.641",
-  build: "idaho-sawtooth-road-and-host-gaps",
-  dataVersion: "v23.1.641",
-  dataBuild: "idaho-sawtooth-road-and-host-gaps",
+  version: "v23.1.642",
+  build: "idaho-owyhee-bruneau-paddle-camp-areas",
+  dataVersion: "v23.1.642",
+  dataBuild: "idaho-owyhee-bruneau-paddle-camp-areas",
   released: "2026-12-23",
-  label: "Idaho road corridor and host camping gaps"
+  label: "Idaho Owyhee and Bruneau paddle camp areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
