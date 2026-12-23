@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.699";
-window.CAMPING_APP_BUILD = "idaho-salmon-and-shoshone-formal-camps";
-window.CAMPING_DATA_VERSION = "v23.1.699";
-window.CAMPING_DATA_BUILD = "idaho-salmon-and-shoshone-formal-camps";
-window.CAMPING_VERSION = "v23.1.699";
+window.CAMPING_APP_VERSION = "v23.1.700";
+window.CAMPING_APP_BUILD = "idaho-central-and-owyhee-camps";
+window.CAMPING_DATA_VERSION = "v23.1.700";
+window.CAMPING_DATA_BUILD = "idaho-central-and-owyhee-camps";
+window.CAMPING_VERSION = "v23.1.700";
 window.CAMPING_BUILD = {
-  version: "v23.1.699",
-  build: "idaho-salmon-and-shoshone-formal-camps",
-  dataVersion: "v23.1.699",
-  dataBuild: "idaho-salmon-and-shoshone-formal-camps",
+  version: "v23.1.700",
+  build: "idaho-central-and-owyhee-camps",
+  dataVersion: "v23.1.700",
+  dataBuild: "idaho-central-and-owyhee-camps",
   released: "2026-12-23",
-  label: "Idaho Salmon and Shoshone formal camps"
+  label: "Idaho central and Owyhee camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
