@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.655";
-window.CAMPING_APP_BUILD = "idaho-remote-lake-camping-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.655";
-window.CAMPING_DATA_BUILD = "idaho-remote-lake-camping-gaps";
-window.CAMPING_VERSION = "v23.1.655";
+window.CAMPING_APP_VERSION = "v23.1.656";
+window.CAMPING_APP_BUILD = "idaho-rapid-river-and-selkirk-camping-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.656";
+window.CAMPING_DATA_BUILD = "idaho-rapid-river-and-selkirk-camping-gaps";
+window.CAMPING_VERSION = "v23.1.656";
 window.CAMPING_BUILD = {
-  version: "v23.1.655",
-  build: "idaho-remote-lake-camping-gaps",
-  dataVersion: "v23.1.655",
-  dataBuild: "idaho-remote-lake-camping-gaps",
+  version: "v23.1.656",
+  build: "idaho-rapid-river-and-selkirk-camping-gaps",
+  dataVersion: "v23.1.656",
+  dataBuild: "idaho-rapid-river-and-selkirk-camping-gaps",
   released: "2026-12-23",
-  label: "Idaho remote public lake camping gaps"
+  label: "Idaho Rapid River and Selkirk camping gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
