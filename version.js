@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.688";
-window.CAMPING_APP_BUILD = "idaho-accessyes-and-blue-lake-camps";
-window.CAMPING_DATA_VERSION = "v23.1.688";
-window.CAMPING_DATA_BUILD = "idaho-accessyes-and-blue-lake-camps";
-window.CAMPING_VERSION = "v23.1.688";
+window.CAMPING_APP_VERSION = "v23.1.689";
+window.CAMPING_APP_BUILD = "idaho-lochsa-and-alpine-camps";
+window.CAMPING_DATA_VERSION = "v23.1.689";
+window.CAMPING_DATA_BUILD = "idaho-lochsa-and-alpine-camps";
+window.CAMPING_VERSION = "v23.1.689";
 window.CAMPING_BUILD = {
-  version: "v23.1.688",
-  build: "idaho-accessyes-and-blue-lake-camps",
-  dataVersion: "v23.1.688",
-  dataBuild: "idaho-accessyes-and-blue-lake-camps",
+  version: "v23.1.689",
+  build: "idaho-lochsa-and-alpine-camps",
+  dataVersion: "v23.1.689",
+  dataBuild: "idaho-lochsa-and-alpine-camps",
   released: "2026-12-23",
-  label: "Idaho AccessYes and Blue Lake camps"
+  label: "Idaho Lochsa and alpine camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
