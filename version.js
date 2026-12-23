@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.682";
-window.CAMPING_APP_BUILD = "idaho-upper-boise-dispersed-camps";
-window.CAMPING_DATA_VERSION = "v23.1.682";
-window.CAMPING_DATA_BUILD = "idaho-upper-boise-dispersed-camps";
-window.CAMPING_VERSION = "v23.1.682";
+window.CAMPING_APP_VERSION = "v23.1.683";
+window.CAMPING_APP_BUILD = "idaho-stanley-and-yankee-fork-camps";
+window.CAMPING_DATA_VERSION = "v23.1.683";
+window.CAMPING_DATA_BUILD = "idaho-stanley-and-yankee-fork-camps";
+window.CAMPING_VERSION = "v23.1.683";
 window.CAMPING_BUILD = {
-  version: "v23.1.682",
-  build: "idaho-upper-boise-dispersed-camps",
-  dataVersion: "v23.1.682",
-  dataBuild: "idaho-upper-boise-dispersed-camps",
+  version: "v23.1.683",
+  build: "idaho-stanley-and-yankee-fork-camps",
+  dataVersion: "v23.1.683",
+  dataBuild: "idaho-stanley-and-yankee-fork-camps",
   released: "2026-12-23",
-  label: "Idaho Upper Boise dispersed camps"
+  label: "Idaho Stanley and Yankee Fork camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
