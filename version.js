@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.631";
-window.CAMPING_APP_BUILD = "idaho-north-primitive-and-group-camp-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.631";
-window.CAMPING_DATA_BUILD = "idaho-north-primitive-and-group-camp-gaps";
-window.CAMPING_VERSION = "v23.1.631";
+window.CAMPING_APP_VERSION = "v23.1.632";
+window.CAMPING_APP_BUILD = "idaho-municipal-and-operator-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.632";
+window.CAMPING_DATA_BUILD = "idaho-municipal-and-operator-gaps";
+window.CAMPING_VERSION = "v23.1.632";
 window.CAMPING_BUILD = {
-  version: "v23.1.631",
-  build: "idaho-north-primitive-and-group-camp-gaps",
-  dataVersion: "v23.1.631",
-  dataBuild: "idaho-north-primitive-and-group-camp-gaps",
+  version: "v23.1.632",
+  build: "idaho-municipal-and-operator-gaps",
+  dataVersion: "v23.1.632",
+  dataBuild: "idaho-municipal-and-operator-gaps",
   released: "2026-12-23",
-  label: "Idaho northern primitive and group camping area gaps"
+  label: "Idaho municipal and operator campground gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

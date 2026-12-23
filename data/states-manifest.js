@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1530,
+    "count": 1539,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -132,7 +132,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-designated-corridor-gaps-v23.1.628.js",
       "data/supplements/id-caribou-sawtooth-public-camp-gaps-v23.1.629.js",
       "data/supplements/id-panhandle-camps-and-silver-fire-v23.1.630.js",
-      "data/supplements/id-north-primitive-and-group-camp-gaps-v23.1.631.js"
+      "data/supplements/id-north-primitive-and-group-camp-gaps-v23.1.631.js",
+      "data/supplements/id-municipal-and-operator-gaps-v23.1.632.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
