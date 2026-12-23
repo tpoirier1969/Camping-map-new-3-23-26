@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1601,
+    "count": 1612,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -140,7 +140,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-dunes-operator-gaps-v23.1.636.js",
       "data/supplements/id-clearwater-and-wilderness-camp-gaps-v23.1.637.js",
       "data/supplements/id-infra-and-mccall-backcountry-gaps-v23.1.638.js",
-      "data/supplements/id-trail-panhandle-and-operator-gaps-v23.1.639.js"
+      "data/supplements/id-trail-panhandle-and-operator-gaps-v23.1.639.js",
+      "data/supplements/id-sawtooth-backpack-and-host-gaps-v23.1.640.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",

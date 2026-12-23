@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.639";
-window.CAMPING_APP_BUILD = "idaho-trail-panhandle-and-operator-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.639";
-window.CAMPING_DATA_BUILD = "idaho-trail-panhandle-and-operator-gaps";
-window.CAMPING_VERSION = "v23.1.639";
+window.CAMPING_APP_VERSION = "v23.1.640";
+window.CAMPING_APP_BUILD = "idaho-sawtooth-backpack-and-host-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.640";
+window.CAMPING_DATA_BUILD = "idaho-sawtooth-backpack-and-host-gaps";
+window.CAMPING_VERSION = "v23.1.640";
 window.CAMPING_BUILD = {
-  version: "v23.1.639",
-  build: "idaho-trail-panhandle-and-operator-gaps",
-  dataVersion: "v23.1.639",
-  dataBuild: "idaho-trail-panhandle-and-operator-gaps",
+  version: "v23.1.640",
+  build: "idaho-sawtooth-backpack-and-host-gaps",
+  dataVersion: "v23.1.640",
+  dataBuild: "idaho-sawtooth-backpack-and-host-gaps",
   released: "2026-12-23",
-  label: "Idaho public trail camping and operator gaps"
+  label: "Idaho backcountry and host campground gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
