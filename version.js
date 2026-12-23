@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.694";
-window.CAMPING_APP_BUILD = "idaho-williams-and-middle-boise-camps";
-window.CAMPING_DATA_VERSION = "v23.1.694";
-window.CAMPING_DATA_BUILD = "idaho-williams-and-middle-boise-camps";
-window.CAMPING_VERSION = "v23.1.694";
+window.CAMPING_APP_VERSION = "v23.1.695";
+window.CAMPING_APP_BUILD = "idaho-seven-forest-camping-areas";
+window.CAMPING_DATA_VERSION = "v23.1.695";
+window.CAMPING_DATA_BUILD = "idaho-seven-forest-camping-areas";
+window.CAMPING_VERSION = "v23.1.695";
 window.CAMPING_BUILD = {
-  version: "v23.1.694",
-  build: "idaho-williams-and-middle-boise-camps",
-  dataVersion: "v23.1.694",
-  dataBuild: "idaho-williams-and-middle-boise-camps",
+  version: "v23.1.695",
+  build: "idaho-seven-forest-camping-areas",
+  dataVersion: "v23.1.695",
+  dataBuild: "idaho-seven-forest-camping-areas",
   released: "2026-12-23",
-  label: "Idaho Williams and Middle Boise camps"
+  label: "Idaho seven forest camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

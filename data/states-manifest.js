@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 1988,
+    "count": 1995,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -195,7 +195,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-priest-lake-primitive-camps-v23.1.691.js",
       "data/supplements/id-loon-creek-and-franklin-camps-v23.1.692.js",
       "data/supplements/id-east-pahsimeroi-camps-v23.1.693.js",
-      "data/supplements/id-williams-and-middle-boise-camps-v23.1.694.js"
+      "data/supplements/id-williams-and-middle-boise-camps-v23.1.694.js",
+      "data/supplements/id-seven-forest-camping-areas-v23.1.695.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
