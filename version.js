@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.822";
-window.CAMPING_APP_BUILD = "new-york-conservation-easement-camping";
-window.CAMPING_DATA_VERSION = "v23.1.822";
-window.CAMPING_DATA_BUILD = "new-york-conservation-easement-camping";
-window.CAMPING_VERSION = "v23.1.822";
+window.CAMPING_APP_VERSION = "v23.1.823";
+window.CAMPING_APP_BUILD = "new-york-seasonal-easement-camping";
+window.CAMPING_DATA_VERSION = "v23.1.823";
+window.CAMPING_DATA_BUILD = "new-york-seasonal-easement-camping";
+window.CAMPING_VERSION = "v23.1.823";
 window.CAMPING_BUILD = {
-  version: "v23.1.822",
-  build: "new-york-conservation-easement-camping",
-  dataVersion: "v23.1.822",
-  dataBuild: "new-york-conservation-easement-camping",
+  version: "v23.1.823",
+  build: "new-york-seasonal-easement-camping",
+  dataVersion: "v23.1.823",
+  dataBuild: "new-york-seasonal-easement-camping",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
