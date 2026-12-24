@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.823";
-window.CAMPING_APP_BUILD = "new-york-seasonal-easement-camping";
-window.CAMPING_DATA_VERSION = "v23.1.823";
-window.CAMPING_DATA_BUILD = "new-york-seasonal-easement-camping";
-window.CAMPING_VERSION = "v23.1.823";
+window.CAMPING_APP_VERSION = "v23.1.824";
+window.CAMPING_APP_BUILD = "new-york-remote-easement-camping";
+window.CAMPING_DATA_VERSION = "v23.1.824";
+window.CAMPING_DATA_BUILD = "new-york-remote-easement-camping";
+window.CAMPING_VERSION = "v23.1.824";
 window.CAMPING_BUILD = {
-  version: "v23.1.823",
-  build: "new-york-seasonal-easement-camping",
-  dataVersion: "v23.1.823",
-  dataBuild: "new-york-seasonal-easement-camping",
+  version: "v23.1.824",
+  build: "new-york-remote-easement-camping",
+  dataVersion: "v23.1.824",
+  dataBuild: "new-york-remote-easement-camping",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
