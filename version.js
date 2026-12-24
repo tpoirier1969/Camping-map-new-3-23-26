@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.848";
-window.CAMPING_APP_BUILD = "new-york-scout-reservation-camping";
-window.CAMPING_DATA_VERSION = "v23.1.848";
-window.CAMPING_DATA_BUILD = "new-york-scout-reservation-camping";
-window.CAMPING_VERSION = "v23.1.848";
+window.CAMPING_APP_VERSION = "v23.1.849";
+window.CAMPING_APP_BUILD = "new-york-expanded-forest-and-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.849";
+window.CAMPING_DATA_BUILD = "new-york-expanded-forest-and-campgrounds";
+window.CAMPING_VERSION = "v23.1.849";
 window.CAMPING_BUILD = {
-  version: "v23.1.848",
-  build: "new-york-scout-reservation-camping",
-  dataVersion: "v23.1.848",
-  dataBuild: "new-york-scout-reservation-camping",
+  version: "v23.1.849",
+  build: "new-york-expanded-forest-and-campgrounds",
+  dataVersion: "v23.1.849",
+  dataBuild: "new-york-expanded-forest-and-campgrounds",
   released: "2026-12-24",
-  label: "New York Scout reservation camping"
+  label: "New York expanded public forest and campground camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
