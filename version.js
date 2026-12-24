@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.741";
-window.CAMPING_APP_BUILD = "idaho-stjoe-chesterfield";
-window.CAMPING_DATA_VERSION = "v23.1.741";
-window.CAMPING_DATA_BUILD = "idaho-stjoe-chesterfield";
-window.CAMPING_VERSION = "v23.1.741";
+window.CAMPING_APP_VERSION = "v23.1.742";
+window.CAMPING_APP_BUILD = "idaho-soldier-lakes-basin";
+window.CAMPING_DATA_VERSION = "v23.1.742";
+window.CAMPING_DATA_BUILD = "idaho-soldier-lakes-basin";
+window.CAMPING_VERSION = "v23.1.742";
 window.CAMPING_BUILD = {
-  version: "v23.1.741",
-  build: "idaho-stjoe-chesterfield",
-  dataVersion: "v23.1.741",
-  dataBuild: "idaho-stjoe-chesterfield",
+  version: "v23.1.742",
+  build: "idaho-soldier-lakes-basin",
+  dataVersion: "v23.1.742",
+  dataBuild: "idaho-soldier-lakes-basin",
   released: "2026-12-24",
-  label: "Idaho St Joe and Chesterfield camping"
+  label: "Idaho Soldier Lakes backpack camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
