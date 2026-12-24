@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.758";
-window.CAMPING_APP_BUILD = "idaho-elk-river-pierce-seven-areas";
-window.CAMPING_DATA_VERSION = "v23.1.758";
-window.CAMPING_DATA_BUILD = "idaho-elk-river-pierce-seven-areas";
-window.CAMPING_VERSION = "v23.1.758";
+window.CAMPING_APP_VERSION = "v23.1.759";
+window.CAMPING_APP_BUILD = "idaho-three-reservable-rv-camps";
+window.CAMPING_DATA_VERSION = "v23.1.759";
+window.CAMPING_DATA_BUILD = "idaho-three-reservable-rv-camps";
+window.CAMPING_VERSION = "v23.1.759";
 window.CAMPING_BUILD = {
-  version: "v23.1.758",
-  build: "idaho-elk-river-pierce-seven-areas",
-  dataVersion: "v23.1.758",
-  dataBuild: "idaho-elk-river-pierce-seven-areas",
+  version: "v23.1.759",
+  build: "idaho-three-reservable-rv-camps",
+  dataVersion: "v23.1.759",
+  dataBuild: "idaho-three-reservable-rv-camps",
   released: "2026-12-24",
-  label: "Idaho Elk River and Pierce seven additional camping areas"
+  label: "Idaho three reservable RV camping facilities"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
