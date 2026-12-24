@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.740";
-window.CAMPING_APP_BUILD = "idaho-merriam-retreat-ranch";
-window.CAMPING_DATA_VERSION = "v23.1.740";
-window.CAMPING_DATA_BUILD = "idaho-merriam-retreat-ranch";
-window.CAMPING_VERSION = "v23.1.740";
+window.CAMPING_APP_VERSION = "v23.1.741";
+window.CAMPING_APP_BUILD = "idaho-stjoe-chesterfield";
+window.CAMPING_DATA_VERSION = "v23.1.741";
+window.CAMPING_DATA_BUILD = "idaho-stjoe-chesterfield";
+window.CAMPING_VERSION = "v23.1.741";
 window.CAMPING_BUILD = {
-  version: "v23.1.740",
-  build: "idaho-merriam-retreat-ranch",
-  dataVersion: "v23.1.740",
-  dataBuild: "idaho-merriam-retreat-ranch",
+  version: "v23.1.741",
+  build: "idaho-stjoe-chesterfield",
+  dataVersion: "v23.1.741",
+  dataBuild: "idaho-stjoe-chesterfield",
   released: "2026-12-24",
-  label: "Idaho Lower Merriam and reservation camping"
+  label: "Idaho St Joe and Chesterfield camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
