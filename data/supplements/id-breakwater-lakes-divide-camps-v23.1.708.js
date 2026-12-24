@@ -1,0 +1,87 @@
+(function(){
+'use strict';
+const state=window.CAMPING_STATE_DATA?.ID;if(!state)return;
+const rows=[
+  {
+    "id": "id-next-breakwater-fr413",
+    "name": "Breakwater FR209/413 — primitive camping area",
+    "lat": 47.654,
+    "lng": -116.361,
+    "stateCode": "ID",
+    "stateName": "Idaho",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "owner": "USDA Forest Service — Idaho Panhandle National Forests",
+    "subtype": "Dispersed area reference",
+    "cost": "Free (reported); check rules",
+    "costDisplay": "No overnight fee reported; check current rules and seasonal restrictions.",
+    "description": "Agency corridor plan identifies Breakwater at the FR209/413 junction; multiple camping reports identify primitive tent camping, mostly with limited vehicle access. No developed amenities or potable water verified. Public Forest Service land; separate from Bumblebee Meadows farther upstream. This is an area reference for primitive tent camping only, not a verified drive-in pad. Follow current stay limits (14 days in any 30 days where applicable), fire orders and posted restrictions; pack out waste.",
+    "website": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5421419.pdf#page=29",
+    "sourceUrl": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5421419.pdf#page=29",
+    "coordinateSourceUrl": "https://www.paddleways.com/us/idaho/poi/breakwater-campground-access-p1",
+    "officialRulesUrl": "https://www.fs.usda.gov/sites/nfs/files/r01/idahopanhandle/publication/alerts/01-04-00-25-002%20Occupancy%20and%20Use%20Order%20for%20Camping%20%28FSsig%29.pdf",
+    "currentConditionsUrl": "https://nfs.fs2c.usda.gov/r01/idahopanhandle/alerts",
+    "sources": [
+      "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5421419.pdf#page=29",
+      "https://www.paddleways.com/us/idaho/poi/breakwater-campground-access-p1",
+      "https://www.anyplaceamerica.com/directory/id/kootenai-county-16055/locales/breakwater-campground-378202/",
+      "https://thedyrt.com/camping/idaho/near/cataldo/with/tent",
+      "https://www.allstays.com/Campgrounds-details/47048.htm",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SpecialInterestManagementArea_01/MapServer/0",
+      "https://www.fs.usda.gov/sites/nfs/files/r01/idahopanhandle/publication/alerts/01-04-00-25-002%20Occupancy%20and%20Use%20Order%20for%20Camping%20%28FSsig%29.pdf",
+      "https://nfs.fs2c.usda.gov/r01/idahopanhandle/alerts"
+    ],
+    "access": "Nonrouting camping area reference; use only established legal sites and check current access; no individual vehicle suitability guaranteed.",
+    "legalityStatus": "Camping reports and official Forest Service GIS support public camping area; subject to posted/current restrictions.",
+    "userFacingCaution": "Approximate area only; verify current road status and permitted camping before travel.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.708",
+    "markerType": "rule_area",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Rounded area reference, not a campsite pad."
+  },
+  {
+    "id": "id-next-lakes-divide-fr614",
+    "name": "Fourth of July Pass / Lakes Divide FR614 — dispersed camping area",
+    "lat": 47.62,
+    "lng": -116.534,
+    "stateCode": "ID",
+    "stateName": "Idaho",
+    "layer": "boondocking",
+    "categoryLabel": "Boondocking / dispersed",
+    "owner": "USDA Forest Service — Idaho Panhandle National Forests",
+    "subtype": "Dispersed area reference",
+    "cost": "Free (reported); check rules",
+    "costDisplay": "No overnight fee reported; check current rules and seasonal restrictions.",
+    "description": "Multiple distinct camper reports document overnight stays at no fee along this forest corridor: June 20 and 24 and July 9 and 18 2023, with independent later Dyrt reports of occupied sites. Forest Service surface ownership and MVUM show FR614 at the reported area as year-round motorized road; seasonal or emergency access may vary. Noise, limited level turnouts and narrow road reported; stay only in existing legal sites, never block gates or park on trails. No individual pad or vehicle navigation is implied. Follow current stay limits (14 days in any 30 days where applicable), fire orders and posted restrictions; pack out waste.",
+    "website": "https://maps.campendium.com/us/coeur-dalene-id/camping-rv/fourth-of-july-pass-dispersed-camping",
+    "sourceUrl": "https://maps.campendium.com/us/coeur-dalene-id/camping-rv/fourth-of-july-pass-dispersed-camping",
+    "coordinateSourceUrl": "https://thedyrt.com/camping/idaho/lakes-divide-road",
+    "officialRulesUrl": "https://www.fs.usda.gov/sites/nfs/files/r01/idahopanhandle/publication/alerts/01-04-00-25-002%20Occupancy%20and%20Use%20Order%20for%20Camping%20%28FSsig%29.pdf",
+    "currentConditionsUrl": "https://nfs.fs2c.usda.gov/r01/idahopanhandle/alerts",
+    "sources": [
+      "https://maps.campendium.com/us/coeur-dalene-id/camping-rv/fourth-of-july-pass-dispersed-camping",
+      "https://thedyrt.com/camping/idaho/lakes-divide-road",
+      "https://visitpostfalls.org/places/idaho/coeur-dalene/biking/4th-of-july-pass-recreation-area/",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SurfaceOwnership_01/MapServer/0",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1",
+      "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_SpecialInterestManagementArea_01/MapServer/0",
+      "https://www.fs.usda.gov/sites/nfs/files/r01/idahopanhandle/publication/alerts/01-04-00-25-002%20Occupancy%20and%20Use%20Order%20for%20Camping%20%28FSsig%29.pdf",
+      "https://nfs.fs2c.usda.gov/r01/idahopanhandle/alerts"
+    ],
+    "access": "Nonrouting camping area reference; use only established legal sites and check current access; no individual vehicle suitability guaranteed.",
+    "legalityStatus": "Camping reports and official Forest Service GIS support public camping area; subject to posted/current restrictions.",
+    "userFacingCaution": "Approximate area only; verify current road status and permitted camping before travel.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.708",
+    "markerType": "rule_area",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Rounded area reference, not a campsite pad."
+  }
+];
+const ids=new Set(state.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){state.push(row);ids.add(row.id);}
+})();
