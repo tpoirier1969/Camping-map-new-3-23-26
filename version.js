@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.797";
-window.CAMPING_APP_BUILD = "new-york-family-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.797";
-window.CAMPING_DATA_BUILD = "new-york-family-campgrounds";
-window.CAMPING_VERSION = "v23.1.797";
+window.CAMPING_APP_VERSION = "v23.1.798";
+window.CAMPING_APP_BUILD = "new-york-chautauqua-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.798";
+window.CAMPING_DATA_BUILD = "new-york-chautauqua-campgrounds";
+window.CAMPING_VERSION = "v23.1.798";
 window.CAMPING_BUILD = {
-  version: "v23.1.797",
-  build: "new-york-family-campgrounds",
-  dataVersion: "v23.1.797",
-  dataBuild: "new-york-family-campgrounds",
+  version: "v23.1.798",
+  build: "new-york-chautauqua-campgrounds",
+  dataVersion: "v23.1.798",
+  dataBuild: "new-york-chautauqua-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
