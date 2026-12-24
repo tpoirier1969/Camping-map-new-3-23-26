@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2143,
+    "count": 2146,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -220,7 +220,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-clover-and-kennally-camps-v23.1.716.js",
       "data/supplements/id-wilderness-corridors-and-yurt-v23.1.717.js",
       "data/supplements/id-glamping-reservation-facilities-v23.1.718.js",
-      "data/supplements/id-ranch-and-yurt-camping-v23.1.719.js"
+      "data/supplements/id-ranch-and-yurt-camping-v23.1.719.js",
+      "data/supplements/id-reserved-farm-camps-v23.1.720.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
