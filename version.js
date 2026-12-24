@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.854";
-window.CAMPING_APP_BUILD = "new-york-adirondack-lake-and-river-camps";
-window.CAMPING_DATA_VERSION = "v23.1.854";
-window.CAMPING_DATA_BUILD = "new-york-adirondack-lake-and-river-camps";
-window.CAMPING_VERSION = "v23.1.854";
+window.CAMPING_APP_VERSION = "v23.1.855";
+window.CAMPING_APP_BUILD = "new-york-champlain-valley-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.855";
+window.CAMPING_DATA_BUILD = "new-york-champlain-valley-campgrounds";
+window.CAMPING_VERSION = "v23.1.855";
 window.CAMPING_BUILD = {
-  version: "v23.1.854",
-  build: "new-york-adirondack-lake-and-river-camps",
-  dataVersion: "v23.1.854",
-  dataBuild: "new-york-adirondack-lake-and-river-camps",
+  version: "v23.1.855",
+  build: "new-york-champlain-valley-campgrounds",
+  dataVersion: "v23.1.855",
+  dataBuild: "new-york-champlain-valley-campgrounds",
   released: "2026-12-24",
-  label: "New York Adirondack lake and river camps"
+  label: "New York Champlain Valley verified campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
