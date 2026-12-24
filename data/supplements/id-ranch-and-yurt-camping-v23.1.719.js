@@ -1,0 +1,106 @@
+(function(){
+'use strict';
+const state=window.CAMPING_STATE_DATA?.ID;if(!state)return;
+const rows=[
+  {
+    "id": "id-next-riverview-yurt-buhl",
+    "name": "Riverview Yurt — Buhl area",
+    "lat": 42.6,
+    "lng": -114.76,
+    "stateCode": "ID",
+    "stateName": "Idaho",
+    "layer": "private",
+    "categoryLabel": "Private campgrounds",
+    "owner": "Private host",
+    "subtype": "Reservation-only glamping yurt or campground",
+    "cost": "Paid",
+    "costDisplay": "Paid / confirm current rental rate",
+    "description": "Furnished privately reservable camping yurt near Buhl above the Snake River, with private geothermal pool and outdoor shower. Tourism listing corroborates host booking. Exact location released only after booking.",
+    "website": "https://www.airbnb.com/rooms/46831469",
+    "sourceUrl": "https://www.airbnb.com/rooms/46831469",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/2409935",
+    "officialRulesUrl": "https://www.airbnb.com/rooms/46831469",
+    "sources": [
+      "https://www.airbnb.com/rooms/46831469",
+      "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/2409935",
+      "https://visitsouthidaho.com/stay-in-a-yurt-with-a-private-hot-spring-in-buhl-idaho/"
+    ],
+    "access": "Reserve with the operator and use its current arrival instructions. Map marker is a reference only.",
+    "legalityStatus": "Current public reservation offering documents overnight camping on operator-managed property.",
+    "userFacingCaution": "Nonrouting reference; no exact campsite, pad or independently verified road access implied.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.719",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Rounded Buhl municipal centroid only, not property or campsite."
+  },
+  {
+    "id": "id-next-champagne-creek-ranch",
+    "name": "Champagne Creek Ranch — rustic yurt and RV camping",
+    "lat": 43.73,
+    "lng": -113.37,
+    "stateCode": "ID",
+    "stateName": "Idaho",
+    "layer": "private",
+    "categoryLabel": "Private campgrounds",
+    "owner": "Private host",
+    "subtype": "Reservable rustic RV and glamping camping",
+    "cost": "Paid",
+    "costDisplay": "Paid / confirm current rental rate",
+    "description": "Working ranch offers RV pull-through camping and two yurts booked as one unit; the second yurt serves as rustic kitchen space. Seasonal fire restrictions apply. RV campers should confirm amenities and stay rules from host. Exact location provided after booking.",
+    "website": "https://www.hipcamp.com/en-US/land/idaho-champagne-creek-ranch-306yhvnv",
+    "sourceUrl": "https://www.hipcamp.com/en-US/land/idaho-champagne-creek-ranch-306yhvnv",
+    "coordinateSourceUrl": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/2411154",
+    "officialRulesUrl": "https://www.hipcamp.com/en-US/land/idaho-champagne-creek-ranch-306yhvnv",
+    "sources": [
+      "https://www.hipcamp.com/en-US/land/idaho-champagne-creek-ranch-306yhvnv",
+      "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/2411154",
+      "https://www.airbnb.com/rooms/11963030"
+    ],
+    "access": "Reserve with the operator and use its current arrival instructions. Map marker is a reference only.",
+    "legalityStatus": "Current public reservation offering documents overnight camping on operator-managed property.",
+    "userFacingCaution": "Nonrouting reference; no exact campsite, pad or independently verified road access implied.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.719",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Rounded Moore municipal centroid only, not property or campsite."
+  },
+  {
+    "id": "id-next-mendoza-ranchette",
+    "name": "Mendoza Ranchette — Jerome area",
+    "lat": 42.72,
+    "lng": -114.52,
+    "stateCode": "ID",
+    "stateName": "Idaho",
+    "layer": "private",
+    "categoryLabel": "Private campgrounds",
+    "owner": "Private host",
+    "subtype": "Reservable RV and tent camping",
+    "cost": "Paid",
+    "costDisplay": "Paid / confirm current rental rate",
+    "description": "Private residential acreage hosts prebooked RV and tent camping; host notes electric and water hookup options for RVs and a lawn/gravel setting for tents. No public drive-in access; reserve through host.",
+    "website": "https://www.hipcamp.com/en-US/land/idaho-the-mendoza-ranchette-dw9h0zw2",
+    "sourceUrl": "https://www.hipcamp.com/en-US/land/idaho-the-mendoza-ranchette-dw9h0zw2",
+    "coordinateSourceUrl": "https://topoquest.com/place/idaho/civil/city-of-jerome/2410140",
+    "officialRulesUrl": "https://www.hipcamp.com/en-US/land/idaho-the-mendoza-ranchette-dw9h0zw2",
+    "sources": [
+      "https://www.hipcamp.com/en-US/land/idaho-the-mendoza-ranchette-dw9h0zw2",
+      "https://topoquest.com/place/idaho/civil/city-of-jerome/2410140",
+      "https://thedyrt.com/camping/idaho/the-ranchocita"
+    ],
+    "access": "Reserve with the operator and use its current arrival instructions. Map marker is a reference only.",
+    "legalityStatus": "Current public reservation offering documents overnight camping on operator-managed property.",
+    "userFacingCaution": "Nonrouting reference; no exact campsite, pad or independently verified road access implied.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.719",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Rounded Jerome municipal reference only, not private residence or campsite."
+  }
+];
+const ids=new Set(state.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){state.push(row);ids.add(row.id);}
+})();
