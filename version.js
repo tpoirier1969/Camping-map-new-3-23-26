@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.820";
-window.CAMPING_APP_BUILD = "new-york-fltc-seasonal-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.820";
-window.CAMPING_DATA_BUILD = "new-york-fltc-seasonal-shelters";
-window.CAMPING_VERSION = "v23.1.820";
+window.CAMPING_APP_VERSION = "v23.1.821";
+window.CAMPING_APP_BUILD = "new-york-easement-and-reserved-camping";
+window.CAMPING_DATA_VERSION = "v23.1.821";
+window.CAMPING_DATA_BUILD = "new-york-easement-and-reserved-camping";
+window.CAMPING_VERSION = "v23.1.821";
 window.CAMPING_BUILD = {
-  version: "v23.1.820",
-  build: "new-york-fltc-seasonal-shelters",
-  dataVersion: "v23.1.820",
-  dataBuild: "new-york-fltc-seasonal-shelters",
+  version: "v23.1.821",
+  build: "new-york-easement-and-reserved-camping",
+  dataVersion: "v23.1.821",
+  dataBuild: "new-york-easement-and-reserved-camping",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
