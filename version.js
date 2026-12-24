@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.853";
-window.CAMPING_APP_BUILD = "new-york-adirondack-riverfront-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.853";
-window.CAMPING_DATA_BUILD = "new-york-adirondack-riverfront-campgrounds";
-window.CAMPING_VERSION = "v23.1.853";
+window.CAMPING_APP_VERSION = "v23.1.854";
+window.CAMPING_APP_BUILD = "new-york-adirondack-lake-and-river-camps";
+window.CAMPING_DATA_VERSION = "v23.1.854";
+window.CAMPING_DATA_BUILD = "new-york-adirondack-lake-and-river-camps";
+window.CAMPING_VERSION = "v23.1.854";
 window.CAMPING_BUILD = {
-  version: "v23.1.853",
-  build: "new-york-adirondack-riverfront-campgrounds",
-  dataVersion: "v23.1.853",
-  dataBuild: "new-york-adirondack-riverfront-campgrounds",
+  version: "v23.1.854",
+  build: "new-york-adirondack-lake-and-river-camps",
+  dataVersion: "v23.1.854",
+  dataBuild: "new-york-adirondack-lake-and-river-camps",
   released: "2026-12-24",
-  label: "New York Adirondack riverfront campgrounds"
+  label: "New York Adirondack lake and river camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
