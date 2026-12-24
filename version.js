@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.748";
-window.CAMPING_APP_BUILD = "idaho-crystal-four-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.748";
-window.CAMPING_DATA_BUILD = "idaho-crystal-four-shelters";
-window.CAMPING_VERSION = "v23.1.748";
+window.CAMPING_APP_VERSION = "v23.1.749";
+window.CAMPING_APP_BUILD = "idaho-arid-closure-two-lookouts";
+window.CAMPING_DATA_VERSION = "v23.1.749";
+window.CAMPING_DATA_BUILD = "idaho-arid-closure-two-lookouts";
+window.CAMPING_VERSION = "v23.1.749";
 window.CAMPING_BUILD = {
-  version: "v23.1.748",
-  build: "idaho-crystal-four-shelters",
-  dataVersion: "v23.1.748",
-  dataBuild: "idaho-crystal-four-shelters",
+  version: "v23.1.749",
+  build: "idaho-arid-closure-two-lookouts",
+  dataVersion: "v23.1.749",
+  dataBuild: "idaho-arid-closure-two-lookouts",
   released: "2026-12-24",
-  label: "Idaho Crystal Lake and four backcountry shelters"
+  label: "Idaho Arid closure and two remote lookouts"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
