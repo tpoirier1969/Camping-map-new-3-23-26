@@ -265,7 +265,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-clearwater-four-infra-camps-v23.1.761.js",
       "data/supplements/id-kimberly-horse-traveler-v23.1.762.js",
       "data/supplements/id-papoose-seven-devils-v23.1.763.js",
-      "data/supplements/id-two-commercial-rv-camps-v23.1.764.js"
+      "data/supplements/id-two-commercial-rv-camps-v23.1.764.js",
+      "data/supplements/id-dam-ridge-seagull-bay-v23.1.765.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.764";
-window.CAMPING_APP_BUILD = "idaho-two-commercial-rv-camps";
-window.CAMPING_DATA_VERSION = "v23.1.764";
-window.CAMPING_DATA_BUILD = "idaho-two-commercial-rv-camps";
-window.CAMPING_VERSION = "v23.1.764";
+window.CAMPING_APP_VERSION = "v23.1.765";
+window.CAMPING_APP_BUILD = "idaho-dam-ridge-seagull-bay";
+window.CAMPING_DATA_VERSION = "v23.1.765";
+window.CAMPING_DATA_BUILD = "idaho-dam-ridge-seagull-bay";
+window.CAMPING_VERSION = "v23.1.765";
 window.CAMPING_BUILD = {
-  version: "v23.1.764",
-  build: "idaho-two-commercial-rv-camps",
-  dataVersion: "v23.1.764",
-  dataBuild: "idaho-two-commercial-rv-camps",
+  version: "v23.1.765",
+  build: "idaho-dam-ridge-seagull-bay",
+  dataVersion: "v23.1.765",
+  dataBuild: "idaho-dam-ridge-seagull-bay",
   released: "2026-12-24",
-  label: "Idaho two commercial RV camping facilities"
+  label: "Idaho Dam Ridge and Seagull Bay camping references"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
