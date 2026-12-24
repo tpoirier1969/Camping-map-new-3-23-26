@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.835";
-window.CAMPING_APP_BUILD = "new-york-municipal-and-hydro-camping";
-window.CAMPING_DATA_VERSION = "v23.1.835";
-window.CAMPING_DATA_BUILD = "new-york-municipal-and-hydro-camping";
-window.CAMPING_VERSION = "v23.1.835";
+window.CAMPING_APP_VERSION = "v23.1.836";
+window.CAMPING_APP_BUILD = "new-york-state-and-member-rustic-camping";
+window.CAMPING_DATA_VERSION = "v23.1.836";
+window.CAMPING_DATA_BUILD = "new-york-state-and-member-rustic-camping";
+window.CAMPING_VERSION = "v23.1.836";
 window.CAMPING_BUILD = {
-  version: "v23.1.835",
-  build: "new-york-municipal-and-hydro-camping",
-  dataVersion: "v23.1.835",
-  dataBuild: "new-york-municipal-and-hydro-camping",
+  version: "v23.1.836",
+  build: "new-york-state-and-member-rustic-camping",
+  dataVersion: "v23.1.836",
+  dataBuild: "new-york-state-and-member-rustic-camping",
   released: "2026-12-24",
-  label: "New York verified municipal permit and hydroelectric camping"
+  label: "New York verified state, group and membership camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
