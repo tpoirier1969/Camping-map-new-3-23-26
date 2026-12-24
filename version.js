@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.863";
-window.CAMPING_APP_BUILD = "new-york-crystal-grove-and-vista-camping";
-window.CAMPING_DATA_VERSION = "v23.1.863";
-window.CAMPING_DATA_BUILD = "new-york-crystal-grove-and-vista-camping";
-window.CAMPING_VERSION = "v23.1.863";
+window.CAMPING_APP_VERSION = "v23.1.864";
+window.CAMPING_APP_BUILD = "new-york-upper-delaware-camping";
+window.CAMPING_DATA_VERSION = "v23.1.864";
+window.CAMPING_DATA_BUILD = "new-york-upper-delaware-camping";
+window.CAMPING_VERSION = "v23.1.864";
 window.CAMPING_BUILD = {
-  version: "v23.1.863",
-  build: "new-york-crystal-grove-and-vista-camping",
-  dataVersion: "v23.1.863",
-  dataBuild: "new-york-crystal-grove-and-vista-camping",
+  version: "v23.1.864",
+  build: "new-york-upper-delaware-camping",
+  dataVersion: "v23.1.864",
+  dataBuild: "new-york-upper-delaware-camping",
   released: "2026-12-24",
-  label: "New York Crystal Grove and Vista camping"
+  label: "New York Upper Delaware camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
