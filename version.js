@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.827";
-window.CAMPING_APP_BUILD = "new-york-landowner-reserved-camping";
-window.CAMPING_DATA_VERSION = "v23.1.827";
-window.CAMPING_DATA_BUILD = "new-york-landowner-reserved-camping";
-window.CAMPING_VERSION = "v23.1.827";
+window.CAMPING_APP_VERSION = "v23.1.828";
+window.CAMPING_APP_BUILD = "new-york-farm-and-vineyard-camping";
+window.CAMPING_DATA_VERSION = "v23.1.828";
+window.CAMPING_DATA_BUILD = "new-york-farm-and-vineyard-camping";
+window.CAMPING_VERSION = "v23.1.828";
 window.CAMPING_BUILD = {
-  version: "v23.1.827",
-  build: "new-york-landowner-reserved-camping",
-  dataVersion: "v23.1.827",
-  dataBuild: "new-york-landowner-reserved-camping",
+  version: "v23.1.828",
+  build: "new-york-farm-and-vineyard-camping",
+  dataVersion: "v23.1.828",
+  dataBuild: "new-york-farm-and-vineyard-camping",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
