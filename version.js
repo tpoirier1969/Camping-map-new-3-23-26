@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.742";
-window.CAMPING_APP_BUILD = "idaho-soldier-lakes-basin";
-window.CAMPING_DATA_VERSION = "v23.1.742";
-window.CAMPING_DATA_BUILD = "idaho-soldier-lakes-basin";
-window.CAMPING_VERSION = "v23.1.742";
+window.CAMPING_APP_VERSION = "v23.1.743";
+window.CAMPING_APP_BUILD = "idaho-packsaddle-bronson-devil";
+window.CAMPING_DATA_VERSION = "v23.1.743";
+window.CAMPING_DATA_BUILD = "idaho-packsaddle-bronson-devil";
+window.CAMPING_VERSION = "v23.1.743";
 window.CAMPING_BUILD = {
-  version: "v23.1.742",
-  build: "idaho-soldier-lakes-basin",
-  dataVersion: "v23.1.742",
-  dataBuild: "idaho-soldier-lakes-basin",
+  version: "v23.1.743",
+  build: "idaho-packsaddle-bronson-devil",
+  dataVersion: "v23.1.743",
+  dataBuild: "idaho-packsaddle-bronson-devil",
   released: "2026-12-24",
-  label: "Idaho Soldier Lakes backpack camping"
+  label: "Idaho Packsaddle and Panhandle backcountry camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
