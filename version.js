@@ -1,12 +1,12 @@
-window.CAMPING_APP_VERSION = "v23.1.790";
+window.CAMPING_APP_VERSION = "v23.1.791";
 window.CAMPING_APP_BUILD = "new-york-cony-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.790";
+window.CAMPING_DATA_VERSION = "v23.1.791";
 window.CAMPING_DATA_BUILD = "new-york-cony-campgrounds";
-window.CAMPING_VERSION = "v23.1.790";
+window.CAMPING_VERSION = "v23.1.791";
 window.CAMPING_BUILD = {
-  version: "v23.1.790",
+  version: "v23.1.791",
   build: "new-york-cony-campgrounds",
-  dataVersion: "v23.1.790",
+  dataVersion: "v23.1.791",
   dataBuild: "new-york-cony-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
