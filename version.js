@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.771";
-window.CAMPING_APP_BUILD = "new-york-primitive-gis-complete";
-window.CAMPING_DATA_VERSION = "v23.1.771";
-window.CAMPING_DATA_BUILD = "new-york-primitive-gis-complete";
-window.CAMPING_VERSION = "v23.1.771";
+window.CAMPING_APP_VERSION = "v23.1.772";
+window.CAMPING_APP_BUILD = "new-york-canal-trail-verified";
+window.CAMPING_DATA_VERSION = "v23.1.772";
+window.CAMPING_DATA_BUILD = "new-york-canal-trail-verified";
+window.CAMPING_VERSION = "v23.1.772";
 window.CAMPING_BUILD = {
-  version: "v23.1.771",
-  build: "new-york-primitive-gis-complete",
-  dataVersion: "v23.1.771",
-  dataBuild: "new-york-primitive-gis-complete",
+  version: "v23.1.772",
+  build: "new-york-canal-trail-verified",
+  dataVersion: "v23.1.772",
+  dataBuild: "new-york-canal-trail-verified",
   released: "2026-12-24",
   label: "New York Catskills, Moose River and formal campground batch"
 };
