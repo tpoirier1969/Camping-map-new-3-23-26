@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.729";
-window.CAMPING_APP_BUILD = "idaho-frank-church-grouse-lake";
-window.CAMPING_DATA_VERSION = "v23.1.729";
-window.CAMPING_DATA_BUILD = "idaho-frank-church-grouse-lake";
-window.CAMPING_VERSION = "v23.1.729";
+window.CAMPING_APP_VERSION = "v23.1.730";
+window.CAMPING_APP_BUILD = "idaho-clear-lake-rv";
+window.CAMPING_DATA_VERSION = "v23.1.730";
+window.CAMPING_DATA_BUILD = "idaho-clear-lake-rv";
+window.CAMPING_VERSION = "v23.1.730";
 window.CAMPING_BUILD = {
-  version: "v23.1.729",
-  build: "idaho-frank-church-grouse-lake",
-  dataVersion: "v23.1.729",
-  dataBuild: "idaho-frank-church-grouse-lake",
+  version: "v23.1.730",
+  build: "idaho-clear-lake-rv",
+  dataVersion: "v23.1.730",
+  dataBuild: "idaho-clear-lake-rv",
   released: "2026-12-24",
-  label: "Idaho Grouse Lake documented wilderness camping"
+  label: "Idaho Clear Lake Country Club RV campground"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
