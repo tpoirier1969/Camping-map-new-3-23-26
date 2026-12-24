@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.711";
-window.CAMPING_APP_BUILD = "idaho-verified-reservation-areas";
-window.CAMPING_DATA_VERSION = "v23.1.711";
-window.CAMPING_DATA_BUILD = "idaho-verified-reservation-areas";
-window.CAMPING_VERSION = "v23.1.711";
+window.CAMPING_APP_VERSION = "v23.1.712";
+window.CAMPING_APP_BUILD = "idaho-swan-valley-and-event-camps";
+window.CAMPING_DATA_VERSION = "v23.1.712";
+window.CAMPING_DATA_BUILD = "idaho-swan-valley-and-event-camps";
+window.CAMPING_VERSION = "v23.1.712";
 window.CAMPING_BUILD = {
-  version: "v23.1.711",
-  build: "idaho-verified-reservation-areas",
-  dataVersion: "v23.1.711",
-  dataBuild: "idaho-verified-reservation-areas",
+  version: "v23.1.712",
+  build: "idaho-swan-valley-and-event-camps",
+  dataVersion: "v23.1.712",
+  dataBuild: "idaho-swan-valley-and-event-camps",
   released: "2026-12-24",
-  label: "Idaho verified private reservation areas"
+  label: "Idaho Swan Valley and approved event camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
