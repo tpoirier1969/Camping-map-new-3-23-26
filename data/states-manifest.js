@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2252,
+    "count": 2257,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -248,7 +248,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-westfork-porcupine-iron-v23.1.744.js",
       "data/supplements/id-bear-creek-mackay-v23.1.745.js",
       "data/supplements/id-pilot-camping-v23.1.746.js",
-      "data/supplements/id-queens-marsh-transfer-v23.1.747.js"
+      "data/supplements/id-queens-marsh-transfer-v23.1.747.js",
+      "data/supplements/id-crystal-four-shelters-v23.1.748.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",

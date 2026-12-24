@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.747";
-window.CAMPING_APP_BUILD = "idaho-queens-marsh-transfer";
-window.CAMPING_DATA_VERSION = "v23.1.747";
-window.CAMPING_DATA_BUILD = "idaho-queens-marsh-transfer";
-window.CAMPING_VERSION = "v23.1.747";
+window.CAMPING_APP_VERSION = "v23.1.748";
+window.CAMPING_APP_BUILD = "idaho-crystal-four-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.748";
+window.CAMPING_DATA_BUILD = "idaho-crystal-four-shelters";
+window.CAMPING_VERSION = "v23.1.748";
 window.CAMPING_BUILD = {
-  version: "v23.1.747",
-  build: "idaho-queens-marsh-transfer",
-  dataVersion: "v23.1.747",
-  dataBuild: "idaho-queens-marsh-transfer",
+  version: "v23.1.748",
+  build: "idaho-crystal-four-shelters",
+  dataVersion: "v23.1.748",
+  dataBuild: "idaho-crystal-four-shelters",
   released: "2026-12-24",
-  label: "Idaho Queens and Marsh transfer camps"
+  label: "Idaho Crystal Lake and four backcountry shelters"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
