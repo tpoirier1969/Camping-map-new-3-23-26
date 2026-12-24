@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.752";
-window.CAMPING_APP_BUILD = "idaho-twenty-six-cabins-big-flat-closure";
-window.CAMPING_DATA_VERSION = "v23.1.752";
-window.CAMPING_DATA_BUILD = "idaho-twenty-six-cabins-big-flat-closure";
-window.CAMPING_VERSION = "v23.1.752";
+window.CAMPING_APP_VERSION = "v23.1.753";
+window.CAMPING_APP_BUILD = "idaho-twelve-campgrounds-selway-closure";
+window.CAMPING_DATA_VERSION = "v23.1.753";
+window.CAMPING_DATA_BUILD = "idaho-twelve-campgrounds-selway-closure";
+window.CAMPING_VERSION = "v23.1.753";
 window.CAMPING_BUILD = {
-  version: "v23.1.752",
-  build: "idaho-twenty-six-cabins-big-flat-closure",
-  dataVersion: "v23.1.752",
-  dataBuild: "idaho-twenty-six-cabins-big-flat-closure",
+  version: "v23.1.753",
+  build: "idaho-twelve-campgrounds-selway-closure",
+  dataVersion: "v23.1.753",
+  dataBuild: "idaho-twelve-campgrounds-selway-closure",
   released: "2026-12-24",
-  label: "Idaho twenty-six remote cabins and Big Flat closure"
+  label: "Idaho twelve additional campgrounds and Selway closure"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
