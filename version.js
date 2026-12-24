@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.812";
-window.CAMPING_APP_BUILD = "new-york-otsego-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.812";
-window.CAMPING_DATA_BUILD = "new-york-otsego-campgrounds";
-window.CAMPING_VERSION = "v23.1.812";
+window.CAMPING_APP_VERSION = "v23.1.813";
+window.CAMPING_APP_BUILD = "new-york-long-island-municipal-camping";
+window.CAMPING_DATA_VERSION = "v23.1.813";
+window.CAMPING_DATA_BUILD = "new-york-long-island-municipal-camping";
+window.CAMPING_VERSION = "v23.1.813";
 window.CAMPING_BUILD = {
-  version: "v23.1.812",
-  build: "new-york-otsego-campgrounds",
-  dataVersion: "v23.1.812",
-  dataBuild: "new-york-otsego-campgrounds",
+  version: "v23.1.813",
+  build: "new-york-long-island-municipal-camping",
+  dataVersion: "v23.1.813",
+  dataBuild: "new-york-long-island-municipal-camping",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
