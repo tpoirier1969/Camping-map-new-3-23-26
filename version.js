@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.746";
-window.CAMPING_APP_BUILD = "idaho-pilot-camping";
-window.CAMPING_DATA_VERSION = "v23.1.746";
-window.CAMPING_DATA_BUILD = "idaho-pilot-camping";
-window.CAMPING_VERSION = "v23.1.746";
+window.CAMPING_APP_VERSION = "v23.1.747";
+window.CAMPING_APP_BUILD = "idaho-queens-marsh-transfer";
+window.CAMPING_DATA_VERSION = "v23.1.747";
+window.CAMPING_DATA_BUILD = "idaho-queens-marsh-transfer";
+window.CAMPING_VERSION = "v23.1.747";
 window.CAMPING_BUILD = {
-  version: "v23.1.746",
-  build: "idaho-pilot-camping",
-  dataVersion: "v23.1.746",
-  dataBuild: "idaho-pilot-camping",
+  version: "v23.1.747",
+  build: "idaho-queens-marsh-transfer",
+  dataVersion: "v23.1.747",
+  dataBuild: "idaho-queens-marsh-transfer",
   released: "2026-12-24",
-  label: "Idaho pilot-only camping areas"
+  label: "Idaho Queens and Marsh transfer camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
