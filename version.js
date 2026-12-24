@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.714";
-window.CAMPING_APP_BUILD = "idaho-stoddard-and-horse-ridge-camps";
-window.CAMPING_DATA_VERSION = "v23.1.714";
-window.CAMPING_DATA_BUILD = "idaho-stoddard-and-horse-ridge-camps";
-window.CAMPING_VERSION = "v23.1.714";
+window.CAMPING_APP_VERSION = "v23.1.715";
+window.CAMPING_APP_BUILD = "idaho-private-and-hat-creek-camps";
+window.CAMPING_DATA_VERSION = "v23.1.715";
+window.CAMPING_DATA_BUILD = "idaho-private-and-hat-creek-camps";
+window.CAMPING_VERSION = "v23.1.715";
 window.CAMPING_BUILD = {
-  version: "v23.1.714",
-  build: "idaho-stoddard-and-horse-ridge-camps",
-  dataVersion: "v23.1.714",
-  dataBuild: "idaho-stoddard-and-horse-ridge-camps",
+  version: "v23.1.715",
+  build: "idaho-private-and-hat-creek-camps",
+  dataVersion: "v23.1.715",
+  dataBuild: "idaho-private-and-hat-creek-camps",
   released: "2026-12-24",
-  label: "Idaho Stoddard Creek and Horse Ridge camping areas"
+  label: "Idaho private reservation camps and Hat Creek backpacking"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

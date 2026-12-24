@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2128,
+    "count": 2131,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -215,7 +215,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-verified-reservation-areas-v23.1.711.js",
       "data/supplements/id-swan-valley-and-event-camps-v23.1.712.js",
       "data/supplements/id-forest-road-area-gaps-v23.1.713.js",
-      "data/supplements/id-stoddard-and-horse-ridge-camps-v23.1.714.js"
+      "data/supplements/id-stoddard-and-horse-ridge-camps-v23.1.714.js",
+      "data/supplements/id-private-and-hat-creek-camps-v23.1.715.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
