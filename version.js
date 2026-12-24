@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.706";
-window.CAMPING_APP_BUILD = "idaho-jarbidge-snowshoe-pole-camps";
-window.CAMPING_DATA_VERSION = "v23.1.706";
-window.CAMPING_DATA_BUILD = "idaho-jarbidge-snowshoe-pole-camps";
-window.CAMPING_VERSION = "v23.1.706";
+window.CAMPING_APP_VERSION = "v23.1.707";
+window.CAMPING_APP_BUILD = "idaho-middle-fork-salmon-lower-camps";
+window.CAMPING_DATA_VERSION = "v23.1.707";
+window.CAMPING_DATA_BUILD = "idaho-middle-fork-salmon-lower-camps";
+window.CAMPING_VERSION = "v23.1.707";
 window.CAMPING_BUILD = {
-  version: "v23.1.706",
-  build: "idaho-jarbidge-snowshoe-pole-camps",
-  dataVersion: "v23.1.706",
-  dataBuild: "idaho-jarbidge-snowshoe-pole-camps",
-  released: "2026-12-23",
-  label: "Idaho Jarbidge, Snowshoe and Pole camps"
+  version: "v23.1.707",
+  build: "idaho-middle-fork-salmon-lower-camps",
+  dataVersion: "v23.1.707",
+  dataBuild: "idaho-middle-fork-salmon-lower-camps",
+  released: "2026-12-24",
+  label: "Idaho lower Middle Fork Salmon assigned camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
