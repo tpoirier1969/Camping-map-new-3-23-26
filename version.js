@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.770";
-window.CAMPING_APP_BUILD = "new-york-adirondack-third-state-municipal";
-window.CAMPING_DATA_VERSION = "v23.1.770";
-window.CAMPING_DATA_BUILD = "new-york-adirondack-third-state-municipal";
-window.CAMPING_VERSION = "v23.1.770";
+window.CAMPING_APP_VERSION = "v23.1.771";
+window.CAMPING_APP_BUILD = "new-york-primitive-gis-complete";
+window.CAMPING_DATA_VERSION = "v23.1.771";
+window.CAMPING_DATA_BUILD = "new-york-primitive-gis-complete";
+window.CAMPING_VERSION = "v23.1.771";
 window.CAMPING_BUILD = {
-  version: "v23.1.770",
-  build: "new-york-adirondack-third-state-municipal",
-  dataVersion: "v23.1.770",
-  dataBuild: "new-york-adirondack-third-state-municipal",
+  version: "v23.1.771",
+  build: "new-york-primitive-gis-complete",
+  dataVersion: "v23.1.771",
+  dataBuild: "new-york-primitive-gis-complete",
   released: "2026-12-24",
   label: "New York Catskills, Moose River and formal campground batch"
 };
