@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.801";
-window.CAMPING_APP_BUILD = "new-york-allegany-wyoming-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.801";
-window.CAMPING_DATA_BUILD = "new-york-allegany-wyoming-campgrounds";
-window.CAMPING_VERSION = "v23.1.801";
+window.CAMPING_APP_VERSION = "v23.1.802";
+window.CAMPING_APP_BUILD = "new-york-genesee-steuben-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.802";
+window.CAMPING_DATA_BUILD = "new-york-genesee-steuben-campgrounds";
+window.CAMPING_VERSION = "v23.1.802";
 window.CAMPING_BUILD = {
-  version: "v23.1.801",
-  build: "new-york-allegany-wyoming-campgrounds",
-  dataVersion: "v23.1.801",
-  dataBuild: "new-york-allegany-wyoming-campgrounds",
+  version: "v23.1.802",
+  build: "new-york-genesee-steuben-campgrounds",
+  dataVersion: "v23.1.802",
+  dataBuild: "new-york-genesee-steuben-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
