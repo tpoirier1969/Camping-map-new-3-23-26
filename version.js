@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.725";
-window.CAMPING_APP_BUILD = "idaho-lower-salmon-fiddle-mill-allison";
-window.CAMPING_DATA_VERSION = "v23.1.725";
-window.CAMPING_DATA_BUILD = "idaho-lower-salmon-fiddle-mill-allison";
-window.CAMPING_VERSION = "v23.1.725";
+window.CAMPING_APP_VERSION = "v23.1.726";
+window.CAMPING_APP_BUILD = "idaho-frank-church-cold-meadows-backpack";
+window.CAMPING_DATA_VERSION = "v23.1.726";
+window.CAMPING_DATA_BUILD = "idaho-frank-church-cold-meadows-backpack";
+window.CAMPING_VERSION = "v23.1.726";
 window.CAMPING_BUILD = {
-  version: "v23.1.725",
-  build: "idaho-lower-salmon-fiddle-mill-allison",
-  dataVersion: "v23.1.725",
-  dataBuild: "idaho-lower-salmon-fiddle-mill-allison",
+  version: "v23.1.726",
+  build: "idaho-frank-church-cold-meadows-backpack",
+  dataVersion: "v23.1.726",
+  dataBuild: "idaho-frank-church-cold-meadows-backpack",
   released: "2026-12-24",
-  label: "Idaho Lower Salmon River Fiddle, Mill Wave and Allison beaches"
+  label: "Idaho Cold Meadows wilderness camping guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

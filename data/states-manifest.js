@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2182,
+    "count": 2185,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -226,7 +226,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-ranch-field-reservation-camps-v23.1.722.js",
       "data/supplements/id-lower-salmon-upper-beaches-v23.1.723.js",
       "data/supplements/id-lower-salmon-riggins-whitebird-v23.1.724.js",
-      "data/supplements/id-lower-salmon-fiddle-mill-allison-v23.1.725.js"
+      "data/supplements/id-lower-salmon-fiddle-mill-allison-v23.1.725.js",
+      "data/supplements/id-frank-church-cold-meadows-backpack-v23.1.726.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
