@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.833";
-window.CAMPING_APP_BUILD = "new-york-special-permission-rustic-camping";
-window.CAMPING_DATA_VERSION = "v23.1.833";
-window.CAMPING_DATA_BUILD = "new-york-special-permission-rustic-camping";
-window.CAMPING_VERSION = "v23.1.833";
+window.CAMPING_APP_VERSION = "v23.1.834";
+window.CAMPING_APP_BUILD = "new-york-equestrian-and-flyin-camping";
+window.CAMPING_DATA_VERSION = "v23.1.834";
+window.CAMPING_DATA_BUILD = "new-york-equestrian-and-flyin-camping";
+window.CAMPING_VERSION = "v23.1.834";
 window.CAMPING_BUILD = {
-  version: "v23.1.833",
-  build: "new-york-special-permission-rustic-camping",
-  dataVersion: "v23.1.833",
-  dataBuild: "new-york-special-permission-rustic-camping",
+  version: "v23.1.834",
+  build: "new-york-equestrian-and-flyin-camping",
+  dataVersion: "v23.1.834",
+  dataBuild: "new-york-equestrian-and-flyin-camping",
   released: "2026-12-24",
-  label: "New York verified special-permission and rustic camping"
+  label: "New York verified conditional equestrian and fly-in camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
