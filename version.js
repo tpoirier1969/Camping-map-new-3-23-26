@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.715";
-window.CAMPING_APP_BUILD = "idaho-private-and-hat-creek-camps";
-window.CAMPING_DATA_VERSION = "v23.1.715";
-window.CAMPING_DATA_BUILD = "idaho-private-and-hat-creek-camps";
-window.CAMPING_VERSION = "v23.1.715";
+window.CAMPING_APP_VERSION = "v23.1.716";
+window.CAMPING_APP_BUILD = "idaho-clover-and-kennally-camps";
+window.CAMPING_DATA_VERSION = "v23.1.716";
+window.CAMPING_DATA_BUILD = "idaho-clover-and-kennally-camps";
+window.CAMPING_VERSION = "v23.1.716";
 window.CAMPING_BUILD = {
-  version: "v23.1.715",
-  build: "idaho-private-and-hat-creek-camps",
-  dataVersion: "v23.1.715",
-  dataBuild: "idaho-private-and-hat-creek-camps",
+  version: "v23.1.716",
+  build: "idaho-clover-and-kennally-camps",
+  dataVersion: "v23.1.716",
+  dataBuild: "idaho-clover-and-kennally-camps",
   released: "2026-12-24",
-  label: "Idaho private reservation camps and Hat Creek backpacking"
+  label: "Idaho Clover farm and Kennally Creek stock camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
