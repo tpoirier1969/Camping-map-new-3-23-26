@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.710";
-window.CAMPING_APP_BUILD = "idaho-grangeville-cyclist-camp";
-window.CAMPING_DATA_VERSION = "v23.1.710";
-window.CAMPING_DATA_BUILD = "idaho-grangeville-cyclist-camp";
-window.CAMPING_VERSION = "v23.1.710";
+window.CAMPING_APP_VERSION = "v23.1.711";
+window.CAMPING_APP_BUILD = "idaho-verified-reservation-areas";
+window.CAMPING_DATA_VERSION = "v23.1.711";
+window.CAMPING_DATA_BUILD = "idaho-verified-reservation-areas";
+window.CAMPING_VERSION = "v23.1.711";
 window.CAMPING_BUILD = {
-  version: "v23.1.710",
-  build: "idaho-grangeville-cyclist-camp",
-  dataVersion: "v23.1.710",
-  dataBuild: "idaho-grangeville-cyclist-camp",
+  version: "v23.1.711",
+  build: "idaho-verified-reservation-areas",
+  dataVersion: "v23.1.711",
+  dataBuild: "idaho-verified-reservation-areas",
   released: "2026-12-24",
-  label: "Idaho Grangeville cyclist camping area"
+  label: "Idaho verified private reservation areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

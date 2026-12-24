@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2108,
+    "count": 2118,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -211,7 +211,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-middle-fork-salmon-lower-camps-v23.1.707.js",
       "data/supplements/id-breakwater-lakes-divide-camps-v23.1.708.js",
       "data/supplements/id-lower-silver-creek-camp-v23.1.709.js",
-      "data/supplements/id-grangeville-cyclist-camp-v23.1.710.js"
+      "data/supplements/id-grangeville-cyclist-camp-v23.1.710.js",
+      "data/supplements/id-verified-reservation-areas-v23.1.711.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
