@@ -1,0 +1,108 @@
+(function(){
+'use strict';
+const state=window.CAMPING_STATE_DATA?.NY;if(!state)return;
+const rows=[
+  {
+    "id": "ny-ce-allen-pond",
+    "name": "Tooley Pond Conservation Easement — Allen Pond walk-in campsite",
+    "lat": 44.3364,
+    "lng": -75.0052,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "owner": "Private conservation easement with NYSDEC public recreation rights",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "Official designated walk-in campsite",
+    "cost": "Free",
+    "costDisplay": "Free; check applicable permits, rules and access",
+    "description": "DEC announced completion in 2020 of the designated Allen Pond Trail primitive campsite with tent pad, fire ring and box privy; subsequent 2022 report confirms campsite. Seasonal road access May 15–September 15; walk in to the authorized campsite. Trailhead reference, not campsite or roadside overnight location.",
+    "website": "https://dec.ny.gov/places/grass-river-complex",
+    "sourceUrl": "https://dec.ny.gov/places/grass-river-complex",
+    "coordinateSourceUrl": "https://dec.ny.gov/places/grass-river-complex",
+    "sources": [
+      "https://dec.ny.gov/places/grass-river-complex",
+      "https://dec.ny.gov/places/grass-river-complex",
+      "https://content.govdelivery.com/accounts/NYSDEC/bulletins/2a4b187",
+      "https://hikingthetrailtoyesterday.wordpress.com/2022/02/25/allen-pond-trail-2-23-2022/"
+    ],
+    "officialRulesUrl": "https://dec.ny.gov/places/grass-river-complex",
+    "access": "Nonrouting area reference; check current DEC access and easement conditions",
+    "legalityStatus": "DEC or state regulation explicitly permits overnight camping under the described specific restrictions.",
+    "userFacingCaution": "Nonrouting reference; not a campsite pin. Confirm lawful foot/water access, land boundaries, and posted restrictions. No overnight at road or parking area.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.825",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "DEC published trailhead reference; not campsite"
+  },
+  {
+    "id": "ny-ce-raquette-river",
+    "name": "Raquette River Conservation Easement — paddle-access primitive camping area",
+    "lat": 44.1267839126335,
+    "lng": -74.3598594864275,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "owner": "Private conservation easement with NYSDEC public recreation rights",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "Official paddle-access at-large primitive camping",
+    "cost": "Free",
+    "costDisplay": "Free; check applicable permits, rules and access",
+    "description": "The 5,985-acre public recreational easement supports at-large camping under the 150-foot road, trail and water setbacks; no designated sites. Entry via Raquette River shoreline ONLY; no public parking or motor vehicles on the tract. Keep out of five private one-acre lease camp envelopes except on designated pass-through routes. Permit for more than three nights or group of ten or more; check DEC current local restrictions.",
+    "website": "https://dec.ny.gov/places/raquette-river-conservation-easement-tract",
+    "sourceUrl": "https://dec.ny.gov/places/raquette-river-conservation-easement-tract",
+    "coordinateSourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/raquetteriveraccessmap070224.pdf",
+    "sources": [
+      "https://dec.ny.gov/places/raquette-river-conservation-easement-tract",
+      "https://dec.ny.gov/sites/default/files/2024-07/raquetteriveraccessmap070224.pdf",
+      "https://dec.ny.gov/sites/default/files/2024-07/raquetteriverirmp.pdf#page=8"
+    ],
+    "officialRulesUrl": "https://dec.ny.gov/places/raquette-river-conservation-easement-tract",
+    "access": "Nonrouting area reference; check current DEC access and easement conditions",
+    "legalityStatus": "DEC or state regulation explicitly permits overnight camping under the described specific restrictions.",
+    "userFacingCaution": "Nonrouting reference; not a campsite pin. Confirm lawful foot/water access, land boundaries, and posted restrictions. No overnight at road or parking area.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.825",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Representative interior tract point georeferenced from DEC public access GeoPDF; not a landing or campsite"
+  },
+  {
+    "id": "ny-ce-osgood-pond-south",
+    "name": "Paul Smiths College Conservation Easement — Osgood Pond south-shore lean-to area",
+    "lat": 44.4432,
+    "lng": -74.2384,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "owner": "Private conservation easement with NYSDEC public recreation rights",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "Official lean-to group / paddle-access camping area",
+    "cost": "Free",
+    "costDisplay": "Free; check applicable permits, rules and access",
+    "description": "DEC identifies three lean-tos on Osgood Pond's south shore in Paul Smiths College easement lands. One combined paddle-access shelter area (the two separate Osgood River campsites are already mapped). Osgood Pond Hand Launch public access reference only; respect private shore parcels and check DEC or college current restrictions.",
+    "website": "https://dec.ny.gov/places/debar-mountain-wild-forest",
+    "sourceUrl": "https://dec.ny.gov/places/debar-mountain-wild-forest",
+    "coordinateSourceUrl": "https://statehuntingspots.com/new-york/public-land/paul-smiths-college-conservation-easement-tract/",
+    "sources": [
+      "https://dec.ny.gov/places/debar-mountain-wild-forest",
+      "https://statehuntingspots.com/new-york/public-land/paul-smiths-college-conservation-easement-tract/",
+      "https://dec.ny.gov/sites/default/files/mappaulsmithscel.pdf",
+      "https://www.visitmalone.com/paddling/osgood-pond-hand-launch-site"
+    ],
+    "officialRulesUrl": "https://dec.ny.gov/places/debar-mountain-wild-forest",
+    "access": "Nonrouting area reference; check current DEC access and easement conditions",
+    "legalityStatus": "DEC or state regulation explicitly permits overnight camping under the described specific restrictions.",
+    "userFacingCaution": "Nonrouting reference; not a campsite pin. Confirm lawful foot/water access, land boundaries, and posted restrictions. No overnight at road or parking area.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.825",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Published Osgood Pond public hand-launch reference; not individual shelter"
+  }
+];
+const ids=new Set(state.map(x=>x.id));for(const row of rows){if(!ids.has(row.id)){state.push(row);ids.add(row.id);}}
+})();
