@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.860";
-window.CAMPING_APP_BUILD = "new-york-catskills-and-retreat-camping";
-window.CAMPING_DATA_VERSION = "v23.1.860";
-window.CAMPING_DATA_BUILD = "new-york-catskills-and-retreat-camping";
-window.CAMPING_VERSION = "v23.1.860";
+window.CAMPING_APP_VERSION = "v23.1.861";
+window.CAMPING_APP_BUILD = "new-york-wellsville-beaver-dams-camping";
+window.CAMPING_DATA_VERSION = "v23.1.861";
+window.CAMPING_DATA_BUILD = "new-york-wellsville-beaver-dams-camping";
+window.CAMPING_VERSION = "v23.1.861";
 window.CAMPING_BUILD = {
-  version: "v23.1.860",
-  build: "new-york-catskills-and-retreat-camping",
-  dataVersion: "v23.1.860",
-  dataBuild: "new-york-catskills-and-retreat-camping",
+  version: "v23.1.861",
+  build: "new-york-wellsville-beaver-dams-camping",
+  dataVersion: "v23.1.861",
+  dataBuild: "new-york-wellsville-beaver-dams-camping",
   released: "2026-12-24",
-  label: "New York Catskills and retreat camping"
+  label: "New York Wellsville and Beaver Dams camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
