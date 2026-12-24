@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.847";
-window.CAMPING_APP_BUILD = "new-york-county-and-permission-camps";
-window.CAMPING_DATA_VERSION = "v23.1.847";
-window.CAMPING_DATA_BUILD = "new-york-county-and-permission-camps";
-window.CAMPING_VERSION = "v23.1.847";
+window.CAMPING_APP_VERSION = "v23.1.848";
+window.CAMPING_APP_BUILD = "new-york-scout-reservation-camping";
+window.CAMPING_DATA_VERSION = "v23.1.848";
+window.CAMPING_DATA_BUILD = "new-york-scout-reservation-camping";
+window.CAMPING_VERSION = "v23.1.848";
 window.CAMPING_BUILD = {
-  version: "v23.1.847",
-  build: "new-york-county-and-permission-camps",
-  dataVersion: "v23.1.847",
-  dataBuild: "new-york-county-and-permission-camps",
+  version: "v23.1.848",
+  build: "new-york-scout-reservation-camping",
+  dataVersion: "v23.1.848",
+  dataBuild: "new-york-scout-reservation-camping",
   released: "2026-12-24",
-  label: "New York county and permission-only camping"
+  label: "New York Scout reservation camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
