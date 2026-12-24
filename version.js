@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.724";
-window.CAMPING_APP_BUILD = "idaho-lower-salmon-riggins-whitebird";
-window.CAMPING_DATA_VERSION = "v23.1.724";
-window.CAMPING_DATA_BUILD = "idaho-lower-salmon-riggins-whitebird";
-window.CAMPING_VERSION = "v23.1.724";
+window.CAMPING_APP_VERSION = "v23.1.725";
+window.CAMPING_APP_BUILD = "idaho-lower-salmon-fiddle-mill-allison";
+window.CAMPING_DATA_VERSION = "v23.1.725";
+window.CAMPING_DATA_BUILD = "idaho-lower-salmon-fiddle-mill-allison";
+window.CAMPING_VERSION = "v23.1.725";
 window.CAMPING_BUILD = {
-  version: "v23.1.724",
-  build: "idaho-lower-salmon-riggins-whitebird",
-  dataVersion: "v23.1.724",
-  dataBuild: "idaho-lower-salmon-riggins-whitebird",
+  version: "v23.1.725",
+  build: "idaho-lower-salmon-fiddle-mill-allison",
+  dataVersion: "v23.1.725",
+  dataBuild: "idaho-lower-salmon-fiddle-mill-allison",
   released: "2026-12-24",
-  label: "Idaho Lower Salmon River Riggins–White Bird camps"
+  label: "Idaho Lower Salmon River Fiddle, Mill Wave and Allison beaches"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
