@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.767";
-window.CAMPING_APP_BUILD = "new-york-catskills-moose-river-formal";
-window.CAMPING_DATA_VERSION = "v23.1.767";
-window.CAMPING_DATA_BUILD = "new-york-catskills-moose-river-formal";
-window.CAMPING_VERSION = "v23.1.767";
+window.CAMPING_APP_VERSION = "v23.1.768";
+window.CAMPING_APP_BUILD = "new-york-adirondack-first-formal";
+window.CAMPING_DATA_VERSION = "v23.1.768";
+window.CAMPING_DATA_BUILD = "new-york-adirondack-first-formal";
+window.CAMPING_VERSION = "v23.1.768";
 window.CAMPING_BUILD = {
-  version: "v23.1.767",
-  build: "new-york-catskills-moose-river-formal",
-  dataVersion: "v23.1.767",
-  dataBuild: "new-york-catskills-moose-river-formal",
+  version: "v23.1.768",
+  build: "new-york-adirondack-first-formal",
+  dataVersion: "v23.1.768",
+  dataBuild: "new-york-adirondack-first-formal",
   released: "2026-12-24",
   label: "New York Catskills, Moose River and formal campground batch"
 };

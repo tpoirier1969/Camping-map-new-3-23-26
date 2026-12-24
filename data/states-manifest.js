@@ -718,8 +718,8 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "NY",
     "name": "New York",
     "file": "data/states/NY.js",
-    "count": 775,
-    "files": ["data/states/NY.js", "data/supplements/ny-catskills-moose-river-formal-v23.1.767.js"],
+    "count": 1088,
+    "files": ["data/states/NY.js", "data/supplements/ny-catskills-moose-river-formal-v23.1.767.js", "data/supplements/ny-adirondack-1-formal-v23.1.768.js"],
     "notes": ["v23.1.766: First NY pass, public-use DEC primitive state forest sites plus three USFS campgrounds; nonrouting, verified coordinates, exclude uncertain or closed points."]
   },
   "OH": {
