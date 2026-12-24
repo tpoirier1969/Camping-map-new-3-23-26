@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.728";
-window.CAMPING_APP_BUILD = "idaho-frank-church-trek-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.728";
-window.CAMPING_DATA_BUILD = "idaho-frank-church-trek-backpack";
-window.CAMPING_VERSION = "v23.1.728";
+window.CAMPING_APP_VERSION = "v23.1.729";
+window.CAMPING_APP_BUILD = "idaho-frank-church-grouse-lake";
+window.CAMPING_DATA_VERSION = "v23.1.729";
+window.CAMPING_DATA_BUILD = "idaho-frank-church-grouse-lake";
+window.CAMPING_VERSION = "v23.1.729";
 window.CAMPING_BUILD = {
-  version: "v23.1.728",
-  build: "idaho-frank-church-trek-backpack",
-  dataVersion: "v23.1.728",
-  dataBuild: "idaho-frank-church-trek-backpack",
+  version: "v23.1.729",
+  build: "idaho-frank-church-grouse-lake",
+  dataVersion: "v23.1.729",
+  dataBuild: "idaho-frank-church-grouse-lake",
   released: "2026-12-24",
-  label: "Idaho documented wilderness trek camping areas"
+  label: "Idaho Grouse Lake documented wilderness camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
