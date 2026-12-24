@@ -261,7 +261,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-driftwood-magic-airfield-access-v23.1.757.js",
       "data/supplements/id-elk-river-pierce-seven-camping-areas-v23.1.758.js",
       "data/supplements/id-three-reservable-rv-camps-v23.1.759.js",
-      "data/supplements/id-riders-hot-springs-access-v23.1.760.js"
+      "data/supplements/id-riders-hot-springs-access-v23.1.760.js",
+      "data/supplements/id-clearwater-four-infra-camps-v23.1.761.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",

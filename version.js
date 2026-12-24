@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.760";
-window.CAMPING_APP_BUILD = "idaho-riders-hot-springs-access";
-window.CAMPING_DATA_VERSION = "v23.1.760";
-window.CAMPING_DATA_BUILD = "idaho-riders-hot-springs-access";
-window.CAMPING_VERSION = "v23.1.760";
+window.CAMPING_APP_VERSION = "v23.1.761";
+window.CAMPING_APP_BUILD = "idaho-four-clearwater-infra-camps";
+window.CAMPING_DATA_VERSION = "v23.1.761";
+window.CAMPING_DATA_BUILD = "idaho-four-clearwater-infra-camps";
+window.CAMPING_VERSION = "v23.1.761";
 window.CAMPING_BUILD = {
-  version: "v23.1.760",
-  build: "idaho-riders-hot-springs-access",
-  dataVersion: "v23.1.760",
-  dataBuild: "idaho-riders-hot-springs-access",
+  version: "v23.1.761",
+  build: "idaho-four-clearwater-infra-camps",
+  dataVersion: "v23.1.761",
+  dataBuild: "idaho-four-clearwater-infra-camps",
   released: "2026-12-24",
-  label: "Idaho motorcycle camp, two hot springs campgrounds and updated access"
+  label: "Idaho four Clearwater National Forest rustic camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
