@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.721";
-window.CAMPING_APP_BUILD = "idaho-private-rustic-booking-camps";
-window.CAMPING_DATA_VERSION = "v23.1.721";
-window.CAMPING_DATA_BUILD = "idaho-private-rustic-booking-camps";
-window.CAMPING_VERSION = "v23.1.721";
+window.CAMPING_APP_VERSION = "v23.1.722";
+window.CAMPING_APP_BUILD = "idaho-ranch-field-reservation-camps";
+window.CAMPING_DATA_VERSION = "v23.1.722";
+window.CAMPING_DATA_BUILD = "idaho-ranch-field-reservation-camps";
+window.CAMPING_VERSION = "v23.1.722";
 window.CAMPING_BUILD = {
-  version: "v23.1.721",
-  build: "idaho-private-rustic-booking-camps",
-  dataVersion: "v23.1.721",
-  dataBuild: "idaho-private-rustic-booking-camps",
+  version: "v23.1.722",
+  build: "idaho-ranch-field-reservation-camps",
+  dataVersion: "v23.1.722",
+  dataBuild: "idaho-ranch-field-reservation-camps",
   released: "2026-12-24",
-  label: "Idaho reservable rustic private camps"
+  label: "Idaho reservable ranch and field camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
