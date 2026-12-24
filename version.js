@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.772";
-window.CAMPING_APP_BUILD = "new-york-canal-trail-verified";
-window.CAMPING_DATA_VERSION = "v23.1.772";
-window.CAMPING_DATA_BUILD = "new-york-canal-trail-verified";
-window.CAMPING_VERSION = "v23.1.772";
+window.CAMPING_APP_VERSION = "v23.1.773";
+window.CAMPING_APP_BUILD = "new-york-state-forest-area-context";
+window.CAMPING_DATA_VERSION = "v23.1.773";
+window.CAMPING_DATA_BUILD = "new-york-state-forest-area-context";
+window.CAMPING_VERSION = "v23.1.773";
 window.CAMPING_BUILD = {
-  version: "v23.1.772",
-  build: "new-york-canal-trail-verified",
-  dataVersion: "v23.1.772",
-  dataBuild: "new-york-canal-trail-verified",
+  version: "v23.1.773",
+  build: "new-york-state-forest-area-context",
+  dataVersion: "v23.1.773",
+  dataBuild: "new-york-state-forest-area-context",
   released: "2026-12-24",
-  label: "New York Catskills, Moose River and formal campground batch"
+  label: "New York verified primitive state forest areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
