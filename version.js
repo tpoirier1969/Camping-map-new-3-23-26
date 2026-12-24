@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.817";
-window.CAMPING_APP_BUILD = "new-york-trail-and-group-camping";
-window.CAMPING_DATA_VERSION = "v23.1.817";
-window.CAMPING_DATA_BUILD = "new-york-trail-and-group-camping";
-window.CAMPING_VERSION = "v23.1.817";
+window.CAMPING_APP_VERSION = "v23.1.818";
+window.CAMPING_APP_BUILD = "new-york-allegany-trail-camping";
+window.CAMPING_DATA_VERSION = "v23.1.818";
+window.CAMPING_DATA_BUILD = "new-york-allegany-trail-camping";
+window.CAMPING_VERSION = "v23.1.818";
 window.CAMPING_BUILD = {
-  version: "v23.1.817",
-  build: "new-york-trail-and-group-camping",
-  dataVersion: "v23.1.817",
-  dataBuild: "new-york-trail-and-group-camping",
+  version: "v23.1.818",
+  build: "new-york-allegany-trail-camping",
+  dataVersion: "v23.1.818",
+  dataBuild: "new-york-allegany-trail-camping",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
