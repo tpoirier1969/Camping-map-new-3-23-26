@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.756";
-window.CAMPING_APP_BUILD = "idaho-goose-lake-creek-camp";
-window.CAMPING_DATA_VERSION = "v23.1.756";
-window.CAMPING_DATA_BUILD = "idaho-goose-lake-creek-camp";
-window.CAMPING_VERSION = "v23.1.756";
+window.CAMPING_APP_VERSION = "v23.1.757";
+window.CAMPING_APP_BUILD = "idaho-driftwood-magic-and-access";
+window.CAMPING_DATA_VERSION = "v23.1.757";
+window.CAMPING_DATA_BUILD = "idaho-driftwood-magic-and-access";
+window.CAMPING_VERSION = "v23.1.757";
 window.CAMPING_BUILD = {
-  version: "v23.1.756",
-  build: "idaho-goose-lake-creek-camp",
-  dataVersion: "v23.1.756",
-  dataBuild: "idaho-goose-lake-creek-camp",
+  version: "v23.1.757",
+  build: "idaho-driftwood-magic-and-access",
+  dataVersion: "v23.1.757",
+  dataBuild: "idaho-driftwood-magic-and-access",
   released: "2026-12-24",
-  label: "Idaho Goose Creek / Lake Creek campground"
+  label: "Idaho river, pilot camping and access updates"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
