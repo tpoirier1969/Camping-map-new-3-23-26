@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.735";
-window.CAMPING_APP_BUILD = "idaho-flyin-event-camps";
-window.CAMPING_DATA_VERSION = "v23.1.735";
-window.CAMPING_DATA_BUILD = "idaho-flyin-event-camps";
-window.CAMPING_VERSION = "v23.1.735";
+window.CAMPING_APP_VERSION = "v23.1.736";
+window.CAMPING_APP_BUILD = "idaho-reserved-camp-facilities";
+window.CAMPING_DATA_VERSION = "v23.1.736";
+window.CAMPING_DATA_BUILD = "idaho-reserved-camp-facilities";
+window.CAMPING_VERSION = "v23.1.736";
 window.CAMPING_BUILD = {
-  version: "v23.1.735",
-  build: "idaho-flyin-event-camps",
-  dataVersion: "v23.1.735",
-  dataBuild: "idaho-flyin-event-camps",
+  version: "v23.1.736",
+  build: "idaho-reserved-camp-facilities",
+  dataVersion: "v23.1.736",
+  dataBuild: "idaho-reserved-camp-facilities",
   released: "2026-12-24",
-  label: "Idaho fly-in and reserved event camping"
+  label: "Idaho reserved camping and glamping facilities"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
