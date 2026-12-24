@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.810";
-window.CAMPING_APP_BUILD = "new-york-chenango-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.810";
-window.CAMPING_DATA_BUILD = "new-york-chenango-campgrounds";
-window.CAMPING_VERSION = "v23.1.810";
+window.CAMPING_APP_VERSION = "v23.1.811";
+window.CAMPING_APP_BUILD = "new-york-lewis-broome-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.811";
+window.CAMPING_DATA_BUILD = "new-york-lewis-broome-campgrounds";
+window.CAMPING_VERSION = "v23.1.811";
 window.CAMPING_BUILD = {
-  version: "v23.1.810",
-  build: "new-york-chenango-campgrounds",
-  dataVersion: "v23.1.810",
-  dataBuild: "new-york-chenango-campgrounds",
+  version: "v23.1.811",
+  build: "new-york-lewis-broome-campgrounds",
+  dataVersion: "v23.1.811",
+  dataBuild: "new-york-lewis-broome-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
