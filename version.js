@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.713";
-window.CAMPING_APP_BUILD = "idaho-forest-road-area-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.713";
-window.CAMPING_DATA_BUILD = "idaho-forest-road-area-gaps";
-window.CAMPING_VERSION = "v23.1.713";
+window.CAMPING_APP_VERSION = "v23.1.714";
+window.CAMPING_APP_BUILD = "idaho-stoddard-and-horse-ridge-camps";
+window.CAMPING_DATA_VERSION = "v23.1.714";
+window.CAMPING_DATA_BUILD = "idaho-stoddard-and-horse-ridge-camps";
+window.CAMPING_VERSION = "v23.1.714";
 window.CAMPING_BUILD = {
-  version: "v23.1.713",
-  build: "idaho-forest-road-area-gaps",
-  dataVersion: "v23.1.713",
-  dataBuild: "idaho-forest-road-area-gaps",
+  version: "v23.1.714",
+  build: "idaho-stoddard-and-horse-ridge-camps",
+  dataVersion: "v23.1.714",
+  dataBuild: "idaho-stoddard-and-horse-ridge-camps",
   released: "2026-12-24",
-  label: "Idaho forest road camping areas"
+  label: "Idaho Stoddard Creek and Horse Ridge camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
