@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.811";
-window.CAMPING_APP_BUILD = "new-york-lewis-broome-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.811";
-window.CAMPING_DATA_BUILD = "new-york-lewis-broome-campgrounds";
-window.CAMPING_VERSION = "v23.1.811";
+window.CAMPING_APP_VERSION = "v23.1.812";
+window.CAMPING_APP_BUILD = "new-york-otsego-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.812";
+window.CAMPING_DATA_BUILD = "new-york-otsego-campgrounds";
+window.CAMPING_VERSION = "v23.1.812";
 window.CAMPING_BUILD = {
-  version: "v23.1.811",
-  build: "new-york-lewis-broome-campgrounds",
-  dataVersion: "v23.1.811",
-  dataBuild: "new-york-lewis-broome-campgrounds",
+  version: "v23.1.812",
+  build: "new-york-otsego-campgrounds",
+  dataVersion: "v23.1.812",
+  dataBuild: "new-york-otsego-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
