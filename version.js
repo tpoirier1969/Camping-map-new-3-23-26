@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.834";
-window.CAMPING_APP_BUILD = "new-york-equestrian-and-flyin-camping";
-window.CAMPING_DATA_VERSION = "v23.1.834";
-window.CAMPING_DATA_BUILD = "new-york-equestrian-and-flyin-camping";
-window.CAMPING_VERSION = "v23.1.834";
+window.CAMPING_APP_VERSION = "v23.1.835";
+window.CAMPING_APP_BUILD = "new-york-municipal-and-hydro-camping";
+window.CAMPING_DATA_VERSION = "v23.1.835";
+window.CAMPING_DATA_BUILD = "new-york-municipal-and-hydro-camping";
+window.CAMPING_VERSION = "v23.1.835";
 window.CAMPING_BUILD = {
-  version: "v23.1.834",
-  build: "new-york-equestrian-and-flyin-camping",
-  dataVersion: "v23.1.834",
-  dataBuild: "new-york-equestrian-and-flyin-camping",
+  version: "v23.1.835",
+  build: "new-york-municipal-and-hydro-camping",
+  dataVersion: "v23.1.835",
+  dataBuild: "new-york-municipal-and-hydro-camping",
   released: "2026-12-24",
-  label: "New York verified conditional equestrian and fly-in camping"
+  label: "New York verified municipal permit and hydroelectric camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
