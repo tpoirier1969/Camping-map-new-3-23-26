@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.855";
-window.CAMPING_APP_BUILD = "new-york-champlain-valley-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.855";
-window.CAMPING_DATA_BUILD = "new-york-champlain-valley-campgrounds";
-window.CAMPING_VERSION = "v23.1.855";
+window.CAMPING_APP_VERSION = "v23.1.856";
+window.CAMPING_APP_BUILD = "new-york-north-country-campground-gaps";
+window.CAMPING_DATA_VERSION = "v23.1.856";
+window.CAMPING_DATA_BUILD = "new-york-north-country-campground-gaps";
+window.CAMPING_VERSION = "v23.1.856";
 window.CAMPING_BUILD = {
-  version: "v23.1.855",
-  build: "new-york-champlain-valley-campgrounds",
-  dataVersion: "v23.1.855",
-  dataBuild: "new-york-champlain-valley-campgrounds",
+  version: "v23.1.856",
+  build: "new-york-north-country-campground-gaps",
+  dataVersion: "v23.1.856",
+  dataBuild: "new-york-north-country-campground-gaps",
   released: "2026-12-24",
-  label: "New York Champlain Valley verified campgrounds"
+  label: "New York North Country campground gaps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
