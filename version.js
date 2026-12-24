@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.864";
-window.CAMPING_APP_BUILD = "new-york-upper-delaware-camping";
-window.CAMPING_DATA_VERSION = "v23.1.864";
-window.CAMPING_DATA_BUILD = "new-york-upper-delaware-camping";
-window.CAMPING_VERSION = "v23.1.864";
+window.CAMPING_APP_VERSION = "v23.1.865";
+window.CAMPING_APP_BUILD = "new-york-sullivan-catskills-camping";
+window.CAMPING_DATA_VERSION = "v23.1.865";
+window.CAMPING_DATA_BUILD = "new-york-sullivan-catskills-camping";
+window.CAMPING_VERSION = "v23.1.865";
 window.CAMPING_BUILD = {
-  version: "v23.1.864",
-  build: "new-york-upper-delaware-camping",
-  dataVersion: "v23.1.864",
-  dataBuild: "new-york-upper-delaware-camping",
+  version: "v23.1.865",
+  build: "new-york-sullivan-catskills-camping",
+  dataVersion: "v23.1.865",
+  dataBuild: "new-york-sullivan-catskills-camping",
   released: "2026-12-24",
-  label: "New York Upper Delaware camping"
+  label: "New York Sullivan Catskills camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
