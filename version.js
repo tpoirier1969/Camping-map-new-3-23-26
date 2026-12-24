@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.806";
-window.CAMPING_APP_BUILD = "new-york-seaway-rv-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.806";
-window.CAMPING_DATA_BUILD = "new-york-seaway-rv-campgrounds";
-window.CAMPING_VERSION = "v23.1.806";
+window.CAMPING_APP_VERSION = "v23.1.807";
+window.CAMPING_APP_BUILD = "new-york-tug-hill-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.807";
+window.CAMPING_DATA_BUILD = "new-york-tug-hill-campgrounds";
+window.CAMPING_VERSION = "v23.1.807";
 window.CAMPING_BUILD = {
-  version: "v23.1.806",
-  build: "new-york-seaway-rv-campgrounds",
-  dataVersion: "v23.1.806",
-  dataBuild: "new-york-seaway-rv-campgrounds",
+  version: "v23.1.807",
+  build: "new-york-tug-hill-campgrounds",
+  dataVersion: "v23.1.807",
+  dataBuild: "new-york-tug-hill-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
