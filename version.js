@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.803";
-window.CAMPING_APP_BUILD = "new-york-lakeshore-fingerlakes-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.803";
-window.CAMPING_DATA_BUILD = "new-york-lakeshore-fingerlakes-campgrounds";
-window.CAMPING_VERSION = "v23.1.803";
+window.CAMPING_APP_VERSION = "v23.1.804";
+window.CAMPING_APP_BUILD = "new-york-oswego-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.804";
+window.CAMPING_DATA_BUILD = "new-york-oswego-campgrounds";
+window.CAMPING_VERSION = "v23.1.804";
 window.CAMPING_BUILD = {
-  version: "v23.1.803",
-  build: "new-york-lakeshore-fingerlakes-campgrounds",
-  dataVersion: "v23.1.803",
-  dataBuild: "new-york-lakeshore-fingerlakes-campgrounds",
+  version: "v23.1.804",
+  build: "new-york-oswego-campgrounds",
+  dataVersion: "v23.1.804",
+  dataBuild: "new-york-oswego-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
