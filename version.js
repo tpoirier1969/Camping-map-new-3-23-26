@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.786";
-window.CAMPING_APP_BUILD = "new-york-nca-operator-camps";
-window.CAMPING_DATA_VERSION = "v23.1.786";
-window.CAMPING_DATA_BUILD = "new-york-nca-operator-camps";
-window.CAMPING_VERSION = "v23.1.786";
+window.CAMPING_APP_VERSION = "v23.1.787";
+window.CAMPING_APP_BUILD = "new-york-operator-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.787";
+window.CAMPING_DATA_BUILD = "new-york-operator-campgrounds";
+window.CAMPING_VERSION = "v23.1.787";
 window.CAMPING_BUILD = {
-  version: "v23.1.786",
-  build: "new-york-nca-operator-camps",
-  dataVersion: "v23.1.786",
-  dataBuild: "new-york-nca-operator-camps",
+  version: "v23.1.787",
+  build: "new-york-operator-campgrounds",
+  dataVersion: "v23.1.787",
+  dataBuild: "new-york-operator-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
