@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.757";
-window.CAMPING_APP_BUILD = "idaho-driftwood-magic-and-access";
-window.CAMPING_DATA_VERSION = "v23.1.757";
-window.CAMPING_DATA_BUILD = "idaho-driftwood-magic-and-access";
-window.CAMPING_VERSION = "v23.1.757";
+window.CAMPING_APP_VERSION = "v23.1.758";
+window.CAMPING_APP_BUILD = "idaho-elk-river-pierce-seven-areas";
+window.CAMPING_DATA_VERSION = "v23.1.758";
+window.CAMPING_DATA_BUILD = "idaho-elk-river-pierce-seven-areas";
+window.CAMPING_VERSION = "v23.1.758";
 window.CAMPING_BUILD = {
-  version: "v23.1.757",
-  build: "idaho-driftwood-magic-and-access",
-  dataVersion: "v23.1.757",
-  dataBuild: "idaho-driftwood-magic-and-access",
+  version: "v23.1.758",
+  build: "idaho-elk-river-pierce-seven-areas",
+  dataVersion: "v23.1.758",
+  dataBuild: "idaho-elk-river-pierce-seven-areas",
   released: "2026-12-24",
-  label: "Idaho river, pilot camping and access updates"
+  label: "Idaho Elk River and Pierce seven additional camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
