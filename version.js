@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.805";
-window.CAMPING_APP_BUILD = "new-york-seaway-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.805";
-window.CAMPING_DATA_BUILD = "new-york-seaway-campgrounds";
-window.CAMPING_VERSION = "v23.1.805";
+window.CAMPING_APP_VERSION = "v23.1.806";
+window.CAMPING_APP_BUILD = "new-york-seaway-rv-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.806";
+window.CAMPING_DATA_BUILD = "new-york-seaway-rv-campgrounds";
+window.CAMPING_VERSION = "v23.1.806";
 window.CAMPING_BUILD = {
-  version: "v23.1.805",
-  build: "new-york-seaway-campgrounds",
-  dataVersion: "v23.1.805",
-  dataBuild: "new-york-seaway-campgrounds",
+  version: "v23.1.806",
+  build: "new-york-seaway-rv-campgrounds",
+  dataVersion: "v23.1.806",
+  dataBuild: "new-york-seaway-rv-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
