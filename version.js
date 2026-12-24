@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.799";
-window.CAMPING_APP_BUILD = "new-york-western-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.799";
-window.CAMPING_DATA_BUILD = "new-york-western-campgrounds";
-window.CAMPING_VERSION = "v23.1.799";
+window.CAMPING_APP_VERSION = "v23.1.800";
+window.CAMPING_APP_BUILD = "new-york-cattaraugus-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.800";
+window.CAMPING_DATA_BUILD = "new-york-cattaraugus-campgrounds";
+window.CAMPING_VERSION = "v23.1.800";
 window.CAMPING_BUILD = {
-  version: "v23.1.799",
-  build: "new-york-western-campgrounds",
-  dataVersion: "v23.1.799",
-  dataBuild: "new-york-western-campgrounds",
+  version: "v23.1.800",
+  build: "new-york-cattaraugus-campgrounds",
+  dataVersion: "v23.1.800",
+  dataBuild: "new-york-cattaraugus-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
