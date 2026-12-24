@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.842";
-window.CAMPING_APP_BUILD = "new-york-public-permit-and-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.842";
-window.CAMPING_DATA_BUILD = "new-york-public-permit-and-shelters";
-window.CAMPING_VERSION = "v23.1.842";
+window.CAMPING_APP_VERSION = "v23.1.843";
+window.CAMPING_APP_BUILD = "new-york-county-forest-camping";
+window.CAMPING_DATA_VERSION = "v23.1.843";
+window.CAMPING_DATA_BUILD = "new-york-county-forest-camping";
+window.CAMPING_VERSION = "v23.1.843";
 window.CAMPING_BUILD = {
-  version: "v23.1.842",
-  build: "new-york-public-permit-and-shelters",
-  dataVersion: "v23.1.842",
-  dataBuild: "new-york-public-permit-and-shelters",
+  version: "v23.1.843",
+  build: "new-york-county-forest-camping",
+  dataVersion: "v23.1.843",
+  dataBuild: "new-york-county-forest-camping",
   released: "2026-12-24",
-  label: "New York public permit camping and trail shelters"
+  label: "New York county forest camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
