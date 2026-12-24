@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.739";
-window.CAMPING_APP_BUILD = "idaho-cabinet-bighole-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.739";
-window.CAMPING_DATA_BUILD = "idaho-cabinet-bighole-backpack";
-window.CAMPING_VERSION = "v23.1.739";
+window.CAMPING_APP_VERSION = "v23.1.740";
+window.CAMPING_APP_BUILD = "idaho-merriam-retreat-ranch";
+window.CAMPING_DATA_VERSION = "v23.1.740";
+window.CAMPING_DATA_BUILD = "idaho-merriam-retreat-ranch";
+window.CAMPING_VERSION = "v23.1.740";
 window.CAMPING_BUILD = {
-  version: "v23.1.739",
-  build: "idaho-cabinet-bighole-backpack",
-  dataVersion: "v23.1.739",
-  dataBuild: "idaho-cabinet-bighole-backpack",
+  version: "v23.1.740",
+  build: "idaho-merriam-retreat-ranch",
+  dataVersion: "v23.1.740",
+  dataBuild: "idaho-merriam-retreat-ranch",
   released: "2026-12-24",
-  label: "Idaho Cabinet and Big Hole backcountry camping"
+  label: "Idaho Lower Merriam and reservation camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
