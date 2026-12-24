@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.762";
-window.CAMPING_APP_BUILD = "idaho-kimberly-horse-traveler";
-window.CAMPING_DATA_VERSION = "v23.1.762";
-window.CAMPING_DATA_BUILD = "idaho-kimberly-horse-traveler";
-window.CAMPING_VERSION = "v23.1.762";
+window.CAMPING_APP_VERSION = "v23.1.763";
+window.CAMPING_APP_BUILD = "idaho-papoose-seven-devils";
+window.CAMPING_DATA_VERSION = "v23.1.763";
+window.CAMPING_DATA_BUILD = "idaho-papoose-seven-devils";
+window.CAMPING_VERSION = "v23.1.763";
 window.CAMPING_BUILD = {
-  version: "v23.1.762",
-  build: "idaho-kimberly-horse-traveler",
-  dataVersion: "v23.1.762",
-  dataBuild: "idaho-kimberly-horse-traveler",
+  version: "v23.1.763",
+  build: "idaho-papoose-seven-devils",
+  dataVersion: "v23.1.763",
+  dataBuild: "idaho-papoose-seven-devils",
   released: "2026-12-24",
-  label: "Idaho horse-traveler and public camping area references"
+  label: "Idaho Papoose Campground reference"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
