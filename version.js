@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.852";
-window.CAMPING_APP_BUILD = "new-york-adirondack-campground-gaps";
-window.CAMPING_DATA_VERSION = "v23.1.852";
-window.CAMPING_DATA_BUILD = "new-york-adirondack-campground-gaps";
-window.CAMPING_VERSION = "v23.1.852";
+window.CAMPING_APP_VERSION = "v23.1.853";
+window.CAMPING_APP_BUILD = "new-york-adirondack-riverfront-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.853";
+window.CAMPING_DATA_BUILD = "new-york-adirondack-riverfront-campgrounds";
+window.CAMPING_VERSION = "v23.1.853";
 window.CAMPING_BUILD = {
-  version: "v23.1.852",
-  build: "new-york-adirondack-campground-gaps",
-  dataVersion: "v23.1.852",
-  dataBuild: "new-york-adirondack-campground-gaps",
+  version: "v23.1.853",
+  build: "new-york-adirondack-riverfront-campgrounds",
+  dataVersion: "v23.1.853",
+  dataBuild: "new-york-adirondack-riverfront-campgrounds",
   released: "2026-12-24",
-  label: "New York Adirondack verified campground gaps"
+  label: "New York Adirondack riverfront campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
