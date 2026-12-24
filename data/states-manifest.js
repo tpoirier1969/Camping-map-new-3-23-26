@@ -101,7 +101,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2337,
+    "count": 2356,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -283,7 +283,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "IL",
     "name": "Illinois",
     "file": "data/states/IL.js",
-    "count": 104,
+    "count": 192,
     "files": [
       "data/states/IL.js",
       "data/supplements/il-bulldog-first-pass-v23.1.65.js",
@@ -614,7 +614,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MO",
     "name": "Missouri",
     "file": "data/states/MO.js",
-    "count": 41,
+    "count": 62,
     "files": [
       "data/states/MO.js",
       "data/supplements/sd-nd-mo-weakstate-rescue-v23.1.70.js",
@@ -645,7 +645,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MT",
     "name": "Montana",
     "file": "data/states/MT.js",
-    "count": 230,
+    "count": 228,
     "files": [
       "data/states/MT.js",
       "data/supplements/modern-audit-cleanup-v23.1.21.js",
@@ -674,7 +674,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ND",
     "name": "North Dakota",
     "file": "data/states/ND.js",
-    "count": 53,
+    "count": 65,
     "files": [
       "data/states/ND.js",
       "data/supplements/sd-nd-mo-weakstate-rescue-v23.1.70.js"
@@ -692,7 +692,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "NE",
     "name": "Nebraska",
     "file": "data/states/NE.js",
-    "count": 30,
+    "count": 84,
     "files": [
       "data/states/NE.js",
       "data/supplements/modern-audit-cleanup-v23.1.21.js",
@@ -714,11 +714,19 @@ window.CAMPING_STATES_MANIFEST = {
     "file": "data/states/NH.js",
     "count": 1
   },
+  "NY": {
+    "code": "NY",
+    "name": "New York",
+    "file": "data/states/NY.js",
+    "count": 528,
+    "files": ["data/states/NY.js"],
+    "notes": ["v23.1.766: First NY pass, public-use DEC primitive state forest sites plus three USFS campgrounds; nonrouting, verified coordinates, exclude uncertain or closed points."]
+  },
   "OH": {
     "code": "OH",
     "name": "Ohio",
     "file": "data/states/OH.js",
-    "count": 8,
+    "count": 114,
     "files": [
       "data/states/OH.js",
       "data/supplements/oh-bulldog-first-pass-v23.1.65.js",
@@ -740,7 +748,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 110,
+    "count": 139,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js"
@@ -757,7 +765,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "SD",
     "name": "South Dakota",
     "file": "data/states/SD.js",
-    "count": 125,
+    "count": 135,
     "files": [
       "data/states/SD.js",
       "data/supplements/sd-nd-mo-weakstate-rescue-v23.1.70.js"
@@ -775,7 +783,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "TN",
     "name": "Tennessee",
     "file": "data/states/TN.js",
-    "count": 20,
+    "count": 65,
     "files": [
       "data/states/TN.js",
       "data/supplements/ar-tn-weakstate-rescue-v23.1.74.js",
@@ -987,7 +995,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WI",
     "name": "Wisconsin",
     "file": "data/states/WI.js",
-    "count": 641,
+    "count": 805,
     "files": [
       "data/states/WI.js",
       "data/supplements/wi-mi-corridor-active-ui-v23.1.55.js",

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.765";
-window.CAMPING_APP_BUILD = "idaho-dam-ridge-seagull-bay";
-window.CAMPING_DATA_VERSION = "v23.1.765";
-window.CAMPING_DATA_BUILD = "idaho-dam-ridge-seagull-bay";
-window.CAMPING_VERSION = "v23.1.765";
+window.CAMPING_APP_VERSION = "v23.1.766";
+window.CAMPING_APP_BUILD = "new-york-first-primitive-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.766";
+window.CAMPING_DATA_BUILD = "new-york-first-primitive-campgrounds";
+window.CAMPING_VERSION = "v23.1.766";
 window.CAMPING_BUILD = {
-  version: "v23.1.765",
-  build: "idaho-dam-ridge-seagull-bay",
-  dataVersion: "v23.1.765",
-  dataBuild: "idaho-dam-ridge-seagull-bay",
+  version: "v23.1.766",
+  build: "new-york-first-primitive-campgrounds",
+  dataVersion: "v23.1.766",
+  dataBuild: "new-york-first-primitive-campgrounds",
   released: "2026-12-24",
-  label: "Idaho Dam Ridge and Seagull Bay camping references"
+  label: "New York first public primitive camps and federal campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
