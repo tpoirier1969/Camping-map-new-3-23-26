@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.819";
-window.CAMPING_APP_BUILD = "new-york-fltc-backpacker-camping";
-window.CAMPING_DATA_VERSION = "v23.1.819";
-window.CAMPING_DATA_BUILD = "new-york-fltc-backpacker-camping";
-window.CAMPING_VERSION = "v23.1.819";
+window.CAMPING_APP_VERSION = "v23.1.820";
+window.CAMPING_APP_BUILD = "new-york-fltc-seasonal-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.820";
+window.CAMPING_DATA_BUILD = "new-york-fltc-seasonal-shelters";
+window.CAMPING_VERSION = "v23.1.820";
 window.CAMPING_BUILD = {
-  version: "v23.1.819",
-  build: "new-york-fltc-backpacker-camping",
-  dataVersion: "v23.1.819",
-  dataBuild: "new-york-fltc-backpacker-camping",
+  version: "v23.1.820",
+  build: "new-york-fltc-seasonal-shelters",
+  dataVersion: "v23.1.820",
+  dataBuild: "new-york-fltc-seasonal-shelters",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
