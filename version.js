@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.744";
-window.CAMPING_APP_BUILD = "idaho-westfork-porcupine-iron";
-window.CAMPING_DATA_VERSION = "v23.1.744";
-window.CAMPING_DATA_BUILD = "idaho-westfork-porcupine-iron";
-window.CAMPING_VERSION = "v23.1.744";
+window.CAMPING_APP_VERSION = "v23.1.745";
+window.CAMPING_APP_BUILD = "idaho-bear-creek-mackay";
+window.CAMPING_DATA_VERSION = "v23.1.745";
+window.CAMPING_DATA_BUILD = "idaho-bear-creek-mackay";
+window.CAMPING_VERSION = "v23.1.745";
 window.CAMPING_BUILD = {
-  version: "v23.1.744",
-  build: "idaho-westfork-porcupine-iron",
-  dataVersion: "v23.1.744",
-  dataBuild: "idaho-westfork-porcupine-iron",
+  version: "v23.1.745",
+  build: "idaho-bear-creek-mackay",
+  dataVersion: "v23.1.745",
+  dataBuild: "idaho-bear-creek-mackay",
   released: "2026-12-24",
-  label: "Idaho West Fork, Porcupine and Iron Basin backcountry camping"
+  label: "Idaho Bear Creek dispersed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
