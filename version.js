@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.726";
-window.CAMPING_APP_BUILD = "idaho-frank-church-cold-meadows-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.726";
-window.CAMPING_DATA_BUILD = "idaho-frank-church-cold-meadows-backpack";
-window.CAMPING_VERSION = "v23.1.726";
+window.CAMPING_APP_VERSION = "v23.1.727";
+window.CAMPING_APP_BUILD = "idaho-frank-church-designated-lakes";
+window.CAMPING_DATA_VERSION = "v23.1.727";
+window.CAMPING_DATA_BUILD = "idaho-frank-church-designated-lakes";
+window.CAMPING_VERSION = "v23.1.727";
 window.CAMPING_BUILD = {
-  version: "v23.1.726",
-  build: "idaho-frank-church-cold-meadows-backpack",
-  dataVersion: "v23.1.726",
-  dataBuild: "idaho-frank-church-cold-meadows-backpack",
+  version: "v23.1.727",
+  build: "idaho-frank-church-designated-lakes",
+  dataVersion: "v23.1.727",
+  dataBuild: "idaho-frank-church-designated-lakes",
   released: "2026-12-24",
-  label: "Idaho Cold Meadows wilderness camping guides"
+  label: "Idaho designated wilderness lake camping guides"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
