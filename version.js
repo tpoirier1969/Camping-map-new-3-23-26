@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.850";
-window.CAMPING_APP_BUILD = "new-york-youth-groups-and-magic-pines";
-window.CAMPING_DATA_VERSION = "v23.1.850";
-window.CAMPING_DATA_BUILD = "new-york-youth-groups-and-magic-pines";
-window.CAMPING_VERSION = "v23.1.850";
+window.CAMPING_APP_VERSION = "v23.1.851";
+window.CAMPING_APP_BUILD = "new-york-regional-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.851";
+window.CAMPING_DATA_BUILD = "new-york-regional-campgrounds";
+window.CAMPING_VERSION = "v23.1.851";
 window.CAMPING_BUILD = {
-  version: "v23.1.850",
-  build: "new-york-youth-groups-and-magic-pines",
-  dataVersion: "v23.1.850",
-  dataBuild: "new-york-youth-groups-and-magic-pines",
+  version: "v23.1.851",
+  build: "new-york-regional-campgrounds",
+  dataVersion: "v23.1.851",
+  dataBuild: "new-york-regional-campgrounds",
   released: "2026-12-24",
-  label: "New York youth group camps and Magic Pines"
+  label: "New York regional verified campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
