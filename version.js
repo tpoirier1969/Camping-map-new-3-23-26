@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.727";
-window.CAMPING_APP_BUILD = "idaho-frank-church-designated-lakes";
-window.CAMPING_DATA_VERSION = "v23.1.727";
-window.CAMPING_DATA_BUILD = "idaho-frank-church-designated-lakes";
-window.CAMPING_VERSION = "v23.1.727";
+window.CAMPING_APP_VERSION = "v23.1.728";
+window.CAMPING_APP_BUILD = "idaho-frank-church-trek-backpack";
+window.CAMPING_DATA_VERSION = "v23.1.728";
+window.CAMPING_DATA_BUILD = "idaho-frank-church-trek-backpack";
+window.CAMPING_VERSION = "v23.1.728";
 window.CAMPING_BUILD = {
-  version: "v23.1.727",
-  build: "idaho-frank-church-designated-lakes",
-  dataVersion: "v23.1.727",
-  dataBuild: "idaho-frank-church-designated-lakes",
+  version: "v23.1.728",
+  build: "idaho-frank-church-trek-backpack",
+  dataVersion: "v23.1.728",
+  dataBuild: "idaho-frank-church-trek-backpack",
   released: "2026-12-24",
-  label: "Idaho designated wilderness lake camping guides"
+  label: "Idaho documented wilderness trek camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
