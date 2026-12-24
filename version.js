@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.841";
-window.CAMPING_APP_BUILD = "new-york-group-rustic-camps";
-window.CAMPING_DATA_VERSION = "v23.1.841";
-window.CAMPING_DATA_BUILD = "new-york-group-rustic-camps";
-window.CAMPING_VERSION = "v23.1.841";
+window.CAMPING_APP_VERSION = "v23.1.842";
+window.CAMPING_APP_BUILD = "new-york-public-permit-and-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.842";
+window.CAMPING_DATA_BUILD = "new-york-public-permit-and-shelters";
+window.CAMPING_VERSION = "v23.1.842";
 window.CAMPING_BUILD = {
-  version: "v23.1.841",
-  build: "new-york-group-rustic-camps",
-  dataVersion: "v23.1.841",
-  dataBuild: "new-york-group-rustic-camps",
+  version: "v23.1.842",
+  build: "new-york-public-permit-and-shelters",
+  dataVersion: "v23.1.842",
+  dataBuild: "new-york-public-permit-and-shelters",
   released: "2026-12-24",
-  label: "New York group rustic camping"
+  label: "New York public permit camping and trail shelters"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
