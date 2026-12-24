@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.732";
-window.CAMPING_APP_BUILD = "idaho-scout-group-camps";
-window.CAMPING_DATA_VERSION = "v23.1.732";
-window.CAMPING_DATA_BUILD = "idaho-scout-group-camps";
-window.CAMPING_VERSION = "v23.1.732";
+window.CAMPING_APP_VERSION = "v23.1.733";
+window.CAMPING_APP_BUILD = "idaho-event-family-camps";
+window.CAMPING_DATA_VERSION = "v23.1.733";
+window.CAMPING_DATA_BUILD = "idaho-event-family-camps";
+window.CAMPING_VERSION = "v23.1.733";
 window.CAMPING_BUILD = {
-  version: "v23.1.732",
-  build: "idaho-scout-group-camps",
-  dataVersion: "v23.1.732",
-  dataBuild: "idaho-scout-group-camps",
+  version: "v23.1.733",
+  build: "idaho-event-family-camps",
+  dataVersion: "v23.1.733",
+  dataBuild: "idaho-event-family-camps",
   released: "2026-12-24",
-  label: "Idaho scout and group camping facilities"
+  label: "Idaho scheduled family and event camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
