@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.784";
-window.CAMPING_APP_BUILD = "new-york-nca-campgrounds-three";
-window.CAMPING_DATA_VERSION = "v23.1.784";
-window.CAMPING_DATA_BUILD = "new-york-nca-campgrounds-three";
-window.CAMPING_VERSION = "v23.1.784";
+window.CAMPING_APP_VERSION = "v23.1.785";
+window.CAMPING_APP_BUILD = "new-york-nca-bookable-members";
+window.CAMPING_DATA_VERSION = "v23.1.785";
+window.CAMPING_DATA_BUILD = "new-york-nca-bookable-members";
+window.CAMPING_VERSION = "v23.1.785";
 window.CAMPING_BUILD = {
-  version: "v23.1.784",
-  build: "new-york-nca-campgrounds-three",
-  dataVersion: "v23.1.784",
-  dataBuild: "new-york-nca-campgrounds-three",
+  version: "v23.1.785",
+  build: "new-york-nca-bookable-members",
+  dataVersion: "v23.1.785",
+  dataBuild: "new-york-nca-bookable-members",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
