@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.709";
-window.CAMPING_APP_BUILD = "idaho-lower-silver-creek-camp";
-window.CAMPING_DATA_VERSION = "v23.1.709";
-window.CAMPING_DATA_BUILD = "idaho-lower-silver-creek-camp";
-window.CAMPING_VERSION = "v23.1.709";
+window.CAMPING_APP_VERSION = "v23.1.710";
+window.CAMPING_APP_BUILD = "idaho-grangeville-cyclist-camp";
+window.CAMPING_DATA_VERSION = "v23.1.710";
+window.CAMPING_DATA_BUILD = "idaho-grangeville-cyclist-camp";
+window.CAMPING_VERSION = "v23.1.710";
 window.CAMPING_BUILD = {
-  version: "v23.1.709",
-  build: "idaho-lower-silver-creek-camp",
-  dataVersion: "v23.1.709",
-  dataBuild: "idaho-lower-silver-creek-camp",
+  version: "v23.1.710",
+  build: "idaho-grangeville-cyclist-camp",
+  dataVersion: "v23.1.710",
+  dataBuild: "idaho-grangeville-cyclist-camp",
   released: "2026-12-24",
-  label: "Idaho Lower Silver Creek camping area"
+  label: "Idaho Grangeville cyclist camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
