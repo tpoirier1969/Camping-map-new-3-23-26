@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.807";
-window.CAMPING_APP_BUILD = "new-york-tug-hill-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.807";
-window.CAMPING_DATA_BUILD = "new-york-tug-hill-campgrounds";
-window.CAMPING_VERSION = "v23.1.807";
+window.CAMPING_APP_VERSION = "v23.1.808";
+window.CAMPING_APP_BUILD = "new-york-oneida-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.808";
+window.CAMPING_DATA_BUILD = "new-york-oneida-campgrounds";
+window.CAMPING_VERSION = "v23.1.808";
 window.CAMPING_BUILD = {
-  version: "v23.1.807",
-  build: "new-york-tug-hill-campgrounds",
-  dataVersion: "v23.1.807",
-  dataBuild: "new-york-tug-hill-campgrounds",
+  version: "v23.1.808",
+  build: "new-york-oneida-campgrounds",
+  dataVersion: "v23.1.808",
+  dataBuild: "new-york-oneida-campgrounds",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
