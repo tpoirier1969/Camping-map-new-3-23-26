@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.865";
-window.CAMPING_APP_BUILD = "new-york-sullivan-catskills-camping";
-window.CAMPING_DATA_VERSION = "v23.1.865";
-window.CAMPING_DATA_BUILD = "new-york-sullivan-catskills-camping";
-window.CAMPING_VERSION = "v23.1.865";
+window.CAMPING_APP_VERSION = "v23.1.866";
+window.CAMPING_APP_BUILD = "new-york-catskill-river-camping";
+window.CAMPING_DATA_VERSION = "v23.1.866";
+window.CAMPING_DATA_BUILD = "new-york-catskill-river-camping";
+window.CAMPING_VERSION = "v23.1.866";
 window.CAMPING_BUILD = {
-  version: "v23.1.865",
-  build: "new-york-sullivan-catskills-camping",
-  dataVersion: "v23.1.865",
-  dataBuild: "new-york-sullivan-catskills-camping",
+  version: "v23.1.866",
+  build: "new-york-catskill-river-camping",
+  dataVersion: "v23.1.866",
+  dataBuild: "new-york-catskill-river-camping",
   released: "2026-12-24",
-  label: "New York Sullivan Catskills camping"
+  label: "New York Catskill river camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
