@@ -718,8 +718,8 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "NY",
     "name": "New York",
     "file": "data/states/NY.js",
-    "count": 2815,
-    "files": ["data/states/NY.js", "data/supplements/ny-catskills-moose-river-formal-v23.1.767.js", "data/supplements/ny-adirondack-1-formal-v23.1.768.js", "data/supplements/ny-adirondack-2-v23.1.769.js", "data/supplements/ny-public-lean-tos-v23.1.769.js", "data/supplements/ny-adirondack-3-v23.1.770.js", "data/supplements/ny-formal-state-municipal-v23.1.770.js", "data/supplements/ny-adirondack-final-v23.1.771.js", "data/supplements/ny-canal-trail-camps-v23.1.772.js", "data/supplements/ny-state-forest-areas-v23.1.773.js", "data/supplements/ny-state-forest-areas-v23.1.774.js", "data/supplements/ny-appalachian-trail-v23.1.775.js", "data/supplements/ny-state-forest-areas-v23.1.776.js"],
+    "count": 2824,
+    "files": ["data/states/NY.js", "data/supplements/ny-catskills-moose-river-formal-v23.1.767.js", "data/supplements/ny-adirondack-1-formal-v23.1.768.js", "data/supplements/ny-adirondack-2-v23.1.769.js", "data/supplements/ny-public-lean-tos-v23.1.769.js", "data/supplements/ny-adirondack-3-v23.1.770.js", "data/supplements/ny-formal-state-municipal-v23.1.770.js", "data/supplements/ny-adirondack-final-v23.1.771.js", "data/supplements/ny-canal-trail-camps-v23.1.772.js", "data/supplements/ny-state-forest-areas-v23.1.773.js", "data/supplements/ny-state-forest-areas-v23.1.774.js", "data/supplements/ny-appalachian-trail-v23.1.775.js", "data/supplements/ny-state-forest-areas-v23.1.776.js", "data/supplements/ny-multiple-use-areas-v23.1.777.js"],
     "notes": ["v23.1.766: First NY pass, public-use DEC primitive state forest sites plus three USFS campgrounds; nonrouting, verified coordinates, exclude uncertain or closed points."]
   },
   "OH": {

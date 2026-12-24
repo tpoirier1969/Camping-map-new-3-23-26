@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.776";
-window.CAMPING_APP_BUILD = "new-york-state-forest-complete";
-window.CAMPING_DATA_VERSION = "v23.1.776";
-window.CAMPING_DATA_BUILD = "new-york-state-forest-complete";
-window.CAMPING_VERSION = "v23.1.776";
+window.CAMPING_APP_VERSION = "v23.1.777";
+window.CAMPING_APP_BUILD = "new-york-multiple-use-areas";
+window.CAMPING_DATA_VERSION = "v23.1.777";
+window.CAMPING_DATA_BUILD = "new-york-multiple-use-areas";
+window.CAMPING_VERSION = "v23.1.777";
 window.CAMPING_BUILD = {
-  version: "v23.1.776",
-  build: "new-york-state-forest-complete",
-  dataVersion: "v23.1.776",
-  dataBuild: "new-york-state-forest-complete",
+  version: "v23.1.777",
+  build: "new-york-multiple-use-areas",
+  dataVersion: "v23.1.777",
+  dataBuild: "new-york-multiple-use-areas",
   released: "2026-12-24",
   label: "New York verified primitive state forest areas"
 };
