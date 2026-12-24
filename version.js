@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.743";
-window.CAMPING_APP_BUILD = "idaho-packsaddle-bronson-devil";
-window.CAMPING_DATA_VERSION = "v23.1.743";
-window.CAMPING_DATA_BUILD = "idaho-packsaddle-bronson-devil";
-window.CAMPING_VERSION = "v23.1.743";
+window.CAMPING_APP_VERSION = "v23.1.744";
+window.CAMPING_APP_BUILD = "idaho-westfork-porcupine-iron";
+window.CAMPING_DATA_VERSION = "v23.1.744";
+window.CAMPING_DATA_BUILD = "idaho-westfork-porcupine-iron";
+window.CAMPING_VERSION = "v23.1.744";
 window.CAMPING_BUILD = {
-  version: "v23.1.743",
-  build: "idaho-packsaddle-bronson-devil",
-  dataVersion: "v23.1.743",
-  dataBuild: "idaho-packsaddle-bronson-devil",
+  version: "v23.1.744",
+  build: "idaho-westfork-porcupine-iron",
+  dataVersion: "v23.1.744",
+  dataBuild: "idaho-westfork-porcupine-iron",
   released: "2026-12-24",
-  label: "Idaho Packsaddle and Panhandle backcountry camping"
+  label: "Idaho West Fork, Porcupine and Iron Basin backcountry camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
