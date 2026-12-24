@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.844";
-window.CAMPING_APP_BUILD = "new-york-county-rv-and-conditional-camps";
-window.CAMPING_DATA_VERSION = "v23.1.844";
-window.CAMPING_DATA_BUILD = "new-york-county-rv-and-conditional-camps";
-window.CAMPING_VERSION = "v23.1.844";
+window.CAMPING_APP_VERSION = "v23.1.845";
+window.CAMPING_APP_BUILD = "new-york-rustic-reserved-farm-and-retreat-camps";
+window.CAMPING_DATA_VERSION = "v23.1.845";
+window.CAMPING_DATA_BUILD = "new-york-rustic-reserved-farm-and-retreat-camps";
+window.CAMPING_VERSION = "v23.1.845";
 window.CAMPING_BUILD = {
-  version: "v23.1.844",
-  build: "new-york-county-rv-and-conditional-camps",
-  dataVersion: "v23.1.844",
-  dataBuild: "new-york-county-rv-and-conditional-camps",
+  version: "v23.1.845",
+  build: "new-york-rustic-reserved-farm-and-retreat-camps",
+  dataVersion: "v23.1.845",
+  dataBuild: "new-york-rustic-reserved-farm-and-retreat-camps",
   released: "2026-12-24",
-  label: "New York county RV and conditional campgrounds"
+  label: "New York rustic reserved farm and retreat camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
