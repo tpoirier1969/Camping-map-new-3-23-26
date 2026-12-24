@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.846";
-window.CAMPING_APP_BUILD = "new-york-grindstone-and-lewis-remote-camping";
-window.CAMPING_DATA_VERSION = "v23.1.846";
-window.CAMPING_DATA_BUILD = "new-york-grindstone-and-lewis-remote-camping";
-window.CAMPING_VERSION = "v23.1.846";
+window.CAMPING_APP_VERSION = "v23.1.847";
+window.CAMPING_APP_BUILD = "new-york-county-and-permission-camps";
+window.CAMPING_DATA_VERSION = "v23.1.847";
+window.CAMPING_DATA_BUILD = "new-york-county-and-permission-camps";
+window.CAMPING_VERSION = "v23.1.847";
 window.CAMPING_BUILD = {
-  version: "v23.1.846",
-  build: "new-york-grindstone-and-lewis-remote-camping",
-  dataVersion: "v23.1.846",
-  dataBuild: "new-york-grindstone-and-lewis-remote-camping",
+  version: "v23.1.847",
+  build: "new-york-county-and-permission-camps",
+  dataVersion: "v23.1.847",
+  dataBuild: "new-york-county-and-permission-camps",
   released: "2026-12-24",
-  label: "New York Grindstone Farm and Lewis County remote camping"
+  label: "New York county and permission-only camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
