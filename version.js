@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.781";
-window.CAMPING_APP_BUILD = "new-york-river-campgrounds-two";
-window.CAMPING_DATA_VERSION = "v23.1.781";
-window.CAMPING_DATA_BUILD = "new-york-river-campgrounds-two";
-window.CAMPING_VERSION = "v23.1.781";
+window.CAMPING_APP_VERSION = "v23.1.782";
+window.CAMPING_APP_BUILD = "new-york-nca-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.782";
+window.CAMPING_DATA_BUILD = "new-york-nca-campgrounds";
+window.CAMPING_VERSION = "v23.1.782";
 window.CAMPING_BUILD = {
-  version: "v23.1.781",
-  build: "new-york-river-campgrounds-two",
-  dataVersion: "v23.1.781",
-  dataBuild: "new-york-river-campgrounds-two",
+  version: "v23.1.782",
+  build: "new-york-nca-campgrounds",
+  dataVersion: "v23.1.782",
+  dataBuild: "new-york-nca-campgrounds",
   released: "2026-12-24",
-  label: "New York verified riverside campgrounds"
+  label: "New York verified private campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
