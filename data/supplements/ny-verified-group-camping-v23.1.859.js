@@ -1,0 +1,107 @@
+(function(){
+'use strict';
+const state=window.CAMPING_STATE_DATA?.NY;if(!state)return;
+const rows=[
+  {
+    "id": "ny-aldersgate-asbury-acres",
+    "name": "Aldersgate — Asbury Acres wilderness group camping",
+    "lat": 43.68632976613,
+    "lng": -75.287407168213,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "owner": "Private nonprofit camp / retreat operator",
+    "layer": "private",
+    "categoryLabel": "Private campgrounds",
+    "subtype": "Reserved group wilderness yurts",
+    "cost": "Paid",
+    "costDisplay": "Confirm current rates with campground.",
+    "description": "Operator explicitly describes yurt accommodation for overnight campers at Asbury Acres; separate Lake of the Pines is day-use only. American Camp Association lists tent accommodations for organized group rentals. Confirm group eligibility, dates and actual wilderness-site approach; marker is main property context only.",
+    "website": "https://aldersgateny.org/retreats/facilities/",
+    "sourceUrl": "https://aldersgateny.org/retreats/facilities/",
+    "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/geographies/address?form",
+    "sources": [
+      "https://aldersgateny.org/retreats/facilities/",
+      "https://geocoding.geo.census.gov/geocoder/geographies/address?form",
+      "https://aldersgateny.org/retreats/",
+      "https://members.acacamps.org/rentals"
+    ],
+    "officialRulesUrl": "https://aldersgateny.org/retreats/facilities/",
+    "access": "Advance group/event/family approval or booking required; nonrouting reference only.",
+    "legalityStatus": "Current operator documents organized overnight camping; reservation or applicable program eligibility is required.",
+    "userFacingCaution": "Nonrouting reference only; do not use as an exact campsite or roadway direction.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.859",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Census current address interpolation, main public business property reference, not an individual campsite."
+  },
+  {
+    "id": "ny-stride-camp-score",
+    "name": "STRIDE Camp SCORE — reserved family and group tent camping",
+    "lat": 42.373579747122,
+    "lng": -73.623884749583,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "owner": "Private nonprofit camp / retreat operator",
+    "layer": "private",
+    "categoryLabel": "Private campgrounds",
+    "subtype": "Reserved family/group tent camping",
+    "cost": "Paid",
+    "costDisplay": "Confirm current rates with campground.",
+    "description": "Nonprofit operator explicitly offers overnight tent camp programs, family camping, group and organization use, and veteran retreats. Reservations and applicable waivers required; do not enter without an authorized booking. Confirm access arrangements with the operator.",
+    "website": "https://www.stride.org/score-center/",
+    "sourceUrl": "https://www.stride.org/score-center/",
+    "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/geographies/address?form",
+    "sources": [
+      "https://www.stride.org/score-center/",
+      "https://geocoding.geo.census.gov/geocoder/geographies/address?form"
+    ],
+    "officialRulesUrl": "https://www.stride.org/score-center/",
+    "access": "Advance group/event/family approval or booking required; nonrouting reference only.",
+    "legalityStatus": "Current operator documents organized overnight camping; reservation or applicable program eligibility is required.",
+    "userFacingCaution": "Nonrouting reference only; do not use as an exact campsite or roadway direction.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.859",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Census current address interpolation, main public business property reference, not an individual campsite."
+  },
+  {
+    "id": "ny-beaver-camp-group-tents",
+    "name": "Beaver Camp — reserved group tent camping",
+    "lat": 43.876514789995,
+    "lng": -75.169301083502,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "owner": "Private nonprofit camp / retreat operator",
+    "layer": "private",
+    "categoryLabel": "Private campgrounds",
+    "subtype": "Reserved group tent camping",
+    "cost": "Paid",
+    "costDisplay": "Confirm current rates with campground.",
+    "description": "Operator describes cabin tents and tent camping for group experiences and family reunions, at 8884 Buck Point Rd. Confirm group booking, eligibility and dates with operator; no claim of individual walk-in use.",
+    "website": "https://beavercamp.org/facilities",
+    "sourceUrl": "https://beavercamp.org/facilities",
+    "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/geographies/address?form",
+    "sources": [
+      "https://beavercamp.org/facilities",
+      "https://geocoding.geo.census.gov/geocoder/geographies/address?form",
+      "https://beavercamp.org/news/summer-camp-near-syracuse-ny",
+      "https://lewiscountychamber.org/min/member-directory"
+    ],
+    "officialRulesUrl": "https://beavercamp.org/facilities",
+    "access": "Advance group/event/family approval or booking required; nonrouting reference only.",
+    "legalityStatus": "Current operator documents organized overnight camping; reservation or applicable program eligibility is required.",
+    "userFacingCaution": "Nonrouting reference only; do not use as an exact campsite or roadway direction.",
+    "lastChecked": "2026-12-24",
+    "dataCorrectionVersion": "v23.1.859",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "Census current address interpolation, main public business property reference, not an individual campsite."
+  }
+];
+const ids=new Set(state.map(x=>x.id));for(const row of rows){if(!ids.has(row.id)){state.push(row);ids.add(row.id);}}
+})();
