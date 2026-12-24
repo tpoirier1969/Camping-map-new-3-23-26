@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.816";
-window.CAMPING_APP_BUILD = "new-york-finger-lakes-trail-camping";
-window.CAMPING_DATA_VERSION = "v23.1.816";
-window.CAMPING_DATA_BUILD = "new-york-finger-lakes-trail-camping";
-window.CAMPING_VERSION = "v23.1.816";
+window.CAMPING_APP_VERSION = "v23.1.817";
+window.CAMPING_APP_BUILD = "new-york-trail-and-group-camping";
+window.CAMPING_DATA_VERSION = "v23.1.817";
+window.CAMPING_DATA_BUILD = "new-york-trail-and-group-camping";
+window.CAMPING_VERSION = "v23.1.817";
 window.CAMPING_BUILD = {
-  version: "v23.1.816",
-  build: "new-york-finger-lakes-trail-camping",
-  dataVersion: "v23.1.816",
-  dataBuild: "new-york-finger-lakes-trail-camping",
+  version: "v23.1.817",
+  build: "new-york-trail-and-group-camping",
+  dataVersion: "v23.1.817",
+  dataBuild: "new-york-trail-and-group-camping",
   released: "2026-12-24",
   label: "New York verified private campgrounds"
 };
