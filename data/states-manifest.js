@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 26049)
+Total output lines: 1175
+
 window.CAMPING_STATES_MANIFEST = {
   "AL": {
     "code": "AL",
@@ -101,7 +104,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "ID",
     "name": "Idaho",
     "file": "data/states/ID.js",
-    "count": 2229,
+    "count": 2232,
     "files": [
       "data/states/ID.js",
       "data/supplements/id-usfs-initial-v23.1.603.js",
@@ -239,7 +242,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/id-flyin-and-event-camps-v23.1.735.js",
       "data/supplements/id-reserved-camp-facilities-v23.1.736.js",
       "data/supplements/id-lightner-and-lake-backpack-v23.1.737.js",
-      "data/supplements/id-payette-lemhi-backpack-v23.1.738.js"
+      "data/supplements/id-payette-lemhi-backpack-v23.1.738.js",
+      "data/supplements/id-cabinet-bighole-backpack-v23.1.739.js"
     ],
     "notes": [
       "v23.1.602: Idaho initial BLM and state park source-backed camping inventory, grouped river zones, nonrouting coordinates; specific access/fees require current operator checks.",
@@ -497,164 +501,7 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.183: Corrected the established Cliffs individual campground and retired its obsolete schematic duplicate; separate Cliffs Group unchanged. 807 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.182: Lowney Creek individual guide corrected and separate group campsite added. 808 active MI, pending 5, leads 2041, rejects 821.",
       "v23.1.181: Six verified Pictured Rocks group camps added and five individual campground guide points corrected. 807 active MI, pending 5, leads 2041, rejects 821.",
-      "v23.1.180: Pictured Rocks Au Sable East individual cluster moved from offshore to official camp location; distinct separately bookable Hike In Group site added. 801 active MI, pending 5, leads 2041, rejects 821.",
-      "v23.1.179: Alger Hovey Lake s412 access notes distinguish the Oakwood riding trailhead from designated horse camping. Existing retired s252 research lead narrowed; no pin, position, layer or ledger count changes. MI 800, pending 5, leads 2041, rejects 821.",
-      "v23.1.178: Fixed access notes on existing Grand Island Gull Point and Preservation Point campsites: southwest approach must use the signed Gull Creek bridge detour. The campsites are not covered by the bridge closure. MI 800, pending 5, leads 2041, rejects 821.",
-      "v23.1.177: Alger western Rock River source and route audit: existing wilderness lead upgraded with official boundary ID; one historical non-mappable lead logged. No active, pending or rejected map changes. MI 800, pending 5, leads 2041, rejects 821.",
-      "v23.1.176: Alger Tyoga s917 now flags unresolved overlap of township-listed four sites and DNR Order 4.3. Existing historic guide point and layer retained; one documented legal-scope lead, no new pin. MI stays 800, pending 5, leads 2040, rejects 821.",
-      "v23.1.175: Alger Kingston Lake s466 updated from Michigan DNR with 16 rustic sites, year-round operation and unplowed roads, and adjacent Trail 8 access. Position, layer and fees unchanged. State forest parcel and road audit adds no dispersed pins. MI count remains 800; Alger OPEN.",
-      "v23.1.174: Grand Island six named original USFS campsite owner fields corrected: Flat Rock, Gamefence, Little Duck, Little Dune 1, Murray Bay Group and Roads End; current first-party Recreation.gov identifies Hiawatha NF as operator. Site GPS/access/layers unchanged. 19 active plus 2 coordinate-rescue leads matches 19 individual + 2 group site roster. MI 800, pending 5, leads 2039, rejected 821; Alger OPEN.",
-      "v23.1.173: Alger Grand Island north shore +3 named Boat/Backpack sites Preservation Point, Shelter Ridge and Gull Point with historical federal RIDB named-facility APPROXIMATE guide coordinates and 2026 USDA schematic map corroboration; s318 Freighterview corrected (298 m/hike-only ownership and amenities) not duplicated; four old coordinate-rescue lead aliases retired. All points warn not exact tent pads. Effective 6-file Michigan 800 unique, pending 5, leads 2039, rejected 821, Alger OPEN.",
-      "v23.1.172: Alger Au Train Township Northwoods Resort RV Sites verified by direct operator: three public-facing full-hookup RV pads, not 28 cabin rentals. Added as Private due unverified shared showers/restrooms; approximate matched Northwoods resort property marker (not exact RV pad); separate from Superior Times, USFS Au Train Lake and Au Train Beach. River canoe trail/launch points not promoted. Alger remains OPEN; actual 6-file runtime MI 796 before and 797 after, fixing pre-existing manifest count overstatement (was 797 before import); pending 5.",
-      "v23.1.171: Alger Shingleton H-15/Coalwood review: unsupported one-report Coalwood Trail exact camping pin s1092 retired to durable lead; FR 2251 Hanley-Chamberlain one-source roadside listing held as lead with no invented point; official JoeIda already active in MI2.js; neighboring Herman, Clear, Steuben, Colwell are Schoolcraft, deferred. MI 797, pending 5, Alger OPEN.",
-      "v23.1.170: Alger southern Munising H-13 Ewing Point s1088 Rustic to Boat/Backpack (hike-in proof), unsupported equine staging-lot s252 retired to lead, Valley Spur/Moccasin access false-camp guardrail; MI 798 and pending 5; Alger OPEN.",
-      "v23.1.169: Alger Onota/Deerton bounded zero-add: confirmed Wilderness Haven active but withheld campground coordinate, one not-bookable Deerton Swamp Camp lead, two nature preserves and Onota day-use/launch guardrail rejected; MI 799 and pending 5 unchanged; Alger OPEN.",
-      "v23.1.168: Alger Limestone/Chatham/Trenary bounded zero-add, +3 Alger camping location/access leads (Hidden Meadow, Spiral Center, Deerton Wilderness Haven), +1 geographically Delta North 41 deferred lead, +1 exhibitor-only Alger Fairgrounds reject; MI 799 unchanged, Alger OPEN.",
-      "v23.1.167: Alger southern Burt/Adams Trail: existing s6 DNR LOTS Alger Forestry parcel correction; +1 Rhody Trail rejected safety guardrail; +1 Adams active-record legality-review lead; MI 799 unchanged; Alger OPEN.",
-      "v23.1.166: Alger H-58 Kingston Lake area +1 operator-verified JoeIda eight-site Rustic at entrance GPS; MI 799; Alger OPEN.",
-      "v23.1.165: Hickey Marsh existing boondocking site labeled Community Reported using original independent overnight campers and USFS restriction caveats; no added pin, MI 798.",
-      "v23.1.164: Alger Bay Furnace s55 official Rustic classification, campground guide GPS, 2026 fees/season and no-restroom warning; MI 798 unchanged.",
-      "v23.1.163: Burt Township Woodland Park existing s1021 corrected to current official 167-site all-reservation, late-season phone-only policies; Michigan 798 remains unchanged, Alger OPEN.",
-      "v23.1.162: Corrects existing Onota Tyoga s917 Local/Modern to first-party four-site Rustic, verified township/DNR source; one nonmodern Rock River Canyon camping-geometry lead retained; Michigan 798 active unchanged.",
-      "v23.1.161: Alger Au Train/Munising +2 active (Superior Times Resort Modern and Fort Superior 39-site Rustic), existing Wetmore KOA corrected Private→Modern, Wandering Wheels reclassified as historical KOA alias in rejected; Michigan 798, county OPEN.",
-      "v23.1.160: Alger west Munising Bay Lake Superior Beachfront disputed boondocking s519 retired following 3 independent no-camping sign observations and Forest Order #R910-16-10; exact old pin rejected, adjacent potential lawful area retained as lead; MI 796.",
-      "v23.1.159: Alger Christmas operator Pictured Rocks RV Park & Campground +1 Modern at first-party GPS; Otter Lake s671 Local→Modern with current first-party service/source; promoted prior lead retired; Michigan 797, Alger OPEN.",
-      "v23.1.158: Alger Council Lake duplicate s214 retired into rejection/alias memory; s1077 official four-site Rustic location/source clarified; MI 796 active; Alger remains OPEN.",
-      "v23.1.157: Alger Hiawatha west official Pete's Lake and Widewaters local-to-Rustic corrections and Island Lake source/fee/GPS cleanup; MI still 797, Alger OPEN.",
-      "v23.1.156: Alger Hovey Lake duplicate s411 retired; official rustic Hovey Lake Campsites s412 source, water, access and description corrected; Michigan 797 active.",
-      "v23.1.155: Pictured Rocks official Grand Sable Lake boat-in-only one-site campground added as approximate NPS-sourced guide point, NPS 2026 planner and Recreation.gov permit. MI 798 active, pending 5; Alger OPEN.",
-      "v23.1.154: Alger Grand Island official Little Dune 2 +1 Boat / Backpack promoted from pending (MI 797); nine original access/services corrections; six named official coordinate rescue leads, pending 5, county OPEN.",
-      "v23.1.153: Alger Grand Island Juniper Flats independent USFS/Recreation.gov group campsite, distinct from Murray Bay; +1 Boat / Backpack. Michigan 796 active, 6 raw pending, 0 counties closed.",
-      "v23.1.152: Alger Grand Island exact official Channel Marker and Hardwood hike/boat-in campsites promoted from pending; Michigan active 795, raw pending 6; 0 counties complete.",
-      "v23.1.151: Newaygo Norwich/Hungerford six-site bookable private camping operation verified on Hipcamp but precise site mapping intentionally withheld; one well-sourced lead added, no fake active/pending point; Michigan active stays 793.",
-      "v23.1.150: Adds one operator-verified current Martiny Lakes Hide-Away (former Shooltz Landing) private campground at named operator-linked business POI in Mecosta Martiny Chain; Michigan active 793; no duplicate Aliases/pending moves; both current counties OPEN.",
-      "v23.1.149: Adds Muskegon River Campground, Newaygo Bridgeton/Grant, as source-backed Modern with 24 nightly water/electric sites, bathhouse/showers, approximate campground guide GPS; 792 Michigan active, 8 pending, counties OPEN.",
-      "v23.1.148: User-selected Michigan U.P. queue, verified 3-independent-source Community Reported policy, retired ten already-active pending aliases; 791 active unchanged, raw pending 8, no county closures.",
-      "v23.1.147: Mecosta Speed’s Campground and Holiday Terrace county inventory lead/licensing evidence updated; no active or pending additions, 791 Michigan active sites, 18 pending; EGLE 2026-10-21 live license dashboard access blocked at county filter.",
-      "v23.1.146: Sarns Family Resort Mecosta existing named business mapped in Needs Verification only; MLS reports ~100 sites all rented seasonally; public nightly access unverified. Current map MI active remains 791; 0/83 counties closed.",
-      "v23.1.145: Au Train Lake USFS-developed seasonal rustic campground promoted from pending-mi-001 using exact published Forest Service campground coordinates and current Recreation.gov inventory. Site closed seasonally in October, not legal boondocking. MI 791 active; Alger not county-closed.",
-      "v23.1.144: Newaygo State Park Oak and Poplar original MI.js records corrected using current Michigan DNR operator/amenity/rate proof; generic resolved lead retired; MI count remains 790, no county closed.",
-      "v23.1.143: Two Mecosta named campground POIs verified: Youngs Lake from 2026 county official visitor-camping inventory, New Tubbs private resort from direct 2026 operator public booking. Two leads retired; MI 790 active, 0 of 83 counties closed.",
-      "v23.1.142: Adds Grays Riverside Campground, Mecosta, with operator booking and named Google POI; five named leads and Canadian Lakes nonpublic rejected, 788 Michigan active; 0 of 83 counties closed.",
-      "v23.1.141: Verified Newaygo Lonesome Lake Campground published transient overnight offer and campground-specific Google Maps named POI coordinate; historic coordinate-blocked lead promoted. MI runtime 787, no county completed.",
-      "v23.1.140: One additional Newaygo commercial campsite grounds at Dragon Adventures Base Camp 6782 E 16th St, White Cloud; operator verifies electric/rustic/van overnight sites, named Apple Maps POI marks correct campground address rather than separate store. Michigan runtime 786; 0/83 county audits closed.",
-      "v23.1.139: Imports Sportsman Park Campground and Leisure Time RV Park from existing Newaygo leads using current campground operator/association proof and named Apple Maps facility coordinates. MI 785, 0/83 counties closed.",
-      "v23.1.138: Newaygo Bitely source policy audit rejects Pettibone Lake County Park former camping due to controlling no-camping day-use plan despite stale hazard inventory; Lonesome Lake remains operator-proven but coordinate-blocked. 783 Michigan sites; 0/83 counties closed.",
-      "v23.1.137: Two distinct Croton Drive Newaygo private campgrounds added from first-party current overnight proof plus named Apple Maps RV Park/Campground point coordinates; 2 leads retired, 783 Michigan runtime; no county fully closed.",
-      "v23.1.136: Newaygo County Pickerel Lakeside private campground imported using current operator overnight proof and OSM named campground-area point; existing Croton Township electric-service campground corrected Rustic to Modern in original MI.js. 781 Michigan runtime; 0/83 counties closed.",
-      "v23.1.135: Official Recreation.gov facility API proves separate northern Hungerford Equestrian Group Campsite at 43.7166667,-85.6244444; one Rustic site added, misplaced old alias remains retired and coordinate-rescue lead closed. Michigan 780. Counties OPEN.",
-      "v23.1.134: Eight operator-backed Mecosta/Newaygo private campgrounds integrated, six old leads and Adventure Bound pending promoted, 13 county inventory exceptions held. 0/83 counties closed.",
-      "v23.1.133: Critical MI2.js scope fix restores all preexisting later MI2 additions and corrections to runtime; five v23.1.132 USFS candidates were already active in v23.1.115 first IIFE and duplicate definitions removed. Bluegill private campground is the one genuine new import. Existing Hungerford Group Horse Camp reused unrelated main horse camp GPS; removed misplaced active pin and tracked group geometry in leads. Actual Michigan runtime total restored to 771; pending promotions valid, counties remain OPEN.",
-      "v23.1.132: 6 net verified Michigan campground additions: 5 officially located USFS Newaygo rustic campgrounds (Twinwood, Shelley, Brush, Indian, Hungerford Horse Camp) and 1 operator-GPS Mecosta Bluegill Lake private campground; 2 official USFS pending sites promoted and removed from Needs Verification; Hungerford group distinct coordinate mismatch held in leads; both counties remain OPEN.",
-      "v23.1.131: Resolved three River Park identities: corrected s777 Grayling River Ranch in place with coordinate preserved; added 58-site City of Menominee modern River Park; clarified 4-site rustic Wallace county park lead pending campground coordinate.",
-      "v23.1.130: Official 2026 campground proof reconciled in Michigan leads for Cedarville Fox Park (old no-camping rejection rescinded), Deerfield hike/boat-in, Menominee River Park misplaced legacy s777, Kleinke, and Shakey Lakes; no unverified map pins added.",
-      "v23.1.129: Nine Michigan DNR GIS and current park-page campground components added (Highland 2, Ortonville 1, Algonac 3, Brighton 1, Waterloo 1, Bay City 1); Algonac broad legacy park marker changed to Info/Reference without changing coordinates.",
-      "v23.1.128: 12 newly verified Michigan campgrounds from official DNR GIS and county/operator pages; Newaygo Oak and Poplar corrected to rustic. Needs Verification data source connected with active deduplication.",
-      "v23.1.127: Removes permanently closed Forest Lake s305, adds 35 official NPS Isle Royale Boat/Backpack camps, 10 MI DNR rustic facilities, 10 USFS rustic facilities, and Wayne County Fairgrounds RV park with disclosed address/map-supported coordinate; Michigan total +55.",
-      "v23.1.94: Integrated partial lead address/coordinate rescue worker returns (Workers 1,2,3,4,6,7,8,9). Worker 5 and 10 returns are not included yet.",
-      "v23.1.96: Integrates remaining lead rescue worker returns and correction-risk cleanup for MI; uses worker-return source trails, no fake coordinate upgrade.",
-      "v23.1.109: Removes the displaced eastern Muskallonge Lake State Park Campground duplicate, retains Tod-confirmed western s628 as Modern, corrects the produced MI runtime count to 543, and records Fox River Pathway geometry rescue in data/leads.js.",
-      "v23.1.112: Eastern U.P. reconciliation adds Newberry and Kritters campgrounds, merges the remaining Two Hearted mouth duplicate, applies audited campground-layer/name corrections, preserves Tank Lake, and corrects Silver Lake access layers from Tod firsthand knowledge.",
-      "v23.1.114: Eastern U.P. closeout adds the three exact official Tahquamenon backcountry sites, corrects Pretty Lake/Fox River/East Branch Fox River coordinates, separates Rivermouth Modern from Rivermouth Rustic/Pines, suppresses the now-redundant Tahquamenon broad backcountry outline, and upgrades unresolved geometry/component leads without fake points.",
-      "v23.1.115: Statewide Michigan Bulldog integration adds 61 source-backed camping records, removes 24 proven duplicate/proxy/restricted/non-camping rows, applies 59 high-confidence coordinate/layer/name/owner/status corrections, and retains all unresolved worker targets in leads/rejected ledgers.",
-      "v23.1.125: Adds four western U.P. Community Reported boondocking records: Crowned Creek on South Boundary Road, Ontonagon River Dispersed, Lake Perrault Dispersed Camping, and FR 360 Boondocking near Marenisco. The first three use a camping-app listing plus firsthand overnight evidence; FR 360 was explicitly approved by Tod after Google Maps review."
-    ]
-  },
-  "MN": {
-    "code": "MN",
-    "name": "Minnesota",
-    "file": "data/states/MN.js",
-    "count": 415,
-    "files": [
-      "data/states/MN.js",
-      "data/supplements/mn-finish-gap-cleanup-v23.1.57.js",
-      "data/supplements/mn-western-closeout-v23.1.58.js",
-      "data/supplements/mn-bulldog-missed-campgrounds-v23.1.60.js",
-      "data/supplements/mn-worker23-super-audit-v23.1.61.js",
-      "data/supplements/mn-final-closeout-v23.1.122.js"
-    ],
-    "dynamicSources": [
-      "v23.1.45: Minnesota runtime data consolidated into data/states/MN.js. Active Minnesota supplement data from v23.1.15 and v23.1.43, plus the 59 accepted v23.1.44 Minnesota large-add records, are now integrated into the owning state file. No Minnesota supplement files were required for runtime loading after that cleanup. Final Minnesota count was 148.",
-      "v23.1.57: Minnesota geography-finish cleanup applies Workers 1–6 returns. Adds 12 clean official map-derived Metro/Southeast active campground/camping-system records; corrects Blue Mounds main campground, Lake Shetek Prairie Campground, Rice Creek, Riverway, and Jay Cooke legacy layer/QA rows; converts most western/southwest candidates without honest coordinates into durable leads instead of fake active pins.",
-      "v23.1.58: Minnesota western closeout adds 30 supervisor-tightened active records from Worker 3, 5, and 6 returns.",
-      "v23.1.60: Minnesota Bulldog missed-campground rescue adds 116 active records from 8 geography-locked Bulldog worker returns plus supervisor/user coordinate rescue. Uses the Bulldog address/map-coordinate standard and does not add fake centroids. Remaining unresolved rows remain in the worker-return backlog for later lead/rejected ledger integration.",
-      "v23.1.61: Minnesota Worker 2/3 supervisor audit adds 16 additional active records after personal coordinate/source rescue from Bulldog Worker 2 and Worker 3 returns. Promotes source-proven state park, municipal, and private campground rows that were previously over-held as leads.",
-      "v23.1.121: Minnesota social/public-app Supervisor Bulldog reconciliation adds 11 active records across Boondocking / Dispersed and Rustic / Primitive, enriches Rum River, removes two proven duplicate campground rows, retires three resolved leads, adds focused geometry/status leads, and records new rejection guardrails. Runtime count becomes 330.",
-      "v23.1.122: Minnesota final five-worker closeout adds 85 active records: 33 Boondocking / Dispersed, 46 Boat / Backpack, 4 Rustic / Primitive, and 2 Modern Campgrounds. It enriches six existing community/official records, completes the current 22-map Chippewa dispersed/backcountry extraction, adds all ten current Itasca County signed dispersed sites, reconciles correct-layer official systems, repairs and consolidates the Minnesota lead ledger, and enlarges campsite icons by 50% at zoom 6 and closer. Runtime count becomes 415."
-    ]
-  },
-  "MO": {
-    "code": "MO",
-    "name": "Missouri",
-    "file": "data/states/MO.js",
-    "count": 41,
-    "files": [
-      "data/states/MO.js",
-      "data/supplements/sd-nd-mo-weakstate-rescue-v23.1.70.js",
-      "data/supplements/mo-ky-oh-mt-coordinate-component-rescue-v23.1.73.js"
-    ],
-    "dynamicSources": [
-      "v23.1.70: SD/ND/MO weak-state rescue first wave adds accepted source-backed campground and float-camp rows, preserves coordinate-blocked USACE/MDC/state-park/private/component opportunities as leads, and adds reject-memory guardrails for no-camping/day-use/proxy traps.",
-      "v23.1.73: MO/KY/OH/MT coordinate/component rescue promotes safe Recreation.gov/USACE/KDFWR/ODNR/FWP/LBL-backed coordinates and area markers; coordinate-blocked GIS/RIDB/MDC/LBL/CMR/Fort Peck components remain in data/leads.js with no fake pins."
-    ],
-    "notes": [
-      "v23.1.94: Integrated partial lead address/coordinate rescue worker returns (Workers 1,2,3,4,6,7,8,9). Worker 5 and 10 returns are not included yet."
-    ]
-  },
-  "MS": {
-    "code": "MS",
-    "name": "Mississippi",
-    "file": "data/states/MS.js",
-    "count": 4,
-    "files": [
-      "data/states/MS.js",
-      "data/supplements/modern-audit-cleanup-v23.1.21.js"
-    ],
-    "dynamicSources": [
-      "v23.1.21: Modern criteria audit cleanup supplement applied; moves proven non-Modern rows out of Modern and sends unproven rows to Needs Verification."
-    ]
-  },
-  "MT": {
-    "code": "MT",
-    "name": "Montana",
-    "file": "data/states/MT.js",
-    "count": 230,
-    "files": [
-      "data/states/MT.js",
-      "data/supplements/modern-audit-cleanup-v23.1.21.js",
-      "data/supplements/mt-exact-build-batch1-v23.1.28.js",
-      "data/supplements/mt-delta-exact-batch2-v23.1.35.js",
-      "data/supplements/mt-historical-backfill-active-areas-v23.1.54.js",
-      "data/supplements/mt-oh-ky-weakstate-rescue-v23.1.71.js",
-      "data/supplements/mo-ky-oh-mt-coordinate-component-rescue-v23.1.73.js"
-    ],
-    "dynamicSources": [
-      "v23.1.21: Modern criteria audit cleanup supplement applied; moves proven non-Modern rows out of Modern and sends unproven rows to Needs Verification.",
-      "v23.1.28: Montana exact official-source build batch 1 adds 70 high-confidence campground/site records from the six-worker Montana proof pass; broad area/rule candidates and blocked extraction leads held for follow-up extraction passes.",
-      "v23.1.35: Montana delta exact official-source batch 2 adds 95 records from worker proof/QA returns: 41 Rustic / Primitive and 54 Boat / Backpack. Smith River boat camps use official Montana FWP field-GPS coordinates; blocked Fort Peck/USACE, broad area/rule, and coordinate-lacking leads remain held out.",
-      "v23.1.54: Historical leads/rejected backfill active checkpoint adds 9 Montana records via supplement: James Kipp Campground, Downstream Campground, West End Tent and Trailer Campground, and 6 approximate official Area/rule markers for Upper Missouri River Breaks, CMR NWR, UL Bend Wilderness, Chalk Buttes, Long Pines, and Ekalaka Hills. Area/rule markers are not exact campsites or legal boundaries.",
-      "v23.1.71: MT/OH/KY weak-state rescue first wave adds accepted source-backed campground/camping-area rows and preserves coordinate-blocked USACE/ODNR/LBL/KDFWR/DBNF/private/operator/component opportunities as leads, not fake dots.",
-      "v23.1.73: MO/KY/OH/MT coordinate/component rescue promotes safe Recreation.gov/USACE/KDFWR/ODNR/FWP/LBL-backed coordinates and area markers; coordinate-blocked GIS/RIDB/MDC/LBL/CMR/Fort Peck components remain in data/leads.js with no fake pins."
-    ],
-    "notes": [
-      "v23.1.79: Adds Four Corners Dispersed Camping as Community Reported Boondocking from Worker 5 public-facing app/social mining; coordinate remains same-spot/tight-cluster, not exact pad.",
-      "v23.1.82: Adds Worker 5 Round 2 Community Reported Boondocking candidate for Copper City BLM; Four Corners from v23.1.79 remains de-duped.",
-      "v23.1.83: Adds Homestake Pass dispersed camping as Community Reported Boondocking from Worker 5 Round 3; adds Homestake Lake day-use/no-overnight rejected guardrail and preserves remaining public-land sanity checks in data/leads.js.",
-      "v23.1.96: Integrates remaining lead rescue worker returns and correction-risk cleanup for MT; uses worker-return source trails, no fake coordinate upgrade."
-    ]
-  },
-  "ND": {
-    "code": "ND",
-    "name": "North Dakota",
-    "file": "data/states/ND.js",
-    "count": 53,
-    "files": [
-      "data/states/ND.js",
-      "data/supplements/sd-nd-mo-weakstate-rescue-v23.1.70.js"
-    ],
-    "dynamicSources": [
-      "v23.1.53: North Dakota final first-pass cleanup adds 24 records directly into data/states/ND.js: 13 official/operator campground or recreation-area records, 3 community-supported boondocking records, and 8 approximate Area/rule pins for national grasslands, NDGF WMA regions, and the Sheyenne River Water Trail corridor. Adds data/leads.js and data/rejected.js as project-memory files; no ND supplement file is created.",
-      "v23.1.52: North Dakota first expansion cleanup folds 25 accepted supervisor-reconciled official/operator records directly into data/states/ND.js, updates Lindenwood to a source-backed Modern Campgrounds row, moves the broad Theodore Roosevelt NP legacy row to Info / Reference, and moves vague Campsite #2 to Needs Verification. No ND supplement file is created.",
+      "v23.1.180: Pictured Rocks Au Sable East individual cluster moved from offshore to official ca…6049 tokens truncated…cords directly into data/states/ND.js, updates Lindenwood to a source-backed Modern Campgrounds row, moves the broad Theodore Roosevelt NP legacy row to Info / Reference, and moves vague Campsite #2 to Needs Verification. No ND supplement file is created.",
       "v23.1.70: SD/ND/MO weak-state rescue first wave adds accepted official/operator campground and float-camp rows, preserves coordinate-blocked USACE/MDC/state-park/private/component opportunities as leads, and adds reject-memory guardrails for no-camping/day-use/proxy traps."
     ],
     "notes": [
