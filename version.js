@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.870";
-window.CAMPING_APP_BUILD = "new-york-greene-camping";
-window.CAMPING_DATA_VERSION = "v23.1.870";
-window.CAMPING_DATA_BUILD = "new-york-greene-camping";
-window.CAMPING_VERSION = "v23.1.870";
+window.CAMPING_APP_VERSION = "v23.1.871";
+window.CAMPING_APP_BUILD = "new-york-rensselaer-camping";
+window.CAMPING_DATA_VERSION = "v23.1.871";
+window.CAMPING_DATA_BUILD = "new-york-rensselaer-camping";
+window.CAMPING_VERSION = "v23.1.871";
 window.CAMPING_BUILD = {
-  version: "v23.1.870",
-  build: "new-york-greene-camping",
-  dataVersion: "v23.1.870",
-  dataBuild: "new-york-greene-camping",
+  version: "v23.1.871",
+  build: "new-york-rensselaer-camping",
+  dataVersion: "v23.1.871",
+  dataBuild: "new-york-rensselaer-camping",
   released: "2026-12-25",
-  label: "New York Greene County camping"
+  label: "New York Rensselaer County camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
