@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.881";
-window.CAMPING_APP_BUILD = "new-york-rustic-and-yurt-camping";
-window.CAMPING_DATA_VERSION = "v23.1.881";
-window.CAMPING_DATA_BUILD = "new-york-rustic-and-yurt-camping";
-window.CAMPING_VERSION = "v23.1.881";
+window.CAMPING_APP_VERSION = "v23.1.882";
+window.CAMPING_APP_BUILD = "new-york-southern-tier-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.882";
+window.CAMPING_DATA_BUILD = "new-york-southern-tier-rustic";
+window.CAMPING_VERSION = "v23.1.882";
 window.CAMPING_BUILD = {
-  version: "v23.1.881",
-  build: "new-york-rustic-and-yurt-camping",
-  dataVersion: "v23.1.881",
-  dataBuild: "new-york-rustic-and-yurt-camping",
+  version: "v23.1.882",
+  build: "new-york-southern-tier-rustic",
+  dataVersion: "v23.1.882",
+  dataBuild: "new-york-southern-tier-rustic",
   released: "2026-12-25",
-  label: "New York rustic and yurt camping"
+  label: "New York Southern Tier rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
