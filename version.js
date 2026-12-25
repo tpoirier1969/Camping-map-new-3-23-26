@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.868";
-window.CAMPING_APP_BUILD = "new-york-ulster-schoharie-camping";
-window.CAMPING_DATA_VERSION = "v23.1.868";
-window.CAMPING_DATA_BUILD = "new-york-ulster-schoharie-camping";
-window.CAMPING_VERSION = "v23.1.868";
+window.CAMPING_APP_VERSION = "v23.1.869";
+window.CAMPING_APP_BUILD = "new-york-greene-camping";
+window.CAMPING_DATA_VERSION = "v23.1.869";
+window.CAMPING_DATA_BUILD = "new-york-greene-camping";
+window.CAMPING_VERSION = "v23.1.869";
 window.CAMPING_BUILD = {
-  version: "v23.1.868",
-  build: "new-york-ulster-schoharie-camping",
-  dataVersion: "v23.1.868",
-  dataBuild: "new-york-ulster-schoharie-camping",
+  version: "v23.1.869",
+  build: "new-york-greene-camping",
+  dataVersion: "v23.1.869",
+  dataBuild: "new-york-greene-camping",
   released: "2026-12-25",
-  label: "New York Ulster and Schoharie camping"
+  label: "New York Greene County camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
