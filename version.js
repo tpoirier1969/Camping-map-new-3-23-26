@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.872";
-window.CAMPING_APP_BUILD = "new-york-columbia-ulster-camping";
-window.CAMPING_DATA_VERSION = "v23.1.872";
-window.CAMPING_DATA_BUILD = "new-york-columbia-ulster-camping";
-window.CAMPING_VERSION = "v23.1.872";
+window.CAMPING_APP_VERSION = "v23.1.873";
+window.CAMPING_APP_BUILD = "new-york-dutchess-camping";
+window.CAMPING_DATA_VERSION = "v23.1.873";
+window.CAMPING_DATA_BUILD = "new-york-dutchess-camping";
+window.CAMPING_VERSION = "v23.1.873";
 window.CAMPING_BUILD = {
-  version: "v23.1.872",
-  build: "new-york-columbia-ulster-camping",
-  dataVersion: "v23.1.872",
-  dataBuild: "new-york-columbia-ulster-camping",
+  version: "v23.1.873",
+  build: "new-york-dutchess-camping",
+  dataVersion: "v23.1.873",
+  dataBuild: "new-york-dutchess-camping",
   released: "2026-12-25",
-  label: "New York Columbia and Ulster camping"
+  label: "New York Dutchess County camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
