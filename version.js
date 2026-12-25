@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.886";
-window.CAMPING_APP_BUILD = "new-york-central-catskills-camping";
-window.CAMPING_DATA_VERSION = "v23.1.886";
-window.CAMPING_DATA_BUILD = "new-york-central-catskills-camping";
-window.CAMPING_VERSION = "v23.1.886";
+window.CAMPING_APP_VERSION = "v23.1.887";
+window.CAMPING_APP_BUILD = "new-york-finger-lakes-chautauqua-camping";
+window.CAMPING_DATA_VERSION = "v23.1.887";
+window.CAMPING_DATA_BUILD = "new-york-finger-lakes-chautauqua-camping";
+window.CAMPING_VERSION = "v23.1.887";
 window.CAMPING_BUILD = {
-  version: "v23.1.886",
-  build: "new-york-central-catskills-camping",
-  dataVersion: "v23.1.886",
-  dataBuild: "new-york-central-catskills-camping",
+  version: "v23.1.887",
+  build: "new-york-finger-lakes-chautauqua-camping",
+  dataVersion: "v23.1.887",
+  dataBuild: "new-york-finger-lakes-chautauqua-camping",
   released: "2026-12-25",
-  label: "New York Central and Catskills camping"
+  label: "New York Finger Lakes and Chautauqua camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
