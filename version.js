@@ -1,12 +1,12 @@
-window.CAMPING_APP_VERSION = "v23.1.869";
+window.CAMPING_APP_VERSION = "v23.1.870";
 window.CAMPING_APP_BUILD = "new-york-greene-camping";
-window.CAMPING_DATA_VERSION = "v23.1.869";
+window.CAMPING_DATA_VERSION = "v23.1.870";
 window.CAMPING_DATA_BUILD = "new-york-greene-camping";
-window.CAMPING_VERSION = "v23.1.869";
+window.CAMPING_VERSION = "v23.1.870";
 window.CAMPING_BUILD = {
-  version: "v23.1.869",
+  version: "v23.1.870",
   build: "new-york-greene-camping",
-  dataVersion: "v23.1.869",
+  dataVersion: "v23.1.870",
   dataBuild: "new-york-greene-camping",
   released: "2026-12-25",
   label: "New York Greene County camping"
