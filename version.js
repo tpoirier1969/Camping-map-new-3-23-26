@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.873";
-window.CAMPING_APP_BUILD = "new-york-dutchess-camping";
-window.CAMPING_DATA_VERSION = "v23.1.873";
-window.CAMPING_DATA_BUILD = "new-york-dutchess-camping";
-window.CAMPING_VERSION = "v23.1.873";
+window.CAMPING_APP_VERSION = "v23.1.874";
+window.CAMPING_APP_BUILD = "new-york-lower-hudson-camping";
+window.CAMPING_DATA_VERSION = "v23.1.874";
+window.CAMPING_DATA_BUILD = "new-york-lower-hudson-camping";
+window.CAMPING_VERSION = "v23.1.874";
 window.CAMPING_BUILD = {
-  version: "v23.1.873",
-  build: "new-york-dutchess-camping",
-  dataVersion: "v23.1.873",
-  dataBuild: "new-york-dutchess-camping",
+  version: "v23.1.874",
+  build: "new-york-lower-hudson-camping",
+  dataVersion: "v23.1.874",
+  dataBuild: "new-york-lower-hudson-camping",
   released: "2026-12-25",
-  label: "New York Dutchess County camping"
+  label: "New York Lower Hudson camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
