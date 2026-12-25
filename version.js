@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.883";
-window.CAMPING_APP_BUILD = "new-york-farm-and-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.883";
-window.CAMPING_DATA_BUILD = "new-york-farm-and-rustic";
-window.CAMPING_VERSION = "v23.1.883";
+window.CAMPING_APP_VERSION = "v23.1.884";
+window.CAMPING_APP_BUILD = "new-york-finger-lakes-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.884";
+window.CAMPING_DATA_BUILD = "new-york-finger-lakes-rustic";
+window.CAMPING_VERSION = "v23.1.884";
 window.CAMPING_BUILD = {
-  version: "v23.1.883",
-  build: "new-york-farm-and-rustic",
-  dataVersion: "v23.1.883",
-  dataBuild: "new-york-farm-and-rustic",
+  version: "v23.1.884",
+  build: "new-york-finger-lakes-rustic",
+  dataVersion: "v23.1.884",
+  dataBuild: "new-york-finger-lakes-rustic",
   released: "2026-12-25",
-  label: "New York farm and rustic camping"
+  label: "New York Finger Lakes rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
