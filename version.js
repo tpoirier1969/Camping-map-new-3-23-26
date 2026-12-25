@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.875";
-window.CAMPING_APP_BUILD = "new-york-long-island-hudson-areas";
-window.CAMPING_DATA_VERSION = "v23.1.875";
-window.CAMPING_DATA_BUILD = "new-york-long-island-hudson-areas";
-window.CAMPING_VERSION = "v23.1.875";
+window.CAMPING_APP_VERSION = "v23.1.876";
+window.CAMPING_APP_BUILD = "new-york-hudson-tughill-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.876";
+window.CAMPING_DATA_BUILD = "new-york-hudson-tughill-rustic";
+window.CAMPING_VERSION = "v23.1.876";
 window.CAMPING_BUILD = {
-  version: "v23.1.875",
-  build: "new-york-long-island-hudson-areas",
-  dataVersion: "v23.1.875",
-  dataBuild: "new-york-long-island-hudson-areas",
+  version: "v23.1.876",
+  build: "new-york-hudson-tughill-rustic",
+  dataVersion: "v23.1.876",
+  dataBuild: "new-york-hudson-tughill-rustic",
   released: "2026-12-25",
-  label: "New York Long Island and Hudson camping areas"
+  label: "New York Hudson and Tug Hill rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
