@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.888";
-window.CAMPING_APP_BUILD = "new-york-finger-lakes-camping";
-window.CAMPING_DATA_VERSION = "v23.1.888";
-window.CAMPING_DATA_BUILD = "new-york-finger-lakes-camping";
-window.CAMPING_VERSION = "v23.1.888";
+window.CAMPING_APP_VERSION = "v23.1.889";
+window.CAMPING_APP_BUILD = "new-york-finger-lakes-farm-camping";
+window.CAMPING_DATA_VERSION = "v23.1.889";
+window.CAMPING_DATA_BUILD = "new-york-finger-lakes-farm-camping";
+window.CAMPING_VERSION = "v23.1.889";
 window.CAMPING_BUILD = {
-  version: "v23.1.888",
-  build: "new-york-finger-lakes-camping",
-  dataVersion: "v23.1.888",
-  dataBuild: "new-york-finger-lakes-camping",
+  version: "v23.1.889",
+  build: "new-york-finger-lakes-farm-camping",
+  dataVersion: "v23.1.889",
+  dataBuild: "new-york-finger-lakes-farm-camping",
   released: "2026-12-25",
   label: "New York Finger Lakes camping"
 };
