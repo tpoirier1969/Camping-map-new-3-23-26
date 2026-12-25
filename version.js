@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.877";
-window.CAMPING_APP_BUILD = "new-york-floodwood-pond-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.877";
-window.CAMPING_DATA_BUILD = "new-york-floodwood-pond-primitive";
-window.CAMPING_VERSION = "v23.1.877";
+window.CAMPING_APP_VERSION = "v23.1.878";
+window.CAMPING_APP_BUILD = "new-york-dec-residual-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.878";
+window.CAMPING_DATA_BUILD = "new-york-dec-residual-primitive";
+window.CAMPING_VERSION = "v23.1.878";
 window.CAMPING_BUILD = {
-  version: "v23.1.877",
-  build: "new-york-floodwood-pond-primitive",
-  dataVersion: "v23.1.877",
-  dataBuild: "new-york-floodwood-pond-primitive",
+  version: "v23.1.878",
+  build: "new-york-dec-residual-primitive",
+  dataVersion: "v23.1.878",
+  dataBuild: "new-york-dec-residual-primitive",
   released: "2026-12-25",
-  label: "New York Floodwood Pond primitive camping"
+  label: "New York residual DEC primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
