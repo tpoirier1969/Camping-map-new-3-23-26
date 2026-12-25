@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.885";
-window.CAMPING_APP_BUILD = "new-york-catskills-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.885";
-window.CAMPING_DATA_BUILD = "new-york-catskills-rustic";
-window.CAMPING_VERSION = "v23.1.885";
+window.CAMPING_APP_VERSION = "v23.1.886";
+window.CAMPING_APP_BUILD = "new-york-central-catskills-camping";
+window.CAMPING_DATA_VERSION = "v23.1.886";
+window.CAMPING_DATA_BUILD = "new-york-central-catskills-camping";
+window.CAMPING_VERSION = "v23.1.886";
 window.CAMPING_BUILD = {
-  version: "v23.1.885",
-  build: "new-york-catskills-rustic",
-  dataVersion: "v23.1.885",
-  dataBuild: "new-york-catskills-rustic",
+  version: "v23.1.886",
+  build: "new-york-central-catskills-camping",
+  dataVersion: "v23.1.886",
+  dataBuild: "new-york-central-catskills-camping",
   released: "2026-12-25",
-  label: "New York Catskills rustic camping"
+  label: "New York Central and Catskills camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
