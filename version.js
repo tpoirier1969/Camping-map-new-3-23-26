@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.866";
-window.CAMPING_APP_BUILD = "new-york-catskill-river-camping";
-window.CAMPING_DATA_VERSION = "v23.1.866";
-window.CAMPING_DATA_BUILD = "new-york-catskill-river-camping";
-window.CAMPING_VERSION = "v23.1.866";
+window.CAMPING_APP_VERSION = "v23.1.867";
+window.CAMPING_APP_BUILD = "new-york-delaware-county-camping";
+window.CAMPING_DATA_VERSION = "v23.1.867";
+window.CAMPING_DATA_BUILD = "new-york-delaware-county-camping";
+window.CAMPING_VERSION = "v23.1.867";
 window.CAMPING_BUILD = {
-  version: "v23.1.866",
-  build: "new-york-catskill-river-camping",
-  dataVersion: "v23.1.866",
-  dataBuild: "new-york-catskill-river-camping",
-  released: "2026-12-24",
-  label: "New York Catskill river camping"
+  version: "v23.1.867",
+  build: "new-york-delaware-county-camping",
+  dataVersion: "v23.1.867",
+  dataBuild: "new-york-delaware-county-camping",
+  released: "2026-12-25",
+  label: "New York Delaware County camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
