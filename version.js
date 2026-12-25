@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.891";
-window.CAMPING_APP_BUILD = "new-york-central-rustic-and-farm-camping";
-window.CAMPING_DATA_VERSION = "v23.1.891";
-window.CAMPING_DATA_BUILD = "new-york-central-rustic-and-farm-camping";
-window.CAMPING_VERSION = "v23.1.891";
+window.CAMPING_APP_VERSION = "v23.1.892";
+window.CAMPING_APP_BUILD = "new-york-finger-lakes-private-camping";
+window.CAMPING_DATA_VERSION = "v23.1.892";
+window.CAMPING_DATA_BUILD = "new-york-finger-lakes-private-camping";
+window.CAMPING_VERSION = "v23.1.892";
 window.CAMPING_BUILD = {
-  version: "v23.1.891",
-  build: "new-york-central-rustic-and-farm-camping",
-  dataVersion: "v23.1.891",
-  dataBuild: "new-york-central-rustic-and-farm-camping",
+  version: "v23.1.892",
+  build: "new-york-finger-lakes-private-camping",
+  dataVersion: "v23.1.892",
+  dataBuild: "new-york-finger-lakes-private-camping",
   released: "2026-12-25",
-  label: "New York central rustic and farm camping"
+  label: "New York Finger Lakes private camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
