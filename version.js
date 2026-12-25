@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.882";
-window.CAMPING_APP_BUILD = "new-york-southern-tier-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.882";
-window.CAMPING_DATA_BUILD = "new-york-southern-tier-rustic";
-window.CAMPING_VERSION = "v23.1.882";
+window.CAMPING_APP_VERSION = "v23.1.883";
+window.CAMPING_APP_BUILD = "new-york-farm-and-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.883";
+window.CAMPING_DATA_BUILD = "new-york-farm-and-rustic";
+window.CAMPING_VERSION = "v23.1.883";
 window.CAMPING_BUILD = {
-  version: "v23.1.882",
-  build: "new-york-southern-tier-rustic",
-  dataVersion: "v23.1.882",
-  dataBuild: "new-york-southern-tier-rustic",
+  version: "v23.1.883",
+  build: "new-york-farm-and-rustic",
+  dataVersion: "v23.1.883",
+  dataBuild: "new-york-farm-and-rustic",
   released: "2026-12-25",
-  label: "New York Southern Tier rustic camping"
+  label: "New York farm and rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
