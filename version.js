@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.876";
-window.CAMPING_APP_BUILD = "new-york-hudson-tughill-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.876";
-window.CAMPING_DATA_BUILD = "new-york-hudson-tughill-rustic";
-window.CAMPING_VERSION = "v23.1.876";
+window.CAMPING_APP_VERSION = "v23.1.877";
+window.CAMPING_APP_BUILD = "new-york-floodwood-pond-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.877";
+window.CAMPING_DATA_BUILD = "new-york-floodwood-pond-primitive";
+window.CAMPING_VERSION = "v23.1.877";
 window.CAMPING_BUILD = {
-  version: "v23.1.876",
-  build: "new-york-hudson-tughill-rustic",
-  dataVersion: "v23.1.876",
-  dataBuild: "new-york-hudson-tughill-rustic",
+  version: "v23.1.877",
+  build: "new-york-floodwood-pond-primitive",
+  dataVersion: "v23.1.877",
+  dataBuild: "new-york-floodwood-pond-primitive",
   released: "2026-12-25",
-  label: "New York Hudson and Tug Hill rustic camping"
+  label: "New York Floodwood Pond primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
