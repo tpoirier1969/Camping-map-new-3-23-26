@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.900";
-window.CAMPING_APP_BUILD = "new-york-orange-washington-wyoming-reserved-camping";
-window.CAMPING_DATA_VERSION = "v23.1.900";
-window.CAMPING_DATA_BUILD = "new-york-orange-washington-wyoming-reserved-camping";
-window.CAMPING_VERSION = "v23.1.900";
+window.CAMPING_APP_VERSION = "v23.1.901";
+window.CAMPING_APP_BUILD = "new-york-western-schoharie-reserved-camping";
+window.CAMPING_DATA_VERSION = "v23.1.901";
+window.CAMPING_DATA_BUILD = "new-york-western-schoharie-reserved-camping";
+window.CAMPING_VERSION = "v23.1.901";
 window.CAMPING_BUILD = {
-  version: "v23.1.900",
-  build: "new-york-orange-washington-wyoming-reserved-camping",
-  dataVersion: "v23.1.900",
-  dataBuild: "new-york-orange-washington-wyoming-reserved-camping",
+  version: "v23.1.901",
+  build: "new-york-western-schoharie-reserved-camping",
+  dataVersion: "v23.1.901",
+  dataBuild: "new-york-western-schoharie-reserved-camping",
   released: "2026-12-26",
-  label: "New York Orange, Washington and Wyoming reserved camping"
+  label: "New York western and Schoharie reserved camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
