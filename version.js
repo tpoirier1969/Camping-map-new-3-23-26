@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.902";
-window.CAMPING_APP_BUILD = "new-york-erie-county-reserved-camping";
-window.CAMPING_DATA_VERSION = "v23.1.902";
-window.CAMPING_DATA_BUILD = "new-york-erie-county-reserved-camping";
-window.CAMPING_VERSION = "v23.1.902";
+window.CAMPING_APP_VERSION = "v23.1.903";
+window.CAMPING_APP_BUILD = "new-york-essex-steuben-genesee-erie-reserved-camping";
+window.CAMPING_DATA_VERSION = "v23.1.903";
+window.CAMPING_DATA_BUILD = "new-york-essex-steuben-genesee-erie-reserved-camping";
+window.CAMPING_VERSION = "v23.1.903";
 window.CAMPING_BUILD = {
-  version: "v23.1.902",
-  build: "new-york-erie-county-reserved-camping",
-  dataVersion: "v23.1.902",
-  dataBuild: "new-york-erie-county-reserved-camping",
+  version: "v23.1.903",
+  build: "new-york-essex-steuben-genesee-erie-reserved-camping",
+  dataVersion: "v23.1.903",
+  dataBuild: "new-york-essex-steuben-genesee-erie-reserved-camping",
   released: "2026-12-26",
-  label: "New York Erie County reserved camping"
+  label: "New York Essex, Steuben, Genesee and Erie reserved camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
