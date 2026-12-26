@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.904";
-window.CAMPING_APP_BUILD = "new-york-erie-saratoga-cayuga-washington-cortland-camping";
-window.CAMPING_DATA_VERSION = "v23.1.904";
-window.CAMPING_DATA_BUILD = "new-york-erie-saratoga-cayuga-washington-cortland-camping";
-window.CAMPING_VERSION = "v23.1.904";
+window.CAMPING_APP_VERSION = "v23.1.905";
+window.CAMPING_APP_BUILD = "new-york-saratoga-schuyler-tioga-camping";
+window.CAMPING_DATA_VERSION = "v23.1.905";
+window.CAMPING_DATA_BUILD = "new-york-saratoga-schuyler-tioga-camping";
+window.CAMPING_VERSION = "v23.1.905";
 window.CAMPING_BUILD = {
-  version: "v23.1.904",
-  build: "new-york-erie-saratoga-cayuga-washington-cortland-camping",
-  dataVersion: "v23.1.904",
-  dataBuild: "new-york-erie-saratoga-cayuga-washington-cortland-camping",
+  version: "v23.1.905",
+  build: "new-york-saratoga-schuyler-tioga-camping",
+  dataVersion: "v23.1.905",
+  dataBuild: "new-york-saratoga-schuyler-tioga-camping",
   released: "2026-12-26",
-  label: "New York Erie, Saratoga, Cayuga, Washington and Cortland camping"
+  label: "New York Saratoga, Schuyler and Tioga camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
