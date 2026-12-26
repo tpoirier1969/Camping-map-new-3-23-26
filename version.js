@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.914";
-window.CAMPING_APP_BUILD = "new-york-four-finger-lakes-reserved-camps";
-window.CAMPING_DATA_VERSION = "v23.1.914";
-window.CAMPING_DATA_BUILD = "new-york-four-finger-lakes-reserved-camps";
-window.CAMPING_VERSION = "v23.1.914";
+window.CAMPING_APP_VERSION = "v23.1.915";
+window.CAMPING_APP_BUILD = "new-york-three-waterloo-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.915";
+window.CAMPING_DATA_BUILD = "new-york-three-waterloo-campgrounds";
+window.CAMPING_VERSION = "v23.1.915";
 window.CAMPING_BUILD = {
-  version: "v23.1.914",
-  build: "new-york-four-finger-lakes-reserved-camps",
-  dataVersion: "v23.1.914",
-  dataBuild: "new-york-four-finger-lakes-reserved-camps",
+  version: "v23.1.915",
+  build: "new-york-three-waterloo-campgrounds",
+  dataVersion: "v23.1.915",
+  dataBuild: "new-york-three-waterloo-campgrounds",
   released: "2026-12-26",
-  label: "New York four Finger Lakes reserved campgrounds"
+  label: "New York three Waterloo campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
