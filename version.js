@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.895";
-window.CAMPING_APP_BUILD = "new-york-hudson-and-central-camping";
-window.CAMPING_DATA_VERSION = "v23.1.895";
-window.CAMPING_DATA_BUILD = "new-york-hudson-and-central-camping";
-window.CAMPING_VERSION = "v23.1.895";
+window.CAMPING_APP_VERSION = "v23.1.896";
+window.CAMPING_APP_BUILD = "new-york-dutchess-and-otsego-reserved-camping";
+window.CAMPING_DATA_VERSION = "v23.1.896";
+window.CAMPING_DATA_BUILD = "new-york-dutchess-and-otsego-reserved-camping";
+window.CAMPING_VERSION = "v23.1.896";
 window.CAMPING_BUILD = {
-  version: "v23.1.895",
-  build: "new-york-hudson-and-central-camping",
-  dataVersion: "v23.1.895",
-  dataBuild: "new-york-hudson-and-central-camping",
-  released: "2026-12-25",
-  label: "New York Hudson Valley and central camping"
+  version: "v23.1.896",
+  build: "new-york-dutchess-and-otsego-reserved-camping",
+  dataVersion: "v23.1.896",
+  dataBuild: "new-york-dutchess-and-otsego-reserved-camping",
+  released: "2026-12-26",
+  label: "New York Dutchess and Otsego reserved camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
