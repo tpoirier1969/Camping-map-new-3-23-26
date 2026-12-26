@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.909";
-window.CAMPING_APP_BUILD = "new-york-four-verified-reserved-camps";
-window.CAMPING_DATA_VERSION = "v23.1.909";
-window.CAMPING_DATA_BUILD = "new-york-four-verified-reserved-camps";
-window.CAMPING_VERSION = "v23.1.909";
+window.CAMPING_APP_VERSION = "v23.1.910";
+window.CAMPING_APP_BUILD = "new-york-allegany-five-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.910";
+window.CAMPING_DATA_BUILD = "new-york-allegany-five-reserved-camps";
+window.CAMPING_VERSION = "v23.1.910";
 window.CAMPING_BUILD = {
-  version: "v23.1.909",
-  build: "new-york-four-verified-reserved-camps",
-  dataVersion: "v23.1.909",
-  dataBuild: "new-york-four-verified-reserved-camps",
+  version: "v23.1.910",
+  build: "new-york-allegany-five-reserved-camps",
+  dataVersion: "v23.1.910",
+  dataBuild: "new-york-allegany-five-reserved-camps",
   released: "2026-12-26",
-  label: "New York four verified camping destinations"
+  label: "New York five verified Allegany camping destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
