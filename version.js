@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.901";
-window.CAMPING_APP_BUILD = "new-york-western-schoharie-reserved-camping";
-window.CAMPING_DATA_VERSION = "v23.1.901";
-window.CAMPING_DATA_BUILD = "new-york-western-schoharie-reserved-camping";
-window.CAMPING_VERSION = "v23.1.901";
+window.CAMPING_APP_VERSION = "v23.1.902";
+window.CAMPING_APP_BUILD = "new-york-erie-county-reserved-camping";
+window.CAMPING_DATA_VERSION = "v23.1.902";
+window.CAMPING_DATA_BUILD = "new-york-erie-county-reserved-camping";
+window.CAMPING_VERSION = "v23.1.902";
 window.CAMPING_BUILD = {
-  version: "v23.1.901",
-  build: "new-york-western-schoharie-reserved-camping",
-  dataVersion: "v23.1.901",
-  dataBuild: "new-york-western-schoharie-reserved-camping",
+  version: "v23.1.902",
+  build: "new-york-erie-county-reserved-camping",
+  dataVersion: "v23.1.902",
+  dataBuild: "new-york-erie-county-reserved-camping",
   released: "2026-12-26",
-  label: "New York western and Schoharie reserved camping"
+  label: "New York Erie County reserved camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
