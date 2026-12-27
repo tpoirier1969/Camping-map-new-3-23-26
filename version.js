@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.939";
-window.CAMPING_APP_BUILD = "new-york-seven-greene-schoharie-ulster-camps";
-window.CAMPING_DATA_VERSION = "v23.1.939";
-window.CAMPING_DATA_BUILD = "new-york-seven-greene-schoharie-ulster-camps";
-window.CAMPING_VERSION = "v23.1.939";
+window.CAMPING_APP_VERSION = "v23.1.940";
+window.CAMPING_APP_BUILD = "new-york-six-ulster-delaware-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.940";
+window.CAMPING_DATA_BUILD = "new-york-six-ulster-delaware-reserved-camps";
+window.CAMPING_VERSION = "v23.1.940";
 window.CAMPING_BUILD = {
-  version: "v23.1.939",
-  build: "new-york-seven-greene-schoharie-ulster-camps",
-  dataVersion: "v23.1.939",
-  dataBuild: "new-york-seven-greene-schoharie-ulster-camps",
+  version: "v23.1.940",
+  build: "new-york-six-ulster-delaware-reserved-camps",
+  dataVersion: "v23.1.940",
+  dataBuild: "new-york-six-ulster-delaware-reserved-camps",
   released: "2026-12-27",
-  label: "New York seven Greene, Schoharie and Ulster reserved camps"
+  label: "New York six Ulster and Delaware reserved camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
