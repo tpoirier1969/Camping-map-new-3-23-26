@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.940";
-window.CAMPING_APP_BUILD = "new-york-six-ulster-delaware-reserved-camps";
-window.CAMPING_DATA_VERSION = "v23.1.940";
-window.CAMPING_DATA_BUILD = "new-york-six-ulster-delaware-reserved-camps";
-window.CAMPING_VERSION = "v23.1.940";
+window.CAMPING_APP_VERSION = "v23.1.941";
+window.CAMPING_APP_BUILD = "new-york-four-ulster-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.941";
+window.CAMPING_DATA_BUILD = "new-york-four-ulster-reserved-camps";
+window.CAMPING_VERSION = "v23.1.941";
 window.CAMPING_BUILD = {
-  version: "v23.1.940",
-  build: "new-york-six-ulster-delaware-reserved-camps",
-  dataVersion: "v23.1.940",
-  dataBuild: "new-york-six-ulster-delaware-reserved-camps",
+  version: "v23.1.941",
+  build: "new-york-four-ulster-reserved-camps",
+  dataVersion: "v23.1.941",
+  dataBuild: "new-york-four-ulster-reserved-camps",
   released: "2026-12-27",
-  label: "New York six Ulster and Delaware reserved camps"
+  label: "New York four Ulster reserved camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
