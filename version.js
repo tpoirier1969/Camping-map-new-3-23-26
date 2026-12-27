@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.936";
-window.CAMPING_APP_BUILD = "new-york-four-orange-sullivan-reserved-camps";
-window.CAMPING_DATA_VERSION = "v23.1.936";
-window.CAMPING_DATA_BUILD = "new-york-four-orange-sullivan-reserved-camps";
-window.CAMPING_VERSION = "v23.1.936";
+window.CAMPING_APP_VERSION = "v23.1.937";
+window.CAMPING_APP_BUILD = "new-york-three-delaware-greene-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.937";
+window.CAMPING_DATA_BUILD = "new-york-three-delaware-greene-reserved-camps";
+window.CAMPING_VERSION = "v23.1.937";
 window.CAMPING_BUILD = {
-  version: "v23.1.936",
-  build: "new-york-four-orange-sullivan-reserved-camps",
-  dataVersion: "v23.1.936",
-  dataBuild: "new-york-four-orange-sullivan-reserved-camps",
+  version: "v23.1.937",
+  build: "new-york-three-delaware-greene-reserved-camps",
+  dataVersion: "v23.1.937",
+  dataBuild: "new-york-three-delaware-greene-reserved-camps",
   released: "2026-12-27",
-  label: "New York four Orange and Sullivan reserved camps"
+  label: "New York three Delaware and Greene reserved camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
