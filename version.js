@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.941";
-window.CAMPING_APP_BUILD = "new-york-four-ulster-reserved-camps";
-window.CAMPING_DATA_VERSION = "v23.1.941";
-window.CAMPING_DATA_BUILD = "new-york-four-ulster-reserved-camps";
-window.CAMPING_VERSION = "v23.1.941";
+window.CAMPING_APP_VERSION = "v23.1.942";
+window.CAMPING_APP_BUILD = "new-york-four-ulster-waterfront-and-lodging";
+window.CAMPING_DATA_VERSION = "v23.1.942";
+window.CAMPING_DATA_BUILD = "new-york-four-ulster-waterfront-and-lodging";
+window.CAMPING_VERSION = "v23.1.942";
 window.CAMPING_BUILD = {
-  version: "v23.1.941",
-  build: "new-york-four-ulster-reserved-camps",
-  dataVersion: "v23.1.941",
-  dataBuild: "new-york-four-ulster-reserved-camps",
+  version: "v23.1.942",
+  build: "new-york-four-ulster-waterfront-and-lodging",
+  dataVersion: "v23.1.942",
+  dataBuild: "new-york-four-ulster-waterfront-and-lodging",
   released: "2026-12-27",
-  label: "New York four Ulster reserved camps"
+  label: "New York four Ulster waterfront and lodging destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
