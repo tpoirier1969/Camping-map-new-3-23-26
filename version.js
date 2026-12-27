@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.925";
-window.CAMPING_APP_BUILD = "new-york-four-warren-washington-ulster-camps";
-window.CAMPING_DATA_VERSION = "v23.1.925";
-window.CAMPING_DATA_BUILD = "new-york-four-warren-washington-ulster-camps";
-window.CAMPING_VERSION = "v23.1.925";
+window.CAMPING_APP_VERSION = "v23.1.926";
+window.CAMPING_APP_BUILD = "new-york-five-washington-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.926";
+window.CAMPING_DATA_BUILD = "new-york-five-washington-reserved-camps";
+window.CAMPING_VERSION = "v23.1.926";
 window.CAMPING_BUILD = {
-  version: "v23.1.925",
-  build: "new-york-four-warren-washington-ulster-camps",
-  dataVersion: "v23.1.925",
-  dataBuild: "new-york-four-warren-washington-ulster-camps",
+  version: "v23.1.926",
+  build: "new-york-five-washington-reserved-camps",
+  dataVersion: "v23.1.926",
+  dataBuild: "new-york-five-washington-reserved-camps",
   released: "2026-12-27",
-  label: "New York four Warren, Washington and Ulster camping destinations"
+  label: "New York five Washington County camping destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
