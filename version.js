@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.923";
-window.CAMPING_APP_BUILD = "new-york-four-clinton-essex-reserved-camps";
-window.CAMPING_DATA_VERSION = "v23.1.923";
-window.CAMPING_DATA_BUILD = "new-york-four-clinton-essex-reserved-camps";
-window.CAMPING_VERSION = "v23.1.923";
+window.CAMPING_APP_VERSION = "v23.1.924";
+window.CAMPING_APP_BUILD = "new-york-four-essex-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.924";
+window.CAMPING_DATA_BUILD = "new-york-four-essex-reserved-camps";
+window.CAMPING_VERSION = "v23.1.924";
 window.CAMPING_BUILD = {
-  version: "v23.1.923",
-  build: "new-york-four-clinton-essex-reserved-camps",
-  dataVersion: "v23.1.923",
-  dataBuild: "new-york-four-clinton-essex-reserved-camps",
+  version: "v23.1.924",
+  build: "new-york-four-essex-reserved-camps",
+  dataVersion: "v23.1.924",
+  dataBuild: "new-york-four-essex-reserved-camps",
   released: "2026-12-27",
-  label: "New York four Clinton/Essex reserved camping destinations"
+  label: "New York four Essex reserved camping destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
