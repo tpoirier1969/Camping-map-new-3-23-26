@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.964";
-window.CAMPING_APP_BUILD = "new-york-three-ump-atlarge";
-window.CAMPING_DATA_VERSION = "v23.1.964";
-window.CAMPING_DATA_BUILD = "new-york-three-ump-atlarge";
-window.CAMPING_VERSION = "v23.1.964";
+window.CAMPING_APP_VERSION = "v23.1.965";
+window.CAMPING_APP_BUILD = "new-york-two-northern-atlarge";
+window.CAMPING_DATA_VERSION = "v23.1.965";
+window.CAMPING_DATA_BUILD = "new-york-two-northern-atlarge";
+window.CAMPING_VERSION = "v23.1.965";
 window.CAMPING_BUILD = {
-  version: "v23.1.964",
-  build: "new-york-three-ump-atlarge",
-  dataVersion: "v23.1.964",
-  dataBuild: "new-york-three-ump-atlarge",
+  version: "v23.1.965",
+  build: "new-york-two-northern-atlarge",
+  dataVersion: "v23.1.965",
+  dataBuild: "new-york-two-northern-atlarge",
   released: "2026-12-28",
-  label: "New York three official UMP at-large camping areas"
+  label: "New York two northern official at-large camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
