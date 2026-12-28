@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.954";
+window.CAMPING_APP_VERSION = "v23.1.955";
 window.CAMPING_APP_BUILD = "new-york-dec-state-forest-walkin-areas";
-window.CAMPING_DATA_VERSION = "v23.1.954";
+window.CAMPING_DATA_VERSION = "v23.1.955";
 window.CAMPING_DATA_BUILD = "new-york-dec-state-forest-walkin-areas";
-window.CAMPING_VERSION = "v23.1.954";
+window.CAMPING_VERSION = "v23.1.955";
 window.CAMPING_BUILD = {
-  version: "v23.1.954",
+  version: "v23.1.955",
   build: "new-york-dec-state-forest-walkin-areas",
-  dataVersion: "v23.1.954",
+  dataVersion: "v23.1.955",
   dataBuild: "new-york-dec-state-forest-walkin-areas",
   released: "2026-12-28",
-  label: "New York twelve additional free walk-in areas"
+  label: "New York eight additional free walk-in areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
