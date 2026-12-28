@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.943";
-window.CAMPING_APP_BUILD = "new-york-madison-delaware-otsego-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.943";
-window.CAMPING_DATA_BUILD = "new-york-madison-delaware-otsego-rustic";
-window.CAMPING_VERSION = "v23.1.943";
+window.CAMPING_APP_VERSION = "v23.1.944";
+window.CAMPING_APP_BUILD = "new-york-nine-dec-walkin-areas";
+window.CAMPING_DATA_VERSION = "v23.1.944";
+window.CAMPING_DATA_BUILD = "new-york-nine-dec-walkin-areas";
+window.CAMPING_VERSION = "v23.1.944";
 window.CAMPING_BUILD = {
-  version: "v23.1.943",
-  build: "new-york-madison-delaware-otsego-rustic",
-  dataVersion: "v23.1.943",
-  dataBuild: "new-york-madison-delaware-otsego-rustic",
+  version: "v23.1.944",
+  build: "new-york-nine-dec-walkin-areas",
+  dataVersion: "v23.1.944",
+  dataBuild: "new-york-nine-dec-walkin-areas",
   released: "2026-12-27",
-  label: "New York four Madison, Delaware and Otsego camping destinations"
+  label: "New York nine official free walk-in camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
