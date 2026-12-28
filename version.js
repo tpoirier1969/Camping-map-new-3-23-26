@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.945";
-window.CAMPING_APP_BUILD = "new-york-eleven-dec-walkin-and-assembly";
-window.CAMPING_DATA_VERSION = "v23.1.945";
-window.CAMPING_DATA_BUILD = "new-york-eleven-dec-walkin-and-assembly";
-window.CAMPING_VERSION = "v23.1.945";
+window.CAMPING_APP_VERSION = "v23.1.946";
+window.CAMPING_APP_BUILD = "new-york-five-dec-walkin-areas";
+window.CAMPING_DATA_VERSION = "v23.1.946";
+window.CAMPING_DATA_BUILD = "new-york-five-dec-walkin-areas";
+window.CAMPING_VERSION = "v23.1.946";
 window.CAMPING_BUILD = {
-  version: "v23.1.945",
-  build: "new-york-eleven-dec-walkin-and-assembly",
-  dataVersion: "v23.1.945",
-  dataBuild: "new-york-eleven-dec-walkin-and-assembly",
+  version: "v23.1.946",
+  build: "new-york-five-dec-walkin-areas",
+  dataVersion: "v23.1.946",
+  dataBuild: "new-york-five-dec-walkin-areas",
   released: "2026-12-27",
-  label: "New York eleven free walk-in areas and one rustic campground"
+  label: "New York five free walk-in areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
