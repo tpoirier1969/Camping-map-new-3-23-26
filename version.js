@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.960";
-window.CAMPING_APP_BUILD = "new-york-dec-state-forest-walkin-areas";
-window.CAMPING_DATA_VERSION = "v23.1.960";
-window.CAMPING_DATA_BUILD = "new-york-dec-state-forest-walkin-areas";
-window.CAMPING_VERSION = "v23.1.960";
+window.CAMPING_APP_VERSION = "v23.1.961";
+window.CAMPING_APP_BUILD = "new-york-five-area-and-dedup";
+window.CAMPING_DATA_VERSION = "v23.1.961";
+window.CAMPING_DATA_BUILD = "new-york-five-area-and-dedup";
+window.CAMPING_VERSION = "v23.1.961";
 window.CAMPING_BUILD = {
-  version: "v23.1.960",
-  build: "new-york-dec-state-forest-walkin-areas",
-  dataVersion: "v23.1.960",
-  dataBuild: "new-york-dec-state-forest-walkin-areas",
+  version: "v23.1.961",
+  build: "new-york-five-area-and-dedup",
+  dataVersion: "v23.1.961",
+  dataBuild: "new-york-five-area-and-dedup",
   released: "2026-12-28",
-  label: "New York nine additional free walk-in areas"
+  label: "New York five additional areas and four duplicate resolutions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
