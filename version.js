@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.946";
-window.CAMPING_APP_BUILD = "new-york-five-dec-walkin-areas";
-window.CAMPING_DATA_VERSION = "v23.1.946";
-window.CAMPING_DATA_BUILD = "new-york-five-dec-walkin-areas";
-window.CAMPING_VERSION = "v23.1.946";
+window.CAMPING_APP_VERSION = "v23.1.947";
+window.CAMPING_APP_BUILD = "new-york-thirteen-dec-walkin-areas";
+window.CAMPING_DATA_VERSION = "v23.1.947";
+window.CAMPING_DATA_BUILD = "new-york-thirteen-dec-walkin-areas";
+window.CAMPING_VERSION = "v23.1.947";
 window.CAMPING_BUILD = {
-  version: "v23.1.946",
-  build: "new-york-five-dec-walkin-areas",
-  dataVersion: "v23.1.946",
-  dataBuild: "new-york-five-dec-walkin-areas",
-  released: "2026-12-27",
-  label: "New York five free walk-in areas"
+  version: "v23.1.947",
+  build: "new-york-thirteen-dec-walkin-areas",
+  dataVersion: "v23.1.947",
+  dataBuild: "new-york-thirteen-dec-walkin-areas",
+  released: "2026-12-28",
+  label: "New York thirteen free walk-in areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
