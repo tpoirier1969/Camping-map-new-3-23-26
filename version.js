@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.997";
-window.CAMPING_APP_BUILD = "ny-three-delaware-camping";
-window.CAMPING_DATA_VERSION = "v23.1.997";
-window.CAMPING_DATA_BUILD = "ny-three-delaware-camping";
-window.CAMPING_VERSION = "v23.1.997";
+window.CAMPING_APP_VERSION = "v23.1.998";
+window.CAMPING_APP_BUILD = "ny-two-outfitter-ranch-camps";
+window.CAMPING_DATA_VERSION = "v23.1.998";
+window.CAMPING_DATA_BUILD = "ny-two-outfitter-ranch-camps";
+window.CAMPING_VERSION = "v23.1.998";
 window.CAMPING_BUILD = {
-  version: "v23.1.997",
-  build: "ny-three-delaware-camping",
-  dataVersion: "v23.1.997",
-  dataBuild: "ny-three-delaware-camping",
+  version: "v23.1.998",
+  build: "ny-two-outfitter-ranch-camps",
+  dataVersion: "v23.1.998",
+  dataBuild: "ny-two-outfitter-ranch-camps",
   released: "2026-12-29",
-  label: "New York three verified Delaware County camping additions"
+  label: "New York two operator-confirmed outfitter and ranch camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
