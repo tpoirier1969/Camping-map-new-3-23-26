@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.972";
-window.CAMPING_APP_BUILD = "ny-vehicle-access-camping";
-window.CAMPING_DATA_VERSION = "v23.1.972";
-window.CAMPING_DATA_BUILD = "ny-vehicle-access-camping";
-window.CAMPING_VERSION = "v23.1.972";
+window.CAMPING_APP_VERSION = "v23.1.973";
+window.CAMPING_APP_BUILD = "ny-local-and-black-river-camping";
+window.CAMPING_DATA_VERSION = "v23.1.973";
+window.CAMPING_DATA_BUILD = "ny-local-and-black-river-camping";
+window.CAMPING_VERSION = "v23.1.973";
 window.CAMPING_BUILD = {
-  version: "v23.1.972",
-  build: "ny-vehicle-access-camping",
-  dataVersion: "v23.1.972",
-  dataBuild: "ny-vehicle-access-camping",
+  version: "v23.1.973",
+  build: "ny-local-and-black-river-camping",
+  dataVersion: "v23.1.973",
+  dataBuild: "ny-local-and-black-river-camping",
   released: "2026-12-29",
-  label: "New York vehicle-access camping verification"
+  label: "New York municipal and Black River camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
