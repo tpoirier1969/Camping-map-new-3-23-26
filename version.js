@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.967";
-window.CAMPING_APP_BUILD = "new-york-hoffman-sentinel-atlarge";
-window.CAMPING_DATA_VERSION = "v23.1.967";
-window.CAMPING_DATA_BUILD = "new-york-hoffman-sentinel-atlarge";
-window.CAMPING_VERSION = "v23.1.967";
+window.CAMPING_APP_VERSION = "v23.1.968";
+window.CAMPING_APP_BUILD = "new-york-jay-mountain-atlarge";
+window.CAMPING_DATA_VERSION = "v23.1.968";
+window.CAMPING_DATA_BUILD = "new-york-jay-mountain-atlarge";
+window.CAMPING_VERSION = "v23.1.968";
 window.CAMPING_BUILD = {
-  version: "v23.1.967",
-  build: "new-york-hoffman-sentinel-atlarge",
-  dataVersion: "v23.1.967",
-  dataBuild: "new-york-hoffman-sentinel-atlarge",
-  released: "2026-12-28",
-  label: "New York Hoffman Notch and Sentinel Range official at-large camping areas"
+  version: "v23.1.968",
+  build: "new-york-jay-mountain-atlarge",
+  dataVersion: "v23.1.968",
+  dataBuild: "new-york-jay-mountain-atlarge",
+  released: "2026-12-29",
+  label: "New York Jay Mountain Wilderness official at-large camping area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
