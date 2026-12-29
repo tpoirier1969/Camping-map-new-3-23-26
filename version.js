@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.994";
-window.CAMPING_APP_BUILD = "ny-member-and-retreat-camping";
-window.CAMPING_DATA_VERSION = "v23.1.994";
-window.CAMPING_DATA_BUILD = "ny-member-and-retreat-camping";
-window.CAMPING_VERSION = "v23.1.994";
+window.CAMPING_APP_VERSION = "v23.1.995";
+window.CAMPING_APP_BUILD = "ny-eight-retreat-camping";
+window.CAMPING_DATA_VERSION = "v23.1.995";
+window.CAMPING_DATA_BUILD = "ny-eight-retreat-camping";
+window.CAMPING_VERSION = "v23.1.995";
 window.CAMPING_BUILD = {
-  version: "v23.1.994",
-  build: "ny-member-and-retreat-camping",
-  dataVersion: "v23.1.994",
-  dataBuild: "ny-member-and-retreat-camping",
+  version: "v23.1.995",
+  build: "ny-eight-retreat-camping",
+  dataVersion: "v23.1.995",
+  dataBuild: "ny-eight-retreat-camping",
   released: "2026-12-29",
-  label: "New York member and retreat camping additions"
+  label: "New York eight reserved retreat camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
