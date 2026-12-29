@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.969";
-window.CAMPING_APP_BUILD = "new-york-namesake-forest-areas";
-window.CAMPING_DATA_VERSION = "v23.1.969";
-window.CAMPING_DATA_BUILD = "new-york-namesake-forest-areas";
-window.CAMPING_VERSION = "v23.1.969";
+window.CAMPING_APP_VERSION = "v23.1.970";
+window.CAMPING_APP_BUILD = "new-york-suffolk-rockland-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.970";
+window.CAMPING_DATA_BUILD = "new-york-suffolk-rockland-reserved-camps";
+window.CAMPING_VERSION = "v23.1.970";
 window.CAMPING_BUILD = {
-  version: "v23.1.969",
-  build: "new-york-namesake-forest-areas",
-  dataVersion: "v23.1.969",
-  dataBuild: "new-york-namesake-forest-areas",
+  version: "v23.1.970",
+  build: "new-york-suffolk-rockland-reserved-camps",
+  dataVersion: "v23.1.970",
+  dataBuild: "new-york-suffolk-rockland-reserved-camps",
   released: "2026-12-29",
-  label: "New York separate namesake forest primitive camping areas"
+  label: "New York Suffolk and Rockland reserved camping destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
