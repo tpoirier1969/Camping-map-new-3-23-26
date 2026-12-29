@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.986";
-window.CAMPING_APP_BUILD = "ny-five-north-country-reserved-camps";
-window.CAMPING_DATA_VERSION = "v23.1.986";
-window.CAMPING_DATA_BUILD = "ny-five-north-country-reserved-camps";
-window.CAMPING_VERSION = "v23.1.986";
+window.CAMPING_APP_VERSION = "v23.1.987";
+window.CAMPING_APP_BUILD = "ny-four-verified-private-camps";
+window.CAMPING_DATA_VERSION = "v23.1.987";
+window.CAMPING_DATA_BUILD = "ny-four-verified-private-camps";
+window.CAMPING_VERSION = "v23.1.987";
 window.CAMPING_BUILD = {
-  version: "v23.1.986",
-  build: "ny-five-north-country-reserved-camps",
-  dataVersion: "v23.1.986",
-  dataBuild: "ny-five-north-country-reserved-camps",
+  version: "v23.1.987",
+  build: "ny-four-verified-private-camps",
+  dataVersion: "v23.1.987",
+  dataBuild: "ny-four-verified-private-camps",
   released: "2026-12-29",
-  label: "New York North Country reserved rustic camping additions"
+  label: "New York four verified private camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
