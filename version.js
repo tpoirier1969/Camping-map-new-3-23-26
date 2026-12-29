@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.993";
-window.CAMPING_APP_BUILD = "ny-municipal-and-member-camping";
-window.CAMPING_DATA_VERSION = "v23.1.993";
-window.CAMPING_DATA_BUILD = "ny-municipal-and-member-camping";
-window.CAMPING_VERSION = "v23.1.993";
+window.CAMPING_APP_VERSION = "v23.1.994";
+window.CAMPING_APP_BUILD = "ny-member-and-retreat-camping";
+window.CAMPING_DATA_VERSION = "v23.1.994";
+window.CAMPING_DATA_BUILD = "ny-member-and-retreat-camping";
+window.CAMPING_VERSION = "v23.1.994";
 window.CAMPING_BUILD = {
-  version: "v23.1.993",
-  build: "ny-municipal-and-member-camping",
-  dataVersion: "v23.1.993",
-  dataBuild: "ny-municipal-and-member-camping",
+  version: "v23.1.994",
+  build: "ny-member-and-retreat-camping",
+  dataVersion: "v23.1.994",
+  dataBuild: "ny-member-and-retreat-camping",
   released: "2026-12-29",
-  label: "New York municipal and member camping additions"
+  label: "New York member and retreat camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
