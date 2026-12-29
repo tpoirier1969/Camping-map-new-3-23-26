@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.974";
-window.CAMPING_APP_BUILD = "ny-black-river-designated-groups";
-window.CAMPING_DATA_VERSION = "v23.1.974";
-window.CAMPING_DATA_BUILD = "ny-black-river-designated-groups";
-window.CAMPING_VERSION = "v23.1.974";
+window.CAMPING_APP_VERSION = "v23.1.975";
+window.CAMPING_APP_BUILD = "ny-hudson-watertrail-camping";
+window.CAMPING_DATA_VERSION = "v23.1.975";
+window.CAMPING_DATA_BUILD = "ny-hudson-watertrail-camping";
+window.CAMPING_VERSION = "v23.1.975";
 window.CAMPING_BUILD = {
-  version: "v23.1.974",
-  build: "ny-black-river-designated-groups",
-  dataVersion: "v23.1.974",
-  dataBuild: "ny-black-river-designated-groups",
+  version: "v23.1.975",
+  build: "ny-hudson-watertrail-camping",
+  dataVersion: "v23.1.975",
+  dataBuild: "ny-hudson-watertrail-camping",
   released: "2026-12-29",
-  label: "New York Black River designated camping groups"
+  label: "New York Hudson water-trail camping and rustic corrections"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
