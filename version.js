@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.981";
-window.CAMPING_APP_BUILD = "ny-hamilton-stream-npt";
-window.CAMPING_DATA_VERSION = "v23.1.981";
-window.CAMPING_DATA_BUILD = "ny-hamilton-stream-npt";
-window.CAMPING_VERSION = "v23.1.981";
+window.CAMPING_APP_VERSION = "v23.1.982";
+window.CAMPING_APP_BUILD = "ny-western-commercial-camps";
+window.CAMPING_DATA_VERSION = "v23.1.982";
+window.CAMPING_DATA_BUILD = "ny-western-commercial-camps";
+window.CAMPING_VERSION = "v23.1.982";
 window.CAMPING_BUILD = {
-  version: "v23.1.981",
-  build: "ny-hamilton-stream-npt",
-  dataVersion: "v23.1.981",
-  dataBuild: "ny-hamilton-stream-npt",
+  version: "v23.1.982",
+  build: "ny-western-commercial-camps",
+  dataVersion: "v23.1.982",
+  dataBuild: "ny-western-commercial-camps",
   released: "2026-12-29",
-  label: "New York Hamilton Stream and Allegany reserved camping"
+  label: "New York Western commercial campground additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
