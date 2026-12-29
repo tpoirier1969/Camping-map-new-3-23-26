@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.984";
-window.CAMPING_APP_BUILD = "ny-seaway-four-reserved-camps";
-window.CAMPING_DATA_VERSION = "v23.1.984";
-window.CAMPING_DATA_BUILD = "ny-seaway-four-reserved-camps";
-window.CAMPING_VERSION = "v23.1.984";
+window.CAMPING_APP_VERSION = "v23.1.985";
+window.CAMPING_APP_BUILD = "ny-st-lawrence-six-camping-areas";
+window.CAMPING_DATA_VERSION = "v23.1.985";
+window.CAMPING_DATA_BUILD = "ny-st-lawrence-six-camping-areas";
+window.CAMPING_VERSION = "v23.1.985";
 window.CAMPING_BUILD = {
-  version: "v23.1.984",
-  build: "ny-seaway-four-reserved-camps",
-  dataVersion: "v23.1.984",
-  dataBuild: "ny-seaway-four-reserved-camps",
+  version: "v23.1.985",
+  build: "ny-st-lawrence-six-camping-areas",
+  dataVersion: "v23.1.985",
+  dataBuild: "ny-st-lawrence-six-camping-areas",
   released: "2026-12-29",
-  label: "New York Seaway reserved campground and rustic farm additions"
+  label: "New York St. Lawrence County forest and camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
