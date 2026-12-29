@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.977";
-window.CAMPING_APP_BUILD = "ny-paired-state-forest-areas";
-window.CAMPING_DATA_VERSION = "v23.1.977";
-window.CAMPING_DATA_BUILD = "ny-paired-state-forest-areas";
-window.CAMPING_VERSION = "v23.1.977";
+window.CAMPING_APP_VERSION = "v23.1.978";
+window.CAMPING_APP_BUILD = "ny-flt-named-bivouacs";
+window.CAMPING_DATA_VERSION = "v23.1.978";
+window.CAMPING_DATA_BUILD = "ny-flt-named-bivouacs";
+window.CAMPING_VERSION = "v23.1.978";
 window.CAMPING_BUILD = {
-  version: "v23.1.977",
-  build: "ny-paired-state-forest-areas",
-  dataVersion: "v23.1.977",
-  dataBuild: "ny-paired-state-forest-areas",
+  version: "v23.1.978",
+  build: "ny-flt-named-bivouacs",
+  dataVersion: "v23.1.978",
+  dataBuild: "ny-flt-named-bivouacs",
   released: "2026-12-29",
-  label: "New York paired state forest camping areas"
+  label: "New York named Finger Lakes Trail bivouacs"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
