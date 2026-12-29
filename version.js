@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.988";
-window.CAMPING_APP_BUILD = "ny-three-municipal-watertrail-camps";
-window.CAMPING_DATA_VERSION = "v23.1.988";
-window.CAMPING_DATA_BUILD = "ny-three-municipal-watertrail-camps";
-window.CAMPING_VERSION = "v23.1.988";
+window.CAMPING_APP_VERSION = "v23.1.989";
+window.CAMPING_APP_BUILD = "ny-lock-e6-waterford-camping";
+window.CAMPING_DATA_VERSION = "v23.1.989";
+window.CAMPING_DATA_BUILD = "ny-lock-e6-waterford-camping";
+window.CAMPING_VERSION = "v23.1.989";
 window.CAMPING_BUILD = {
-  version: "v23.1.988",
-  build: "ny-three-municipal-watertrail-camps",
-  dataVersion: "v23.1.988",
-  dataBuild: "ny-three-municipal-watertrail-camps",
+  version: "v23.1.989",
+  build: "ny-lock-e6-waterford-camping",
+  dataVersion: "v23.1.989",
+  dataBuild: "ny-lock-e6-waterford-camping",
   released: "2026-12-29",
-  label: "New York three municipal water-trail camping additions"
+  label: "New York Lock E6 Crescent canal trail camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
