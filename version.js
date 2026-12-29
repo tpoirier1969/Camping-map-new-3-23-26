@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.968";
-window.CAMPING_APP_BUILD = "new-york-jay-mountain-atlarge";
-window.CAMPING_DATA_VERSION = "v23.1.968";
-window.CAMPING_DATA_BUILD = "new-york-jay-mountain-atlarge";
-window.CAMPING_VERSION = "v23.1.968";
+window.CAMPING_APP_VERSION = "v23.1.969";
+window.CAMPING_APP_BUILD = "new-york-namesake-forest-areas";
+window.CAMPING_DATA_VERSION = "v23.1.969";
+window.CAMPING_DATA_BUILD = "new-york-namesake-forest-areas";
+window.CAMPING_VERSION = "v23.1.969";
 window.CAMPING_BUILD = {
-  version: "v23.1.968",
-  build: "new-york-jay-mountain-atlarge",
-  dataVersion: "v23.1.968",
-  dataBuild: "new-york-jay-mountain-atlarge",
+  version: "v23.1.969",
+  build: "new-york-namesake-forest-areas",
+  dataVersion: "v23.1.969",
+  dataBuild: "new-york-namesake-forest-areas",
   released: "2026-12-29",
-  label: "New York Jay Mountain Wilderness official at-large camping area"
+  label: "New York separate namesake forest primitive camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
