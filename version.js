@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.985";
-window.CAMPING_APP_BUILD = "ny-st-lawrence-six-camping-areas";
-window.CAMPING_DATA_VERSION = "v23.1.985";
-window.CAMPING_DATA_BUILD = "ny-st-lawrence-six-camping-areas";
-window.CAMPING_VERSION = "v23.1.985";
+window.CAMPING_APP_VERSION = "v23.1.986";
+window.CAMPING_APP_BUILD = "ny-five-north-country-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.986";
+window.CAMPING_DATA_BUILD = "ny-five-north-country-reserved-camps";
+window.CAMPING_VERSION = "v23.1.986";
 window.CAMPING_BUILD = {
-  version: "v23.1.985",
-  build: "ny-st-lawrence-six-camping-areas",
-  dataVersion: "v23.1.985",
-  dataBuild: "ny-st-lawrence-six-camping-areas",
+  version: "v23.1.986",
+  build: "ny-five-north-country-reserved-camps",
+  dataVersion: "v23.1.986",
+  dataBuild: "ny-five-north-country-reserved-camps",
   released: "2026-12-29",
-  label: "New York St. Lawrence County forest and camping additions"
+  label: "New York North Country reserved rustic camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
