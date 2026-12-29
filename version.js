@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.971";
-window.CAMPING_APP_BUILD = "new-york-dec-gap-sweep";
-window.CAMPING_DATA_VERSION = "v23.1.971";
-window.CAMPING_DATA_BUILD = "new-york-dec-gap-sweep";
-window.CAMPING_VERSION = "v23.1.971";
+window.CAMPING_APP_VERSION = "v23.1.972";
+window.CAMPING_APP_BUILD = "ny-vehicle-access-camping";
+window.CAMPING_DATA_VERSION = "v23.1.972";
+window.CAMPING_DATA_BUILD = "ny-vehicle-access-camping";
+window.CAMPING_VERSION = "v23.1.972";
 window.CAMPING_BUILD = {
-  version: "v23.1.971",
-  build: "new-york-dec-gap-sweep",
-  dataVersion: "v23.1.971",
-  dataBuild: "new-york-dec-gap-sweep",
+  version: "v23.1.972",
+  build: "ny-vehicle-access-camping",
+  dataVersion: "v23.1.972",
+  dataBuild: "ny-vehicle-access-camping",
   released: "2026-12-29",
-  label: "New York DEC gap sweep"
+  label: "New York vehicle-access camping verification"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
