@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.973";
-window.CAMPING_APP_BUILD = "ny-local-and-black-river-camping";
-window.CAMPING_DATA_VERSION = "v23.1.973";
-window.CAMPING_DATA_BUILD = "ny-local-and-black-river-camping";
-window.CAMPING_VERSION = "v23.1.973";
+window.CAMPING_APP_VERSION = "v23.1.974";
+window.CAMPING_APP_BUILD = "ny-black-river-designated-groups";
+window.CAMPING_DATA_VERSION = "v23.1.974";
+window.CAMPING_DATA_BUILD = "ny-black-river-designated-groups";
+window.CAMPING_VERSION = "v23.1.974";
 window.CAMPING_BUILD = {
-  version: "v23.1.973",
-  build: "ny-local-and-black-river-camping",
-  dataVersion: "v23.1.973",
-  dataBuild: "ny-local-and-black-river-camping",
+  version: "v23.1.974",
+  build: "ny-black-river-designated-groups",
+  dataVersion: "v23.1.974",
+  dataBuild: "ny-black-river-designated-groups",
   released: "2026-12-29",
-  label: "New York municipal and Black River camping"
+  label: "New York Black River designated camping groups"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

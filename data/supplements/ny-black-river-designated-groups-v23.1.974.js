@@ -1,0 +1,110 @@
+(function(){
+'use strict';
+const state=window.CAMPING_STATE_DATA?.NY;if(!state)return;
+const rows=[
+  {
+    "id": "ny-black-river-ice-cave-valley-campsite",
+    "name": "North Lake Easement — Ice Cave Valley trailhead campsite",
+    "lat": 43.5627,
+    "lng": -74.8978,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "county": "Herkimer / Oneida",
+    "nearestTown": "Forestport / McKeever",
+    "owner": "New York State DEC public lands or public recreation easement",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "Official designated primitive campsite reference",
+    "cost": "Free",
+    "costDisplay": "Free; check permit and seasonal access requirements",
+    "description": "DEC identifies a campsite at the Ice Cave Valley trailhead parking area at the end of North Lake Loop Road. Other Loop Road parking areas prohibit camping. Loop Road currently closed for winter. Site access is seasonal; no assumption of RV fit or sleeping in an unmarked parking space.",
+    "website": "https://dec.ny.gov/places/black-river-wild-forest",
+    "sourceUrl": "https://dec.ny.gov/places/black-river-wild-forest",
+    "coordinateSourceUrl": "https://dec.ny.gov/places/black-river-wild-forest",
+    "officialRulesUrl": "https://dec.ny.gov/things-to-do/camping/primitive",
+    "sources": [
+      "https://dec.ny.gov/places/black-river-wild-forest",
+      "https://dec.ny.gov/things-to-do/camping/primitive"
+    ],
+    "access": "Seasonal public access. Confirm permits, open roads and location of marked camping sites.",
+    "legalityStatus": "DEC expressly identifies designated camping location/group.",
+    "userFacingCaution": "Nonrouting area reference; not individual site or unrestricted vehicle camping authorization.",
+    "lastChecked": "2026-12-29",
+    "dataCorrectionVersion": "v23.1.974",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "DEC Ice Cave Mountain trailhead parking coordinate, not exact individual pad."
+  },
+  {
+    "id": "ny-black-river-mill-creek-road-tent-sites",
+    "name": "Black River Wild Forest — Mill Creek Road designated tent sites",
+    "lat": 43.559648,
+    "lng": -75.073365,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "county": "Herkimer / Oneida",
+    "nearestTown": "Forestport / McKeever",
+    "owner": "New York State DEC public lands or public recreation easement",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "Official seasonal designated primitive camping group",
+    "cost": "Free",
+    "costDisplay": "Free; check permit and seasonal access requirements",
+    "description": "DEC lists three tent sites along Mill Creek Road. Gull Lake Road parking area is official road access reference, not a campsite. Road closed during winter and spring mud season; second half can be impassable to passenger vehicles. Camp only at marked sites.",
+    "website": "https://dec.ny.gov/places/black-river-wild-forest",
+    "sourceUrl": "https://dec.ny.gov/places/black-river-wild-forest",
+    "coordinateSourceUrl": "https://dec.ny.gov/places/black-river-wild-forest",
+    "officialRulesUrl": "https://dec.ny.gov/things-to-do/camping/primitive",
+    "sources": [
+      "https://dec.ny.gov/places/black-river-wild-forest",
+      "https://dec.ny.gov/things-to-do/camping/primitive"
+    ],
+    "access": "Seasonal public access. Confirm permits, open roads and location of marked camping sites.",
+    "legalityStatus": "DEC expressly identifies designated camping location/group.",
+    "userFacingCaution": "Nonrouting area reference; not individual site or unrestricted vehicle camping authorization.",
+    "lastChecked": "2026-12-29",
+    "dataCorrectionVersion": "v23.1.974",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "DEC Gull Lake Road parking access reference, not a tent site."
+  },
+  {
+    "id": "ny-black-river-wolf-landing-tent-sites",
+    "name": "Black River Wild Forest — Wolf Lake Landing Road permit tent sites",
+    "lat": 43.601981,
+    "lng": -75.021386,
+    "stateCode": "NY",
+    "stateName": "New York",
+    "county": "Herkimer / Oneida",
+    "nearestTown": "Forestport / McKeever",
+    "owner": "New York State DEC public lands or public recreation easement",
+    "layer": "boat-backpack",
+    "categoryLabel": "Boat / Backpack",
+    "subtype": "Official permit-only designated primitive camping group",
+    "cost": "Free",
+    "costDisplay": "Free; check permit and seasonal access requirements",
+    "description": "DEC lists nine designated tent sites along Wolf Lake Landing Road, requiring a permit from local Forest Ranger. Road-end parking is closed winter and mud season. Do not camp in that parking space; actual sites must be verified with permit.",
+    "website": "https://dec.ny.gov/places/black-river-wild-forest",
+    "sourceUrl": "https://dec.ny.gov/places/black-river-wild-forest",
+    "coordinateSourceUrl": "https://dec.ny.gov/places/black-river-wild-forest",
+    "officialRulesUrl": "https://dec.ny.gov/things-to-do/camping/primitive",
+    "sources": [
+      "https://dec.ny.gov/places/black-river-wild-forest",
+      "https://dec.ny.gov/things-to-do/camping/primitive"
+    ],
+    "access": "Seasonal public access. Confirm permits, open roads and location of marked camping sites.",
+    "legalityStatus": "DEC expressly identifies designated camping location/group.",
+    "userFacingCaution": "Nonrouting area reference; not individual site or unrestricted vehicle camping authorization.",
+    "lastChecked": "2026-12-29",
+    "dataCorrectionVersion": "v23.1.974",
+    "markerType": "campground_reference",
+    "nonRoutingReference": true,
+    "exactCampsiteLocation": false,
+    "locationPrecision": "DEC published Wolf Lake Landing Road end parking coordinate, not campsite."
+  }
+];
+const ids=new Set(state.map(r=>r.id));for(const row of rows)if(!ids.has(row.id)){state.push(row);ids.add(row.id);}
+const h=state.find(x=>x.id==='ny-black-river-haskell-west-creek-camping');if(h)Object.assign(h,{lat:43.4132,lng:-74.8515,coordinateSourceUrl:'https://dec.ny.gov/places/black-river-wild-forest',locationPrecision:'DEC Mill Creek Lake Haskell Road trailhead reference, not individual site.',dataCorrectionVersion:'v23.1.974'});
+})();
