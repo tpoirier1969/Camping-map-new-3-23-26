@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.990";
-window.CAMPING_APP_BUILD = "ny-independent-family-camps";
-window.CAMPING_DATA_VERSION = "v23.1.990";
-window.CAMPING_DATA_BUILD = "ny-independent-family-camps";
-window.CAMPING_VERSION = "v23.1.990";
+window.CAMPING_APP_VERSION = "v23.1.991";
+window.CAMPING_APP_BUILD = "ny-municipal-and-rustic-camps";
+window.CAMPING_DATA_VERSION = "v23.1.991";
+window.CAMPING_DATA_BUILD = "ny-municipal-and-rustic-camps";
+window.CAMPING_VERSION = "v23.1.991";
 window.CAMPING_BUILD = {
-  version: "v23.1.990",
-  build: "ny-independent-family-camps",
-  dataVersion: "v23.1.990",
-  dataBuild: "ny-independent-family-camps",
+  version: "v23.1.991",
+  build: "ny-municipal-and-rustic-camps",
+  dataVersion: "v23.1.991",
+  dataBuild: "ny-municipal-and-rustic-camps",
   released: "2026-12-29",
-  label: "New York reserved family campground additions"
+  label: "New York municipal and reserved rustic campground additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
