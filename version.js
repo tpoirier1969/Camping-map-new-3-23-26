@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.982";
-window.CAMPING_APP_BUILD = "ny-western-commercial-camps";
-window.CAMPING_DATA_VERSION = "v23.1.982";
-window.CAMPING_DATA_BUILD = "ny-western-commercial-camps";
-window.CAMPING_VERSION = "v23.1.982";
+window.CAMPING_APP_VERSION = "v23.1.983";
+window.CAMPING_APP_BUILD = "ny-genesee-seaway-commercial";
+window.CAMPING_DATA_VERSION = "v23.1.983";
+window.CAMPING_DATA_BUILD = "ny-genesee-seaway-commercial";
+window.CAMPING_VERSION = "v23.1.983";
 window.CAMPING_BUILD = {
-  version: "v23.1.982",
-  build: "ny-western-commercial-camps",
-  dataVersion: "v23.1.982",
-  dataBuild: "ny-western-commercial-camps",
+  version: "v23.1.983",
+  build: "ny-genesee-seaway-commercial",
+  dataVersion: "v23.1.983",
+  dataBuild: "ny-genesee-seaway-commercial",
   released: "2026-12-29",
-  label: "New York Western commercial campground additions"
+  label: "New York Genesee and Seaway commercial campground additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
