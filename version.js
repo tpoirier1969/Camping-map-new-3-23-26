@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1002";
-window.CAMPING_APP_BUILD = "ny-ellenville-dundee-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1002";
-window.CAMPING_DATA_BUILD = "ny-ellenville-dundee-camps";
-window.CAMPING_VERSION = "v23.1.1002";
+window.CAMPING_APP_VERSION = "v23.1.1003";
+window.CAMPING_APP_BUILD = "ny-cardinal-demmon";
+window.CAMPING_DATA_VERSION = "v23.1.1003";
+window.CAMPING_DATA_BUILD = "ny-cardinal-demmon";
+window.CAMPING_VERSION = "v23.1.1003";
 window.CAMPING_BUILD = {
-  version: "v23.1.1002",
-  build: "ny-ellenville-dundee-camps",
-  dataVersion: "v23.1.1002",
-  dataBuild: "ny-ellenville-dundee-camps",
+  version: "v23.1.1003",
+  build: "ny-cardinal-demmon",
+  dataVersion: "v23.1.1003",
+  dataBuild: "ny-cardinal-demmon",
   released: "2026-12-29",
-  label: "New York Ellenville and Dundee campgrounds"
+  label: "New York Cardinal and Lake Demmon campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
