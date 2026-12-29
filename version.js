@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.987";
-window.CAMPING_APP_BUILD = "ny-four-verified-private-camps";
-window.CAMPING_DATA_VERSION = "v23.1.987";
-window.CAMPING_DATA_BUILD = "ny-four-verified-private-camps";
-window.CAMPING_VERSION = "v23.1.987";
+window.CAMPING_APP_VERSION = "v23.1.988";
+window.CAMPING_APP_BUILD = "ny-three-municipal-watertrail-camps";
+window.CAMPING_DATA_VERSION = "v23.1.988";
+window.CAMPING_DATA_BUILD = "ny-three-municipal-watertrail-camps";
+window.CAMPING_VERSION = "v23.1.988";
 window.CAMPING_BUILD = {
-  version: "v23.1.987",
-  build: "ny-four-verified-private-camps",
-  dataVersion: "v23.1.987",
-  dataBuild: "ny-four-verified-private-camps",
+  version: "v23.1.988",
+  build: "ny-three-municipal-watertrail-camps",
+  dataVersion: "v23.1.988",
+  dataBuild: "ny-three-municipal-watertrail-camps",
   released: "2026-12-29",
-  label: "New York four verified private camping additions"
+  label: "New York three municipal water-trail camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
