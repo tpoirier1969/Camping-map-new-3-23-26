@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.999";
-window.CAMPING_APP_BUILD = "ny-three-host-rustic-wagon-camps";
-window.CAMPING_DATA_VERSION = "v23.1.999";
-window.CAMPING_DATA_BUILD = "ny-three-host-rustic-wagon-camps";
-window.CAMPING_VERSION = "v23.1.999";
+window.CAMPING_APP_VERSION = "v23.1.1000";
+window.CAMPING_APP_BUILD = "ny-lighthouse-kazooli";
+window.CAMPING_DATA_VERSION = "v23.1.1000";
+window.CAMPING_DATA_BUILD = "ny-lighthouse-kazooli";
+window.CAMPING_VERSION = "v23.1.1000";
 window.CAMPING_BUILD = {
-  version: "v23.1.999",
-  build: "ny-three-host-rustic-wagon-camps",
-  dataVersion: "v23.1.999",
-  dataBuild: "ny-three-host-rustic-wagon-camps",
+  version: "v23.1.1000",
+  build: "ny-lighthouse-kazooli",
+  dataVersion: "v23.1.1000",
+  dataBuild: "ny-lighthouse-kazooli",
   released: "2026-12-29",
-  label: "New York three reserved rustic and furnished camping additions"
+  label: "New York Lighthouse Landing and Camp Kazooli"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
