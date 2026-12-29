@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.980";
-window.CAMPING_APP_BUILD = "ny-buckhorn-outlet-npt";
-window.CAMPING_DATA_VERSION = "v23.1.980";
-window.CAMPING_DATA_BUILD = "ny-buckhorn-outlet-npt";
-window.CAMPING_VERSION = "v23.1.980";
+window.CAMPING_APP_VERSION = "v23.1.981";
+window.CAMPING_APP_BUILD = "ny-hamilton-stream-npt";
+window.CAMPING_DATA_VERSION = "v23.1.981";
+window.CAMPING_DATA_BUILD = "ny-hamilton-stream-npt";
+window.CAMPING_VERSION = "v23.1.981";
 window.CAMPING_BUILD = {
-  version: "v23.1.980",
-  build: "ny-buckhorn-outlet-npt",
-  dataVersion: "v23.1.980",
-  dataBuild: "ny-buckhorn-outlet-npt",
+  version: "v23.1.981",
+  build: "ny-hamilton-stream-npt",
+  dataVersion: "v23.1.981",
+  dataBuild: "ny-hamilton-stream-npt",
   released: "2026-12-29",
-  label: "New York Buckhorn Outlet primitive walk-in camping"
+  label: "New York Hamilton Stream and Allegany reserved camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
