@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.996";
-window.CAMPING_APP_BUILD = "ny-two-retreat-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.996";
-window.CAMPING_DATA_BUILD = "ny-two-retreat-campgrounds";
-window.CAMPING_VERSION = "v23.1.996";
+window.CAMPING_APP_VERSION = "v23.1.997";
+window.CAMPING_APP_BUILD = "ny-three-delaware-camping";
+window.CAMPING_DATA_VERSION = "v23.1.997";
+window.CAMPING_DATA_BUILD = "ny-three-delaware-camping";
+window.CAMPING_VERSION = "v23.1.997";
 window.CAMPING_BUILD = {
-  version: "v23.1.996",
-  build: "ny-two-retreat-campgrounds",
-  dataVersion: "v23.1.996",
-  dataBuild: "ny-two-retreat-campgrounds",
+  version: "v23.1.997",
+  build: "ny-three-delaware-camping",
+  dataVersion: "v23.1.997",
+  dataBuild: "ny-three-delaware-camping",
   released: "2026-12-29",
-  label: "New York two verified retreat camping additions"
+  label: "New York three verified Delaware County camping additions"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
