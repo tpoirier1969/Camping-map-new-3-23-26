@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.976";
-window.CAMPING_APP_BUILD = "ny-finger-lakes-backcountry";
-window.CAMPING_DATA_VERSION = "v23.1.976";
-window.CAMPING_DATA_BUILD = "ny-finger-lakes-backcountry";
-window.CAMPING_VERSION = "v23.1.976";
+window.CAMPING_APP_VERSION = "v23.1.977";
+window.CAMPING_APP_BUILD = "ny-paired-state-forest-areas";
+window.CAMPING_DATA_VERSION = "v23.1.977";
+window.CAMPING_DATA_BUILD = "ny-paired-state-forest-areas";
+window.CAMPING_VERSION = "v23.1.977";
 window.CAMPING_BUILD = {
-  version: "v23.1.976",
-  build: "ny-finger-lakes-backcountry",
-  dataVersion: "v23.1.976",
-  dataBuild: "ny-finger-lakes-backcountry",
+  version: "v23.1.977",
+  build: "ny-paired-state-forest-areas",
+  dataVersion: "v23.1.977",
+  dataBuild: "ny-paired-state-forest-areas",
   released: "2026-12-29",
-  label: "New York named backcountry camping references"
+  label: "New York paired state forest camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
