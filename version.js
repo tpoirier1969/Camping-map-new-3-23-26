@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1006";
-window.CAMPING_APP_BUILD = "ny-prezioso-mountain-lakes";
-window.CAMPING_DATA_VERSION = "v23.1.1006";
-window.CAMPING_DATA_BUILD = "ny-prezioso-mountain-lakes";
-window.CAMPING_VERSION = "v23.1.1006";
+window.CAMPING_APP_VERSION = "v23.1.1007";
+window.CAMPING_APP_BUILD = "ny-tioughnioga-permit-area";
+window.CAMPING_DATA_VERSION = "v23.1.1007";
+window.CAMPING_DATA_BUILD = "ny-tioughnioga-permit-area";
+window.CAMPING_VERSION = "v23.1.1007";
 window.CAMPING_BUILD = {
-  version: "v23.1.1006",
-  build: "ny-prezioso-mountain-lakes",
-  dataVersion: "v23.1.1006",
-  dataBuild: "ny-prezioso-mountain-lakes",
+  version: "v23.1.1007",
+  build: "ny-tioughnioga-permit-area",
+  dataVersion: "v23.1.1007",
+  dataBuild: "ny-tioughnioga-permit-area",
   released: "2026-12-29",
-  label: "New York Mountain Lakes Park rustic camping"
+  label: "New York Tioughnioga seasonal permit camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
