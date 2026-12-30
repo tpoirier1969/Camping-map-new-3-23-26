@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1029";
-window.CAMPING_APP_BUILD = "ny-private-rustic-flx-magick-davey";
-window.CAMPING_DATA_VERSION = "v23.1.1029";
-window.CAMPING_DATA_BUILD = "ny-private-rustic-flx-magick-davey";
-window.CAMPING_VERSION = "v23.1.1029";
+window.CAMPING_APP_VERSION = "v23.1.1030";
+window.CAMPING_APP_BUILD = "ny-ten-reserved-rustic-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1030";
+window.CAMPING_DATA_BUILD = "ny-ten-reserved-rustic-camps";
+window.CAMPING_VERSION = "v23.1.1030";
 window.CAMPING_BUILD = {
-  version: "v23.1.1029",
-  build: "ny-private-rustic-flx-magick-davey",
-  dataVersion: "v23.1.1029",
-  dataBuild: "ny-private-rustic-flx-magick-davey",
+  version: "v23.1.1030",
+  build: "ny-ten-reserved-rustic-camps",
+  dataVersion: "v23.1.1030",
+  dataBuild: "ny-ten-reserved-rustic-camps",
   released: "2026-12-30",
-  label: "New York private rustic camping"
+  label: "New York reserved and restricted camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
