@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1008";
-window.CAMPING_APP_BUILD = "ny-hill-wma-county-lean-to";
-window.CAMPING_DATA_VERSION = "v23.1.1008";
-window.CAMPING_DATA_BUILD = "ny-hill-wma-county-lean-to";
-window.CAMPING_VERSION = "v23.1.1008";
+window.CAMPING_APP_VERSION = "v23.1.1009";
+window.CAMPING_APP_BUILD = "ny-amc-harriman-backcountry";
+window.CAMPING_DATA_VERSION = "v23.1.1009";
+window.CAMPING_DATA_BUILD = "ny-amc-harriman-backcountry";
+window.CAMPING_VERSION = "v23.1.1009";
 window.CAMPING_BUILD = {
-  version: "v23.1.1008",
-  build: "ny-hill-wma-county-lean-to",
-  dataVersion: "v23.1.1008",
-  dataBuild: "ny-hill-wma-county-lean-to",
+  version: "v23.1.1009",
+  build: "ny-amc-harriman-backcountry",
+  dataVersion: "v23.1.1009",
+  dataBuild: "ny-amc-harriman-backcountry",
   released: "2026-12-29",
-  label: "New York WMA group camping and county lean-to"
+  label: "New York AMC Harriman backcountry campsite areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
