@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1034";
-window.CAMPING_APP_BUILD = "ny-marina-and-group-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1034";
-window.CAMPING_DATA_BUILD = "ny-marina-and-group-camps";
-window.CAMPING_VERSION = "v23.1.1034";
+window.CAMPING_APP_VERSION = "v23.1.1035";
+window.CAMPING_APP_BUILD = "ny-cabin-group-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1035";
+window.CAMPING_DATA_BUILD = "ny-cabin-group-camping";
+window.CAMPING_VERSION = "v23.1.1035";
 window.CAMPING_BUILD = {
-  version: "v23.1.1034",
-  build: "ny-marina-and-group-camps",
-  dataVersion: "v23.1.1034",
-  dataBuild: "ny-marina-and-group-camps",
+  version: "v23.1.1035",
+  build: "ny-cabin-group-camping",
+  dataVersion: "v23.1.1035",
+  dataBuild: "ny-cabin-group-camping",
   released: "2026-12-30",
-  label: "New York marina and group camps"
+  label: "New York reserved group camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
