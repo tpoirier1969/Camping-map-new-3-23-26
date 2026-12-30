@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1013";
-window.CAMPING_APP_BUILD = "ny-wilcox-indian-island-youth";
-window.CAMPING_DATA_VERSION = "v23.1.1013";
-window.CAMPING_DATA_BUILD = "ny-wilcox-indian-island-youth";
-window.CAMPING_VERSION = "v23.1.1013";
+window.CAMPING_APP_VERSION = "v23.1.1014";
+window.CAMPING_APP_BUILD = "ny-squiretown-hoyt-scout";
+window.CAMPING_DATA_VERSION = "v23.1.1014";
+window.CAMPING_DATA_BUILD = "ny-squiretown-hoyt-scout";
+window.CAMPING_VERSION = "v23.1.1014";
 window.CAMPING_BUILD = {
-  version: "v23.1.1013",
-  build: "ny-wilcox-indian-island-youth",
-  dataVersion: "v23.1.1013",
-  dataBuild: "ny-wilcox-indian-island-youth",
+  version: "v23.1.1014",
+  build: "ny-squiretown-hoyt-scout",
+  dataVersion: "v23.1.1014",
+  dataBuild: "ny-squiretown-hoyt-scout",
   released: "2026-12-30",
-  label: "New York Wilcox and Indian Island youth camping areas"
+  label: "New York Squiretown, Hoyt Farm and Trout Pond Scout camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
