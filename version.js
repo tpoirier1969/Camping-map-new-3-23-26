@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1010";
-window.CAMPING_APP_BUILD = "ny-hartman-lesser-hackett";
-window.CAMPING_DATA_VERSION = "v23.1.1010";
-window.CAMPING_DATA_BUILD = "ny-hartman-lesser-hackett";
-window.CAMPING_VERSION = "v23.1.1010";
+window.CAMPING_APP_VERSION = "v23.1.1011";
+window.CAMPING_APP_BUILD = "ny-ginegaw-mountain-lake";
+window.CAMPING_DATA_VERSION = "v23.1.1011";
+window.CAMPING_DATA_BUILD = "ny-ginegaw-mountain-lake";
+window.CAMPING_VERSION = "v23.1.1011";
 window.CAMPING_BUILD = {
-  version: "v23.1.1010",
-  build: "ny-hartman-lesser-hackett",
-  dataVersion: "v23.1.1010",
-  dataBuild: "ny-hartman-lesser-hackett",
+  version: "v23.1.1011",
+  build: "ny-ginegaw-mountain-lake",
+  dataVersion: "v23.1.1011",
+  dataBuild: "ny-ginegaw-mountain-lake",
   released: "2026-12-30",
-  label: "New York Hartman, Lesser Wilderness and Hackett Hill camping areas"
+  label: "New York Ginegaw and Mountain Lake group camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
