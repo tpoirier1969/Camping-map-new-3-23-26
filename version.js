@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1037";
-window.CAMPING_APP_BUILD = "ny-ten-group-camp-destinations";
-window.CAMPING_DATA_VERSION = "v23.1.1037";
-window.CAMPING_DATA_BUILD = "ny-ten-group-camp-destinations";
-window.CAMPING_VERSION = "v23.1.1037";
+window.CAMPING_APP_VERSION = "v23.1.1038";
+window.CAMPING_APP_BUILD = "ny-ten-institution-and-retreat-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1038";
+window.CAMPING_DATA_BUILD = "ny-ten-institution-and-retreat-camps";
+window.CAMPING_VERSION = "v23.1.1038";
 window.CAMPING_BUILD = {
-  version: "v23.1.1037",
-  build: "ny-ten-group-camp-destinations",
-  dataVersion: "v23.1.1037",
-  dataBuild: "ny-ten-group-camp-destinations",
+  version: "v23.1.1038",
+  build: "ny-ten-institution-and-retreat-camps",
+  dataVersion: "v23.1.1038",
+  dataBuild: "ny-ten-institution-and-retreat-camps",
   released: "2026-12-30",
   label: "New York reserved group camping"
 };
