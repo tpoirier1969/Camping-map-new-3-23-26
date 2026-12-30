@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1039";
-window.CAMPING_APP_BUILD = "ny-ten-christian-and-family-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1039";
-window.CAMPING_DATA_BUILD = "ny-ten-christian-and-family-camps";
-window.CAMPING_VERSION = "v23.1.1039";
+window.CAMPING_APP_VERSION = "v23.1.1040";
+window.CAMPING_APP_BUILD = "ny-ten-retreat-and-rustic-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1040";
+window.CAMPING_DATA_BUILD = "ny-ten-retreat-and-rustic-camps";
+window.CAMPING_VERSION = "v23.1.1040";
 window.CAMPING_BUILD = {
-  version: "v23.1.1039",
-  build: "ny-ten-christian-and-family-camps",
-  dataVersion: "v23.1.1039",
-  dataBuild: "ny-ten-christian-and-family-camps",
+  version: "v23.1.1040",
+  build: "ny-ten-retreat-and-rustic-camps",
+  dataVersion: "v23.1.1040",
+  dataBuild: "ny-ten-retreat-and-rustic-camps",
   released: "2026-12-30",
   label: "New York reserved group camping"
 };
