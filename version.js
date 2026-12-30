@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1055";
-window.CAMPING_APP_BUILD = "ny-equestrian-municipal-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1055";
-window.CAMPING_DATA_BUILD = "ny-equestrian-municipal-camps";
-window.CAMPING_VERSION = "v23.1.1055";
+window.CAMPING_APP_VERSION = "v23.1.1056";
+window.CAMPING_APP_BUILD = "ny-four-conditional-private-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1056";
+window.CAMPING_DATA_BUILD = "ny-four-conditional-private-camps";
+window.CAMPING_VERSION = "v23.1.1056";
 window.CAMPING_BUILD = {
-  version: "v23.1.1055",
-  build: "ny-equestrian-municipal-camps",
-  dataVersion: "v23.1.1055",
-  dataBuild: "ny-equestrian-municipal-camps",
+  version: "v23.1.1056",
+  build: "ny-four-conditional-private-camps",
+  dataVersion: "v23.1.1056",
+  dataBuild: "ny-four-conditional-private-camps",
   released: "2026-12-30",
-  label: "New York remote boat-access camping"
+  label: "New York verified conditional camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
