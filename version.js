@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1024";
-window.CAMPING_APP_BUILD = "ny-primitive-flt-and-permit-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1024";
-window.CAMPING_DATA_BUILD = "ny-primitive-flt-and-permit-camping";
-window.CAMPING_VERSION = "v23.1.1024";
+window.CAMPING_APP_VERSION = "v23.1.1025";
+window.CAMPING_APP_BUILD = "ny-long-path-conditional-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.1025";
+window.CAMPING_DATA_BUILD = "ny-long-path-conditional-shelters";
+window.CAMPING_VERSION = "v23.1.1025";
 window.CAMPING_BUILD = {
-  version: "v23.1.1024",
-  build: "ny-primitive-flt-and-permit-camping",
-  dataVersion: "v23.1.1024",
-  dataBuild: "ny-primitive-flt-and-permit-camping",
+  version: "v23.1.1025",
+  build: "ny-long-path-conditional-shelters",
+  dataVersion: "v23.1.1025",
+  dataBuild: "ny-long-path-conditional-shelters",
   released: "2026-12-30",
-  label: "New York trail bivouacs and permit camping"
+  label: "New York designated and permission hiker shelters"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
