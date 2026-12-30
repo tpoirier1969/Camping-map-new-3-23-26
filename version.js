@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1042";
-window.CAMPING_APP_BUILD = "ny-ten-family-and-primitive-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1042";
-window.CAMPING_DATA_BUILD = "ny-ten-family-and-primitive-camps";
-window.CAMPING_VERSION = "v23.1.1042";
+window.CAMPING_APP_VERSION = "v23.1.1043";
+window.CAMPING_APP_BUILD = "ny-seven-reserved-tent-rv-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1043";
+window.CAMPING_DATA_BUILD = "ny-seven-reserved-tent-rv-camps";
+window.CAMPING_VERSION = "v23.1.1043";
 window.CAMPING_BUILD = {
-  version: "v23.1.1042",
-  build: "ny-ten-family-and-primitive-camps",
-  dataVersion: "v23.1.1042",
-  dataBuild: "ny-ten-family-and-primitive-camps",
+  version: "v23.1.1043",
+  build: "ny-seven-reserved-tent-rv-camps",
+  dataVersion: "v23.1.1043",
+  dataBuild: "ny-seven-reserved-tent-rv-camps",
   released: "2026-12-30",
   label: "New York reserved group camping"
 };
