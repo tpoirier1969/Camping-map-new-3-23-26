@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1060";
-window.CAMPING_APP_BUILD = "ny-stormy-ridge-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.1060";
-window.CAMPING_DATA_BUILD = "ny-stormy-ridge-rustic";
-window.CAMPING_VERSION = "v23.1.1060";
+window.CAMPING_APP_VERSION = "v23.1.1061";
+window.CAMPING_APP_BUILD = "ny-laku-lake-grove";
+window.CAMPING_DATA_VERSION = "v23.1.1061";
+window.CAMPING_DATA_BUILD = "ny-laku-lake-grove";
+window.CAMPING_VERSION = "v23.1.1061";
 window.CAMPING_BUILD = {
-  version: "v23.1.1060",
-  build: "ny-stormy-ridge-rustic",
-  dataVersion: "v23.1.1060",
-  dataBuild: "ny-stormy-ridge-rustic",
+  version: "v23.1.1061",
+  build: "ny-laku-lake-grove",
+  dataVersion: "v23.1.1061",
+  dataBuild: "ny-laku-lake-grove",
   released: "2026-12-30",
-  label: "New York rustic campsite"
+  label: "New York verified RV campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
