@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1068";
-window.CAMPING_APP_BUILD = "ny-seasonal-and-rustic-sites";
-window.CAMPING_DATA_VERSION = "v23.1.1068";
-window.CAMPING_DATA_BUILD = "ny-seasonal-and-rustic-sites";
-window.CAMPING_VERSION = "v23.1.1068";
+window.CAMPING_APP_VERSION = "v23.1.1069";
+window.CAMPING_APP_BUILD = "ny-three-member-overnight-hosts";
+window.CAMPING_DATA_VERSION = "v23.1.1069";
+window.CAMPING_DATA_BUILD = "ny-three-member-overnight-hosts";
+window.CAMPING_VERSION = "v23.1.1069";
 window.CAMPING_BUILD = {
-  version: "v23.1.1068",
-  build: "ny-seasonal-and-rustic-sites",
-  dataVersion: "v23.1.1068",
-  dataBuild: "ny-seasonal-and-rustic-sites",
+  version: "v23.1.1069",
+  build: "ny-three-member-overnight-hosts",
+  dataVersion: "v23.1.1069",
+  dataBuild: "ny-three-member-overnight-hosts",
   released: "2026-12-30",
   label: "New York verified RV campgrounds"
 };
