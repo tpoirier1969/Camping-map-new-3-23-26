@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1075";
-window.CAMPING_APP_BUILD = "ny-twenty-verified-camping-destinations";
-window.CAMPING_DATA_VERSION = "v23.1.1075";
-window.CAMPING_DATA_BUILD = "ny-twenty-verified-camping-destinations";
-window.CAMPING_VERSION = "v23.1.1075";
+window.CAMPING_APP_VERSION = "v23.1.1076";
+window.CAMPING_APP_BUILD = "ny-fourteen-confirmed-group-and-event-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1076";
+window.CAMPING_DATA_BUILD = "ny-fourteen-confirmed-group-and-event-camps";
+window.CAMPING_VERSION = "v23.1.1076";
 window.CAMPING_BUILD = {
-  version: "v23.1.1075",
-  build: "ny-twenty-verified-camping-destinations",
-  dataVersion: "v23.1.1075",
-  dataBuild: "ny-twenty-verified-camping-destinations",
+  version: "v23.1.1076",
+  build: "ny-fourteen-confirmed-group-and-event-camps",
+  dataVersion: "v23.1.1076",
+  dataBuild: "ny-fourteen-confirmed-group-and-event-camps",
   released: "2026-12-30",
   label: "New York verified conditional camping"
 };
