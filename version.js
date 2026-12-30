@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1071";
-window.CAMPING_APP_BUILD = "ny-youth-rustic-and-member-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1071";
-window.CAMPING_DATA_BUILD = "ny-youth-rustic-and-member-camps";
-window.CAMPING_VERSION = "v23.1.1071";
+window.CAMPING_APP_VERSION = "v23.1.1072";
+window.CAMPING_APP_BUILD = "ny-sixteen-rustic-and-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1072";
+window.CAMPING_DATA_BUILD = "ny-sixteen-rustic-and-reserved-camps";
+window.CAMPING_VERSION = "v23.1.1072";
 window.CAMPING_BUILD = {
-  version: "v23.1.1071",
-  build: "ny-youth-rustic-and-member-camps",
-  dataVersion: "v23.1.1071",
-  dataBuild: "ny-youth-rustic-and-member-camps",
+  version: "v23.1.1072",
+  build: "ny-sixteen-rustic-and-reserved-camps",
+  dataVersion: "v23.1.1072",
+  dataBuild: "ny-sixteen-rustic-and-reserved-camps",
   released: "2026-12-30",
   label: "New York verified RV campgrounds"
 };
