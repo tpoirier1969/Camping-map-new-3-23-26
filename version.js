@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1012";
-window.CAMPING_APP_BUILD = "ny-holley-suffolk-bozenkill";
-window.CAMPING_DATA_VERSION = "v23.1.1012";
-window.CAMPING_DATA_BUILD = "ny-holley-suffolk-bozenkill";
-window.CAMPING_VERSION = "v23.1.1012";
+window.CAMPING_APP_VERSION = "v23.1.1013";
+window.CAMPING_APP_BUILD = "ny-wilcox-indian-island-youth";
+window.CAMPING_DATA_VERSION = "v23.1.1013";
+window.CAMPING_DATA_BUILD = "ny-wilcox-indian-island-youth";
+window.CAMPING_VERSION = "v23.1.1013";
 window.CAMPING_BUILD = {
-  version: "v23.1.1012",
-  build: "ny-holley-suffolk-bozenkill",
-  dataVersion: "v23.1.1012",
-  dataBuild: "ny-holley-suffolk-bozenkill",
+  version: "v23.1.1013",
+  build: "ny-wilcox-indian-island-youth",
+  dataVersion: "v23.1.1013",
+  dataBuild: "ny-wilcox-indian-island-youth",
   released: "2026-12-30",
-  label: "New York Holley, Suffolk and Bozenkill camping areas"
+  label: "New York Wilcox and Indian Island youth camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
