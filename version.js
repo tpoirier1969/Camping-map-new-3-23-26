@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1050";
-window.CAMPING_APP_BUILD = "ny-forked-putnam-taylor-remote-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1050";
-window.CAMPING_DATA_BUILD = "ny-forked-putnam-taylor-remote-camps";
-window.CAMPING_VERSION = "v23.1.1050";
+window.CAMPING_APP_VERSION = "v23.1.1051";
+window.CAMPING_APP_BUILD = "ny-remote-primitive-reserved-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1051";
+window.CAMPING_DATA_BUILD = "ny-remote-primitive-reserved-camping";
+window.CAMPING_VERSION = "v23.1.1051";
 window.CAMPING_BUILD = {
-  version: "v23.1.1050",
-  build: "ny-forked-putnam-taylor-remote-camps",
-  dataVersion: "v23.1.1050",
-  dataBuild: "ny-forked-putnam-taylor-remote-camps",
+  version: "v23.1.1051",
+  build: "ny-remote-primitive-reserved-camping",
+  dataVersion: "v23.1.1051",
+  dataBuild: "ny-remote-primitive-reserved-camping",
   released: "2026-12-30",
   label: "New York remote boat-access camping"
 };
