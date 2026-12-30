@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1076";
-window.CAMPING_APP_BUILD = "ny-fourteen-confirmed-group-and-event-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1076";
-window.CAMPING_DATA_BUILD = "ny-fourteen-confirmed-group-and-event-camps";
-window.CAMPING_VERSION = "v23.1.1076";
+window.CAMPING_APP_VERSION = "v23.1.1077";
+window.CAMPING_APP_BUILD = "ny-five-public-walk-in-camping-areas";
+window.CAMPING_DATA_VERSION = "v23.1.1077";
+window.CAMPING_DATA_BUILD = "ny-five-public-walk-in-camping-areas";
+window.CAMPING_VERSION = "v23.1.1077";
 window.CAMPING_BUILD = {
-  version: "v23.1.1076",
-  build: "ny-fourteen-confirmed-group-and-event-camps",
-  dataVersion: "v23.1.1076",
-  dataBuild: "ny-fourteen-confirmed-group-and-event-camps",
+  version: "v23.1.1077",
+  build: "ny-five-public-walk-in-camping-areas",
+  dataVersion: "v23.1.1077",
+  dataBuild: "ny-five-public-walk-in-camping-areas",
   released: "2026-12-30",
-  label: "New York verified conditional camping"
+  label: "New York verified walk-in primitive camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
