@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1044";
-window.CAMPING_APP_BUILD = "ny-ten-reserved-tent-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1044";
-window.CAMPING_DATA_BUILD = "ny-ten-reserved-tent-camps";
-window.CAMPING_VERSION = "v23.1.1044";
+window.CAMPING_APP_VERSION = "v23.1.1045";
+window.CAMPING_APP_BUILD = "ny-ten-reserved-tent-retreat-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1045";
+window.CAMPING_DATA_BUILD = "ny-ten-reserved-tent-retreat-camps";
+window.CAMPING_VERSION = "v23.1.1045";
 window.CAMPING_BUILD = {
-  version: "v23.1.1044",
-  build: "ny-ten-reserved-tent-camps",
-  dataVersion: "v23.1.1044",
-  dataBuild: "ny-ten-reserved-tent-camps",
+  version: "v23.1.1045",
+  build: "ny-ten-reserved-tent-retreat-camps",
+  dataVersion: "v23.1.1045",
+  dataBuild: "ny-ten-reserved-tent-retreat-camps",
   released: "2026-12-30",
   label: "New York reserved camping"
 };
