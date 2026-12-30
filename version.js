@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1011";
-window.CAMPING_APP_BUILD = "ny-ginegaw-mountain-lake";
-window.CAMPING_DATA_VERSION = "v23.1.1011";
-window.CAMPING_DATA_BUILD = "ny-ginegaw-mountain-lake";
-window.CAMPING_VERSION = "v23.1.1011";
+window.CAMPING_APP_VERSION = "v23.1.1012";
+window.CAMPING_APP_BUILD = "ny-holley-suffolk-bozenkill";
+window.CAMPING_DATA_VERSION = "v23.1.1012";
+window.CAMPING_DATA_BUILD = "ny-holley-suffolk-bozenkill";
+window.CAMPING_VERSION = "v23.1.1012";
 window.CAMPING_BUILD = {
-  version: "v23.1.1011",
-  build: "ny-ginegaw-mountain-lake",
-  dataVersion: "v23.1.1011",
-  dataBuild: "ny-ginegaw-mountain-lake",
+  version: "v23.1.1012",
+  build: "ny-holley-suffolk-bozenkill",
+  dataVersion: "v23.1.1012",
+  dataBuild: "ny-holley-suffolk-bozenkill",
   released: "2026-12-30",
-  label: "New York Ginegaw and Mountain Lake group camping areas"
+  label: "New York Holley, Suffolk and Bozenkill camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
