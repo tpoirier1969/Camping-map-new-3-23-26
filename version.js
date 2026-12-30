@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1016";
-window.CAMPING_APP_BUILD = "ny-nine-mile-peaceful-acres";
-window.CAMPING_DATA_VERSION = "v23.1.1016";
-window.CAMPING_DATA_BUILD = "ny-nine-mile-peaceful-acres";
-window.CAMPING_VERSION = "v23.1.1016";
+window.CAMPING_APP_VERSION = "v23.1.1017";
+window.CAMPING_APP_BUILD = "ny-depot-hill-red-fox";
+window.CAMPING_DATA_VERSION = "v23.1.1017";
+window.CAMPING_DATA_BUILD = "ny-depot-hill-red-fox";
+window.CAMPING_VERSION = "v23.1.1017";
 window.CAMPING_BUILD = {
-  version: "v23.1.1016",
-  build: "ny-nine-mile-peaceful-acres",
-  dataVersion: "v23.1.1016",
-  dataBuild: "ny-nine-mile-peaceful-acres",
+  version: "v23.1.1017",
+  build: "ny-depot-hill-red-fox",
+  dataVersion: "v23.1.1017",
+  dataBuild: "ny-depot-hill-red-fox",
   released: "2026-12-30",
-  label: "New York Nine Mile Island and Peaceful Acres camping"
+  label: "New York Depot Hill and Red Fox Meadow camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
