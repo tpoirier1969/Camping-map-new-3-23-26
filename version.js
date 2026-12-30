@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1061";
-window.CAMPING_APP_BUILD = "ny-laku-lake-grove";
-window.CAMPING_DATA_VERSION = "v23.1.1061";
-window.CAMPING_DATA_BUILD = "ny-laku-lake-grove";
-window.CAMPING_VERSION = "v23.1.1061";
+window.CAMPING_APP_VERSION = "v23.1.1062";
+window.CAMPING_APP_BUILD = "ny-five-reserved-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.1062";
+window.CAMPING_DATA_BUILD = "ny-five-reserved-campgrounds";
+window.CAMPING_VERSION = "v23.1.1062";
 window.CAMPING_BUILD = {
-  version: "v23.1.1061",
-  build: "ny-laku-lake-grove",
-  dataVersion: "v23.1.1061",
-  dataBuild: "ny-laku-lake-grove",
+  version: "v23.1.1062",
+  build: "ny-five-reserved-campgrounds",
+  dataVersion: "v23.1.1062",
+  dataBuild: "ny-five-reserved-campgrounds",
   released: "2026-12-30",
   label: "New York verified RV campgrounds"
 };
