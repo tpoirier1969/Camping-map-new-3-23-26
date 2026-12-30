@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1004";
-window.CAMPING_APP_BUILD = "ny-oxbow-hidden-meadows";
-window.CAMPING_DATA_VERSION = "v23.1.1004";
-window.CAMPING_DATA_BUILD = "ny-oxbow-hidden-meadows";
-window.CAMPING_VERSION = "v23.1.1004";
+window.CAMPING_APP_VERSION = "v23.1.1005";
+window.CAMPING_APP_BUILD = "ny-pecks-lake";
+window.CAMPING_DATA_VERSION = "v23.1.1005";
+window.CAMPING_DATA_BUILD = "ny-pecks-lake";
+window.CAMPING_VERSION = "v23.1.1005";
 window.CAMPING_BUILD = {
-  version: "v23.1.1004",
-  build: "ny-oxbow-hidden-meadows",
-  dataVersion: "v23.1.1004",
-  dataBuild: "ny-oxbow-hidden-meadows",
+  version: "v23.1.1005",
+  build: "ny-pecks-lake",
+  dataVersion: "v23.1.1005",
+  dataBuild: "ny-pecks-lake",
   released: "2026-12-29",
-  label: "New York Oxbow and Hidden Meadows campgrounds"
+  label: "New York Peck’s Lake campground"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
