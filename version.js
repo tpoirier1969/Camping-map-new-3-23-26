@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1020";
-window.CAMPING_APP_BUILD = "ny-group-permit-rustic-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1020";
-window.CAMPING_DATA_BUILD = "ny-group-permit-rustic-camps";
-window.CAMPING_VERSION = "v23.1.1020";
+window.CAMPING_APP_VERSION = "v23.1.1021";
+window.CAMPING_APP_BUILD = "ny-nfct-reservoir-and-rv-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1021";
+window.CAMPING_DATA_BUILD = "ny-nfct-reservoir-and-rv-camps";
+window.CAMPING_VERSION = "v23.1.1021";
 window.CAMPING_BUILD = {
-  version: "v23.1.1020",
-  build: "ny-group-permit-rustic-camps",
-  dataVersion: "v23.1.1020",
-  dataBuild: "ny-group-permit-rustic-camps",
+  version: "v23.1.1021",
+  build: "ny-nfct-reservoir-and-rv-camps",
+  dataVersion: "v23.1.1021",
+  dataBuild: "ny-nfct-reservoir-and-rv-camps",
   released: "2026-12-30",
-  label: "New York authorized group and rustic camping areas"
+  label: "New York NFCT paddler, reservoir and RV camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
