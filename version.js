@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1035";
-window.CAMPING_APP_BUILD = "ny-cabin-group-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1035";
-window.CAMPING_DATA_BUILD = "ny-cabin-group-camping";
-window.CAMPING_VERSION = "v23.1.1035";
+window.CAMPING_APP_VERSION = "v23.1.1036";
+window.CAMPING_APP_BUILD = "ny-ten-reserved-group-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1036";
+window.CAMPING_DATA_BUILD = "ny-ten-reserved-group-camps";
+window.CAMPING_VERSION = "v23.1.1036";
 window.CAMPING_BUILD = {
-  version: "v23.1.1035",
-  build: "ny-cabin-group-camping",
-  dataVersion: "v23.1.1035",
-  dataBuild: "ny-cabin-group-camping",
+  version: "v23.1.1036",
+  build: "ny-ten-reserved-group-camps",
+  dataVersion: "v23.1.1036",
+  dataBuild: "ny-ten-reserved-group-camps",
   released: "2026-12-30",
   label: "New York reserved group camping"
 };
