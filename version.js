@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1028";
-window.CAMPING_APP_BUILD = "ny-permit-and-rustic-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1028";
-window.CAMPING_DATA_BUILD = "ny-permit-and-rustic-camps";
-window.CAMPING_VERSION = "v23.1.1028";
+window.CAMPING_APP_VERSION = "v23.1.1029";
+window.CAMPING_APP_BUILD = "ny-private-rustic-flx-magick-davey";
+window.CAMPING_DATA_VERSION = "v23.1.1029";
+window.CAMPING_DATA_BUILD = "ny-private-rustic-flx-magick-davey";
+window.CAMPING_VERSION = "v23.1.1029";
 window.CAMPING_BUILD = {
-  version: "v23.1.1028",
-  build: "ny-permit-and-rustic-camps",
-  dataVersion: "v23.1.1028",
-  dataBuild: "ny-permit-and-rustic-camps",
+  version: "v23.1.1029",
+  build: "ny-private-rustic-flx-magick-davey",
+  dataVersion: "v23.1.1029",
+  dataBuild: "ny-private-rustic-flx-magick-davey",
   released: "2026-12-30",
-  label: "New York permit and private rustic camps"
+  label: "New York private rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
