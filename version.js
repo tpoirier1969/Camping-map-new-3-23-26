@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1007";
-window.CAMPING_APP_BUILD = "ny-tioughnioga-permit-area";
-window.CAMPING_DATA_VERSION = "v23.1.1007";
-window.CAMPING_DATA_BUILD = "ny-tioughnioga-permit-area";
-window.CAMPING_VERSION = "v23.1.1007";
+window.CAMPING_APP_VERSION = "v23.1.1008";
+window.CAMPING_APP_BUILD = "ny-hill-wma-county-lean-to";
+window.CAMPING_DATA_VERSION = "v23.1.1008";
+window.CAMPING_DATA_BUILD = "ny-hill-wma-county-lean-to";
+window.CAMPING_VERSION = "v23.1.1008";
 window.CAMPING_BUILD = {
-  version: "v23.1.1007",
-  build: "ny-tioughnioga-permit-area",
-  dataVersion: "v23.1.1007",
-  dataBuild: "ny-tioughnioga-permit-area",
+  version: "v23.1.1008",
+  build: "ny-hill-wma-county-lean-to",
+  dataVersion: "v23.1.1008",
+  dataBuild: "ny-hill-wma-county-lean-to",
   released: "2026-12-29",
-  label: "New York Tioughnioga seasonal permit camping"
+  label: "New York WMA group camping and county lean-to"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
