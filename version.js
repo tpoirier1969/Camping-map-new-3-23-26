@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1051";
-window.CAMPING_APP_BUILD = "ny-remote-primitive-reserved-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1051";
-window.CAMPING_DATA_BUILD = "ny-remote-primitive-reserved-camping";
-window.CAMPING_VERSION = "v23.1.1051";
+window.CAMPING_APP_VERSION = "v23.1.1052";
+window.CAMPING_APP_BUILD = "ny-twelve-reserved-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1052";
+window.CAMPING_DATA_BUILD = "ny-twelve-reserved-camping";
+window.CAMPING_VERSION = "v23.1.1052";
 window.CAMPING_BUILD = {
-  version: "v23.1.1051",
-  build: "ny-remote-primitive-reserved-camping",
-  dataVersion: "v23.1.1051",
-  dataBuild: "ny-remote-primitive-reserved-camping",
+  version: "v23.1.1052",
+  build: "ny-twelve-reserved-camping",
+  dataVersion: "v23.1.1052",
+  dataBuild: "ny-twelve-reserved-camping",
   released: "2026-12-30",
   label: "New York remote boat-access camping"
 };
