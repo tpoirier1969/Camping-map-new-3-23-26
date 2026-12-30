@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1025";
-window.CAMPING_APP_BUILD = "ny-long-path-conditional-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.1025";
-window.CAMPING_DATA_BUILD = "ny-long-path-conditional-shelters";
-window.CAMPING_VERSION = "v23.1.1025";
+window.CAMPING_APP_VERSION = "v23.1.1026";
+window.CAMPING_APP_BUILD = "ny-group-and-private-rustic-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1026";
+window.CAMPING_DATA_BUILD = "ny-group-and-private-rustic-camping";
+window.CAMPING_VERSION = "v23.1.1026";
 window.CAMPING_BUILD = {
-  version: "v23.1.1025",
-  build: "ny-long-path-conditional-shelters",
-  dataVersion: "v23.1.1025",
-  dataBuild: "ny-long-path-conditional-shelters",
+  version: "v23.1.1026",
+  build: "ny-group-and-private-rustic-camping",
+  dataVersion: "v23.1.1026",
+  dataBuild: "ny-group-and-private-rustic-camping",
   released: "2026-12-30",
-  label: "New York designated and permission hiker shelters"
+  label: "New York authorized group and private camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
