@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1022";
-window.CAMPING_APP_BUILD = "ny-permit-camp-and-duplicate-cleanup";
-window.CAMPING_DATA_VERSION = "v23.1.1022";
-window.CAMPING_DATA_BUILD = "ny-permit-camp-and-duplicate-cleanup";
-window.CAMPING_VERSION = "v23.1.1022";
+window.CAMPING_APP_VERSION = "v23.1.1023";
+window.CAMPING_APP_BUILD = "ny-finger-lakes-trail-bivouacs";
+window.CAMPING_DATA_VERSION = "v23.1.1023";
+window.CAMPING_DATA_BUILD = "ny-finger-lakes-trail-bivouacs";
+window.CAMPING_VERSION = "v23.1.1023";
 window.CAMPING_BUILD = {
-  version: "v23.1.1022",
-  build: "ny-permit-camp-and-duplicate-cleanup",
-  dataVersion: "v23.1.1022",
-  dataBuild: "ny-permit-camp-and-duplicate-cleanup",
+  version: "v23.1.1023",
+  build: "ny-finger-lakes-trail-bivouacs",
+  dataVersion: "v23.1.1023",
+  dataBuild: "ny-finger-lakes-trail-bivouacs",
   released: "2026-12-30",
-  label: "New York permit camping and duplicate cleanup"
+  label: "New York Finger Lakes Trail bivouacs and Hoxie Gorge camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
