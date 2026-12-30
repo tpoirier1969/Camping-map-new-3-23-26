@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1048";
-window.CAMPING_APP_BUILD = "ny-remote-island-camping-restoration";
-window.CAMPING_DATA_VERSION = "v23.1.1048";
-window.CAMPING_DATA_BUILD = "ny-remote-island-camping-restoration";
-window.CAMPING_VERSION = "v23.1.1048";
+window.CAMPING_APP_VERSION = "v23.1.1049";
+window.CAMPING_APP_BUILD = "ny-saranac-lake-islands-remote-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1049";
+window.CAMPING_DATA_BUILD = "ny-saranac-lake-islands-remote-camps";
+window.CAMPING_VERSION = "v23.1.1049";
 window.CAMPING_BUILD = {
-  version: "v23.1.1048",
-  build: "ny-remote-island-camping-restoration",
-  dataVersion: "v23.1.1048",
-  dataBuild: "ny-remote-island-camping-restoration",
+  version: "v23.1.1049",
+  build: "ny-saranac-lake-islands-remote-camps",
+  dataVersion: "v23.1.1049",
+  dataBuild: "ny-saranac-lake-islands-remote-camps",
   released: "2026-12-30",
-  label: "New York remote island camping"
+  label: "New York Saranac Lake islands camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
