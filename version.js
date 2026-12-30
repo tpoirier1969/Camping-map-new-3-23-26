@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1066";
-window.CAMPING_APP_BUILD = "ny-reserved-and-host-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1066";
-window.CAMPING_DATA_BUILD = "ny-reserved-and-host-camping";
-window.CAMPING_VERSION = "v23.1.1066";
+window.CAMPING_APP_VERSION = "v23.1.1067";
+window.CAMPING_APP_BUILD = "ny-farm-host-and-rustic-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1067";
+window.CAMPING_DATA_BUILD = "ny-farm-host-and-rustic-camps";
+window.CAMPING_VERSION = "v23.1.1067";
 window.CAMPING_BUILD = {
-  version: "v23.1.1066",
-  build: "ny-reserved-and-host-camping",
-  dataVersion: "v23.1.1066",
-  dataBuild: "ny-reserved-and-host-camping",
+  version: "v23.1.1067",
+  build: "ny-farm-host-and-rustic-camps",
+  dataVersion: "v23.1.1067",
+  dataBuild: "ny-farm-host-and-rustic-camps",
   released: "2026-12-30",
   label: "New York verified RV campgrounds"
 };
