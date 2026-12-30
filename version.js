@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1053";
-window.CAMPING_APP_BUILD = "ny-twelve-tent-yurt-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1053";
-window.CAMPING_DATA_BUILD = "ny-twelve-tent-yurt-camping";
-window.CAMPING_VERSION = "v23.1.1053";
+window.CAMPING_APP_VERSION = "v23.1.1054";
+window.CAMPING_APP_BUILD = "ny-twelve-rustic-reserved-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1054";
+window.CAMPING_DATA_BUILD = "ny-twelve-rustic-reserved-camps";
+window.CAMPING_VERSION = "v23.1.1054";
 window.CAMPING_BUILD = {
-  version: "v23.1.1053",
-  build: "ny-twelve-tent-yurt-camping",
-  dataVersion: "v23.1.1053",
-  dataBuild: "ny-twelve-tent-yurt-camping",
+  version: "v23.1.1054",
+  build: "ny-twelve-rustic-reserved-camps",
+  dataVersion: "v23.1.1054",
+  dataBuild: "ny-twelve-rustic-reserved-camps",
   released: "2026-12-30",
   label: "New York remote boat-access camping"
 };
