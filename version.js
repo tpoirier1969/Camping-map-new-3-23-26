@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1014";
-window.CAMPING_APP_BUILD = "ny-squiretown-hoyt-scout";
-window.CAMPING_DATA_VERSION = "v23.1.1014";
-window.CAMPING_DATA_BUILD = "ny-squiretown-hoyt-scout";
-window.CAMPING_VERSION = "v23.1.1014";
+window.CAMPING_APP_VERSION = "v23.1.1015";
+window.CAMPING_APP_BUILD = "ny-tmr-lakeside-lenape-hempstead";
+window.CAMPING_DATA_VERSION = "v23.1.1015";
+window.CAMPING_DATA_BUILD = "ny-tmr-lakeside-lenape-hempstead";
+window.CAMPING_VERSION = "v23.1.1015";
 window.CAMPING_BUILD = {
-  version: "v23.1.1014",
-  build: "ny-squiretown-hoyt-scout",
-  dataVersion: "v23.1.1014",
-  dataBuild: "ny-squiretown-hoyt-scout",
+  version: "v23.1.1015",
+  build: "ny-tmr-lakeside-lenape-hempstead",
+  dataVersion: "v23.1.1015",
+  dataBuild: "ny-tmr-lakeside-lenape-hempstead",
   released: "2026-12-30",
-  label: "New York Squiretown, Hoyt Farm and Trout Pond Scout camping"
+  label: "New York TMR Lakeside, Lenape and Hempstead group camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
