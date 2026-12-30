@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1043";
-window.CAMPING_APP_BUILD = "ny-seven-reserved-tent-rv-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1043";
-window.CAMPING_DATA_BUILD = "ny-seven-reserved-tent-rv-camps";
-window.CAMPING_VERSION = "v23.1.1043";
+window.CAMPING_APP_VERSION = "v23.1.1044";
+window.CAMPING_APP_BUILD = "ny-ten-reserved-tent-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1044";
+window.CAMPING_DATA_BUILD = "ny-ten-reserved-tent-camps";
+window.CAMPING_VERSION = "v23.1.1044";
 window.CAMPING_BUILD = {
-  version: "v23.1.1043",
-  build: "ny-seven-reserved-tent-rv-camps",
-  dataVersion: "v23.1.1043",
-  dataBuild: "ny-seven-reserved-tent-rv-camps",
+  version: "v23.1.1044",
+  build: "ny-ten-reserved-tent-camps",
+  dataVersion: "v23.1.1044",
+  dataBuild: "ny-ten-reserved-tent-camps",
   released: "2026-12-30",
-  label: "New York reserved group camping"
+  label: "New York reserved camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
