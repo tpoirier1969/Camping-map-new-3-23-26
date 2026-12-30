@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1059";
-window.CAMPING_APP_BUILD = "ny-seven-verified-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.1059";
-window.CAMPING_DATA_BUILD = "ny-seven-verified-campgrounds";
-window.CAMPING_VERSION = "v23.1.1059";
+window.CAMPING_APP_VERSION = "v23.1.1060";
+window.CAMPING_APP_BUILD = "ny-stormy-ridge-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1060";
+window.CAMPING_DATA_BUILD = "ny-stormy-ridge-rustic";
+window.CAMPING_VERSION = "v23.1.1060";
 window.CAMPING_BUILD = {
-  version: "v23.1.1059",
-  build: "ny-seven-verified-campgrounds",
-  dataVersion: "v23.1.1059",
-  dataBuild: "ny-seven-verified-campgrounds",
+  version: "v23.1.1060",
+  build: "ny-stormy-ridge-rustic",
+  dataVersion: "v23.1.1060",
+  dataBuild: "ny-stormy-ridge-rustic",
   released: "2026-12-30",
-  label: "New York verified campgrounds"
+  label: "New York rustic campsite"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
