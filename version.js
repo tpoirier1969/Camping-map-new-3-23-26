@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1003";
-window.CAMPING_APP_BUILD = "ny-cardinal-demmon";
-window.CAMPING_DATA_VERSION = "v23.1.1003";
-window.CAMPING_DATA_BUILD = "ny-cardinal-demmon";
-window.CAMPING_VERSION = "v23.1.1003";
+window.CAMPING_APP_VERSION = "v23.1.1004";
+window.CAMPING_APP_BUILD = "ny-oxbow-hidden-meadows";
+window.CAMPING_DATA_VERSION = "v23.1.1004";
+window.CAMPING_DATA_BUILD = "ny-oxbow-hidden-meadows";
+window.CAMPING_VERSION = "v23.1.1004";
 window.CAMPING_BUILD = {
-  version: "v23.1.1003",
-  build: "ny-cardinal-demmon",
-  dataVersion: "v23.1.1003",
-  dataBuild: "ny-cardinal-demmon",
+  version: "v23.1.1004",
+  build: "ny-oxbow-hidden-meadows",
+  dataVersion: "v23.1.1004",
+  dataBuild: "ny-oxbow-hidden-meadows",
   released: "2026-12-29",
-  label: "New York Cardinal and Lake Demmon campgrounds"
+  label: "New York Oxbow and Hidden Meadows campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
