@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1030";
-window.CAMPING_APP_BUILD = "ny-ten-reserved-rustic-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1030";
-window.CAMPING_DATA_BUILD = "ny-ten-reserved-rustic-camps";
-window.CAMPING_VERSION = "v23.1.1030";
+window.CAMPING_APP_VERSION = "v23.1.1031";
+window.CAMPING_APP_BUILD = "ny-seven-private-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.1031";
+window.CAMPING_DATA_BUILD = "ny-seven-private-campgrounds";
+window.CAMPING_VERSION = "v23.1.1031";
 window.CAMPING_BUILD = {
-  version: "v23.1.1030",
-  build: "ny-ten-reserved-rustic-camps",
-  dataVersion: "v23.1.1030",
-  dataBuild: "ny-ten-reserved-rustic-camps",
+  version: "v23.1.1031",
+  build: "ny-seven-private-campgrounds",
+  dataVersion: "v23.1.1031",
+  dataBuild: "ny-seven-private-campgrounds",
   released: "2026-12-30",
-  label: "New York reserved and restricted camps"
+  label: "New York seven reserved campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
