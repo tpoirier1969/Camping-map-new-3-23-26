@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1046";
-window.CAMPING_APP_BUILD = "ny-lake-george-boat-camping-islands";
-window.CAMPING_DATA_VERSION = "v23.1.1046";
-window.CAMPING_DATA_BUILD = "ny-lake-george-boat-camping-islands";
-window.CAMPING_VERSION = "v23.1.1046";
+window.CAMPING_APP_VERSION = "v23.1.1047";
+window.CAMPING_APP_BUILD = "ny-lake-george-final-islands-rogersville-dedup";
+window.CAMPING_DATA_VERSION = "v23.1.1047";
+window.CAMPING_DATA_BUILD = "ny-lake-george-final-islands-rogersville-dedup";
+window.CAMPING_VERSION = "v23.1.1047";
 window.CAMPING_BUILD = {
-  version: "v23.1.1046",
-  build: "ny-lake-george-boat-camping-islands",
-  dataVersion: "v23.1.1046",
-  dataBuild: "ny-lake-george-boat-camping-islands",
+  version: "v23.1.1047",
+  build: "ny-lake-george-final-islands-rogersville-dedup",
+  dataVersion: "v23.1.1047",
+  dataBuild: "ny-lake-george-final-islands-rogersville-dedup",
   released: "2026-12-30",
   label: "New York Lake George island camping"
 };
