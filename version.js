@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1069";
-window.CAMPING_APP_BUILD = "ny-three-member-overnight-hosts";
-window.CAMPING_DATA_VERSION = "v23.1.1069";
-window.CAMPING_DATA_BUILD = "ny-three-member-overnight-hosts";
-window.CAMPING_VERSION = "v23.1.1069";
+window.CAMPING_APP_VERSION = "v23.1.1070";
+window.CAMPING_APP_BUILD = "ny-nine-public-member-hosts";
+window.CAMPING_DATA_VERSION = "v23.1.1070";
+window.CAMPING_DATA_BUILD = "ny-nine-public-member-hosts";
+window.CAMPING_VERSION = "v23.1.1070";
 window.CAMPING_BUILD = {
-  version: "v23.1.1069",
-  build: "ny-three-member-overnight-hosts",
-  dataVersion: "v23.1.1069",
-  dataBuild: "ny-three-member-overnight-hosts",
+  version: "v23.1.1070",
+  build: "ny-nine-public-member-hosts",
+  dataVersion: "v23.1.1070",
+  dataBuild: "ny-nine-public-member-hosts",
   released: "2026-12-30",
   label: "New York verified RV campgrounds"
 };
