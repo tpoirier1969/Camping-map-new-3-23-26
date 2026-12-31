@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1185";
-window.CAMPING_APP_BUILD = "pa-odin-double-barrel-broad-baldwin";
-window.CAMPING_DATA_VERSION = "v23.1.1185";
-window.CAMPING_DATA_BUILD = "pa-odin-double-barrel-broad-baldwin";
-window.CAMPING_VERSION = "v23.1.1185";
+window.CAMPING_APP_VERSION = "v23.1.1186";
+window.CAMPING_APP_BUILD = "pa-pinchot-watres-and-private-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.1186";
+window.CAMPING_DATA_BUILD = "pa-pinchot-watres-and-private-campgrounds";
+window.CAMPING_VERSION = "v23.1.1186";
 window.CAMPING_BUILD = {
-  version: "v23.1.1185",
-  build: "pa-odin-double-barrel-broad-baldwin",
-  dataVersion: "v23.1.1185",
-  dataBuild: "pa-odin-double-barrel-broad-baldwin",
+  version: "v23.1.1186",
+  build: "pa-pinchot-watres-and-private-campgrounds",
+  dataVersion: "v23.1.1186",
+  dataBuild: "pa-pinchot-watres-and-private-campgrounds",
   released: "2026-12-31",
-  label: "Four Pennsylvania primitive hiking hollows and ridges"
+  label: "Pinchot primitive area and two incidental campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
