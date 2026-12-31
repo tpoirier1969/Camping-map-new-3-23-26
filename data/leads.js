@@ -39845,3 +39845,71 @@ window.CAMPING_LEADS.push({
   "lastCheckedDate": "2026-12-31",
   "lastCheckedVersion": "v23.1.1176"
 });
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-ingraham",
+  "state": "PA",
+  "name": "Ingraham tract",
+  "countyRegion": "Cornplanter",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/cornplanter/camping",
+  "coordinate": null,
+  "blocker": "Small tract with significant vernal pools and 1,000ft protective recommendations. No safe eligible area verified.",
+  "nextAction": "Confirm specific current legal camping area before adding.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1179"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-honey-brook",
+  "state": "PA",
+  "name": "Honey Brook tract future campsite",
+  "countyRegion": "Pennsylvania",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://elibrary.dcnr.pa.gov/PDFProvider.ashx?action=PDFStream&docID=3539437&revision=2",
+  "coordinate": null,
+  "blocker": "2026 plan still calls for installing campsite; no completed overnight site confirmed.",
+  "nextAction": "Confirm specific current legal camping area before adding.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1179"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-kerper",
+  "state": "PA",
+  "name": "Kerper tract",
+  "countyRegion": "Buchanan",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/buchanan/camping",
+  "coordinate": null,
+  "blocker": "Special-use designation, no explicit current overnight permission.",
+  "nextAction": "Confirm specific current legal camping area before adding.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1179"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-rock-springs",
+  "state": "PA",
+  "name": "Rock Springs serpentine barrens",
+  "countyRegion": "Pennsylvania",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests",
+  "coordinate": null,
+  "blocker": "Preserve designation; explicit overnight rules needed.",
+  "nextAction": "Confirm specific current legal camping area before adding.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1179"
+});

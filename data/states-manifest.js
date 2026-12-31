@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1480,
+    "count": 1483,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1259,7 +1259,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-weiser-pinchot-primitive-tracts-v23.1.1175.js",
       "data/supplements/pa-pinchot-clear-creek-primitive-tracts-v23.1.1176.js",
       "data/supplements/pa-weiser-primitive-forest-tracts-v23.1.1177.js",
-      "data/supplements/pa-delaware-cornplanter-primitive-tracts-v23.1.1178.js"
+      "data/supplements/pa-delaware-cornplanter-primitive-tracts-v23.1.1178.js",
+      "data/supplements/pa-forbes-primitive-and-tricounty-member-v23.1.1179.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",

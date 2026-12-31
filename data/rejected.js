@@ -15023,3 +15023,60 @@ window.CAMPING_REJECTED.push({
   "lastCheckedVersion": "v23.1.1176",
   "lastCheckedDate": "2026-12-31"
 });
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-bilgers-rocks",
+  "state": "PA",
+  "name": "Bilger’s Rocks",
+  "countyRegion": "Clearfield",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "official_or_operator_prohibition",
+  "rejectionStrength": "confirmed_policy",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Current legal overnight access verified."
+  ],
+  "sourceSummary": "Current operator explicitly prohibits camping, despite historic camping listings.",
+  "sourceUrl": "https://www.thebilgersrocks.com/pavilion-stage-rental",
+  "lastCheckedVersion": "v23.1.1179",
+  "lastCheckedDate": "2026-12-31"
+});
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-tuckahoe-michaux",
+  "state": "PA",
+  "name": "Michaux Tuckahoe Tract",
+  "countyRegion": "Pennsylvania",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "official_or_operator_prohibition",
+  "rejectionStrength": "confirmed_policy",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Current legal overnight access verified."
+  ],
+  "sourceSummary": "Pre-acquisition DCNR fact sheet explicitly bars camping and fires.",
+  "sourceUrl": "https://www.southmountainpartnership.org/wp-content/uploads/2025/09/Tuckahoe-Tract-Pre-Acquisition.pdf",
+  "lastCheckedVersion": "v23.1.1179",
+  "lastCheckedDate": "2026-12-31"
+});
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-weiser-second-mountain",
+  "state": "PA",
+  "name": "Weiser Second Mountain tract",
+  "countyRegion": "Pennsylvania",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "official_or_operator_prohibition",
+  "rejectionStrength": "confirmed_policy",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Current legal overnight access verified."
+  ],
+  "sourceSummary": "Access closed except neighbor permission; no open legal camping route.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/weiser",
+  "lastCheckedVersion": "v23.1.1179",
+  "lastCheckedDate": "2026-12-31"
+});
