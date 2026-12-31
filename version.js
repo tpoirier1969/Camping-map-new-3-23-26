@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1129";
-window.CAMPING_APP_BUILD = "pa-independent-rustic-operators";
-window.CAMPING_DATA_VERSION = "v23.1.1129";
-window.CAMPING_DATA_BUILD = "pa-independent-rustic-operators";
-window.CAMPING_VERSION = "v23.1.1129";
+window.CAMPING_APP_VERSION = "v23.1.1130";
+window.CAMPING_APP_BUILD = "pa-motorsport-and-ranch-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1130";
+window.CAMPING_DATA_BUILD = "pa-motorsport-and-ranch-camping";
+window.CAMPING_VERSION = "v23.1.1130";
 window.CAMPING_BUILD = {
-  version: "v23.1.1129",
-  build: "pa-independent-rustic-operators",
-  dataVersion: "v23.1.1129",
-  dataBuild: "pa-independent-rustic-operators",
+  version: "v23.1.1130",
+  build: "pa-motorsport-and-ranch-camping",
+  dataVersion: "v23.1.1130",
+  dataBuild: "pa-motorsport-and-ranch-camping",
   released: "2026-12-31",
-  label: "Pennsylvania nonprofit and independent rustic campgrounds"
+  label: "Pennsylvania motorsport and ranch primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
