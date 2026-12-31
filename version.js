@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1133";
-window.CAMPING_APP_BUILD = "pa-primitive-and-hiker-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1133";
-window.CAMPING_DATA_BUILD = "pa-primitive-and-hiker-camps";
-window.CAMPING_VERSION = "v23.1.1133";
+window.CAMPING_APP_VERSION = "v23.1.1134";
+window.CAMPING_APP_BUILD = "pa-farm-and-river-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1134";
+window.CAMPING_DATA_BUILD = "pa-farm-and-river-camping";
+window.CAMPING_VERSION = "v23.1.1134";
 window.CAMPING_BUILD = {
-  version: "v23.1.1133",
-  build: "pa-primitive-and-hiker-camps",
-  dataVersion: "v23.1.1133",
-  dataBuild: "pa-primitive-and-hiker-camps",
+  version: "v23.1.1134",
+  build: "pa-farm-and-river-camping",
+  dataVersion: "v23.1.1134",
+  dataBuild: "pa-farm-and-river-camping",
   released: "2026-12-31",
-  label: "Pennsylvania primitive and hiker camps"
+  label: "Pennsylvania farm and river camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
