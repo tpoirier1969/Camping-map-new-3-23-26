@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1113";
-window.CAMPING_APP_BUILD = "pa-rothrock-and-bullion-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1113";
-window.CAMPING_DATA_BUILD = "pa-rothrock-and-bullion-primitive";
-window.CAMPING_VERSION = "v23.1.1113";
+window.CAMPING_APP_VERSION = "v23.1.1114";
+window.CAMPING_APP_BUILD = "pa-susquehannock-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.1114";
+window.CAMPING_DATA_BUILD = "pa-susquehannock-shelters";
+window.CAMPING_VERSION = "v23.1.1114";
 window.CAMPING_BUILD = {
-  version: "v23.1.1113",
-  build: "pa-rothrock-and-bullion-primitive",
-  dataVersion: "v23.1.1113",
-  dataBuild: "pa-rothrock-and-bullion-primitive",
+  version: "v23.1.1114",
+  build: "pa-susquehannock-shelters",
+  dataVersion: "v23.1.1114",
+  dataBuild: "pa-susquehannock-shelters",
   released: "2026-12-31",
-  label: "Pennsylvania Rothrock and Bullion Run primitive camping"
+  label: "Pennsylvania Susquehannock Trail shelters"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
