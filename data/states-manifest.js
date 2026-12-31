@@ -718,7 +718,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "NY",
     "name": "New York",
     "file": "data/states/NY.js",
-    "count": 4784,
+    "count": 4790,
     "files": [
       "data/states/NY.js",
       "data/supplements/ny-catskills-moose-river-formal-v23.1.767.js",
@@ -1041,7 +1041,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/ny-flat-rock-salmon-rustic-v23.1.1083.js",
       "data/supplements/ny-rustic-and-incidental-glamping-v23.1.1084.js",
       "data/supplements/ny-catskill-rustic-and-lease-areas-v23.1.1085.js",
-      "data/supplements/ny-five-detached-tracts-dedup-v23.1.1086.js"
+      "data/supplements/ny-five-detached-tracts-dedup-v23.1.1086.js",
+      "data/supplements/ny-six-rustic-tracts-v23.1.1087.js"
     ],
     "notes": [
       "v23.1.1019: Adds Lowdale Road rustic RV reservation area four county backcountry/waterway shelter areas and authorized primitive recreation camping; nonrouting.",

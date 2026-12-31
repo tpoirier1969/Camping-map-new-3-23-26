@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1086";
-window.CAMPING_APP_BUILD = "ny-five-detached-tracts-dedup";
-window.CAMPING_DATA_VERSION = "v23.1.1086";
-window.CAMPING_DATA_BUILD = "ny-five-detached-tracts-dedup";
-window.CAMPING_VERSION = "v23.1.1086";
+window.CAMPING_APP_VERSION = "v23.1.1087";
+window.CAMPING_APP_BUILD = "ny-six-rustic-tracts";
+window.CAMPING_DATA_VERSION = "v23.1.1087";
+window.CAMPING_DATA_BUILD = "ny-six-rustic-tracts";
+window.CAMPING_VERSION = "v23.1.1087";
 window.CAMPING_BUILD = {
-  version: "v23.1.1086",
-  build: "ny-five-detached-tracts-dedup",
-  dataVersion: "v23.1.1086",
-  dataBuild: "ny-five-detached-tracts-dedup",
+  version: "v23.1.1087",
+  build: "ny-six-rustic-tracts",
+  dataVersion: "v23.1.1087",
+  dataBuild: "ny-six-rustic-tracts",
   released: "2026-12-31",
-  label: "New York verified detached rustic areas and duplicate cleanup"
+  label: "New York verified rustic tracts and seasonal easement"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
