@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1158";
-window.CAMPING_APP_BUILD = "pa-state-forest-wild-area-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.1158";
-window.CAMPING_DATA_BUILD = "pa-state-forest-wild-area-backpack";
-window.CAMPING_VERSION = "v23.1.1158";
+window.CAMPING_APP_VERSION = "v23.1.1159";
+window.CAMPING_APP_BUILD = "pa-allegheny-front-backpacking";
+window.CAMPING_DATA_VERSION = "v23.1.1159";
+window.CAMPING_DATA_BUILD = "pa-allegheny-front-backpacking";
+window.CAMPING_VERSION = "v23.1.1159";
 window.CAMPING_BUILD = {
-  version: "v23.1.1158",
-  build: "pa-state-forest-wild-area-backpack",
-  dataVersion: "v23.1.1158",
-  dataBuild: "pa-state-forest-wild-area-backpack",
+  version: "v23.1.1159",
+  build: "pa-allegheny-front-backpacking",
+  dataVersion: "v23.1.1159",
+  dataBuild: "pa-allegheny-front-backpacking",
   released: "2026-12-31",
-  label: "Pennsylvania state forest wild-area backpacking"
+  label: "Pennsylvania Allegheny Front Trail primitive backpacking"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
