@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1103";
-window.CAMPING_APP_BUILD = "pa-primitive-trails-and-water-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1103";
-window.CAMPING_DATA_BUILD = "pa-primitive-trails-and-water-camps";
-window.CAMPING_VERSION = "v23.1.1103";
+window.CAMPING_APP_VERSION = "v23.1.1104";
+window.CAMPING_APP_BUILD = "pa-allegheny-primitive-trails";
+window.CAMPING_DATA_VERSION = "v23.1.1104";
+window.CAMPING_DATA_BUILD = "pa-allegheny-primitive-trails";
+window.CAMPING_VERSION = "v23.1.1104";
 window.CAMPING_BUILD = {
-  version: "v23.1.1103",
-  build: "pa-primitive-trails-and-water-camps",
-  dataVersion: "v23.1.1103",
-  dataBuild: "pa-primitive-trails-and-water-camps",
+  version: "v23.1.1104",
+  build: "pa-allegheny-primitive-trails",
+  dataVersion: "v23.1.1104",
+  dataBuild: "pa-allegheny-primitive-trails",
   released: "2026-12-31",
-  label: "Pennsylvania primitive trails and water camps"
+  label: "Pennsylvania Allegheny National Forest primitive trail camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
