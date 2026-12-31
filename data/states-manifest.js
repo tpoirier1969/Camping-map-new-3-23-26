@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1544,
+    "count": 1541,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",

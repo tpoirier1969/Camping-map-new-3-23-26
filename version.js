@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1199";
-window.CAMPING_APP_BUILD = "pa-ridgway-shady-rest-hawk-mountain";
-window.CAMPING_DATA_VERSION = "v23.1.1199";
-window.CAMPING_DATA_BUILD = "pa-ridgway-shady-rest-hawk-mountain";
-window.CAMPING_VERSION = "v23.1.1199";
+window.CAMPING_APP_VERSION = "v23.1.1200";
+window.CAMPING_APP_BUILD = "pa-exact-duplicate-and-coordinate-audit";
+window.CAMPING_DATA_VERSION = "v23.1.1200";
+window.CAMPING_DATA_BUILD = "pa-exact-duplicate-and-coordinate-audit";
+window.CAMPING_VERSION = "v23.1.1200";
 window.CAMPING_BUILD = {
-  version: "v23.1.1199",
-  build: "pa-ridgway-shady-rest-hawk-mountain",
-  dataVersion: "v23.1.1199",
-  dataBuild: "pa-ridgway-shady-rest-hawk-mountain",
+  version: "v23.1.1200",
+  build: "pa-exact-duplicate-and-coordinate-audit",
+  dataVersion: "v23.1.1200",
+  dataBuild: "pa-exact-duplicate-and-coordinate-audit",
   released: "2026-12-31",
-  label: "Four incidental Pennsylvania camping destinations"
+  label: "Deduplicate three Pennsylvania destinations and improve hostel reference"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
