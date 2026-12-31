@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1448,
+    "count": 1450,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1249,7 +1249,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-rothrock-aft-and-clear-creek-v23.1.1165.js",
       "data/supplements/pa-little-slate-run-backpack-v23.1.1166.js",
       "data/supplements/pa-aft-rothrock-trail-areas-v23.1.1167.js",
-      "data/supplements/pa-mountain-and-wild-area-trails-v23.1.1168.js"
+      "data/supplements/pa-mountain-and-wild-area-trails-v23.1.1168.js",
+      "data/supplements/pa-anf-backpack-areas-v23.1.1169.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",

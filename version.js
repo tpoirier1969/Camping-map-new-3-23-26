@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1168";
-window.CAMPING_APP_BUILD = "pa-mountain-and-wild-area-trails";
-window.CAMPING_DATA_VERSION = "v23.1.1168";
-window.CAMPING_DATA_BUILD = "pa-mountain-and-wild-area-trails";
-window.CAMPING_VERSION = "v23.1.1168";
+window.CAMPING_APP_VERSION = "v23.1.1169";
+window.CAMPING_APP_BUILD = "pa-anf-backpack-areas";
+window.CAMPING_DATA_VERSION = "v23.1.1169";
+window.CAMPING_DATA_BUILD = "pa-anf-backpack-areas";
+window.CAMPING_VERSION = "v23.1.1169";
 window.CAMPING_BUILD = {
-  version: "v23.1.1168",
-  build: "pa-mountain-and-wild-area-trails",
-  dataVersion: "v23.1.1168",
-  dataBuild: "pa-mountain-and-wild-area-trails",
+  version: "v23.1.1169",
+  build: "pa-anf-backpack-areas",
+  dataVersion: "v23.1.1169",
+  dataBuild: "pa-anf-backpack-areas",
   released: "2026-12-31",
-  label: "Pennsylvania seven primitive mountain and wild-area trail references"
+  label: "Pennsylvania Allegheny National Forest primitive wilderness areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
