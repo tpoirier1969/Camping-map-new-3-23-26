@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1123";
-window.CAMPING_APP_BUILD = "pa-bikepack-and-elk-creek";
-window.CAMPING_DATA_VERSION = "v23.1.1123";
-window.CAMPING_DATA_BUILD = "pa-bikepack-and-elk-creek";
-window.CAMPING_VERSION = "v23.1.1123";
+window.CAMPING_APP_VERSION = "v23.1.1124";
+window.CAMPING_APP_BUILD = "pa-miller-mountain-and-endless";
+window.CAMPING_DATA_VERSION = "v23.1.1124";
+window.CAMPING_DATA_BUILD = "pa-miller-mountain-and-endless";
+window.CAMPING_VERSION = "v23.1.1124";
 window.CAMPING_BUILD = {
-  version: "v23.1.1123",
-  build: "pa-bikepack-and-elk-creek",
-  dataVersion: "v23.1.1123",
-  dataBuild: "pa-bikepack-and-elk-creek",
+  version: "v23.1.1124",
+  build: "pa-miller-mountain-and-endless",
+  dataVersion: "v23.1.1124",
+  dataBuild: "pa-miller-mountain-and-endless",
   released: "2026-12-31",
-  label: "Pennsylvania bikepacking and Elk Creek camping"
+  label: "Pennsylvania Miller Mountain and Endless camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
