@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1092,
+    "count": 1107,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1186,7 +1186,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-french-creek-and-backpacking-trails-v23.1.1102.js",
       "data/supplements/pa-primitive-trails-and-water-camps-v23.1.1103.js",
       "data/supplements/pa-allegheny-primitive-trails-v23.1.1104.js",
-      "data/supplements/pa-loyalsock-shelters-and-rustic-v23.1.1105.js"
+      "data/supplements/pa-loyalsock-shelters-and-rustic-v23.1.1105.js",
+      "data/supplements/pa-tuscarora-juniata-rustic-v23.1.1106.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",
