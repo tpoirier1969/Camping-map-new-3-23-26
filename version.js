@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1112";
-window.CAMPING_APP_BUILD = "pa-wild-areas-wertz";
-window.CAMPING_DATA_VERSION = "v23.1.1112";
-window.CAMPING_DATA_BUILD = "pa-wild-areas-wertz";
-window.CAMPING_VERSION = "v23.1.1112";
+window.CAMPING_APP_VERSION = "v23.1.1113";
+window.CAMPING_APP_BUILD = "pa-rothrock-and-bullion-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1113";
+window.CAMPING_DATA_BUILD = "pa-rothrock-and-bullion-primitive";
+window.CAMPING_VERSION = "v23.1.1113";
 window.CAMPING_BUILD = {
-  version: "v23.1.1112",
-  build: "pa-wild-areas-wertz",
-  dataVersion: "v23.1.1112",
-  dataBuild: "pa-wild-areas-wertz",
+  version: "v23.1.1113",
+  build: "pa-rothrock-and-bullion-primitive",
+  dataVersion: "v23.1.1113",
+  dataBuild: "pa-rothrock-and-bullion-primitive",
   released: "2026-12-31",
-  label: "Pennsylvania wild areas and Wertz primitive camping"
+  label: "Pennsylvania Rothrock and Bullion Run primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
