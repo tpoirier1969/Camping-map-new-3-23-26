@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1192";
-window.CAMPING_APP_BUILD = "pa-maple-festival-and-two-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.1192";
-window.CAMPING_DATA_BUILD = "pa-maple-festival-and-two-campgrounds";
-window.CAMPING_VERSION = "v23.1.1192";
+window.CAMPING_APP_VERSION = "v23.1.1193";
+window.CAMPING_APP_BUILD = "pa-gap-bike-and-equestrian-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1193";
+window.CAMPING_DATA_BUILD = "pa-gap-bike-and-equestrian-camping";
+window.CAMPING_VERSION = "v23.1.1193";
 window.CAMPING_BUILD = {
-  version: "v23.1.1192",
-  build: "pa-maple-festival-and-two-campgrounds",
-  dataVersion: "v23.1.1192",
-  dataBuild: "pa-maple-festival-and-two-campgrounds",
+  version: "v23.1.1193",
+  build: "pa-gap-bike-and-equestrian-camping",
+  dataVersion: "v23.1.1193",
+  dataBuild: "pa-gap-bike-and-equestrian-camping",
   released: "2026-12-31",
-  label: "GAP tent campsite and two incidental camping facilities"
+  label: "GAP bike-in tents and three incidental campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
