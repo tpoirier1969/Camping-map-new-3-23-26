@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1198";
-window.CAMPING_APP_BUILD = "pa-susquehanna-big-mill-creek-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1198";
-window.CAMPING_DATA_BUILD = "pa-susquehanna-big-mill-creek-camps";
-window.CAMPING_VERSION = "v23.1.1198";
+window.CAMPING_APP_VERSION = "v23.1.1199";
+window.CAMPING_APP_BUILD = "pa-ridgway-shady-rest-hawk-mountain";
+window.CAMPING_DATA_VERSION = "v23.1.1199";
+window.CAMPING_DATA_BUILD = "pa-ridgway-shady-rest-hawk-mountain";
+window.CAMPING_VERSION = "v23.1.1199";
 window.CAMPING_BUILD = {
-  version: "v23.1.1198",
-  build: "pa-susquehanna-big-mill-creek-camps",
-  dataVersion: "v23.1.1198",
-  dataBuild: "pa-susquehanna-big-mill-creek-camps",
+  version: "v23.1.1199",
+  build: "pa-ridgway-shady-rest-hawk-mountain",
+  dataVersion: "v23.1.1199",
+  dataBuild: "pa-ridgway-shady-rest-hawk-mountain",
   released: "2026-12-31",
-  label: "Two primitive camping destinations and two incidental campgrounds"
+  label: "Four incidental Pennsylvania camping destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
