@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1088";
-window.CAMPING_APP_BUILD = "ny-six-separated-forest-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1088";
-window.CAMPING_DATA_BUILD = "ny-six-separated-forest-areas";
-window.CAMPING_VERSION = "v23.1.1088";
+window.CAMPING_APP_VERSION = "v23.1.1089";
+window.CAMPING_APP_BUILD = "ny-crary-and-brown-barn-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1089";
+window.CAMPING_DATA_BUILD = "ny-crary-and-brown-barn-rustic";
+window.CAMPING_VERSION = "v23.1.1089";
 window.CAMPING_BUILD = {
-  version: "v23.1.1088",
-  build: "ny-six-separated-forest-areas",
-  dataVersion: "v23.1.1088",
-  dataBuild: "ny-six-separated-forest-areas",
+  version: "v23.1.1089",
+  build: "ny-crary-and-brown-barn-rustic",
+  dataVersion: "v23.1.1089",
+  dataBuild: "ny-crary-and-brown-barn-rustic",
   released: "2026-12-31",
-  label: "New York verified separated rustic forest areas"
+  label: "New York verified public and private rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
