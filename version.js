@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1153";
-window.CAMPING_APP_BUILD = "pa-primitive-atv-and-specialty-camp";
-window.CAMPING_DATA_VERSION = "v23.1.1153";
-window.CAMPING_DATA_BUILD = "pa-primitive-atv-and-specialty-camp";
-window.CAMPING_VERSION = "v23.1.1153";
+window.CAMPING_APP_VERSION = "v23.1.1154";
+window.CAMPING_APP_BUILD = "pa-paddlers-lane-and-mixed-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1154";
+window.CAMPING_DATA_BUILD = "pa-paddlers-lane-and-mixed-camps";
+window.CAMPING_VERSION = "v23.1.1154";
 window.CAMPING_BUILD = {
-  version: "v23.1.1153",
-  build: "pa-primitive-atv-and-specialty-camp",
-  dataVersion: "v23.1.1153",
-  dataBuild: "pa-primitive-atv-and-specialty-camp",
+  version: "v23.1.1154",
+  build: "pa-paddlers-lane-and-mixed-camps",
+  dataVersion: "v23.1.1154",
+  dataBuild: "pa-paddlers-lane-and-mixed-camps",
   released: "2026-12-31",
-  label: "Pennsylvania primitive ATV and limited specialty camping"
+  label: "Pennsylvania riverside and mixed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
