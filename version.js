@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1107";
-window.CAMPING_APP_BUILD = "pa-raystown-tenley-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1107";
-window.CAMPING_DATA_BUILD = "pa-raystown-tenley-camping";
-window.CAMPING_VERSION = "v23.1.1107";
+window.CAMPING_APP_VERSION = "v23.1.1108";
+window.CAMPING_APP_BUILD = "pa-sts-and-william-penn-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1108";
+window.CAMPING_DATA_BUILD = "pa-sts-and-william-penn-primitive";
+window.CAMPING_VERSION = "v23.1.1108";
 window.CAMPING_BUILD = {
-  version: "v23.1.1107",
-  build: "pa-raystown-tenley-camping",
-  dataVersion: "v23.1.1107",
-  dataBuild: "pa-raystown-tenley-camping",
+  version: "v23.1.1108",
+  build: "pa-sts-and-william-penn-primitive",
+  dataVersion: "v23.1.1108",
+  dataBuild: "pa-sts-and-william-penn-primitive",
   released: "2026-12-31",
-  label: "Pennsylvania Raystown Lake and Tenley Park camping"
+  label: "Pennsylvania Susquehannock Trail and William Penn primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
