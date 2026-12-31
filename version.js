@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1147";
-window.CAMPING_APP_BUILD = "pa-farm-and-woodland-tents";
-window.CAMPING_DATA_VERSION = "v23.1.1147";
-window.CAMPING_DATA_BUILD = "pa-farm-and-woodland-tents";
-window.CAMPING_VERSION = "v23.1.1147";
+window.CAMPING_APP_VERSION = "v23.1.1148";
+window.CAMPING_APP_BUILD = "pa-riverfront-and-mountain-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1148";
+window.CAMPING_DATA_BUILD = "pa-riverfront-and-mountain-rustic";
+window.CAMPING_VERSION = "v23.1.1148";
 window.CAMPING_BUILD = {
-  version: "v23.1.1147",
-  build: "pa-farm-and-woodland-tents",
-  dataVersion: "v23.1.1147",
-  dataBuild: "pa-farm-and-woodland-tents",
+  version: "v23.1.1148",
+  build: "pa-riverfront-and-mountain-rustic",
+  dataVersion: "v23.1.1148",
+  dataBuild: "pa-riverfront-and-mountain-rustic",
   released: "2026-12-31",
-  label: "Pennsylvania farm and woodland rustic tents"
+  label: "Pennsylvania riverfront and mountain rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
