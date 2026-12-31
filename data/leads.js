@@ -39743,3 +39743,105 @@ window.CAMPING_LEADS = [
     "relatedActiveOrPendingRecord": "pa-bee-tree-ski-backpack; pa-reject-fork-hill-natural-area"
   }
 ];
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-wardwell",
+  "state": "PA",
+  "name": "Wardwell Island overnight / orphaned well cleanup",
+  "countyRegion": "Allegheny River",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://edit.blm.gov/blog/2025-01-16/orphaned-wells-blm-and-its-partners-address-centuries-old-pollution",
+  "coordinate": null,
+  "coordinateConfidence": "No verified camping reference point.",
+  "blocker": "Recent well cleanup and current camping / access status not verified.",
+  "nextAction": "Resolve named geographic area, overnight rules, and public access before publication.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1176"
+});
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-huntley-mt",
+  "state": "PA",
+  "name": "Huntley Mountain primitive area",
+  "countyRegion": "Tioga",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/tioga/camping",
+  "coordinate": null,
+  "coordinateConfidence": "No verified camping reference point.",
+  "blocker": "No defensible named camping reference point.",
+  "nextAction": "Resolve named geographic area, overnight rules, and public access before publication.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1176"
+});
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-rm2356",
+  "state": "PA",
+  "name": "Paddle campground river mile 235.6",
+  "countyRegion": "Allegheny",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests",
+  "coordinate": null,
+  "coordinateConfidence": "No verified camping reference point.",
+  "blocker": "No verified legal public-land intersection.",
+  "nextAction": "Resolve named geographic area, overnight rules, and public access before publication.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1176"
+});
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-silver-ott",
+  "state": "PA",
+  "name": "Mid State Trail Silver Branch / Ott Fork camp reports",
+  "countyRegion": "Tioga",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://midatlantichikes.net/hikes/mst-1/",
+  "coordinate": null,
+  "coordinateConfidence": "No verified camping reference point.",
+  "blocker": "No campsite-specific coordinates or sufficiently distinct named forest area.",
+  "nextAction": "Resolve named geographic area, overnight rules, and public access before publication.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1176"
+});
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-barron-tract",
+  "state": "PA",
+  "name": "Forbes Barron Tract camping outside closure",
+  "countyRegion": "Somerset",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/forbes/camping",
+  "coordinate": null,
+  "coordinateConfidence": "No verified camping reference point.",
+  "blocker": "Blue Hole and designated corridors closed; verify independent area outside closure.",
+  "nextAction": "Resolve named geographic area, overnight rules, and public access before publication.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1176"
+});
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-clarion-river-lands",
+  "state": "PA",
+  "name": "Clarion River Lands primitive camping policy",
+  "countyRegion": "Forest / Clarion",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/clear-creek/camping",
+  "coordinate": null,
+  "coordinateConfidence": "No verified camping reference point.",
+  "blocker": "Partially managed under state parks as designated camping only; existing shelter; seek legal separate tract.",
+  "nextAction": "Resolve named geographic area, overnight rules, and public access before publication.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1176"
+});

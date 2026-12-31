@@ -14879,3 +14879,147 @@ window.CAMPING_REJECTED.push({
   "lastCheckedVersion": "v23.1.1165",
   "lastCheckedDate": "2026-12-31"
 });
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-blue-hole-forbes",
+  "state": "PA",
+  "name": "Blue Hole / Blue Hole Road",
+  "countyRegion": "Somerset",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Official permission and distinct lawful camp location later verified."
+  ],
+  "sourceSummary": "Official all-camping closure; lead contamination advisory.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/forbes/camping",
+  "lastCheckedVersion": "v23.1.1176",
+  "lastCheckedDate": "2026-12-31"
+});
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-ice-break-pine-creek",
+  "state": "PA",
+  "name": "Ice Break Pine Creek",
+  "countyRegion": "Tioga",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Official permission and distinct lawful camp location later verified."
+  ],
+  "sourceSummary": "Within Natural Area prohibition.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/tioga/camping",
+  "lastCheckedVersion": "v23.1.1176",
+  "lastCheckedDate": "2026-12-31"
+});
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-hessel-gessel-parking",
+  "state": "PA",
+  "name": "Hessel Gessel parking proximity",
+  "countyRegion": "Pennsylvania",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Official permission and distinct lawful camp location later verified."
+  ],
+  "sourceSummary": "Claimed camping point 11 m from parking; no lawful primitive pad proof.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests",
+  "lastCheckedVersion": "v23.1.1176",
+  "lastCheckedDate": "2026-12-31"
+});
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-moss-falls-fire-ring",
+  "state": "PA",
+  "name": "Moss Falls fire ring",
+  "countyRegion": "Pennsylvania",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Official permission and distinct lawful camp location later verified."
+  ],
+  "sourceSummary": "Claimed fire ring 6 m from waterfall or road; fails setbacks.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests",
+  "lastCheckedVersion": "v23.1.1176",
+  "lastCheckedDate": "2026-12-31"
+});
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-golden-eagle-trail",
+  "state": "PA",
+  "name": "Golden Eagle Trail overnight camping",
+  "countyRegion": "Pennsylvania",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Official permission and distinct lawful camp location later verified."
+  ],
+  "sourceSummary": "Official trail prohibition.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests",
+  "lastCheckedVersion": "v23.1.1176",
+  "lastCheckedDate": "2026-12-31"
+});
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-jerry-ridge-bucktail",
+  "state": "PA",
+  "name": "Jerry Ridge / County Line camp",
+  "countyRegion": "Pennsylvania",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Official permission and distinct lawful camp location later verified."
+  ],
+  "sourceSummary": "Within Bucktail State Park Natural Area.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests",
+  "lastCheckedVersion": "v23.1.1176",
+  "lastCheckedDate": "2026-12-31"
+});
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-wolf-creek-clear-creek",
+  "state": "PA",
+  "name": "Clear Creek Wolf Creek Tract",
+  "countyRegion": "Venango",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Official permission and distinct lawful camp location later verified."
+  ],
+  "sourceSummary": "Official tract brochure prohibits camping.",
+  "sourceUrl": "https://elibrary.dcnr.pa.gov/PDFProvider.ashx?action=PDFStream&docID=10749189",
+  "lastCheckedVersion": "v23.1.1176",
+  "lastCheckedDate": "2026-12-31"
+});
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-mckeever-clear-creek",
+  "state": "PA",
+  "name": "McKeever Center Tract",
+  "countyRegion": "Mercer",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Official permission and distinct lawful camp location later verified."
+  ],
+  "sourceSummary": "Official tract brochure prohibits camping.",
+  "sourceUrl": "https://elibrary.dcnr.pa.gov/PDFProvider.ashx?action=PDFStream&docID=10749176",
+  "lastCheckedVersion": "v23.1.1176",
+  "lastCheckedDate": "2026-12-31"
+});
