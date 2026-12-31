@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1149";
-window.CAMPING_APP_BUILD = "pa-blue-mountain-and-irish-valley";
-window.CAMPING_DATA_VERSION = "v23.1.1149";
-window.CAMPING_DATA_BUILD = "pa-blue-mountain-and-irish-valley";
-window.CAMPING_VERSION = "v23.1.1149";
+window.CAMPING_APP_VERSION = "v23.1.1150";
+window.CAMPING_APP_BUILD = "pa-creekside-tent-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1150";
+window.CAMPING_DATA_BUILD = "pa-creekside-tent-camping";
+window.CAMPING_VERSION = "v23.1.1150";
 window.CAMPING_BUILD = {
-  version: "v23.1.1149",
-  build: "pa-blue-mountain-and-irish-valley",
-  dataVersion: "v23.1.1149",
-  dataBuild: "pa-blue-mountain-and-irish-valley",
+  version: "v23.1.1150",
+  build: "pa-creekside-tent-camping",
+  dataVersion: "v23.1.1150",
+  dataBuild: "pa-creekside-tent-camping",
   released: "2026-12-31",
-  label: "Pennsylvania dry and mixed campgrounds"
+  label: "Pennsylvania creekside and walk-in tent camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
