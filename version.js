@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1197";
-window.CAMPING_APP_BUILD = "pa-stoney-run-and-other-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1197";
-window.CAMPING_DATA_BUILD = "pa-stoney-run-and-other-camps";
-window.CAMPING_VERSION = "v23.1.1197";
+window.CAMPING_APP_VERSION = "v23.1.1198";
+window.CAMPING_APP_BUILD = "pa-susquehanna-big-mill-creek-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1198";
+window.CAMPING_DATA_BUILD = "pa-susquehanna-big-mill-creek-camps";
+window.CAMPING_VERSION = "v23.1.1198";
 window.CAMPING_BUILD = {
-  version: "v23.1.1197",
-  build: "pa-stoney-run-and-other-camps",
-  dataVersion: "v23.1.1197",
-  dataBuild: "pa-stoney-run-and-other-camps",
+  version: "v23.1.1198",
+  build: "pa-susquehanna-big-mill-creek-camps",
+  dataVersion: "v23.1.1198",
+  dataBuild: "pa-susquehanna-big-mill-creek-camps",
   released: "2026-12-31",
-  label: "Stoney Run primitive camping and four other verified destinations"
+  label: "Two primitive camping destinations and two incidental campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

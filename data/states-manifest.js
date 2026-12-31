@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1536,
+    "count": 1540,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1278,7 +1278,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-sunfish-pond-county-park-v23.1.1194.js",
       "data/supplements/pa-trailhead-ohv-campground-v23.1.1195.js",
       "data/supplements/pa-six-incidental-campgrounds-v23.1.1196.js",
-      "data/supplements/pa-stoney-run-and-other-camps-v23.1.1197.js"
+      "data/supplements/pa-stoney-run-and-other-camps-v23.1.1197.js",
+      "data/supplements/pa-susquehanna-big-mill-creek-camps-v23.1.1198.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",
