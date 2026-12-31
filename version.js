@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1109";
-window.CAMPING_APP_BUILD = "pa-baker-trail-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.1109";
-window.CAMPING_DATA_BUILD = "pa-baker-trail-shelters";
-window.CAMPING_VERSION = "v23.1.1109";
+window.CAMPING_APP_VERSION = "v23.1.1110";
+window.CAMPING_APP_BUILD = "pa-trail-and-municipal-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1110";
+window.CAMPING_DATA_BUILD = "pa-trail-and-municipal-primitive";
+window.CAMPING_VERSION = "v23.1.1110";
 window.CAMPING_BUILD = {
-  version: "v23.1.1109",
-  build: "pa-baker-trail-shelters",
-  dataVersion: "v23.1.1109",
-  dataBuild: "pa-baker-trail-shelters",
+  version: "v23.1.1110",
+  build: "pa-trail-and-municipal-primitive",
+  dataVersion: "v23.1.1110",
+  dataBuild: "pa-trail-and-municipal-primitive",
   released: "2026-12-31",
-  label: "Pennsylvania Baker Trail overnight shelters"
+  label: "Pennsylvania trail and municipal primitive camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
