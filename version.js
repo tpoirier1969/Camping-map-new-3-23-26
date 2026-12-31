@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1151";
-window.CAMPING_APP_BUILD = "pa-walk-in-and-farm-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1151";
-window.CAMPING_DATA_BUILD = "pa-walk-in-and-farm-camping";
-window.CAMPING_VERSION = "v23.1.1151";
+window.CAMPING_APP_VERSION = "v23.1.1152";
+window.CAMPING_APP_BUILD = "pa-walk-in-and-youth-group";
+window.CAMPING_DATA_VERSION = "v23.1.1152";
+window.CAMPING_DATA_BUILD = "pa-walk-in-and-youth-group";
+window.CAMPING_VERSION = "v23.1.1152";
 window.CAMPING_BUILD = {
-  version: "v23.1.1151",
-  build: "pa-walk-in-and-farm-camping",
-  dataVersion: "v23.1.1151",
-  dataBuild: "pa-walk-in-and-farm-camping",
+  version: "v23.1.1152",
+  build: "pa-walk-in-and-youth-group",
+  dataVersion: "v23.1.1152",
+  dataBuild: "pa-walk-in-and-youth-group",
   released: "2026-12-31",
-  label: "Pennsylvania walk-in and dry farm camping"
+  label: "Pennsylvania primitive walk-in and limited youth group camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
