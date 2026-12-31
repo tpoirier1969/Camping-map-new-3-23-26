@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1463,
+    "count": 1464,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1253,7 +1253,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-anf-backpack-areas-v23.1.1169.js",
       "data/supplements/pa-wild-areas-and-wilderness-islands-v23.1.1170.js",
       "data/supplements/pa-anf-wpc-paddle-islands-v23.1.1171.js",
-      "data/supplements/pa-lehigh-gap-at-primitive-v23.1.1172.js"
+      "data/supplements/pa-lehigh-gap-at-primitive-v23.1.1172.js",
+      "data/supplements/pa-hammersley-summerson-v23.1.1173.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",

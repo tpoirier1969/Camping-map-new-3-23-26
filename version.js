@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1172";
-window.CAMPING_APP_BUILD = "pa-lehigh-gap-at-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1172";
-window.CAMPING_DATA_BUILD = "pa-lehigh-gap-at-primitive";
-window.CAMPING_VERSION = "v23.1.1172";
+window.CAMPING_APP_VERSION = "v23.1.1173";
+window.CAMPING_APP_BUILD = "pa-hammersley-summerson";
+window.CAMPING_DATA_VERSION = "v23.1.1173";
+window.CAMPING_DATA_BUILD = "pa-hammersley-summerson";
+window.CAMPING_VERSION = "v23.1.1173";
 window.CAMPING_BUILD = {
-  version: "v23.1.1172",
-  build: "pa-lehigh-gap-at-primitive",
-  dataVersion: "v23.1.1172",
-  dataBuild: "pa-lehigh-gap-at-primitive",
+  version: "v23.1.1173",
+  build: "pa-hammersley-summerson",
+  dataVersion: "v23.1.1173",
+  dataBuild: "pa-hammersley-summerson",
   released: "2026-12-31",
-  label: "Pennsylvania Lehigh Gap Appalachian Trail restricted primitive areas"
+  label: "Pennsylvania Hammersley Wild Area primitive backpacking"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
