@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1124";
-window.CAMPING_APP_BUILD = "pa-miller-mountain-and-endless";
-window.CAMPING_DATA_VERSION = "v23.1.1124";
-window.CAMPING_DATA_BUILD = "pa-miller-mountain-and-endless";
-window.CAMPING_VERSION = "v23.1.1124";
+window.CAMPING_APP_VERSION = "v23.1.1125";
+window.CAMPING_APP_BUILD = "pa-baker-run-municipal-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1125";
+window.CAMPING_DATA_BUILD = "pa-baker-run-municipal-camps";
+window.CAMPING_VERSION = "v23.1.1125";
 window.CAMPING_BUILD = {
-  version: "v23.1.1124",
-  build: "pa-miller-mountain-and-endless",
-  dataVersion: "v23.1.1124",
-  dataBuild: "pa-miller-mountain-and-endless",
+  version: "v23.1.1125",
+  build: "pa-baker-run-municipal-camps",
+  dataVersion: "v23.1.1125",
+  dataBuild: "pa-baker-run-municipal-camps",
   released: "2026-12-31",
-  label: "Pennsylvania Miller Mountain and Endless camping"
+  label: "Pennsylvania Baker Run, permit camping and Dotter coordinate correction"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
