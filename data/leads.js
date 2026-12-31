@@ -40032,3 +40032,24 @@ window.CAMPING_LEADS.push({
   "lastCheckedDate": "2026-12-31",
   "lastCheckedVersion": "v23.1.1188"
 });
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-scrub-mountain",
+  "state": "PA",
+  "name": "Scrub Mountain Retreat",
+  "countyRegion": "Carbon",
+  "leadType": "camping_status_review",
+  "likelyLayer": "rustic",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://thedyrt.com/camping/pennsylvania/scrub-mountain-retreat",
+  "coordinate": null,
+  "blocker": "Only introduction review from 2024, no actual stay or current operator confirmation.",
+  "nextAction": "Confirm active current operation through operator listing or recent overnight stay.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1194"
+});
+
+
+
+

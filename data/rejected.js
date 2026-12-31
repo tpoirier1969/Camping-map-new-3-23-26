@@ -15194,3 +15194,22 @@ window.CAMPING_REJECTED.push({
   "lastCheckedVersion": "v23.1.1188",
   "lastCheckedDate": "2026-12-31"
 });
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-mt-pisgah-county-dayuse",
+  "state": "PA",
+  "name": "Mount Pisgah County Park",
+  "countyRegion": "Bradford",
+  "rejectedAsLayer": "County Camping",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "County publishes current overnight camping permission."
+  ],
+  "sourceSummary": "County’s 2026 public listing specifies day-use only, notwithstanding older plans.",
+  "sourceUrl": "https://www.bradfordcountypa.gov/facilities/facility/details/Mt-Pisgah-County-Park-6",
+  "lastCheckedVersion": "v23.1.1194",
+  "lastCheckedDate": "2026-12-31"
+});
