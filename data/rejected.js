@@ -15080,3 +15080,41 @@ window.CAMPING_REJECTED.push({
   "lastCheckedVersion": "v23.1.1179",
   "lastCheckedDate": "2026-12-31"
 });
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-anders-run-natural",
+  "state": "PA",
+  "name": "Anders Run Natural Area",
+  "countyRegion": "Warren",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_duplicate",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Distinct lawful overnight area verified."
+  ],
+  "sourceSummary": "Current forest rules prohibit camping in natural areas despite community report.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/cornplanter/camping",
+  "lastCheckedVersion": "v23.1.1181",
+  "lastCheckedDate": "2026-12-31"
+});
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-north-woods-mountain-streams",
+  "state": "PA",
+  "name": "North Woods / Mountain Streams duplicate area",
+  "countyRegion": "Westmoreland",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_duplicate",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Distinct lawful overnight area verified."
+  ],
+  "sourceSummary": "Contiguous with mapped Mountain Streams Area and proposed anchor outside state forest.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/forbes/camping",
+  "lastCheckedVersion": "v23.1.1181",
+  "lastCheckedDate": "2026-12-31"
+});

@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1180";
-window.CAMPING_APP_BUILD = "pa-sproul-clendenin-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.1180";
-window.CAMPING_DATA_BUILD = "pa-sproul-clendenin-backpack";
-window.CAMPING_VERSION = "v23.1.1180";
+window.CAMPING_APP_VERSION = "v23.1.1181";
+window.CAMPING_APP_BUILD = "pa-sproul-round-island-backpack";
+window.CAMPING_DATA_VERSION = "v23.1.1181";
+window.CAMPING_DATA_BUILD = "pa-sproul-round-island-backpack";
+window.CAMPING_VERSION = "v23.1.1181";
 window.CAMPING_BUILD = {
-  version: "v23.1.1180",
-  build: "pa-sproul-clendenin-backpack",
-  dataVersion: "v23.1.1180",
-  dataBuild: "pa-sproul-clendenin-backpack",
+  version: "v23.1.1181",
+  build: "pa-sproul-round-island-backpack",
+  dataVersion: "v23.1.1181",
+  dataBuild: "pa-sproul-round-island-backpack",
   released: "2026-12-31",
-  label: "PA Sproul Clendenin and Shoemaker Ridge primitive backpacking"
+  label: "Pennsylvania Sproul Round Island Run / Jacobs Hollow primitive area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
