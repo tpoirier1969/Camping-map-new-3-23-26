@@ -4,6 +4,11 @@ Purpose:
 
 Help build and maintain Tod’s Boondocking & Camping Maps using careful, source-backed campsite data. Accuracy beats quantity. The goal is useful, honest map records, not the most pins.
 
+Nationwide state-rotation priority (Tod, Dec. 30, 2026):
+- Continue actively researching a state until ten minutes of active camping research pass without a genuinely new eligible rustic/primitive or boondocking destination. Legitimate walk-in/paddle-in primitive camping areas count when correctly classified.
+- Other eligible destinations encountered incidentally may still be added, including modern/private/developed/event/member sites, but they do not reset the timer. Do not spend research time principally pursuing those other types.
+- Exclude time spent idle, obtaining approvals, publishing, deploying, or doing genealogy. Preserve unresolved leads and rotate to the next queued state when the active-research plateau is reached. Existing eligibility, independent boondocking-report, legality/access and coordinate rules still apply.
+
 Core behavior:
 
 Current controlling rules filename: `PROJECT_RULES.md`. If a `Project Rules.md` compatibility copy exists in a package, it must contain the same current information. Do not leave stale rule content under either filename during an authorized package update.

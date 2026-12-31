@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1077";
-window.CAMPING_APP_BUILD = "ny-five-public-walk-in-camping-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1077";
-window.CAMPING_DATA_BUILD = "ny-five-public-walk-in-camping-areas";
-window.CAMPING_VERSION = "v23.1.1077";
+window.CAMPING_APP_VERSION = "v23.1.1078";
+window.CAMPING_APP_BUILD = "ny-rustic-and-incidental-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1078";
+window.CAMPING_DATA_BUILD = "ny-rustic-and-incidental-camps";
+window.CAMPING_VERSION = "v23.1.1078";
 window.CAMPING_BUILD = {
-  version: "v23.1.1077",
-  build: "ny-five-public-walk-in-camping-areas",
-  dataVersion: "v23.1.1077",
-  dataBuild: "ny-five-public-walk-in-camping-areas",
-  released: "2026-12-30",
-  label: "New York verified walk-in primitive camping areas"
+  version: "v23.1.1078",
+  build: "ny-rustic-and-incidental-camps",
+  dataVersion: "v23.1.1078",
+  dataBuild: "ny-rustic-and-incidental-camps",
+  released: "2026-12-31",
+  label: "New York verified rustic and incidental camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
