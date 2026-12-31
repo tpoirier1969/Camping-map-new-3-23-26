@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1126";
-window.CAMPING_APP_BUILD = "pa-private-rustic-localities";
-window.CAMPING_DATA_VERSION = "v23.1.1126";
-window.CAMPING_DATA_BUILD = "pa-private-rustic-localities";
-window.CAMPING_VERSION = "v23.1.1126";
+window.CAMPING_APP_VERSION = "v23.1.1127";
+window.CAMPING_APP_BUILD = "pa-rural-dry-camping-hosts";
+window.CAMPING_DATA_VERSION = "v23.1.1127";
+window.CAMPING_DATA_BUILD = "pa-rural-dry-camping-hosts";
+window.CAMPING_VERSION = "v23.1.1127";
 window.CAMPING_BUILD = {
-  version: "v23.1.1126",
-  build: "pa-private-rustic-localities",
-  dataVersion: "v23.1.1126",
-  dataBuild: "pa-private-rustic-localities",
+  version: "v23.1.1127",
+  build: "pa-rural-dry-camping-hosts",
+  dataVersion: "v23.1.1127",
+  dataBuild: "pa-rural-dry-camping-hosts",
   released: "2026-12-31",
-  label: "Pennsylvania paid primitive hosts and incidental camping"
+  label: "Pennsylvania rural dry-camping host area references"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
