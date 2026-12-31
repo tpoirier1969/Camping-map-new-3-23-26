@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1116";
-window.CAMPING_APP_BUILD = "pa-nct-west-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.1116";
-window.CAMPING_DATA_BUILD = "pa-nct-west-shelters";
-window.CAMPING_VERSION = "v23.1.1116";
+window.CAMPING_APP_VERSION = "v23.1.1117";
+window.CAMPING_APP_BUILD = "pa-nct-swatara-woy-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1117";
+window.CAMPING_DATA_BUILD = "pa-nct-swatara-woy-primitive";
+window.CAMPING_VERSION = "v23.1.1117";
 window.CAMPING_BUILD = {
-  version: "v23.1.1116",
-  build: "pa-nct-west-shelters",
-  dataVersion: "v23.1.1116",
-  dataBuild: "pa-nct-west-shelters",
+  version: "v23.1.1117",
+  build: "pa-nct-swatara-woy-primitive",
+  dataVersion: "v23.1.1117",
+  dataBuild: "pa-nct-swatara-woy-primitive",
   released: "2026-12-31",
-  label: "Pennsylvania western North Country Trail shelters"
+  label: "Pennsylvania North Country Trail, Swatara and Woy camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
