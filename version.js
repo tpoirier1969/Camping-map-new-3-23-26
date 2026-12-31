@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1142";
-window.CAMPING_APP_BUILD = "pa-grampys-and-greenhills";
-window.CAMPING_DATA_VERSION = "v23.1.1142";
-window.CAMPING_DATA_BUILD = "pa-grampys-and-greenhills";
-window.CAMPING_VERSION = "v23.1.1142";
+window.CAMPING_APP_VERSION = "v23.1.1143";
+window.CAMPING_APP_BUILD = "pa-walk-in-creek-and-woods";
+window.CAMPING_DATA_VERSION = "v23.1.1143";
+window.CAMPING_DATA_BUILD = "pa-walk-in-creek-and-woods";
+window.CAMPING_VERSION = "v23.1.1143";
 window.CAMPING_BUILD = {
-  version: "v23.1.1142",
-  build: "pa-grampys-and-greenhills",
-  dataVersion: "v23.1.1142",
-  dataBuild: "pa-grampys-and-greenhills",
+  version: "v23.1.1143",
+  build: "pa-walk-in-creek-and-woods",
+  dataVersion: "v23.1.1143",
+  dataBuild: "pa-walk-in-creek-and-woods",
   released: "2026-12-31",
-  label: "Pennsylvania farm and dry camping options"
+  label: "Pennsylvania walk-in creek and woodland tent camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
