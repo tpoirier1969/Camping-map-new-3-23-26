@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1085";
-window.CAMPING_APP_BUILD = "ny-catskill-rustic-and-lease-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1085";
-window.CAMPING_DATA_BUILD = "ny-catskill-rustic-and-lease-areas";
-window.CAMPING_VERSION = "v23.1.1085";
+window.CAMPING_APP_VERSION = "v23.1.1086";
+window.CAMPING_APP_BUILD = "ny-five-detached-tracts-dedup";
+window.CAMPING_DATA_VERSION = "v23.1.1086";
+window.CAMPING_DATA_BUILD = "ny-five-detached-tracts-dedup";
+window.CAMPING_VERSION = "v23.1.1086";
 window.CAMPING_BUILD = {
-  version: "v23.1.1085",
-  build: "ny-catskill-rustic-and-lease-areas",
-  dataVersion: "v23.1.1085",
-  dataBuild: "ny-catskill-rustic-and-lease-areas",
+  version: "v23.1.1086",
+  build: "ny-five-detached-tracts-dedup",
+  dataVersion: "v23.1.1086",
+  dataBuild: "ny-five-detached-tracts-dedup",
   released: "2026-12-31",
-  label: "New York verified rustic camping and incidental lease camping"
+  label: "New York verified detached rustic areas and duplicate cleanup"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
