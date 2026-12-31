@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1130";
-window.CAMPING_APP_BUILD = "pa-motorsport-and-ranch-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1130";
-window.CAMPING_DATA_BUILD = "pa-motorsport-and-ranch-camping";
-window.CAMPING_VERSION = "v23.1.1130";
+window.CAMPING_APP_VERSION = "v23.1.1131";
+window.CAMPING_APP_BUILD = "pa-rural-camping-and-locality-references";
+window.CAMPING_DATA_VERSION = "v23.1.1131";
+window.CAMPING_DATA_BUILD = "pa-rural-camping-and-locality-references";
+window.CAMPING_VERSION = "v23.1.1131";
 window.CAMPING_BUILD = {
-  version: "v23.1.1130",
-  build: "pa-motorsport-and-ranch-camping",
-  dataVersion: "v23.1.1130",
-  dataBuild: "pa-motorsport-and-ranch-camping",
+  version: "v23.1.1131",
+  build: "pa-rural-camping-and-locality-references",
+  dataVersion: "v23.1.1131",
+  dataBuild: "pa-rural-camping-and-locality-references",
   released: "2026-12-31",
-  label: "Pennsylvania motorsport and ranch primitive camping"
+  label: "Pennsylvania rural camping and locality references"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
