@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1150";
-window.CAMPING_APP_BUILD = "pa-creekside-tent-camping";
-window.CAMPING_DATA_VERSION = "v23.1.1150";
-window.CAMPING_DATA_BUILD = "pa-creekside-tent-camping";
-window.CAMPING_VERSION = "v23.1.1150";
+window.CAMPING_APP_VERSION = "v23.1.1151";
+window.CAMPING_APP_BUILD = "pa-walk-in-and-farm-camping";
+window.CAMPING_DATA_VERSION = "v23.1.1151";
+window.CAMPING_DATA_BUILD = "pa-walk-in-and-farm-camping";
+window.CAMPING_VERSION = "v23.1.1151";
 window.CAMPING_BUILD = {
-  version: "v23.1.1150",
-  build: "pa-creekside-tent-camping",
-  dataVersion: "v23.1.1150",
-  dataBuild: "pa-creekside-tent-camping",
+  version: "v23.1.1151",
+  build: "pa-walk-in-and-farm-camping",
+  dataVersion: "v23.1.1151",
+  dataBuild: "pa-walk-in-and-farm-camping",
   released: "2026-12-31",
-  label: "Pennsylvania creekside and walk-in tent camping"
+  label: "Pennsylvania walk-in and dry farm camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
