@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1186";
-window.CAMPING_APP_BUILD = "pa-pinchot-watres-and-private-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.1186";
-window.CAMPING_DATA_BUILD = "pa-pinchot-watres-and-private-campgrounds";
-window.CAMPING_VERSION = "v23.1.1186";
+window.CAMPING_APP_VERSION = "v23.1.1187";
+window.CAMPING_APP_BUILD = "pa-elk-fox-mountain-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1187";
+window.CAMPING_DATA_BUILD = "pa-elk-fox-mountain-primitive";
+window.CAMPING_VERSION = "v23.1.1187";
 window.CAMPING_BUILD = {
-  version: "v23.1.1186",
-  build: "pa-pinchot-watres-and-private-campgrounds",
-  dataVersion: "v23.1.1186",
-  dataBuild: "pa-pinchot-watres-and-private-campgrounds",
+  version: "v23.1.1187",
+  build: "pa-elk-fox-mountain-primitive",
+  dataVersion: "v23.1.1187",
+  dataBuild: "pa-elk-fox-mountain-primitive",
   released: "2026-12-31",
-  label: "Pinchot primitive area and two incidental campgrounds"
+  label: "PA Fox Mountain summit primitive backpacking area"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
