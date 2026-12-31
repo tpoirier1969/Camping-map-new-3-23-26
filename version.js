@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1160";
-window.CAMPING_APP_BUILD = "pa-sproul-and-thunder-swamp";
-window.CAMPING_DATA_VERSION = "v23.1.1160";
-window.CAMPING_DATA_BUILD = "pa-sproul-and-thunder-swamp";
-window.CAMPING_VERSION = "v23.1.1160";
+window.CAMPING_APP_VERSION = "v23.1.1161";
+window.CAMPING_APP_BUILD = "pa-raystown-tioga-and-sts";
+window.CAMPING_DATA_VERSION = "v23.1.1161";
+window.CAMPING_DATA_BUILD = "pa-raystown-tioga-and-sts";
+window.CAMPING_VERSION = "v23.1.1161";
 window.CAMPING_BUILD = {
-  version: "v23.1.1160",
-  build: "pa-sproul-and-thunder-swamp",
-  dataVersion: "v23.1.1160",
-  dataBuild: "pa-sproul-and-thunder-swamp",
+  version: "v23.1.1161",
+  build: "pa-raystown-tioga-and-sts",
+  dataVersion: "v23.1.1161",
+  dataBuild: "pa-raystown-tioga-and-sts",
   released: "2026-12-31",
-  label: "Pennsylvania Sproul and Thunder Swamp primitive areas"
+  label: "Pennsylvania Raystown shelter and verified forest backpacking areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
