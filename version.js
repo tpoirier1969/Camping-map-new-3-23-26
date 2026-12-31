@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1114";
-window.CAMPING_APP_BUILD = "pa-susquehannock-shelters";
-window.CAMPING_DATA_VERSION = "v23.1.1114";
-window.CAMPING_DATA_BUILD = "pa-susquehannock-shelters";
-window.CAMPING_VERSION = "v23.1.1114";
+window.CAMPING_APP_VERSION = "v23.1.1115";
+window.CAMPING_APP_BUILD = "pa-allegheny-juniata-island-references";
+window.CAMPING_DATA_VERSION = "v23.1.1115";
+window.CAMPING_DATA_BUILD = "pa-allegheny-juniata-island-references";
+window.CAMPING_VERSION = "v23.1.1115";
 window.CAMPING_BUILD = {
-  version: "v23.1.1114",
-  build: "pa-susquehannock-shelters",
-  dataVersion: "v23.1.1114",
-  dataBuild: "pa-susquehannock-shelters",
+  version: "v23.1.1115",
+  build: "pa-allegheny-juniata-island-references",
+  dataVersion: "v23.1.1115",
+  dataBuild: "pa-allegheny-juniata-island-references",
   released: "2026-12-31",
-  label: "Pennsylvania Susquehannock Trail shelters"
+  label: "Pennsylvania Allegheny and Juniata primitive camping references"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
