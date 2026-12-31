@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1156";
-window.CAMPING_APP_BUILD = "pa-sandy-creek-and-lockwood";
-window.CAMPING_DATA_VERSION = "v23.1.1156";
-window.CAMPING_DATA_BUILD = "pa-sandy-creek-and-lockwood";
-window.CAMPING_VERSION = "v23.1.1156";
+window.CAMPING_APP_VERSION = "v23.1.1157";
+window.CAMPING_APP_BUILD = "pa-gallitzin-rager-backpacking";
+window.CAMPING_DATA_VERSION = "v23.1.1157";
+window.CAMPING_DATA_BUILD = "pa-gallitzin-rager-backpacking";
+window.CAMPING_VERSION = "v23.1.1157";
 window.CAMPING_BUILD = {
-  version: "v23.1.1156",
-  build: "pa-sandy-creek-and-lockwood",
-  dataVersion: "v23.1.1156",
-  dataBuild: "pa-sandy-creek-and-lockwood",
+  version: "v23.1.1157",
+  build: "pa-gallitzin-rager-backpacking",
+  dataVersion: "v23.1.1157",
+  dataBuild: "pa-gallitzin-rager-backpacking",
   released: "2026-12-31",
-  label: "Pennsylvania Sandy Creek shelter and Lockwood camping"
+  label: "Pennsylvania Rager Mountain primitive backpacking"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1381,
+    "count": 1382,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1237,7 +1237,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-primitive-atv-and-specialty-camp-v23.1.1153.js",
       "data/supplements/pa-paddlers-lane-and-mixed-camps-v23.1.1154.js",
       "data/supplements/pa-soaring-eagle-river-camp-v23.1.1155.js",
-      "data/supplements/pa-sandy-creek-and-lockwood-v23.1.1156.js"
+      "data/supplements/pa-sandy-creek-and-lockwood-v23.1.1156.js",
+      "data/supplements/pa-gallitzin-rager-backpacking-v23.1.1157.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",
