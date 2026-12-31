@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1181";
-window.CAMPING_APP_BUILD = "pa-sproul-round-island-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.1181";
-window.CAMPING_DATA_BUILD = "pa-sproul-round-island-backpack";
-window.CAMPING_VERSION = "v23.1.1181";
+window.CAMPING_APP_VERSION = "v23.1.1182";
+window.CAMPING_APP_BUILD = "pa-lyman-smiths-knob-kunes-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1182";
+window.CAMPING_DATA_BUILD = "pa-lyman-smiths-knob-kunes-primitive";
+window.CAMPING_VERSION = "v23.1.1182";
 window.CAMPING_BUILD = {
-  version: "v23.1.1181",
-  build: "pa-sproul-round-island-backpack",
-  dataVersion: "v23.1.1181",
-  dataBuild: "pa-sproul-round-island-backpack",
+  version: "v23.1.1182",
+  build: "pa-lyman-smiths-knob-kunes-primitive",
+  dataVersion: "v23.1.1182",
+  dataBuild: "pa-lyman-smiths-knob-kunes-primitive",
   released: "2026-12-31",
-  label: "Pennsylvania Sproul Round Island Run / Jacobs Hollow primitive area"
+  label: "Pennsylvania three documented primitive hiking areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
