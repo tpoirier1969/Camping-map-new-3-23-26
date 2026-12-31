@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1190";
-window.CAMPING_APP_BUILD = "pa-anf-schoolhouse-hemlock-root-nct";
-window.CAMPING_DATA_VERSION = "v23.1.1190";
-window.CAMPING_DATA_BUILD = "pa-anf-schoolhouse-hemlock-root-nct";
-window.CAMPING_VERSION = "v23.1.1190";
+window.CAMPING_APP_VERSION = "v23.1.1191";
+window.CAMPING_APP_BUILD = "pa-warrior-and-river-rustic-areas";
+window.CAMPING_DATA_VERSION = "v23.1.1191";
+window.CAMPING_DATA_BUILD = "pa-warrior-and-river-rustic-areas";
+window.CAMPING_VERSION = "v23.1.1191";
 window.CAMPING_BUILD = {
-  version: "v23.1.1190",
-  build: "pa-anf-schoolhouse-hemlock-root-nct",
-  dataVersion: "v23.1.1190",
-  dataBuild: "pa-anf-schoolhouse-hemlock-root-nct",
+  version: "v23.1.1191",
+  build: "pa-warrior-and-river-rustic-areas",
+  dataVersion: "v23.1.1191",
+  dataBuild: "pa-warrior-and-river-rustic-areas",
   released: "2026-12-31",
-  label: "Three verified North Country Trail camps plus two incidental campgrounds"
+  label: "Five Pennsylvania rustic camping destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
