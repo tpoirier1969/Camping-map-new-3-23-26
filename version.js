@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1174";
-window.CAMPING_APP_BUILD = "pa-tioga-big-run-mst";
-window.CAMPING_DATA_VERSION = "v23.1.1174";
-window.CAMPING_DATA_BUILD = "pa-tioga-big-run-mst";
-window.CAMPING_VERSION = "v23.1.1174";
+window.CAMPING_APP_VERSION = "v23.1.1175";
+window.CAMPING_APP_BUILD = "pa-weiser-pinchot-primitive-tracts";
+window.CAMPING_DATA_VERSION = "v23.1.1175";
+window.CAMPING_DATA_BUILD = "pa-weiser-pinchot-primitive-tracts";
+window.CAMPING_VERSION = "v23.1.1175";
 window.CAMPING_BUILD = {
-  version: "v23.1.1174",
-  build: "pa-tioga-big-run-mst",
-  dataVersion: "v23.1.1174",
-  dataBuild: "pa-tioga-big-run-mst",
+  version: "v23.1.1175",
+  build: "pa-weiser-pinchot-primitive-tracts",
+  dataVersion: "v23.1.1175",
+  dataBuild: "pa-weiser-pinchot-primitive-tracts",
   released: "2026-12-31",
-  label: "PA Mid State Trail above Big Run primitive backpacking"
+  label: "Pennsylvania Weiser and Pinchot primitive camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
