@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1095";
-window.CAMPING_APP_BUILD = "ny-stonecutters-ledge-incidental";
-window.CAMPING_DATA_VERSION = "v23.1.1095";
-window.CAMPING_DATA_BUILD = "ny-stonecutters-ledge-incidental";
-window.CAMPING_VERSION = "v23.1.1095";
+window.CAMPING_APP_VERSION = "v23.1.1096";
+window.CAMPING_APP_BUILD = "pa-dcnr-designated-rustic-sites";
+window.CAMPING_DATA_VERSION = "v23.1.1096";
+window.CAMPING_DATA_BUILD = "pa-dcnr-designated-rustic-sites";
+window.CAMPING_VERSION = "v23.1.1096";
 window.CAMPING_BUILD = {
-  version: "v23.1.1095",
-  build: "ny-stonecutters-ledge-incidental",
-  dataVersion: "v23.1.1095",
-  dataBuild: "ny-stonecutters-ledge-incidental",
+  version: "v23.1.1096",
+  build: "pa-dcnr-designated-rustic-sites",
+  dataVersion: "v23.1.1096",
+  dataBuild: "pa-dcnr-designated-rustic-sites",
   released: "2026-12-31",
-  label: "New York incidental developed camping"
+  label: "Pennsylvania official designated rustic campsite inventory"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
