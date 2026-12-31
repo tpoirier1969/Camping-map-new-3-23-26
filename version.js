@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1097";
-window.CAMPING_APP_BUILD = "pa-north-country-trail-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.1097";
-window.CAMPING_DATA_BUILD = "pa-north-country-trail-rustic";
-window.CAMPING_VERSION = "v23.1.1097";
+window.CAMPING_APP_VERSION = "v23.1.1098";
+window.CAMPING_APP_BUILD = "pa-laurel-and-allegheny-rustic-areas";
+window.CAMPING_DATA_VERSION = "v23.1.1098";
+window.CAMPING_DATA_BUILD = "pa-laurel-and-allegheny-rustic-areas";
+window.CAMPING_VERSION = "v23.1.1098";
 window.CAMPING_BUILD = {
-  version: "v23.1.1097",
-  build: "pa-north-country-trail-rustic",
-  dataVersion: "v23.1.1097",
-  dataBuild: "pa-north-country-trail-rustic",
+  version: "v23.1.1098",
+  build: "pa-laurel-and-allegheny-rustic-areas",
+  dataVersion: "v23.1.1098",
+  dataBuild: "pa-laurel-and-allegheny-rustic-areas",
   released: "2026-12-31",
-  label: "Pennsylvania North Country Trail rustic campsites and shelters"
+  label: "Pennsylvania Laurel Highlands and Allegheny water trail rustic areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
