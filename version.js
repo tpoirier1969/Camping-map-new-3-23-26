@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1145";
-window.CAMPING_APP_BUILD = "pa-rustic-creeks-and-farms";
-window.CAMPING_DATA_VERSION = "v23.1.1145";
-window.CAMPING_DATA_BUILD = "pa-rustic-creeks-and-farms";
-window.CAMPING_VERSION = "v23.1.1145";
+window.CAMPING_APP_VERSION = "v23.1.1146";
+window.CAMPING_APP_BUILD = "pa-meadow-and-pond-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1146";
+window.CAMPING_DATA_BUILD = "pa-meadow-and-pond-rustic";
+window.CAMPING_VERSION = "v23.1.1146";
 window.CAMPING_BUILD = {
-  version: "v23.1.1145",
-  build: "pa-rustic-creeks-and-farms",
-  dataVersion: "v23.1.1145",
-  dataBuild: "pa-rustic-creeks-and-farms",
+  version: "v23.1.1146",
+  build: "pa-meadow-and-pond-rustic",
+  dataVersion: "v23.1.1146",
+  dataBuild: "pa-meadow-and-pond-rustic",
   released: "2026-12-31",
-  label: "Pennsylvania creek and farm rustic camps"
+  label: "Pennsylvania meadow and pond rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
