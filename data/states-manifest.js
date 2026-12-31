@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1488,
+    "count": 1492,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1263,7 +1263,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-forbes-primitive-and-tricounty-member-v23.1.1179.js",
       "data/supplements/pa-sproul-clendenin-backpack-v23.1.1180.js",
       "data/supplements/pa-sproul-round-island-backpack-v23.1.1181.js",
-      "data/supplements/pa-lyman-smiths-knob-kunes-primitive-v23.1.1182.js"
+      "data/supplements/pa-lyman-smiths-knob-kunes-primitive-v23.1.1182.js",
+      "data/supplements/pa-quehanna-arch-sanders-jerry-spring-v23.1.1183.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",
