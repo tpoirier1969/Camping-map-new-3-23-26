@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1159";
-window.CAMPING_APP_BUILD = "pa-allegheny-front-backpacking";
-window.CAMPING_DATA_VERSION = "v23.1.1159";
-window.CAMPING_DATA_BUILD = "pa-allegheny-front-backpacking";
-window.CAMPING_VERSION = "v23.1.1159";
+window.CAMPING_APP_VERSION = "v23.1.1160";
+window.CAMPING_APP_BUILD = "pa-sproul-and-thunder-swamp";
+window.CAMPING_DATA_VERSION = "v23.1.1160";
+window.CAMPING_DATA_BUILD = "pa-sproul-and-thunder-swamp";
+window.CAMPING_VERSION = "v23.1.1160";
 window.CAMPING_BUILD = {
-  version: "v23.1.1159",
-  build: "pa-allegheny-front-backpacking",
-  dataVersion: "v23.1.1159",
-  dataBuild: "pa-allegheny-front-backpacking",
+  version: "v23.1.1160",
+  build: "pa-sproul-and-thunder-swamp",
+  dataVersion: "v23.1.1160",
+  dataBuild: "pa-sproul-and-thunder-swamp",
   released: "2026-12-31",
-  label: "Pennsylvania Allegheny Front Trail primitive backpacking"
+  label: "Pennsylvania Sproul and Thunder Swamp primitive areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
