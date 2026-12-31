@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1143";
-window.CAMPING_APP_BUILD = "pa-walk-in-creek-and-woods";
-window.CAMPING_DATA_VERSION = "v23.1.1143";
-window.CAMPING_DATA_BUILD = "pa-walk-in-creek-and-woods";
-window.CAMPING_VERSION = "v23.1.1143";
+window.CAMPING_APP_VERSION = "v23.1.1144";
+window.CAMPING_APP_BUILD = "pa-creek-and-farm-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1144";
+window.CAMPING_DATA_BUILD = "pa-creek-and-farm-primitive";
+window.CAMPING_VERSION = "v23.1.1144";
 window.CAMPING_BUILD = {
-  version: "v23.1.1143",
-  build: "pa-walk-in-creek-and-woods",
-  dataVersion: "v23.1.1143",
-  dataBuild: "pa-walk-in-creek-and-woods",
+  version: "v23.1.1144",
+  build: "pa-creek-and-farm-primitive",
+  dataVersion: "v23.1.1144",
+  dataBuild: "pa-creek-and-farm-primitive",
   released: "2026-12-31",
-  label: "Pennsylvania walk-in creek and woodland tent camps"
+  label: "Pennsylvania creek and farm primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
