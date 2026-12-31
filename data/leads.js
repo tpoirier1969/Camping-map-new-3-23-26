@@ -39645,15 +39645,16 @@ window.CAMPING_LEADS = [
     "countyRegion": "Lycoming / Tiadaghton",
     "leadType": "access_coordinate_policy_review",
     "likelyLayer": "boat-backpack",
-    "status": "needs_verification",
+    "status": "resolved_active",
     "priority": "Medium",
     "sourceUrl": "https://myhikes.org/trails/morris-trail",
     "coordinate": null,
-    "coordinateConfidence": "No verified campsite pin; area lead only.",
-    "blocker": "Photographed field location 41.549981,-77.546653; forest boundary and Natural Area exclusion not independently established.",
-    "nextAction": "Confirm state forest ownership and boundary outside Algerine Swamp Natural Area on official map; no route or active marker yet.",
+    "coordinateConfidence": "Verified ordinary Tioga BOF GIS object141370; photo-locality reference only.",
+    "blocker": "Resolved: official public land boundary verified.",
+    "nextAction": "None; active nonrouting primitive area reference, obey camping rules.",
     "lastCheckedDate": "2026-12-31",
-    "lastCheckedVersion": "v23.1.1159"
+    "lastCheckedVersion": "v23.1.1165",
+    "relatedActiveOrPendingRecord": "pa-morris-trail-backpack"
   },
   {
     "id": "pa-20261231-kinzua-fr122",
@@ -39730,14 +39731,15 @@ window.CAMPING_LEADS = [
     "countyRegion": "Tioga / Pine Creek Gorge",
     "leadType": "access_coordinate_policy_review",
     "likelyLayer": "boat-backpack",
-    "status": "needs_verification",
+    "status": "resolved_partial_active_partial_rejected",
     "priority": "Medium",
     "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/tioga/camping",
     "coordinate": null,
     "coordinateConfidence": "No verified campsite pin; area lead only.",
-    "blocker": "Potential sites may be inside Pine Creek Gorge Natural Area where camping restricted; trail reports not sufficient.",
-    "nextAction": "Verify exact public land boundary, applicable state forest camping permit and site-specific prohibitions.",
+    "blocker": "Bee Tree Ski observed site verified ordinary BOF141370; Fork Hill inside Pine Creek Gorge Natural Area, camping prohibited.",
+    "nextAction": "No Fork Hill marker. Bee Tree reference active; do not camp at eastern Natural Area trailhead.",
     "lastCheckedDate": "2026-12-31",
-    "lastCheckedVersion": "v23.1.1159"
+    "lastCheckedVersion": "v23.1.1165",
+    "relatedActiveOrPendingRecord": "pa-bee-tree-ski-backpack; pa-reject-fork-hill-natural-area"
   }
 ];

@@ -14822,3 +14822,60 @@ if(Array.isArray(window.CAMPING_REJECTED)&&!window.CAMPING_REJECTED.some(x=>x.id
   "lastCheckedDate": "2026-12-18",
   "currentDecision": "KEEP REJECTED"
 });
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-fork-hill-natural-area",
+  "state": "PA",
+  "name": "Fork Hill trail camping claim",
+  "countyRegion": "Tioga / Pine Creek Gorge",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "official_prohibition",
+  "rejectionStrength": "confirmed_policy",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Current official land manager changes overnight camping permission."
+  ],
+  "sourceSummary": "DCNR GIS intersection confirms Pine Creek Gorge Natural Area; camping prohibited.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/tioga/camping",
+  "lastCheckedVersion": "v23.1.1165",
+  "lastCheckedDate": "2026-12-31"
+});
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-dutlinger-natural-area",
+  "state": "PA",
+  "name": "Dutlinger lower trail camps",
+  "countyRegion": "Potter / Susquehannock",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "official_prohibition",
+  "rejectionStrength": "confirmed_policy",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Current official land manager changes overnight camping permission."
+  ],
+  "sourceSummary": "GIS confirms designated Natural Area despite hiking sources claiming overnight camping.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/susquehannock/camping",
+  "lastCheckedVersion": "v23.1.1165",
+  "lastCheckedDate": "2026-12-31"
+});
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-yellow-dog-rock-run",
+  "state": "PA",
+  "name": "Yellow Dog / Rock Run overnight claim",
+  "countyRegion": "Lycoming / Loyalsock",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "official_prohibition",
+  "rejectionStrength": "confirmed_policy",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Current official land manager changes overnight camping permission."
+  ],
+  "sourceSummary": "Forestry trail guide expressly prohibits overnight camping in Rock Run Valley despite hiker reports.",
+  "sourceUrl": "https://elibrary.dcnr.pa.gov/PDFProvider.ashx?action=PDFStream&chksum=&docID=2858637&docName=Rock+Run+-+Forestry+Trail+Guide+8-5x14&nativeExt=pdf&overlay=0&revision=0#page=1",
+  "lastCheckedVersion": "v23.1.1165",
+  "lastCheckedDate": "2026-12-31"
+});
