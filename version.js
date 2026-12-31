@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1170";
-window.CAMPING_APP_BUILD = "pa-wild-areas-and-wilderness-islands";
-window.CAMPING_DATA_VERSION = "v23.1.1170";
-window.CAMPING_DATA_BUILD = "pa-wild-areas-and-wilderness-islands";
-window.CAMPING_VERSION = "v23.1.1170";
+window.CAMPING_APP_VERSION = "v23.1.1171";
+window.CAMPING_APP_BUILD = "pa-anf-wpc-paddle-islands";
+window.CAMPING_DATA_VERSION = "v23.1.1171";
+window.CAMPING_DATA_BUILD = "pa-anf-wpc-paddle-islands";
+window.CAMPING_VERSION = "v23.1.1171";
 window.CAMPING_BUILD = {
-  version: "v23.1.1170",
-  build: "pa-wild-areas-and-wilderness-islands",
-  dataVersion: "v23.1.1170",
-  dataBuild: "pa-wild-areas-and-wilderness-islands",
+  version: "v23.1.1171",
+  build: "pa-anf-wpc-paddle-islands",
+  dataVersion: "v23.1.1171",
+  dataBuild: "pa-anf-wpc-paddle-islands",
   released: "2026-12-31",
-  label: "Pennsylvania state forest and wilderness island primitive areas"
+  label: "Pennsylvania six public primitive paddle-in islands"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
