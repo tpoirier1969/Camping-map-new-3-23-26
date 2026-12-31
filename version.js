@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1083";
-window.CAMPING_APP_BUILD = "ny-flat-rock-salmon-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.1083";
-window.CAMPING_DATA_BUILD = "ny-flat-rock-salmon-rustic";
-window.CAMPING_VERSION = "v23.1.1083";
+window.CAMPING_APP_VERSION = "v23.1.1084";
+window.CAMPING_APP_BUILD = "ny-rustic-and-incidental-glamping";
+window.CAMPING_DATA_VERSION = "v23.1.1084";
+window.CAMPING_DATA_BUILD = "ny-rustic-and-incidental-glamping";
+window.CAMPING_VERSION = "v23.1.1084";
 window.CAMPING_BUILD = {
-  version: "v23.1.1083",
-  build: "ny-flat-rock-salmon-rustic",
-  dataVersion: "v23.1.1083",
-  dataBuild: "ny-flat-rock-salmon-rustic",
+  version: "v23.1.1084",
+  build: "ny-rustic-and-incidental-glamping",
+  dataVersion: "v23.1.1084",
+  dataBuild: "ny-rustic-and-incidental-glamping",
   released: "2026-12-31",
-  label: "New York verified public and private rustic camping"
+  label: "New York verified rustic and incidental glamping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
