@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1102";
-window.CAMPING_APP_BUILD = "pa-french-creek-and-backpacking-trails";
-window.CAMPING_DATA_VERSION = "v23.1.1102";
-window.CAMPING_DATA_BUILD = "pa-french-creek-and-backpacking-trails";
-window.CAMPING_VERSION = "v23.1.1102";
+window.CAMPING_APP_VERSION = "v23.1.1103";
+window.CAMPING_APP_BUILD = "pa-primitive-trails-and-water-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1103";
+window.CAMPING_DATA_BUILD = "pa-primitive-trails-and-water-camps";
+window.CAMPING_VERSION = "v23.1.1103";
 window.CAMPING_BUILD = {
-  version: "v23.1.1102",
-  build: "pa-french-creek-and-backpacking-trails",
-  dataVersion: "v23.1.1102",
-  dataBuild: "pa-french-creek-and-backpacking-trails",
+  version: "v23.1.1103",
+  build: "pa-primitive-trails-and-water-camps",
+  dataVersion: "v23.1.1103",
+  dataBuild: "pa-primitive-trails-and-water-camps",
   released: "2026-12-31",
-  label: "Pennsylvania conservation lands and primitive trail camping"
+  label: "Pennsylvania primitive trails and water camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
