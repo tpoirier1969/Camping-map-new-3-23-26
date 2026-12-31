@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1140";
-window.CAMPING_APP_BUILD = "pa-mid-state-trail-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1140";
-window.CAMPING_DATA_BUILD = "pa-mid-state-trail-camps";
-window.CAMPING_VERSION = "v23.1.1140";
+window.CAMPING_APP_VERSION = "v23.1.1141";
+window.CAMPING_APP_BUILD = "pa-rustic-retreat-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1141";
+window.CAMPING_DATA_BUILD = "pa-rustic-retreat-camps";
+window.CAMPING_VERSION = "v23.1.1141";
 window.CAMPING_BUILD = {
-  version: "v23.1.1140",
-  build: "pa-mid-state-trail-camps",
-  dataVersion: "v23.1.1140",
-  dataBuild: "pa-mid-state-trail-camps",
+  version: "v23.1.1141",
+  build: "pa-rustic-retreat-camps",
+  dataVersion: "v23.1.1141",
+  dataBuild: "pa-rustic-retreat-camps",
   released: "2026-12-31",
-  label: "Pennsylvania Mid State Trail primitive camping"
+  label: "Pennsylvania rustic retreat and authorized group camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
