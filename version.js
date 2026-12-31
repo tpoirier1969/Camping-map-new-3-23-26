@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1144";
-window.CAMPING_APP_BUILD = "pa-creek-and-farm-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1144";
-window.CAMPING_DATA_BUILD = "pa-creek-and-farm-primitive";
-window.CAMPING_VERSION = "v23.1.1144";
+window.CAMPING_APP_VERSION = "v23.1.1145";
+window.CAMPING_APP_BUILD = "pa-rustic-creeks-and-farms";
+window.CAMPING_DATA_VERSION = "v23.1.1145";
+window.CAMPING_DATA_BUILD = "pa-rustic-creeks-and-farms";
+window.CAMPING_VERSION = "v23.1.1145";
 window.CAMPING_BUILD = {
-  version: "v23.1.1144",
-  build: "pa-creek-and-farm-primitive",
-  dataVersion: "v23.1.1144",
-  dataBuild: "pa-creek-and-farm-primitive",
+  version: "v23.1.1145",
+  build: "pa-rustic-creeks-and-farms",
+  dataVersion: "v23.1.1145",
+  dataBuild: "pa-rustic-creeks-and-farms",
   released: "2026-12-31",
-  label: "Pennsylvania creek and farm primitive camping"
+  label: "Pennsylvania creek and farm rustic camps"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
