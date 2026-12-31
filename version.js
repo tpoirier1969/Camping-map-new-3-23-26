@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1146";
-window.CAMPING_APP_BUILD = "pa-meadow-and-pond-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.1146";
-window.CAMPING_DATA_BUILD = "pa-meadow-and-pond-rustic";
-window.CAMPING_VERSION = "v23.1.1146";
+window.CAMPING_APP_VERSION = "v23.1.1147";
+window.CAMPING_APP_BUILD = "pa-farm-and-woodland-tents";
+window.CAMPING_DATA_VERSION = "v23.1.1147";
+window.CAMPING_DATA_BUILD = "pa-farm-and-woodland-tents";
+window.CAMPING_VERSION = "v23.1.1147";
 window.CAMPING_BUILD = {
-  version: "v23.1.1146",
-  build: "pa-meadow-and-pond-rustic",
-  dataVersion: "v23.1.1146",
-  dataBuild: "pa-meadow-and-pond-rustic",
+  version: "v23.1.1147",
+  build: "pa-farm-and-woodland-tents",
+  dataVersion: "v23.1.1147",
+  dataBuild: "pa-farm-and-woodland-tents",
   released: "2026-12-31",
-  label: "Pennsylvania meadow and pond rustic camping"
+  label: "Pennsylvania farm and woodland rustic tents"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
