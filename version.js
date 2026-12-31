@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1138";
-window.CAMPING_APP_BUILD = "pa-camp-douglass";
-window.CAMPING_DATA_VERSION = "v23.1.1138";
-window.CAMPING_DATA_BUILD = "pa-camp-douglass";
-window.CAMPING_VERSION = "v23.1.1138";
+window.CAMPING_APP_VERSION = "v23.1.1139";
+window.CAMPING_APP_BUILD = "pa-woodland-and-farm-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1139";
+window.CAMPING_DATA_BUILD = "pa-woodland-and-farm-rustic";
+window.CAMPING_VERSION = "v23.1.1139";
 window.CAMPING_BUILD = {
-  version: "v23.1.1138",
-  build: "pa-camp-douglass",
-  dataVersion: "v23.1.1138",
-  dataBuild: "pa-camp-douglass",
+  version: "v23.1.1139",
+  build: "pa-woodland-and-farm-rustic",
+  dataVersion: "v23.1.1139",
+  dataBuild: "pa-woodland-and-farm-rustic",
   released: "2026-12-31",
-  label: "Pennsylvania Camp Douglass primitive camp"
+  label: "Pennsylvania woodland and farm rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
