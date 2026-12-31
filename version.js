@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1141";
-window.CAMPING_APP_BUILD = "pa-rustic-retreat-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1141";
-window.CAMPING_DATA_BUILD = "pa-rustic-retreat-camps";
-window.CAMPING_VERSION = "v23.1.1141";
+window.CAMPING_APP_VERSION = "v23.1.1142";
+window.CAMPING_APP_BUILD = "pa-grampys-and-greenhills";
+window.CAMPING_DATA_VERSION = "v23.1.1142";
+window.CAMPING_DATA_BUILD = "pa-grampys-and-greenhills";
+window.CAMPING_VERSION = "v23.1.1142";
 window.CAMPING_BUILD = {
-  version: "v23.1.1141",
-  build: "pa-rustic-retreat-camps",
-  dataVersion: "v23.1.1141",
-  dataBuild: "pa-rustic-retreat-camps",
+  version: "v23.1.1142",
+  build: "pa-grampys-and-greenhills",
+  dataVersion: "v23.1.1142",
+  dataBuild: "pa-grampys-and-greenhills",
   released: "2026-12-31",
-  label: "Pennsylvania rustic retreat and authorized group camps"
+  label: "Pennsylvania farm and dry camping options"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
