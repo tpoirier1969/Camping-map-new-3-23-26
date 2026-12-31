@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1099";
-window.CAMPING_APP_BUILD = "pa-appalachian-gap-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.1099";
-window.CAMPING_DATA_BUILD = "pa-appalachian-gap-rustic";
-window.CAMPING_VERSION = "v23.1.1099";
+window.CAMPING_APP_VERSION = "v23.1.1100";
+window.CAMPING_APP_BUILD = "pa-wild-area-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1100";
+window.CAMPING_DATA_BUILD = "pa-wild-area-rustic";
+window.CAMPING_VERSION = "v23.1.1100";
 window.CAMPING_BUILD = {
-  version: "v23.1.1099",
-  build: "pa-appalachian-gap-rustic",
-  dataVersion: "v23.1.1099",
-  dataBuild: "pa-appalachian-gap-rustic",
+  version: "v23.1.1100",
+  build: "pa-wild-area-rustic",
+  dataVersion: "v23.1.1100",
+  dataBuild: "pa-wild-area-rustic",
   released: "2026-12-31",
-  label: "Pennsylvania Appalachian Trail and Great Allegheny Passage rustic areas"
+  label: "Pennsylvania wild-area and conservation reserve primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

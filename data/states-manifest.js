@@ -1173,14 +1173,15 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1039,
+    "count": 1051,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
       "data/supplements/pa-dcnr-designated-rustic-sites-v23.1.1096.js",
       "data/supplements/pa-north-country-trail-rustic-v23.1.1097.js",
       "data/supplements/pa-laurel-and-allegheny-rustic-areas-v23.1.1098.js",
-      "data/supplements/pa-appalachian-gap-rustic-v23.1.1099.js"
+      "data/supplements/pa-appalachian-gap-rustic-v23.1.1099.js",
+      "data/supplements/pa-wild-area-rustic-v23.1.1100.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",
