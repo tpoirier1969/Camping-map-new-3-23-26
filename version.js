@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1200";
-window.CAMPING_APP_BUILD = "pa-exact-duplicate-and-coordinate-audit";
-window.CAMPING_DATA_VERSION = "v23.1.1200";
-window.CAMPING_DATA_BUILD = "pa-exact-duplicate-and-coordinate-audit";
-window.CAMPING_VERSION = "v23.1.1200";
+window.CAMPING_APP_VERSION = "v23.1.1201";
+window.CAMPING_APP_BUILD = "wv-bluestone-new-river-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1201";
+window.CAMPING_DATA_BUILD = "wv-bluestone-new-river-primitive";
+window.CAMPING_VERSION = "v23.1.1201";
 window.CAMPING_BUILD = {
-  version: "v23.1.1200",
-  build: "pa-exact-duplicate-and-coordinate-audit",
-  dataVersion: "v23.1.1200",
-  dataBuild: "pa-exact-duplicate-and-coordinate-audit",
+  version: "v23.1.1201",
+  build: "wv-bluestone-new-river-primitive",
+  dataVersion: "v23.1.1201",
+  dataBuild: "wv-bluestone-new-river-primitive",
   released: "2026-12-31",
-  label: "Deduplicate three Pennsylvania destinations and improve hostel reference"
+  label: "Begin West Virginia with documented primitive public camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

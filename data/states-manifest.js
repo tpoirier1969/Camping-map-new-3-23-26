@@ -1734,5 +1734,14 @@ window.CAMPING_STATES_MANIFEST = {
     "notes": [
       "v23.1.96: Integrates remaining lead rescue worker returns and correction-risk cleanup for WY; uses worker-return source trails, no fake coordinate upgrade."
     ]
+  },
+  "WV": {
+    "code": "WV",
+    "name": "West Virginia",
+    "file": "data/states/WV.js",
+    "count": 13,
+    "files": [
+      "data/states/WV.js"
+    ]
   }
 };
