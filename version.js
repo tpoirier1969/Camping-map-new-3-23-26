@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1098";
-window.CAMPING_APP_BUILD = "pa-laurel-and-allegheny-rustic-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1098";
-window.CAMPING_DATA_BUILD = "pa-laurel-and-allegheny-rustic-areas";
-window.CAMPING_VERSION = "v23.1.1098";
+window.CAMPING_APP_VERSION = "v23.1.1099";
+window.CAMPING_APP_BUILD = "pa-appalachian-gap-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1099";
+window.CAMPING_DATA_BUILD = "pa-appalachian-gap-rustic";
+window.CAMPING_VERSION = "v23.1.1099";
 window.CAMPING_BUILD = {
-  version: "v23.1.1098",
-  build: "pa-laurel-and-allegheny-rustic-areas",
-  dataVersion: "v23.1.1098",
-  dataBuild: "pa-laurel-and-allegheny-rustic-areas",
+  version: "v23.1.1099",
+  build: "pa-appalachian-gap-rustic",
+  dataVersion: "v23.1.1099",
+  dataBuild: "pa-appalachian-gap-rustic",
   released: "2026-12-31",
-  label: "Pennsylvania Laurel Highlands and Allegheny water trail rustic areas"
+  label: "Pennsylvania Appalachian Trail and Great Allegheny Passage rustic areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
