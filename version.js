@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1082";
-window.CAMPING_APP_BUILD = "ny-five-detached-primitive-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1082";
-window.CAMPING_DATA_BUILD = "ny-five-detached-primitive-areas";
-window.CAMPING_VERSION = "v23.1.1082";
+window.CAMPING_APP_VERSION = "v23.1.1083";
+window.CAMPING_APP_BUILD = "ny-flat-rock-salmon-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1083";
+window.CAMPING_DATA_BUILD = "ny-flat-rock-salmon-rustic";
+window.CAMPING_VERSION = "v23.1.1083";
 window.CAMPING_BUILD = {
-  version: "v23.1.1082",
-  build: "ny-five-detached-primitive-areas",
-  dataVersion: "v23.1.1082",
-  dataBuild: "ny-five-detached-primitive-areas",
+  version: "v23.1.1083",
+  build: "ny-flat-rock-salmon-rustic",
+  dataVersion: "v23.1.1083",
+  dataBuild: "ny-flat-rock-salmon-rustic",
   released: "2026-12-31",
-  label: "New York verified detached primitive camping areas"
+  label: "New York verified public and private rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
