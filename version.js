@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1119";
-window.CAMPING_APP_BUILD = "pa-upper-juniata-and-frew";
-window.CAMPING_DATA_VERSION = "v23.1.1119";
-window.CAMPING_DATA_BUILD = "pa-upper-juniata-and-frew";
-window.CAMPING_VERSION = "v23.1.1119";
+window.CAMPING_APP_VERSION = "v23.1.1120";
+window.CAMPING_APP_BUILD = "pa-mason-dixon-forks-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1120";
+window.CAMPING_DATA_BUILD = "pa-mason-dixon-forks-rustic";
+window.CAMPING_VERSION = "v23.1.1120";
 window.CAMPING_BUILD = {
-  version: "v23.1.1119",
-  build: "pa-upper-juniata-and-frew",
-  dataVersion: "v23.1.1119",
-  dataBuild: "pa-upper-juniata-and-frew",
+  version: "v23.1.1120",
+  build: "pa-mason-dixon-forks-rustic",
+  dataVersion: "v23.1.1120",
+  dataBuild: "pa-mason-dixon-forks-rustic",
   released: "2026-12-31",
-  label: "Pennsylvania Upper Juniata public island and Frew walk-in camping references"
+  label: "Pennsylvania Mason-Dixon hiker and Forks Farm rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
