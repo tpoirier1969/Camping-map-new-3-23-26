@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1079";
-window.CAMPING_APP_BUILD = "ny-two-detached-public-rustic-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1079";
-window.CAMPING_DATA_BUILD = "ny-two-detached-public-rustic-areas";
-window.CAMPING_VERSION = "v23.1.1079";
+window.CAMPING_APP_VERSION = "v23.1.1080";
+window.CAMPING_APP_BUILD = "ny-rustic-and-member-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1080";
+window.CAMPING_DATA_BUILD = "ny-rustic-and-member-camps";
+window.CAMPING_VERSION = "v23.1.1080";
 window.CAMPING_BUILD = {
-  version: "v23.1.1079",
-  build: "ny-two-detached-public-rustic-areas",
-  dataVersion: "v23.1.1079",
-  dataBuild: "ny-two-detached-public-rustic-areas",
+  version: "v23.1.1080",
+  build: "ny-rustic-and-member-camps",
+  dataVersion: "v23.1.1080",
+  dataBuild: "ny-rustic-and-member-camps",
   released: "2026-12-31",
-  label: "New York verified detached rustic areas"
+  label: "New York verified rustic and member camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
