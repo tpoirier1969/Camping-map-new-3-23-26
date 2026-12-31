@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1155";
-window.CAMPING_APP_BUILD = "pa-soaring-eagle-river-camp";
-window.CAMPING_DATA_VERSION = "v23.1.1155";
-window.CAMPING_DATA_BUILD = "pa-soaring-eagle-river-camp";
-window.CAMPING_VERSION = "v23.1.1155";
+window.CAMPING_APP_VERSION = "v23.1.1156";
+window.CAMPING_APP_BUILD = "pa-sandy-creek-and-lockwood";
+window.CAMPING_DATA_VERSION = "v23.1.1156";
+window.CAMPING_DATA_BUILD = "pa-sandy-creek-and-lockwood";
+window.CAMPING_VERSION = "v23.1.1156";
 window.CAMPING_BUILD = {
-  version: "v23.1.1155",
-  build: "pa-soaring-eagle-river-camp",
-  dataVersion: "v23.1.1155",
-  dataBuild: "pa-soaring-eagle-river-camp",
+  version: "v23.1.1156",
+  build: "pa-sandy-creek-and-lockwood",
+  dataVersion: "v23.1.1156",
+  dataBuild: "pa-sandy-creek-and-lockwood",
   released: "2026-12-31",
-  label: "Pennsylvania Soaring Eagle river camping"
+  label: "Pennsylvania Sandy Creek shelter and Lockwood camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
