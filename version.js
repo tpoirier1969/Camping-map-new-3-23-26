@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1084";
-window.CAMPING_APP_BUILD = "ny-rustic-and-incidental-glamping";
-window.CAMPING_DATA_VERSION = "v23.1.1084";
-window.CAMPING_DATA_BUILD = "ny-rustic-and-incidental-glamping";
-window.CAMPING_VERSION = "v23.1.1084";
+window.CAMPING_APP_VERSION = "v23.1.1085";
+window.CAMPING_APP_BUILD = "ny-catskill-rustic-and-lease-areas";
+window.CAMPING_DATA_VERSION = "v23.1.1085";
+window.CAMPING_DATA_BUILD = "ny-catskill-rustic-and-lease-areas";
+window.CAMPING_VERSION = "v23.1.1085";
 window.CAMPING_BUILD = {
-  version: "v23.1.1084",
-  build: "ny-rustic-and-incidental-glamping",
-  dataVersion: "v23.1.1084",
-  dataBuild: "ny-rustic-and-incidental-glamping",
+  version: "v23.1.1085",
+  build: "ny-catskill-rustic-and-lease-areas",
+  dataVersion: "v23.1.1085",
+  dataBuild: "ny-catskill-rustic-and-lease-areas",
   released: "2026-12-31",
-  label: "New York verified rustic and incidental glamping"
+  label: "New York verified rustic camping and incidental lease camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
