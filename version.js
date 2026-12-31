@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1173";
-window.CAMPING_APP_BUILD = "pa-hammersley-summerson";
-window.CAMPING_DATA_VERSION = "v23.1.1173";
-window.CAMPING_DATA_BUILD = "pa-hammersley-summerson";
-window.CAMPING_VERSION = "v23.1.1173";
+window.CAMPING_APP_VERSION = "v23.1.1174";
+window.CAMPING_APP_BUILD = "pa-tioga-big-run-mst";
+window.CAMPING_DATA_VERSION = "v23.1.1174";
+window.CAMPING_DATA_BUILD = "pa-tioga-big-run-mst";
+window.CAMPING_VERSION = "v23.1.1174";
 window.CAMPING_BUILD = {
-  version: "v23.1.1173",
-  build: "pa-hammersley-summerson",
-  dataVersion: "v23.1.1173",
-  dataBuild: "pa-hammersley-summerson",
+  version: "v23.1.1174",
+  build: "pa-tioga-big-run-mst",
+  dataVersion: "v23.1.1174",
+  dataBuild: "pa-tioga-big-run-mst",
   released: "2026-12-31",
-  label: "Pennsylvania Hammersley Wild Area primitive backpacking"
+  label: "PA Mid State Trail above Big Run primitive backpacking"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
