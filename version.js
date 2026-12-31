@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1115";
-window.CAMPING_APP_BUILD = "pa-allegheny-juniata-island-references";
-window.CAMPING_DATA_VERSION = "v23.1.1115";
-window.CAMPING_DATA_BUILD = "pa-allegheny-juniata-island-references";
-window.CAMPING_VERSION = "v23.1.1115";
+window.CAMPING_APP_VERSION = "v23.1.1116";
+window.CAMPING_APP_BUILD = "pa-nct-west-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.1116";
+window.CAMPING_DATA_BUILD = "pa-nct-west-shelters";
+window.CAMPING_VERSION = "v23.1.1116";
 window.CAMPING_BUILD = {
-  version: "v23.1.1115",
-  build: "pa-allegheny-juniata-island-references",
-  dataVersion: "v23.1.1115",
-  dataBuild: "pa-allegheny-juniata-island-references",
+  version: "v23.1.1116",
+  build: "pa-nct-west-shelters",
+  dataVersion: "v23.1.1116",
+  dataBuild: "pa-nct-west-shelters",
   released: "2026-12-31",
-  label: "Pennsylvania Allegheny and Juniata primitive camping references"
+  label: "Pennsylvania western North Country Trail shelters"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
