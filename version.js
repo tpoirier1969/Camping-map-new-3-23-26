@@ -1,13 +1,13 @@
-window.CAMPING_APP_VERSION = "v23.1.1081";
-window.CAMPING_APP_BUILD = "ny-detached-primitive-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1081";
-window.CAMPING_DATA_BUILD = "ny-detached-primitive-areas";
-window.CAMPING_VERSION = "v23.1.1081";
+window.CAMPING_APP_VERSION = "v23.1.1082";
+window.CAMPING_APP_BUILD = "ny-five-detached-primitive-areas";
+window.CAMPING_DATA_VERSION = "v23.1.1082";
+window.CAMPING_DATA_BUILD = "ny-five-detached-primitive-areas";
+window.CAMPING_VERSION = "v23.1.1082";
 window.CAMPING_BUILD = {
-  version: "v23.1.1081",
-  build: "ny-detached-primitive-areas",
-  dataVersion: "v23.1.1081",
-  dataBuild: "ny-detached-primitive-areas",
+  version: "v23.1.1082",
+  build: "ny-five-detached-primitive-areas",
+  dataVersion: "v23.1.1082",
+  dataBuild: "ny-five-detached-primitive-areas",
   released: "2026-12-31",
   label: "New York verified detached primitive camping areas"
 };
