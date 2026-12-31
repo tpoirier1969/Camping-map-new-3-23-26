@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1188";
-window.CAMPING_APP_BUILD = "pa-cook-forest-thompson-eddy";
-window.CAMPING_DATA_VERSION = "v23.1.1188";
-window.CAMPING_DATA_BUILD = "pa-cook-forest-thompson-eddy";
-window.CAMPING_VERSION = "v23.1.1188";
+window.CAMPING_APP_VERSION = "v23.1.1190";
+window.CAMPING_APP_BUILD = "pa-anf-schoolhouse-hemlock-root-nct";
+window.CAMPING_DATA_VERSION = "v23.1.1190";
+window.CAMPING_DATA_BUILD = "pa-anf-schoolhouse-hemlock-root-nct";
+window.CAMPING_VERSION = "v23.1.1190";
 window.CAMPING_BUILD = {
-  version: "v23.1.1188",
-  build: "pa-cook-forest-thompson-eddy",
-  dataVersion: "v23.1.1188",
-  dataBuild: "pa-cook-forest-thompson-eddy",
+  version: "v23.1.1190",
+  build: "pa-anf-schoolhouse-hemlock-root-nct",
+  dataVersion: "v23.1.1190",
+  dataBuild: "pa-anf-schoolhouse-hemlock-root-nct",
   released: "2026-12-31",
-  label: "Cook Forest Thompson Eddy canoe-in primitive camping"
+  label: "Three verified North Country Trail camps plus two incidental campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

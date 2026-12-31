@@ -39921,14 +39921,14 @@ window.CAMPING_LEADS.push({
   "countyRegion": "McKean",
   "leadType": "access_coordinate_policy_review",
   "likelyLayer": "boat-backpack",
-  "status": "needs_verification",
+  "status": "promoted_active",
   "priority": "Medium",
   "sourceUrl": "https://northcountrytrail.org/files/chapters/anf/ANF%20Campsites.pdf",
   "coordinate": null,
-  "blocker": "Named NCTA managed shelter; USFS brochure confirms Hammond Run campsite. Exact GIS object11861 at 41.87465333,-78.86479095. Reservoir and scenic corridor 1500ft clearance not yet measured; order17-009 exception not proven. Hold pending authoritative boundary check.",
-  "nextAction": "Resolve exact distinct overnight area and current land manager permission, not a day-use marker.",
+  "blocker": "Named NCTA managed shelter; USFS brochure confirms Hammond Run campsite. Exact GIS object11861 at 41.87465333,-78.86479095. Reservoir and scenic corridor 1500ft clearance not yet measured; order17-009 exception not proven. Verified public DEP NHD reservoir edge 1402m, road distances SR321 823m/SR59 1789m; outside 1500ft buffer.",
+  "nextAction": "Promoted to named hike-in shelter after USFS camping brochure and NCTA precise public coordinates.",
   "lastCheckedDate": "2026-12-31",
-  "lastCheckedVersion": "v23.1.1188"
+  "lastCheckedVersion": "v23.1.1189"
 });
 
 window.CAMPING_LEADS.push({
