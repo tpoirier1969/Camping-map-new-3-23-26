@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1196";
-window.CAMPING_APP_BUILD = "pa-six-incidental-campgrounds";
-window.CAMPING_DATA_VERSION = "v23.1.1196";
-window.CAMPING_DATA_BUILD = "pa-six-incidental-campgrounds";
-window.CAMPING_VERSION = "v23.1.1196";
+window.CAMPING_APP_VERSION = "v23.1.1197";
+window.CAMPING_APP_BUILD = "pa-stoney-run-and-other-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1197";
+window.CAMPING_DATA_BUILD = "pa-stoney-run-and-other-camps";
+window.CAMPING_VERSION = "v23.1.1197";
 window.CAMPING_BUILD = {
-  version: "v23.1.1196",
-  build: "pa-six-incidental-campgrounds",
-  dataVersion: "v23.1.1196",
-  dataBuild: "pa-six-incidental-campgrounds",
+  version: "v23.1.1197",
+  build: "pa-stoney-run-and-other-camps",
+  dataVersion: "v23.1.1197",
+  dataBuild: "pa-stoney-run-and-other-camps",
   released: "2026-12-31",
-  label: "Six independently verified incidental camping destinations"
+  label: "Stoney Run primitive camping and four other verified destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
