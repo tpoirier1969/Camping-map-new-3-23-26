@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1232,
+    "count": 1240,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1208,7 +1208,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-miller-mountain-and-endless-v23.1.1124.js",
       "data/supplements/pa-baker-run-municipal-camps-v23.1.1125.js",
       "data/supplements/pa-private-rustic-localities-v23.1.1126.js",
-      "data/supplements/pa-rural-dry-camping-hosts-v23.1.1127.js"
+      "data/supplements/pa-rural-dry-camping-hosts-v23.1.1127.js",
+      "data/supplements/pa-southern-and-rural-dry-hosts-v23.1.1128.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",
