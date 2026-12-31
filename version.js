@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1128";
-window.CAMPING_APP_BUILD = "pa-southern-and-rural-dry-hosts";
-window.CAMPING_DATA_VERSION = "v23.1.1128";
-window.CAMPING_DATA_BUILD = "pa-southern-and-rural-dry-hosts";
-window.CAMPING_VERSION = "v23.1.1128";
+window.CAMPING_APP_VERSION = "v23.1.1129";
+window.CAMPING_APP_BUILD = "pa-independent-rustic-operators";
+window.CAMPING_DATA_VERSION = "v23.1.1129";
+window.CAMPING_DATA_BUILD = "pa-independent-rustic-operators";
+window.CAMPING_VERSION = "v23.1.1129";
 window.CAMPING_BUILD = {
-  version: "v23.1.1128",
-  build: "pa-southern-and-rural-dry-hosts",
-  dataVersion: "v23.1.1128",
-  dataBuild: "pa-southern-and-rural-dry-hosts",
+  version: "v23.1.1129",
+  build: "pa-independent-rustic-operators",
+  dataVersion: "v23.1.1129",
+  dataBuild: "pa-independent-rustic-operators",
   released: "2026-12-31",
-  label: "Pennsylvania southern and rural no-hookup camping references"
+  label: "Pennsylvania nonprofit and independent rustic campgrounds"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
