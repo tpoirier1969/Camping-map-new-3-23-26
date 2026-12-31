@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1176";
-window.CAMPING_APP_BUILD = "pa-pinchot-clear-creek-primitive-tracts";
-window.CAMPING_DATA_VERSION = "v23.1.1176";
-window.CAMPING_DATA_BUILD = "pa-pinchot-clear-creek-primitive-tracts";
-window.CAMPING_VERSION = "v23.1.1176";
+window.CAMPING_APP_VERSION = "v23.1.1177";
+window.CAMPING_APP_BUILD = "pa-weiser-primitive-forest-tracts";
+window.CAMPING_DATA_VERSION = "v23.1.1177";
+window.CAMPING_DATA_BUILD = "pa-weiser-primitive-forest-tracts";
+window.CAMPING_VERSION = "v23.1.1177";
 window.CAMPING_BUILD = {
-  version: "v23.1.1176",
-  build: "pa-pinchot-clear-creek-primitive-tracts",
-  dataVersion: "v23.1.1176",
-  dataBuild: "pa-pinchot-clear-creek-primitive-tracts",
+  version: "v23.1.1177",
+  build: "pa-weiser-primitive-forest-tracts",
+  dataVersion: "v23.1.1177",
+  dataBuild: "pa-weiser-primitive-forest-tracts",
   released: "2026-12-31",
-  label: "Pennsylvania four Pinchot and Clear Creek primitive tracts"
+  label: "Pennsylvania three Weiser primitive forest tracts"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
