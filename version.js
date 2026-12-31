@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1169";
-window.CAMPING_APP_BUILD = "pa-anf-backpack-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1169";
-window.CAMPING_DATA_BUILD = "pa-anf-backpack-areas";
-window.CAMPING_VERSION = "v23.1.1169";
+window.CAMPING_APP_VERSION = "v23.1.1170";
+window.CAMPING_APP_BUILD = "pa-wild-areas-and-wilderness-islands";
+window.CAMPING_DATA_VERSION = "v23.1.1170";
+window.CAMPING_DATA_BUILD = "pa-wild-areas-and-wilderness-islands";
+window.CAMPING_VERSION = "v23.1.1170";
 window.CAMPING_BUILD = {
-  version: "v23.1.1169",
-  build: "pa-anf-backpack-areas",
-  dataVersion: "v23.1.1169",
-  dataBuild: "pa-anf-backpack-areas",
+  version: "v23.1.1170",
+  build: "pa-wild-areas-and-wilderness-islands",
+  dataVersion: "v23.1.1170",
+  dataBuild: "pa-wild-areas-and-wilderness-islands",
   released: "2026-12-31",
-  label: "Pennsylvania Allegheny National Forest primitive wilderness areas"
+  label: "Pennsylvania state forest and wilderness island primitive areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
