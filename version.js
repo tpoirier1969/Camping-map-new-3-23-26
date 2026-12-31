@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1131";
-window.CAMPING_APP_BUILD = "pa-rural-camping-and-locality-references";
-window.CAMPING_DATA_VERSION = "v23.1.1131";
-window.CAMPING_DATA_BUILD = "pa-rural-camping-and-locality-references";
-window.CAMPING_VERSION = "v23.1.1131";
+window.CAMPING_APP_VERSION = "v23.1.1132";
+window.CAMPING_APP_BUILD = "pa-dry-camp-expansion";
+window.CAMPING_DATA_VERSION = "v23.1.1132";
+window.CAMPING_DATA_BUILD = "pa-dry-camp-expansion";
+window.CAMPING_VERSION = "v23.1.1132";
 window.CAMPING_BUILD = {
-  version: "v23.1.1131",
-  build: "pa-rural-camping-and-locality-references",
-  dataVersion: "v23.1.1131",
-  dataBuild: "pa-rural-camping-and-locality-references",
+  version: "v23.1.1132",
+  build: "pa-dry-camp-expansion",
+  dataVersion: "v23.1.1132",
+  dataBuild: "pa-dry-camp-expansion",
   released: "2026-12-31",
-  label: "Pennsylvania rural camping and locality references"
+  label: "Pennsylvania dry camp expansion"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
