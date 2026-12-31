@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1166";
-window.CAMPING_APP_BUILD = "pa-little-slate-run-backpack";
-window.CAMPING_DATA_VERSION = "v23.1.1166";
-window.CAMPING_DATA_BUILD = "pa-little-slate-run-backpack";
-window.CAMPING_VERSION = "v23.1.1166";
+window.CAMPING_APP_VERSION = "v23.1.1167";
+window.CAMPING_APP_BUILD = "pa-aft-rothrock-trail-areas";
+window.CAMPING_DATA_VERSION = "v23.1.1167";
+window.CAMPING_DATA_BUILD = "pa-aft-rothrock-trail-areas";
+window.CAMPING_VERSION = "v23.1.1167";
 window.CAMPING_BUILD = {
-  version: "v23.1.1166",
-  build: "pa-little-slate-run-backpack",
-  dataVersion: "v23.1.1166",
-  dataBuild: "pa-little-slate-run-backpack",
+  version: "v23.1.1167",
+  build: "pa-aft-rothrock-trail-areas",
+  dataVersion: "v23.1.1167",
+  dataBuild: "pa-aft-rothrock-trail-areas",
   released: "2026-12-31",
-  label: "Pennsylvania Little Slate Run primitive area and lead verification"
+  label: "Pennsylvania AFT and Rothrock primitive trail areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
