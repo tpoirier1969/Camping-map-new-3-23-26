@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1092";
-window.CAMPING_APP_BUILD = "ny-valley-view-and-primitive-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1092";
-window.CAMPING_DATA_BUILD = "ny-valley-view-and-primitive-areas";
-window.CAMPING_VERSION = "v23.1.1092";
+window.CAMPING_APP_VERSION = "v23.1.1093";
+window.CAMPING_APP_BUILD = "ny-four-catskill-detached-preserves";
+window.CAMPING_DATA_VERSION = "v23.1.1093";
+window.CAMPING_DATA_BUILD = "ny-four-catskill-detached-preserves";
+window.CAMPING_VERSION = "v23.1.1093";
 window.CAMPING_BUILD = {
-  version: "v23.1.1092",
-  build: "ny-valley-view-and-primitive-areas",
-  dataVersion: "v23.1.1092",
-  dataBuild: "ny-valley-view-and-primitive-areas",
+  version: "v23.1.1093",
+  build: "ny-four-catskill-detached-preserves",
+  dataVersion: "v23.1.1093",
+  dataBuild: "ny-four-catskill-detached-preserves",
   released: "2026-12-31",
-  label: "New York additional verified primitive public areas"
+  label: "New York verified Catskill detached primitive areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
