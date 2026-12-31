@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1191";
-window.CAMPING_APP_BUILD = "pa-warrior-and-river-rustic-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1191";
-window.CAMPING_DATA_BUILD = "pa-warrior-and-river-rustic-areas";
-window.CAMPING_VERSION = "v23.1.1191";
+window.CAMPING_APP_VERSION = "v23.1.1192";
+window.CAMPING_APP_BUILD = "pa-maple-festival-and-two-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.1192";
+window.CAMPING_DATA_BUILD = "pa-maple-festival-and-two-campgrounds";
+window.CAMPING_VERSION = "v23.1.1192";
 window.CAMPING_BUILD = {
-  version: "v23.1.1191",
-  build: "pa-warrior-and-river-rustic-areas",
-  dataVersion: "v23.1.1191",
-  dataBuild: "pa-warrior-and-river-rustic-areas",
+  version: "v23.1.1192",
+  build: "pa-maple-festival-and-two-campgrounds",
+  dataVersion: "v23.1.1192",
+  dataBuild: "pa-maple-festival-and-two-campgrounds",
   released: "2026-12-31",
-  label: "Five Pennsylvania rustic camping destinations"
+  label: "GAP tent campsite and two incidental camping facilities"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
