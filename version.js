@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1177";
-window.CAMPING_APP_BUILD = "pa-weiser-primitive-forest-tracts";
-window.CAMPING_DATA_VERSION = "v23.1.1177";
-window.CAMPING_DATA_BUILD = "pa-weiser-primitive-forest-tracts";
-window.CAMPING_VERSION = "v23.1.1177";
+window.CAMPING_APP_VERSION = "v23.1.1178";
+window.CAMPING_APP_BUILD = "pa-delaware-cornplanter-primitive-tracts";
+window.CAMPING_DATA_VERSION = "v23.1.1178";
+window.CAMPING_DATA_BUILD = "pa-delaware-cornplanter-primitive-tracts";
+window.CAMPING_VERSION = "v23.1.1178";
 window.CAMPING_BUILD = {
-  version: "v23.1.1177",
-  build: "pa-weiser-primitive-forest-tracts",
-  dataVersion: "v23.1.1177",
-  dataBuild: "pa-weiser-primitive-forest-tracts",
+  version: "v23.1.1178",
+  build: "pa-delaware-cornplanter-primitive-tracts",
+  dataVersion: "v23.1.1178",
+  dataBuild: "pa-delaware-cornplanter-primitive-tracts",
   released: "2026-12-31",
-  label: "Pennsylvania three Weiser primitive forest tracts"
+  label: "Pennsylvania three Delaware and Cornplanter primitive tracts"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
