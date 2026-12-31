@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1094";
-window.CAMPING_APP_BUILD = "ny-four-verified-rustic-use-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1094";
-window.CAMPING_DATA_BUILD = "ny-four-verified-rustic-use-areas";
-window.CAMPING_VERSION = "v23.1.1094";
+window.CAMPING_APP_VERSION = "v23.1.1095";
+window.CAMPING_APP_BUILD = "ny-stonecutters-ledge-incidental";
+window.CAMPING_DATA_VERSION = "v23.1.1095";
+window.CAMPING_DATA_BUILD = "ny-stonecutters-ledge-incidental";
+window.CAMPING_VERSION = "v23.1.1095";
 window.CAMPING_BUILD = {
-  version: "v23.1.1094",
-  build: "ny-four-verified-rustic-use-areas",
-  dataVersion: "v23.1.1094",
-  dataBuild: "ny-four-verified-rustic-use-areas",
+  version: "v23.1.1095",
+  build: "ny-stonecutters-ledge-incidental",
+  dataVersion: "v23.1.1095",
+  dataBuild: "ny-stonecutters-ledge-incidental",
   released: "2026-12-31",
-  label: "New York verified rustic multiple-use areas"
+  label: "New York incidental developed camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
