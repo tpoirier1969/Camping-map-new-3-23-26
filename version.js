@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1117";
-window.CAMPING_APP_BUILD = "pa-nct-swatara-woy-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1117";
-window.CAMPING_DATA_BUILD = "pa-nct-swatara-woy-primitive";
-window.CAMPING_VERSION = "v23.1.1117";
+window.CAMPING_APP_VERSION = "v23.1.1118";
+window.CAMPING_APP_BUILD = "pa-bucktail-and-group-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1118";
+window.CAMPING_DATA_BUILD = "pa-bucktail-and-group-camps";
+window.CAMPING_VERSION = "v23.1.1118";
 window.CAMPING_BUILD = {
-  version: "v23.1.1117",
-  build: "pa-nct-swatara-woy-primitive",
-  dataVersion: "v23.1.1117",
-  dataBuild: "pa-nct-swatara-woy-primitive",
+  version: "v23.1.1118",
+  build: "pa-bucktail-and-group-camps",
+  dataVersion: "v23.1.1118",
+  dataBuild: "pa-bucktail-and-group-camps",
   released: "2026-12-31",
-  label: "Pennsylvania North Country Trail, Swatara and Woy camping"
+  label: "Pennsylvania Bucktail primitive and group camp areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1172,
+    "count": 1177,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1198,7 +1198,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-susquehannock-shelters-v23.1.1114.js",
       "data/supplements/pa-allegheny-juniata-island-references-v23.1.1115.js",
       "data/supplements/pa-nct-west-shelters-v23.1.1116.js",
-      "data/supplements/pa-nct-swatara-woy-primitive-v23.1.1117.js"
+      "data/supplements/pa-nct-swatara-woy-primitive-v23.1.1117.js",
+      "data/supplements/pa-bucktail-and-group-camps-v23.1.1118.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",
