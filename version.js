@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1110";
-window.CAMPING_APP_BUILD = "pa-trail-and-municipal-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1110";
-window.CAMPING_DATA_BUILD = "pa-trail-and-municipal-primitive";
-window.CAMPING_VERSION = "v23.1.1110";
+window.CAMPING_APP_VERSION = "v23.1.1111";
+window.CAMPING_APP_BUILD = "pa-mill-cove-and-municipal-camps";
+window.CAMPING_DATA_VERSION = "v23.1.1111";
+window.CAMPING_DATA_BUILD = "pa-mill-cove-and-municipal-camps";
+window.CAMPING_VERSION = "v23.1.1111";
 window.CAMPING_BUILD = {
-  version: "v23.1.1110",
-  build: "pa-trail-and-municipal-primitive",
-  dataVersion: "v23.1.1110",
-  dataBuild: "pa-trail-and-municipal-primitive",
+  version: "v23.1.1111",
+  build: "pa-mill-cove-and-municipal-camps",
+  dataVersion: "v23.1.1111",
+  dataBuild: "pa-mill-cove-and-municipal-camps",
   released: "2026-12-31",
-  label: "Pennsylvania trail and municipal primitive camps"
+  label: "Pennsylvania Mill Cove and municipal camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
