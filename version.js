@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1121";
-window.CAMPING_APP_BUILD = "pa-north-branch-and-pot-ridge";
-window.CAMPING_DATA_VERSION = "v23.1.1121";
-window.CAMPING_DATA_BUILD = "pa-north-branch-and-pot-ridge";
-window.CAMPING_VERSION = "v23.1.1121";
+window.CAMPING_APP_VERSION = "v23.1.1122";
+window.CAMPING_APP_BUILD = "pa-hayfield-cooper-stoevers";
+window.CAMPING_DATA_VERSION = "v23.1.1122";
+window.CAMPING_DATA_BUILD = "pa-hayfield-cooper-stoevers";
+window.CAMPING_VERSION = "v23.1.1122";
 window.CAMPING_BUILD = {
-  version: "v23.1.1121",
-  build: "pa-north-branch-and-pot-ridge",
-  dataVersion: "v23.1.1121",
-  dataBuild: "pa-north-branch-and-pot-ridge",
+  version: "v23.1.1122",
+  build: "pa-hayfield-cooper-stoevers",
+  dataVersion: "v23.1.1122",
+  dataBuild: "pa-hayfield-cooper-stoevers",
   released: "2026-12-31",
-  label: "Pennsylvania North Branch water-trail camps and Pot Ridge primitive camping"
+  label: "Pennsylvania Hayfield, Cooper and municipal rustic camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
