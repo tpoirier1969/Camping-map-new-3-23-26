@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1195";
-window.CAMPING_APP_BUILD = "pa-trailhead-ohv-campground";
-window.CAMPING_DATA_VERSION = "v23.1.1195";
-window.CAMPING_DATA_BUILD = "pa-trailhead-ohv-campground";
-window.CAMPING_VERSION = "v23.1.1195";
+window.CAMPING_APP_VERSION = "v23.1.1196";
+window.CAMPING_APP_BUILD = "pa-six-incidental-campgrounds";
+window.CAMPING_DATA_VERSION = "v23.1.1196";
+window.CAMPING_DATA_BUILD = "pa-six-incidental-campgrounds";
+window.CAMPING_VERSION = "v23.1.1196";
 window.CAMPING_BUILD = {
-  version: "v23.1.1195",
-  build: "pa-trailhead-ohv-campground",
-  dataVersion: "v23.1.1195",
-  dataBuild: "pa-trailhead-ohv-campground",
+  version: "v23.1.1196",
+  build: "pa-six-incidental-campgrounds",
+  dataVersion: "v23.1.1196",
+  dataBuild: "pa-six-incidental-campgrounds",
   released: "2026-12-31",
-  label: "Add verified Trailhead campground"
+  label: "Six independently verified incidental camping destinations"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
