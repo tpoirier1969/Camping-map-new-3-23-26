@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1187";
-window.CAMPING_APP_BUILD = "pa-elk-fox-mountain-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1187";
-window.CAMPING_DATA_BUILD = "pa-elk-fox-mountain-primitive";
-window.CAMPING_VERSION = "v23.1.1187";
+window.CAMPING_APP_VERSION = "v23.1.1188";
+window.CAMPING_APP_BUILD = "pa-cook-forest-thompson-eddy";
+window.CAMPING_DATA_VERSION = "v23.1.1188";
+window.CAMPING_DATA_BUILD = "pa-cook-forest-thompson-eddy";
+window.CAMPING_VERSION = "v23.1.1188";
 window.CAMPING_BUILD = {
-  version: "v23.1.1187",
-  build: "pa-elk-fox-mountain-primitive",
-  dataVersion: "v23.1.1187",
-  dataBuild: "pa-elk-fox-mountain-primitive",
+  version: "v23.1.1188",
+  build: "pa-cook-forest-thompson-eddy",
+  dataVersion: "v23.1.1188",
+  dataBuild: "pa-cook-forest-thompson-eddy",
   released: "2026-12-31",
-  label: "PA Fox Mountain summit primitive backpacking area"
+  label: "Cook Forest Thompson Eddy canoe-in primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

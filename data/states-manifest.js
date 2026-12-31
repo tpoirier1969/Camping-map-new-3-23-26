@@ -1173,7 +1173,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "PA",
     "name": "Pennsylvania",
     "file": "data/states/PA.js",
-    "count": 1504,
+    "count": 1505,
     "files": [
       "data/states/PA.js",
       "data/supplements/pa-area-closeout-v23.1.64.js",
@@ -1268,7 +1268,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/pa-ironstone-sled-clay-mine-primitive-v23.1.1184.js",
       "data/supplements/pa-odin-double-barrel-broad-baldwin-v23.1.1185.js",
       "data/supplements/pa-pinchot-watres-and-private-campgrounds-v23.1.1186.js",
-      "data/supplements/pa-elk-fox-mountain-primitive-v23.1.1187.js"
+      "data/supplements/pa-elk-fox-mountain-primitive-v23.1.1187.js",
+      "data/supplements/pa-cook-forest-thompson-eddy-v23.1.1188.js"
     ],
     "dynamicSources": [
       "v23.1.62: Pennsylvania Bulldog first-pass build adds 108 active records from Workers 4–8 and appends durable PA leads/rejects from the worker ledger.",

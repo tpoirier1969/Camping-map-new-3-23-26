@@ -39913,3 +39913,122 @@ window.CAMPING_LEADS.push({
   "lastCheckedDate": "2026-12-31",
   "lastCheckedVersion": "v23.1.1179"
 });
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-hammond-run-shelter",
+  "state": "PA",
+  "name": "Hammond Run Shelter",
+  "countyRegion": "McKean",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://northcountrytrail.org/files/chapters/anf/ANF%20Campsites.pdf",
+  "coordinate": null,
+  "blocker": "Named NCTA managed shelter; USFS brochure confirms Hammond Run campsite. Exact GIS object11861 at 41.87465333,-78.86479095. Reservoir and scenic corridor 1500ft clearance not yet measured; order17-009 exception not proven. Hold pending authoritative boundary check.",
+  "nextAction": "Resolve exact distinct overnight area and current land manager permission, not a day-use marker.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1188"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-ncta-north-pa",
+  "state": "PA",
+  "name": "NCTA public PA camping and shelter GIS layer",
+  "countyRegion": "Northern PA",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://services2.arcgis.com/UfGVyqUm4GHa2zrj/arcgis/rest/services/nct_public/FeatureServer/1",
+  "coordinate": null,
+  "blocker": "74 Camping/Shelter points screened against current runtime. Remaining northern ANF points require individual reservoir/corridor buffer and permission confirmation; Ritchey Run and Enon Valley unnamed/overnight authorization unclear.",
+  "nextAction": "Resolve exact distinct overnight area and current land manager permission, not a day-use marker.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1188"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-laurel-draft",
+  "state": "PA",
+  "name": "Quehanna Laurel Draft",
+  "countyRegion": "Elk",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://endlessmountains.wordpress.com/2026/09/30/backpacking-the-loop-of-meadows-version-2-quehanna-wild-area/",
+  "coordinate": null,
+  "blocker": "Near old mapped Gore cluster; establish independent distinct camp area rather than another generic trail marker.",
+  "nextAction": "Resolve exact distinct overnight area and current land manager permission, not a day-use marker.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1188"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-blue-ridge-lehigh",
+  "state": "PA",
+  "name": "Blue Ridge / Lehigh public tract",
+  "countyRegion": "Pennsylvania",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests",
+  "coordinate": null,
+  "blocker": "Four-acre public launch, no specific suitable lawful overnight area verified.",
+  "nextAction": "Resolve exact distinct overnight area and current land manager permission, not a day-use marker.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1188"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-moosic",
+  "state": "PA",
+  "name": "Moosic Mountain preserve",
+  "countyRegion": "Lackawanna",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/pinchot/camping",
+  "coordinate": null,
+  "blocker": "Separate preserve ownership and access; official permission unresolved.",
+  "nextAction": "Resolve exact distinct overnight area and current land manager permission, not a day-use marker.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1188"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-deep-hollow",
+  "state": "PA",
+  "name": "Deep Hollow / Seven Tubs",
+  "countyRegion": "Luzerne",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/pinchot/camping",
+  "coordinate": null,
+  "blocker": "Seven Tubs recreation area prohibits camping; distinct lawful area elsewhere not established.",
+  "nextAction": "Resolve exact distinct overnight area and current land manager permission, not a day-use marker.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1188"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "pa-20261231-detweiler-run",
+  "state": "PA",
+  "name": "Detweiler Run historical camp on Thickhead",
+  "countyRegion": "Huntingdon",
+  "leadType": "access_coordinate_policy_review",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/rothrock/camping",
+  "coordinate": null,
+  "blocker": "Near already-mapped Thickhead Wild Area; source enrichment only until distinct location verified.",
+  "nextAction": "Resolve exact distinct overnight area and current land manager permission, not a day-use marker.",
+  "lastCheckedDate": "2026-12-31",
+  "lastCheckedVersion": "v23.1.1188"
+});

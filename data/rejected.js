@@ -15118,3 +15118,79 @@ window.CAMPING_REJECTED.push({
   "lastCheckedVersion": "v23.1.1181",
   "lastCheckedDate": "2026-12-31"
 });
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-drake-hollow-watershed",
+  "state": "PA",
+  "name": "Drake Hollow / Diamond Back CKT camp",
+  "countyRegion": "Clinton",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Explicit current overnight permission and a distinct verified area."
+  ],
+  "sourceSummary": "Historic report expressly indicates Renovo watershed prohibition despite state forest boundary; current reversal unverified.",
+  "sourceUrl": "https://midatlantichikes.net/archive/ckt-e.htm",
+  "lastCheckedVersion": "v23.1.1188",
+  "lastCheckedDate": "2026-12-31"
+});
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-pine-island-vistas-natural",
+  "state": "PA",
+  "name": "Pine Island Vistas / Ice Break campsite",
+  "countyRegion": "Tioga",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Explicit current overnight permission and a distinct verified area."
+  ],
+  "sourceSummary": "Pine Creek Gorge Natural Area polygon1934; ordinary primitive camping excluded.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/tioga/camping",
+  "lastCheckedVersion": "v23.1.1188",
+  "lastCheckedDate": "2026-12-31"
+});
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-natalie-culm-closure",
+  "state": "PA",
+  "name": "Natalie Culm Bank mining paths",
+  "countyRegion": "Northumberland",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Explicit current overnight permission and a distinct verified area."
+  ],
+  "sourceSummary": "Current closure/active works, not an independent lawful overnight area.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/weiser/camping",
+  "lastCheckedVersion": "v23.1.1188",
+  "lastCheckedDate": "2026-12-31"
+});
+
+window.CAMPING_REJECTED.push({
+  "id": "pa-reject-lazy-river-stale-canoe",
+  "state": "PA",
+  "name": "Lazy River canoe operator stale camping listing",
+  "countyRegion": "Elk",
+  "rejectedAsLayer": "Primitive Backpacking",
+  "rejectionType": "policy_or_location_conflict",
+  "rejectionStrength": "confirmed_policy_or_location",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Explicit current overnight permission and a distinct verified area."
+  ],
+  "sourceSummary": "Operator relocated to Ridgway Mills 2024 per borough minutes; no independent current campground confirmed.",
+  "sourceUrl": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/elk/camping",
+  "lastCheckedVersion": "v23.1.1188",
+  "lastCheckedDate": "2026-12-31"
+});
