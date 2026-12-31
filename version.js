@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1118";
-window.CAMPING_APP_BUILD = "pa-bucktail-and-group-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1118";
-window.CAMPING_DATA_BUILD = "pa-bucktail-and-group-camps";
-window.CAMPING_VERSION = "v23.1.1118";
+window.CAMPING_APP_VERSION = "v23.1.1119";
+window.CAMPING_APP_BUILD = "pa-upper-juniata-and-frew";
+window.CAMPING_DATA_VERSION = "v23.1.1119";
+window.CAMPING_DATA_BUILD = "pa-upper-juniata-and-frew";
+window.CAMPING_VERSION = "v23.1.1119";
 window.CAMPING_BUILD = {
-  version: "v23.1.1118",
-  build: "pa-bucktail-and-group-camps",
-  dataVersion: "v23.1.1118",
-  dataBuild: "pa-bucktail-and-group-camps",
+  version: "v23.1.1119",
+  build: "pa-upper-juniata-and-frew",
+  dataVersion: "v23.1.1119",
+  dataBuild: "pa-upper-juniata-and-frew",
   released: "2026-12-31",
-  label: "Pennsylvania Bucktail primitive and group camp areas"
+  label: "Pennsylvania Upper Juniata public island and Frew walk-in camping references"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
