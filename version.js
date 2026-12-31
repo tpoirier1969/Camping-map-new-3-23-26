@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1154";
-window.CAMPING_APP_BUILD = "pa-paddlers-lane-and-mixed-camps";
-window.CAMPING_DATA_VERSION = "v23.1.1154";
-window.CAMPING_DATA_BUILD = "pa-paddlers-lane-and-mixed-camps";
-window.CAMPING_VERSION = "v23.1.1154";
+window.CAMPING_APP_VERSION = "v23.1.1155";
+window.CAMPING_APP_BUILD = "pa-soaring-eagle-river-camp";
+window.CAMPING_DATA_VERSION = "v23.1.1155";
+window.CAMPING_DATA_BUILD = "pa-soaring-eagle-river-camp";
+window.CAMPING_VERSION = "v23.1.1155";
 window.CAMPING_BUILD = {
-  version: "v23.1.1154",
-  build: "pa-paddlers-lane-and-mixed-camps",
-  dataVersion: "v23.1.1154",
-  dataBuild: "pa-paddlers-lane-and-mixed-camps",
+  version: "v23.1.1155",
+  build: "pa-soaring-eagle-river-camp",
+  dataVersion: "v23.1.1155",
+  dataBuild: "pa-soaring-eagle-river-camp",
   released: "2026-12-31",
-  label: "Pennsylvania riverside and mixed camping"
+  label: "Pennsylvania Soaring Eagle river camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
