@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1209";
-window.CAMPING_APP_BUILD = "wv-public-areas";
-window.CAMPING_DATA_VERSION = "v23.1.1209";
-window.CAMPING_DATA_BUILD = "wv-public-areas";
-window.CAMPING_VERSION = "v23.1.1209";
+window.CAMPING_APP_VERSION = "v23.1.1210";
+window.CAMPING_APP_BUILD = "wv-trail-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1210";
+window.CAMPING_DATA_BUILD = "wv-trail-rustic";
+window.CAMPING_VERSION = "v23.1.1210";
 window.CAMPING_BUILD = {
-  version: "v23.1.1209",
-  build: "wv-public-areas",
-  dataVersion: "v23.1.1209",
-  dataBuild: "wv-public-areas",
+  version: "v23.1.1210",
+  build: "wv-trail-rustic",
+  dataVersion: "v23.1.1210",
+  dataBuild: "wv-trail-rustic",
   released: "2027-01-01",
-  label: "West Virginia public camping areas and current WMA camping restriction"
+  label: "West Virginia verified primitive trail and tent camping areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
