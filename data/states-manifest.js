@@ -1739,7 +1739,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WV",
     "name": "West Virginia",
     "file": "data/states/WV.js",
-    "count": 173,
+    "count": 181,
     "files": [
       "data/states/WV.js",
       "data/supplements/wv-monongahela-primitive-v23.1.1202.js",
@@ -1751,7 +1751,8 @@ window.CAMPING_STATES_MANIFEST = {
       "data/supplements/wv-public-areas-v23.1.1209.js",
       "data/supplements/wv-trail-rustic-v23.1.1210.js",
       "data/supplements/wv-alt-shelters-v23.1.1211.js",
-      "data/supplements/wv-dispersed-backcountry-v23.1.1212.js"
+      "data/supplements/wv-dispersed-backcountry-v23.1.1212.js",
+      "data/supplements/wv-wilderness-at-v23.1.1213.js"
     ]
   }
 };

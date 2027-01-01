@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1212";
-window.CAMPING_APP_BUILD = "wv-dispersed-backcountry";
-window.CAMPING_DATA_VERSION = "v23.1.1212";
-window.CAMPING_DATA_BUILD = "wv-dispersed-backcountry";
-window.CAMPING_VERSION = "v23.1.1212";
+window.CAMPING_APP_VERSION = "v23.1.1213";
+window.CAMPING_APP_BUILD = "wv-wilderness-at";
+window.CAMPING_DATA_VERSION = "v23.1.1213";
+window.CAMPING_DATA_BUILD = "wv-wilderness-at";
+window.CAMPING_VERSION = "v23.1.1213";
 window.CAMPING_BUILD = {
-  version: "v23.1.1212",
-  build: "wv-dispersed-backcountry",
-  dataVersion: "v23.1.1212",
-  dataBuild: "wv-dispersed-backcountry",
+  version: "v23.1.1213",
+  build: "wv-wilderness-at",
+  dataVersion: "v23.1.1213",
+  dataBuild: "wv-wilderness-at",
   released: "2027-01-01",
-  label: "West Virginia documented dispersed and backcountry camping areas"
+  label: "West Virginia Appalachian Trail, wilderness and municipal tent camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
