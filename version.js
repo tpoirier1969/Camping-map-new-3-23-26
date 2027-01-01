@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1210";
-window.CAMPING_APP_BUILD = "wv-trail-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.1210";
-window.CAMPING_DATA_BUILD = "wv-trail-rustic";
-window.CAMPING_VERSION = "v23.1.1210";
+window.CAMPING_APP_VERSION = "v23.1.1211";
+window.CAMPING_APP_BUILD = "wv-alt-shelters";
+window.CAMPING_DATA_VERSION = "v23.1.1211";
+window.CAMPING_DATA_BUILD = "wv-alt-shelters";
+window.CAMPING_VERSION = "v23.1.1211";
 window.CAMPING_BUILD = {
-  version: "v23.1.1210",
-  build: "wv-trail-rustic",
-  dataVersion: "v23.1.1210",
-  dataBuild: "wv-trail-rustic",
+  version: "v23.1.1211",
+  build: "wv-alt-shelters",
+  dataVersion: "v23.1.1211",
+  dataBuild: "wv-alt-shelters",
   released: "2027-01-01",
-  label: "West Virginia verified primitive trail and tent camping areas"
+  label: "West Virginia Allegheny Trail shelters and permit-dependent primitive camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

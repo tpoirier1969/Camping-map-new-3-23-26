@@ -40053,3 +40053,37 @@ window.CAMPING_LEADS.push({
 
 
 
+
+window.CAMPING_LEADS.push({
+  "id": "wv-bluestone-old-mill-closure",
+  "state": "WV",
+  "name": "Bluestone State Park – Old Mill Campground",
+  "countyRegion": "Summers",
+  "leadType": "official_closure",
+  "likelyLayer": "rustic",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://wvstateparks.com/parks/bluestone-state-park/lodging/camping-at-bluestone-state-park/",
+  "coordinate": null,
+  "blocker": "Operator explicitly closed due to dam construction; no reopening date established.",
+  "nextAction": "Verify official reopening before activating. Candidate campground reference [37.60266, -80.94392] and official park map, not routable while closed.",
+  "lastCheckedDate": "2027-01-01",
+  "lastCheckedVersion": "v23.1.1211"
+});
+
+window.CAMPING_LEADS.push({
+  "id": "wv-bluestone-east-shore-closure",
+  "state": "WV",
+  "name": "Bluestone State Park – East Shore Primitive Campground",
+  "countyRegion": "Summers",
+  "leadType": "official_closure",
+  "likelyLayer": "boat-backpack",
+  "status": "needs_verification",
+  "priority": "Medium",
+  "sourceUrl": "https://wvstateparks.com/parks/bluestone-state-park/lodging/camping-at-bluestone-state-park/",
+  "coordinate": null,
+  "blocker": "Operator explicitly closed due to dam construction; no reopening date established.",
+  "nextAction": "Verify official reopening before activating. Candidate campground reference [37.6166, -80.90998] and official park map, not routable while closed.",
+  "lastCheckedDate": "2027-01-01",
+  "lastCheckedVersion": "v23.1.1211"
+});
