@@ -15213,3 +15213,22 @@ window.CAMPING_REJECTED.push({
   "lastCheckedVersion": "v23.1.1194",
   "lastCheckedDate": "2026-12-31"
 });
+
+window.CAMPING_REJECTED.push({
+  "id": "wv-handley-pond-wma-primitive-camping",
+  "state": "WV",
+  "name": "Handley Pond WMA Primitive Camping",
+  "countyRegion": "Pocahontas",
+  "rejectedAsLayer": "Rustic Campgrounds",
+  "rejectionType": "official_or_posted_conflict",
+  "rejectionStrength": "reopenable_conflict",
+  "currentDecision": "KEEP REJECTED",
+  "canReopen": true,
+  "reopenIf": [
+    "Current WVDNR explicitly permits camping at a named designated location"
+  ],
+  "sourceSummary": "Current WVDNR District 3 #40 explicitly prohibits camping on Handley WMA, superseding tourism listing of 13 primitive sites.",
+  "sourceUrl": "https://wvdnr.gov/lands-waters/wildlife-management-areas/district-3-wildlife-management-areas/",
+  "lastCheckedVersion": "v23.1.1209",
+  "lastCheckedDate": "2027-01-01"
+});

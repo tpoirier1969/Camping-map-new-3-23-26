@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1208";
-window.CAMPING_APP_BUILD = "wv-nps-state-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.1208";
-window.CAMPING_DATA_BUILD = "wv-nps-state-rustic";
-window.CAMPING_VERSION = "v23.1.1208";
+window.CAMPING_APP_VERSION = "v23.1.1209";
+window.CAMPING_APP_BUILD = "wv-public-areas";
+window.CAMPING_DATA_VERSION = "v23.1.1209";
+window.CAMPING_DATA_BUILD = "wv-public-areas";
+window.CAMPING_VERSION = "v23.1.1209";
 window.CAMPING_BUILD = {
-  version: "v23.1.1208",
-  build: "wv-nps-state-rustic",
-  dataVersion: "v23.1.1208",
-  dataBuild: "wv-nps-state-rustic",
+  version: "v23.1.1209",
+  build: "wv-public-areas",
+  dataVersion: "v23.1.1209",
+  dataBuild: "wv-public-areas",
   released: "2027-01-01",
-  label: "West Virginia public backcountry, primitive state parks and dispersed corridor guides"
+  label: "West Virginia public camping areas and current WMA camping restriction"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
