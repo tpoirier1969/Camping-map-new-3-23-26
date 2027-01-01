@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1206";
-window.CAMPING_APP_BUILD = "wv-backcountry-trails";
-window.CAMPING_DATA_VERSION = "v23.1.1206";
-window.CAMPING_DATA_BUILD = "wv-backcountry-trails";
-window.CAMPING_VERSION = "v23.1.1206";
+window.CAMPING_APP_VERSION = "v23.1.1207";
+window.CAMPING_APP_BUILD = "wv-local-rustic";
+window.CAMPING_DATA_VERSION = "v23.1.1207";
+window.CAMPING_DATA_BUILD = "wv-local-rustic";
+window.CAMPING_VERSION = "v23.1.1207";
 window.CAMPING_BUILD = {
-  version: "v23.1.1206",
-  build: "wv-backcountry-trails",
-  dataVersion: "v23.1.1206",
-  dataBuild: "wv-backcountry-trails",
+  version: "v23.1.1207",
+  build: "wv-local-rustic",
+  dataVersion: "v23.1.1207",
+  dataBuild: "wv-local-rustic",
   released: "2027-01-01",
-  label: "West Virginia primitive trail camps, wilderness areas and state parks"
+  label: "West Virginia local public rustic camping and trail areas"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
