@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1216";
-window.CAMPING_APP_BUILD = "wv-mixed-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1216";
-window.CAMPING_DATA_BUILD = "wv-mixed-primitive";
-window.CAMPING_VERSION = "v23.1.1216";
+window.CAMPING_APP_VERSION = "v23.1.1217";
+window.CAMPING_APP_BUILD = "wv-ledger-r001";
+window.CAMPING_DATA_VERSION = "v23.1.1217";
+window.CAMPING_DATA_BUILD = "wv-ledger-r001";
+window.CAMPING_VERSION = "v23.1.1217";
 window.CAMPING_BUILD = {
-  version: "v23.1.1216",
-  build: "wv-mixed-primitive",
-  dataVersion: "v23.1.1216",
-  dataBuild: "wv-mixed-primitive",
+  version: "v23.1.1217",
+  build: "wv-ledger-r001",
+  dataVersion: "v23.1.1217",
+  dataBuild: "wv-ledger-r001",
   released: "2027-01-01",
-  label: "West Virginia segregated primitive campground sections"
+  label: "West Virginia research ledger WV-R001: Mountwood and Glade Creek"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -155,6 +155,7 @@
 <script>
 (function(){
   // Version shell loader: version.js is the only authoritative runtime version source.
+  // Research-ledger releases use this same unified cache-busting path.
   document.write("<script src=\"version.js?buildProbe=" + Date.now() + "\" onerror=\"window.CAMPING_STARTUP_FAIL&&window.CAMPING_STARTUP_FAIL('Failed to load version.js')\"><\/script>");
 })();
 </script>

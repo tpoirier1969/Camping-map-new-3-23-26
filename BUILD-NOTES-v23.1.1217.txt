@@ -1,0 +1,9 @@
+# Camping research ledger integration — v23.1.1217
+
+Batch WV-R001, 2027-01-01. Base ca894bb50154d61ebdcb0f1594145fee6cbe0b6a.
+
+- ADD: Mountwood Park Family Campground, Modern, 39.25154,-81.28613. Operator: https://www.mountwoodpark.org/campground/; coordinate: https://www.goodsam.com/campgrounds-rv-parks/west-virginia/parkersburg/mountwood-park-wood-county-park/cgid-201205411. Distinct from existing lakeside sites (about 1.7 km away). Nonrouting campground reference; confirm 2027 season/rates.
+- CORRECT: New River Gorge Glade Creek Campground, ID wv-neri-glade-creek-campground. NPS closure https://www.nps.gov/neri/planyourvisit/road-and-trail-closures.htm, updated Dec 11, 2026: no access until expected March 2027. Preserve campground and existing sources; suppress routing while inaccessible; upper trail is distinct.
+- No related lead, reject, pending or area-outline aliases found by target name and ID. Existing records unchanged except targeted correction.
+- Runtime WV manifest sequence evaluated: 197 unique before; 198 unique after. Unified version and manifest checked; no startup logic changes. Live browser smoke test not performed at commit preparation.
+- Ledger batch WV-R001 only; Maryland and Virginia pending. Michigan tracker unchanged because Michigan scope unaffected.

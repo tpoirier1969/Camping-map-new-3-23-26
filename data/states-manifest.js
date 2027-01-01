@@ -1739,7 +1739,7 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "WV",
     "name": "West Virginia",
     "file": "data/states/WV.js",
-    "count": 197,
+    "count": 198,
     "files": [
       "data/states/WV.js",
       "data/supplements/wv-monongahela-primitive-v23.1.1202.js",
