@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1202";
-window.CAMPING_APP_BUILD = "wv-monongahela-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1202";
-window.CAMPING_DATA_BUILD = "wv-monongahela-primitive";
-window.CAMPING_VERSION = "v23.1.1202";
+window.CAMPING_APP_VERSION = "v23.1.1203";
+window.CAMPING_APP_BUILD = "wv-trail-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1203";
+window.CAMPING_DATA_BUILD = "wv-trail-primitive";
+window.CAMPING_VERSION = "v23.1.1203";
 window.CAMPING_BUILD = {
-  version: "v23.1.1202",
-  build: "wv-monongahela-primitive",
-  dataVersion: "v23.1.1202",
-  dataBuild: "wv-monongahela-primitive",
-  released: "2026-12-31",
-  label: "West Virginia Monongahela primitive camping and shelters"
+  version: "v23.1.1203",
+  build: "wv-trail-primitive",
+  dataVersion: "v23.1.1203",
+  dataBuild: "wv-trail-primitive",
+  released: "2027-01-01",
+  label: "West Virginia rail trail primitive camping and precise steward references"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
