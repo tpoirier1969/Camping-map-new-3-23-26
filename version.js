@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1203";
-window.CAMPING_APP_BUILD = "wv-trail-primitive";
-window.CAMPING_DATA_VERSION = "v23.1.1203";
-window.CAMPING_DATA_BUILD = "wv-trail-primitive";
-window.CAMPING_VERSION = "v23.1.1203";
+window.CAMPING_APP_VERSION = "v23.1.1204";
+window.CAMPING_APP_BUILD = "wv-state-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1204";
+window.CAMPING_DATA_BUILD = "wv-state-primitive";
+window.CAMPING_VERSION = "v23.1.1204";
 window.CAMPING_BUILD = {
-  version: "v23.1.1203",
-  build: "wv-trail-primitive",
-  dataVersion: "v23.1.1203",
-  dataBuild: "wv-trail-primitive",
+  version: "v23.1.1204",
+  build: "wv-state-primitive",
+  dataVersion: "v23.1.1204",
+  dataBuild: "wv-state-primitive",
   released: "2027-01-01",
-  label: "West Virginia rail trail primitive camping and precise steward references"
+  label: "West Virginia state forest and wildlife management camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
