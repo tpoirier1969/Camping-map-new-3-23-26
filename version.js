@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1205";
-window.CAMPING_APP_BUILD = "wv-gwj-wilderness";
-window.CAMPING_DATA_VERSION = "v23.1.1205";
-window.CAMPING_DATA_BUILD = "wv-gwj-wilderness";
-window.CAMPING_VERSION = "v23.1.1205";
+window.CAMPING_APP_VERSION = "v23.1.1206";
+window.CAMPING_APP_BUILD = "wv-backcountry-trails";
+window.CAMPING_DATA_VERSION = "v23.1.1206";
+window.CAMPING_DATA_BUILD = "wv-backcountry-trails";
+window.CAMPING_VERSION = "v23.1.1206";
 window.CAMPING_BUILD = {
-  version: "v23.1.1205",
-  build: "wv-gwj-wilderness",
-  dataVersion: "v23.1.1205",
-  dataBuild: "wv-gwj-wilderness",
+  version: "v23.1.1206",
+  build: "wv-backcountry-trails",
+  dataVersion: "v23.1.1206",
+  dataBuild: "wv-backcountry-trails",
   released: "2027-01-01",
-  label: "West Virginia national forest primitive camps and wilderness area guides"
+  label: "West Virginia primitive trail camps, wilderness areas and state parks"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
