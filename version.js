@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1215";
-window.CAMPING_APP_BUILD = "wv-public-rustic";
-window.CAMPING_DATA_VERSION = "v23.1.1215";
-window.CAMPING_DATA_BUILD = "wv-public-rustic";
-window.CAMPING_VERSION = "v23.1.1215";
+window.CAMPING_APP_VERSION = "v23.1.1216";
+window.CAMPING_APP_BUILD = "wv-mixed-primitive";
+window.CAMPING_DATA_VERSION = "v23.1.1216";
+window.CAMPING_DATA_BUILD = "wv-mixed-primitive";
+window.CAMPING_VERSION = "v23.1.1216";
 window.CAMPING_BUILD = {
-  version: "v23.1.1215",
-  build: "wv-public-rustic",
-  dataVersion: "v23.1.1215",
-  dataBuild: "wv-public-rustic",
+  version: "v23.1.1216",
+  build: "wv-mixed-primitive",
+  dataVersion: "v23.1.1216",
+  dataBuild: "wv-mixed-primitive",
   released: "2027-01-01",
-  label: "West Virginia public primitive and paddle-in camps"
+  label: "West Virginia segregated primitive campground sections"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;
