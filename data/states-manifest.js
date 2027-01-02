@@ -366,10 +366,11 @@ window.CAMPING_STATES_MANIFEST = {
     "code": "MD",
     "name": "Maryland",
     "file": "data/states/MD.js",
-    "count": 123,
+    "count": 146,
     "notes": [
       "v23.1.1218: Research ledger MD-R001; 71 DNR-mapped numbered Green Ridge State Forest designated primitive sites, nonrouting, closure warnings retained.",
-      "v23.1.1221: MD-R002; 52 designated C&O Canal, Appalachian Trail and Assateague camping locations. 49 boat/backpack, 3 rustic; all nonrouting references."
+      "v23.1.1221: MD-R002; 52 designated C&O Canal, Appalachian Trail and Assateague camping locations. 49 boat/backpack, 3 rustic; all nonrouting references.",
+      "v23.1.1222: MD-R003; 23 public rustic and paddle-in/hike-in camping locations; 21 Boat / Backpack, 2 Rustic; all nonrouting."
     ]
   },
   "ME": {

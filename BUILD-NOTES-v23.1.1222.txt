@@ -1,0 +1,30 @@
+# v23.1.1222 — Maryland MD-R003
+
+2027-01-02. Base main cc8c7322c800435663e7d1f7f2ce59bc8fd925f1. Private Drive research ledger snapshot SHA256 3931b9ce6b8c209ed37dc18287254a88b1a97a31a32efba8777e5f54f9dacb87. MD-R003: 23 additions, 21 Boat / Backpack, 2 Rustic. Cost counts {"Paid":11,"Unknown":10,"Free":2}. All nonrouting; preserve exact vs approximate named-site precision, seasonal/closure warnings, reservation and access requirements. E.A. Vaughn WMA: designated primitive area only, no asserted vehicle pad or RV overnight permission. Three distinct within-batch near pairs (Newtowne East/West 1119m, Hart Hawk/Main 873m, Savage Highlands A/B 374m) confirmed distinct in supplied evidence. No matches within 1500m in existing MD, DE, leads, rejected, pending, area outlines; reviewed names. No redundant external research.
+
+QA: complete MD runtime count 123→146, unique IDs and positions; old rows unchanged; manifest total 13443, all other entries unchanged. Unified version and shell verified; prior renderer unchanged. Michigan unchanged. Public Pages/browser unverified. Receipt to be appended as a comment on existing Drive file; implementer must never edit JSON. All 23 ADD:
+md-ford | ADD
+md-emory | ADD
+md-iron-pot | ADD
+md-white-oak | ADD
+md-spice-creek | ADD
+md-milltown | ADD
+md-canoe-camp | ADD
+md-catoctin-adirondack | ADD
+md-newtowne-east | ADD
+md-newtowne-west | ADD
+md-hancock-primitive | ADD
+md-ea-vaughn | ADD
+md-janes-long-point | ADD
+md-janes-ward-creek | ADD
+md-janes-daugherty-creek | ADD
+md-hart-main | ADD
+md-hart-hawk | ADD
+md-hart-pleasure | ADD
+md-friendship-landing | ADD
+md-mcdonell | ADD
+md-little-bennett-horse | ADD
+md-savage-highlands-a | ADD
+md-savage-highlands-b | ADD
+
+Next MD-R004. No other batch imported.
