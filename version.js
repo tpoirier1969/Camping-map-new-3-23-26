@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1219";
-window.CAMPING_APP_BUILD = "viewport-render-performance";
-window.CAMPING_DATA_VERSION = "v23.1.1219";
-window.CAMPING_DATA_BUILD = "viewport-render-performance";
-window.CAMPING_VERSION = "v23.1.1219";
+window.CAMPING_APP_VERSION = "v23.1.1220";
+window.CAMPING_APP_BUILD = "stable-local-clusters";
+window.CAMPING_DATA_VERSION = "v23.1.1220";
+window.CAMPING_DATA_BUILD = "stable-local-clusters";
+window.CAMPING_VERSION = "v23.1.1220";
 window.CAMPING_BUILD = {
-  version: "v23.1.1219",
-  build: "viewport-render-performance",
-  dataVersion: "v23.1.1219",
-  dataBuild: "viewport-render-performance",
+  version: "v23.1.1220",
+  build: "stable-local-clusters",
+  dataVersion: "v23.1.1220",
+  dataBuild: "stable-local-clusters",
   released: "2027-01-02",
-  label: "Viewport indexing, retained markers and lazy popups"
+  label: "Pan-stable local clustering"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -85,7 +85,8 @@ function updateMarkerZoomScale(){try{if(document&&document.documentElement){docu
 
 const VIEWPORT_RENDER_PADDING_RATIO=.25;
 const VIEWPORT_RENDER_SHRINK_ZOOM=.75;
-const DENSE_MARKER_THRESHOLD=700;
+const DENSE_CLUSTER_MIN_SITES=8;
+const MARKER_CLUSTER_CELL_PX=72;
 const DENSE_CLUSTER_MAX_ZOOM=12;
 const SPATIAL_CELL_DEGREES=.25;
 function routeSearchIsActive(){return !!(app&&app.routeSearch&&app.routeSearch.active&&app.routeSearch.coords&&app.routeSearch.coords.length);}
@@ -131,9 +132,36 @@ function clusterZoomBucket(){
   const z=Number(app.map&&app.map.getZoom?app.map.getZoom():8.5);
   return Number.isFinite(z)?Math.floor(z*2)/2:8.5;
 }
-function markerModeForCount(count){
+// Clustering depends on zoom and a fixed world-grid cell, not viewport totals.
+function markerClusteringEnabled(){
   const z=Number(app.map&&app.map.getZoom?app.map.getZoom():8.5);
-  return currentMarkerClusterMode()||(z<DENSE_CLUSTER_MAX_ZOOM&&count>DENSE_MARKER_THRESHOLD);
+  return Number.isFinite(z)&&z<DENSE_CLUSTER_MAX_ZOOM;
+}
+function clusterMinimumSites(){return currentMarkerClusterMode()?2:DENSE_CLUSTER_MIN_SITES;}
+function markerClusterCell(lat,lng,zoom=clusterZoomBucket()){
+  const p=app.map.project(L.latLng(lat,lng),zoom);
+  return {x:Math.floor(p.x/MARKER_CLUSTER_CELL_PX),y:Math.floor(p.y/MARKER_CLUSTER_CELL_PX)};
+}
+// Include complete cells touching the padded window so their membership, count
+// and center do not depend on where the viewport edge happens to be.
+function markerQueryWindow(bounds){
+  if(!bounds||!markerClusteringEnabled())return {bounds,cells:null};
+  const e=boundsEdges(bounds);
+  if(!e||e.west>e.east)return {bounds,cells:null};
+  const zoom=clusterZoomBucket(),sw=markerClusterCell(e.south,e.west,zoom),ne=markerClusterCell(e.north,e.east,zoom);
+  const cells={zoom,minX:Math.min(sw.x,ne.x),maxX:Math.max(sw.x,ne.x),minY:Math.min(sw.y,ne.y),maxY:Math.max(sw.y,ne.y)};
+  const px=MARKER_CLUSTER_CELL_PX;
+  const bottomLeft=app.map.unproject([cells.minX*px,(cells.maxY+1)*px],zoom);
+  const topRight=app.map.unproject([(cells.maxX+1)*px,cells.minY*px],zoom);
+  return {bounds:L.latLngBounds(bottomLeft,topRight),cells};
+}
+function siteInMarkerQueryWindow(site,query){
+  if(!query.bounds)return true;
+  const lat=Number(site.lat),lng=Number(site.lng);
+  if(!boundsContainsLatLngNumeric(query.bounds,lat,lng))return false;
+  if(!query.cells)return true;
+  const c=query.cells,p=markerClusterCell(lat,lng,c.zoom);
+  return p.x>=c.minX&&p.x<=c.maxX&&p.y>=c.minY&&p.y<=c.maxY;
 }
 function renderWindowNeedsRefresh(){
   if(!shouldUseViewportRenderWindow())return false;
@@ -142,7 +170,7 @@ function renderWindowNeedsRefresh(){
   if(!view||!view.isValid||!view.isValid())return false;
   const z=Number(app.map.getZoom());
   if(Number.isFinite(app.renderWindowZoom)&&z-app.renderWindowZoom>=VIEWPORT_RENDER_SHRINK_ZOOM)return true;
-  if(app.renderDiagnostics.last&&app.renderDiagnostics.last.clusterMode&&clusterZoomBucket()!==app.renderWindowClusterZoom)return true;
+  if(markerClusteringEnabled()&&clusterZoomBucket()!==app.renderWindowClusterZoom)return true;
   return !renderWindowContainsView(app.renderWindowBounds,view);
 }
 function requestMarkerRenderIfNeeded(reason){
@@ -1710,7 +1738,6 @@ function markerClusterIcon(key,count){
 }
 function buildMarkerClusters(candidates){
   const zoom=clusterZoomBucket();
-  const cell=72;
   const clusters=new Map();
   const markerErrors=[];
   (candidates||[]).forEach(site=>{
@@ -1719,8 +1746,7 @@ function buildMarkerClusters(candidates){
       if(!MAP_LAYER_KEYS.has(key))return;
       const lat=Number(site.lat),lng=Number(site.lng);
       if(!Number.isFinite(lat)||!Number.isFinite(lng)){markerErrors.push(`${site&&site.name||site&&site.id||'Unnamed site'}: invalid coordinates`);return;}
-      const projected=app.map.project(L.latLng(lat,lng),zoom);
-      const cx=Math.floor(projected.x/cell),cy=Math.floor(projected.y/cell);
+      const cell=markerClusterCell(lat,lng,zoom),cx=cell.x,cy=cell.y;
       const clusterKey=`${key}|${cx}|${cy}`;
       if(!clusters.has(clusterKey))clusters.set(clusterKey,{key,id:'cluster|'+zoom+'|'+clusterKey,sites:[],latSum:0,lngSum:0,bounds:[]});
       const cluster=clusters.get(clusterKey);
@@ -3529,7 +3555,7 @@ function updateMarkerReadouts(total,prefix='Showing'){
     const outlineSuffix=boOutlineCount?` + ${boOutlineCount} official boondocking rule-area outline${boOutlineCount===1?'':'s'} available`:'';
     const layerBits=app.renderDiagnostics&&app.renderDiagnostics.last&&app.renderDiagnostics.last.visibleExpectedByLayer?layerCountText(app.renderDiagnostics.last.visibleExpectedByLayer,enabledMapLayerKeys()):'';
     const layerSuffix=layerBits?` — ${layerBits}`:'';
-    const clusterInfo=app.renderDiagnostics&&app.renderDiagnostics.last&&app.renderDiagnostics.last.clusterMode&&app.renderDiagnostics.last.clusterCount?` · clustered into ${app.renderDiagnostics.last.clusterCount} markers`:'';
+    const clusterInfo=app.renderDiagnostics&&app.renderDiagnostics.last&&app.renderDiagnostics.last.clusterMode&&app.renderDiagnostics.last.clusterCount?` · ${app.renderDiagnostics.last.clusterCount} numbered clusters`:'';
     const windowSuffix=app.renderWindowMode?' in current map window':'';
     const drawn=(app.markerBaseCandidates||[]).length;
     const matchSuffix=explicitSpatialSearchActive()?` (${app.shownSites.length} matching loaded sites)`:'';
@@ -3543,14 +3569,15 @@ function updateMarkerReadouts(total,prefix='Showing'){
 function toggleMarkerLayer(key,on){renderMarkers(false);}
 function markerCandidateSetForCurrentRenderWindow(semanticKey=markerSemanticKey()){
   const index=markerDataSnapshot(),enabled=new Set(enabledMapLayerKeys());
-  const local=spatialSitesInBounds(index,app.renderWindowMode?app.renderWindowBounds:null);
+  const query=markerQueryWindow(app.renderWindowMode?app.renderWindowBounds:null);
+  const local=spatialSitesInBounds(index,query.bounds);
   const allMatches=explicitSpatialSearchActive()?matchingSitesForExplicitSearch(index,semanticKey,enabled):null;
   const candidates=[],expectedByLayer={};
   for(const site of local){
     const key=layerKey(site);
     if(!enabled.has(key))continue;
     if(allMatches?!allMatches.set.has(site):!sitePassesNonLayerFilters(site))continue;
-    if(!siteWithinViewportRenderWindow(site))continue;
+    if(!siteInMarkerQueryWindow(site,query))continue;
     candidates.push(site);incrementLayerCount(expectedByLayer,key);
   }
   return {layerDiagnostics:loadedSiteLayerDiagnostics(candidates,index),candidates,expectedByLayer,matchingSites:allMatches?allMatches.sites:candidates,queried:local.length};
@@ -3608,10 +3635,16 @@ async function renderMarkers(fit,attempt=0){
     if(refreshBounds||!app.renderWindowMode){app.renderWindowBounds=app.renderWindowMode?makeViewportRenderBounds():null;app.renderWindowZoom=Number(app.map.getZoom());app.renderWindowClusterZoom=clusterZoomBucket();}
     const snapshot=markerCandidateSetForCurrentRenderWindow(semanticKey);
     const candidates=snapshot.candidates,expectedByLayer=snapshot.expectedByLayer;
-    const clusterMode=markerModeForCount(candidates.length),renderedClusterZoom=clusterZoomBucket();
-    let markerErrors=[],desiredRows;
-    if(clusterMode){const result=buildMarkerClusters(candidates);markerErrors=result.markerErrors||[];desiredRows=result.clusters.map(desiredClusterMarker);}
-    else desiredRows=candidates.map(desiredSiteMarker);
+    const renderedClusterZoom=clusterZoomBucket();
+    let markerErrors=[],desiredRows=[],clusterCount=0;
+    if(markerClusteringEnabled()){
+      const result=buildMarkerClusters(candidates),minimum=clusterMinimumSites();markerErrors=result.markerErrors||[];
+      for(const cluster of result.clusters){
+        if(cluster.sites.length>=minimum){desiredRows.push(desiredClusterMarker(cluster));clusterCount++;}
+        else for(const site of cluster.sites)desiredRows.push(desiredSiteMarker(site));
+      }
+    }else desiredRows=candidates.map(desiredSiteMarker);
+    const clusterMode=clusterCount>0;
     if(!app.markerIndex||Object.getPrototypeOf(app.markerIndex)!==null)resetMarkerLayerGroups();
     const desired=new Map();
     for(const row of desiredRows){
@@ -3640,7 +3673,7 @@ async function renderMarkers(fit,attempt=0){
     }
     if(renderId!==app.renderSeq)return;
     const validation=validateMarkerRender(expectedByLayer,markerErrors),d=snapshot.layerDiagnostics;
-    app.renderDiagnostics.last={loadedLayerCounts:d.raw,drawableByLayer:d.drawable,filteredOutByLayer:d.filteredOut,invalidCoordsByLayer:d.invalidCoords,expectedByLayer,visibleExpectedByLayer:visibleRenderExpectedCounts(expectedByLayer),drawnByLayer:validation.drawnByLayer,mismatches:validation.mismatches,markerErrors:validation.markerErrors,attempt,clusterMode,clusterCount:clusterMode?desired.size:0,viewportIncremental:true,loadedRecords:(app.sites||[]).length,indexedCandidates:snapshot.queried,windowRecords:candidates.length,markerObjects:desired.size,retainedMarkers:retained,addedMarkers:added,removedMarkers:removed,renderMilliseconds:Date.now()-started};
+    app.renderDiagnostics.last={loadedLayerCounts:d.raw,drawableByLayer:d.drawable,filteredOutByLayer:d.filteredOut,invalidCoordsByLayer:d.invalidCoords,expectedByLayer,visibleExpectedByLayer:visibleRenderExpectedCounts(expectedByLayer),drawnByLayer:validation.drawnByLayer,mismatches:validation.mismatches,markerErrors:validation.markerErrors,attempt,clusterMode,clusterCount,viewportIncremental:true,loadedRecords:(app.sites||[]).length,indexedCandidates:snapshot.queried,windowRecords:candidates.length,markerObjects:desired.size,retainedMarkers:retained,addedMarkers:added,removedMarkers:removed,renderMilliseconds:Date.now()-started};
     app.markerLayerCacheKey=cacheKey;
     app.renderWindowClusterZoom=renderedClusterZoom;
     if(!validation.ok){
@@ -3650,7 +3683,7 @@ async function renderMarkers(fit,attempt=0){
       const msg='Map render warning: '+detail;setRenderIntegrityStatus(msg,true);notify(msg,12000);
     }else{
       const visibleText=layerCountText(visibleRenderExpectedCounts(expectedByLayer),enabledMapLayerKeys());
-      setRenderIntegrityStatus(visibleText?`Render check OK: ${visibleText}${clusterMode?' · clustered into '+desired.size+' markers':''}`:'Render check OK.',false);
+      setRenderIntegrityStatus(visibleText?`Render check OK: ${visibleText}${clusterMode?' · '+clusterCount+' numbered clusters':''}`:'Render check OK.',false);
     }
     const statusEl=$('statusLine');
     if(statusEl&&!statusEl.dataset.lockedNotice){statusEl.innerHTML='This app is still in active development. Errors may occur but should be corrected quickly. To report issues contact: <a href="mailto:tpoirier@nmu.edu">tpoirier@nmu.edu</a>';statusEl.dataset.lockedNotice='1';}
