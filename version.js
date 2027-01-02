@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1220";
-window.CAMPING_APP_BUILD = "stable-local-clusters";
-window.CAMPING_DATA_VERSION = "v23.1.1220";
-window.CAMPING_DATA_BUILD = "stable-local-clusters";
-window.CAMPING_VERSION = "v23.1.1220";
+window.CAMPING_APP_VERSION = "v23.1.1221";
+window.CAMPING_APP_BUILD = "md-ledger-r002";
+window.CAMPING_DATA_VERSION = "v23.1.1221";
+window.CAMPING_DATA_BUILD = "md-ledger-r002";
+window.CAMPING_VERSION = "v23.1.1221";
 window.CAMPING_BUILD = {
-  version: "v23.1.1220",
-  build: "stable-local-clusters",
-  dataVersion: "v23.1.1220",
-  dataBuild: "stable-local-clusters",
+  version: "v23.1.1221",
+  build: "md-ledger-r002",
+  dataVersion: "v23.1.1221",
+  dataBuild: "md-ledger-r002",
   released: "2027-01-02",
-  label: "Pan-stable local clustering"
+  label: "Maryland C&O Canal, Appalachian Trail and Assateague camping"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

@@ -1,0 +1,61 @@
+# v23.1.1221 — Maryland research ledger MD-R002
+
+2027-01-02. Base main 893a6d2c07012714608b3b982c5ed1e3acbd8411. Source private Drive ledger snapshot SHA-256 c05a09f26a39a913e817c0ef452f8518b3909365c76a1e0cf74cc4e0bd544b51. Batch MD-R002. Implemented 52 distinct public camping locations (37 C&O including one group-only; 9 Appalachian Trail; 6 Assateague). 49 Boat / Backpack; 3 Rustic. 40 free; 12 paid. 21 approximate named sites, all nonrouting and closure warnings preserved. Existing 71 MD rows unchanged, total 123. Distinct neighboring records: McCoys Ferry vs North Mountain 890m; Paw Paw Tunnel vs Purslane Run 801m; Pope Bay vs State Line 418m; Stickpile Hill vs Green Ridge #99 637m (different NPS/DNR site). Existing MD, DE, complete 15-file WV runtime, full leads/rejected/pending and area overlays reconciled; no aliases found. No external re-research; Zigfreid's evidence accepted per authorization.
+
+QA: full MD state and manifest executed, 123 unique IDs, old rows byte-equivalent in runtime; unrelated manifest states unchanged. Source/coordinate/layer/access and version/shell checks passed. Existing v23.1.1220 renderer untouched. No browser/public deployment confirmation. No Michigan change.
+
+Import receipt: MD-R002 completed on main when this release is committed. Shared Drive JSON status must be merged by the implementer or researcher under coordinated write access; do not reimport these IDs even if the JSON still says ready. Exact final dispositions (all ADD):
+md-choh-swains-lock | ADD
+md-choh-horsepen-branch | ADD
+md-choh-chisel-branch | ADD
+md-choh-turtle-run | ADD
+md-choh-marble-quarry | ADD
+md-choh-indian-flats | ADD
+md-choh-calico-rocks | ADD
+md-choh-bald-eagle-island | ADD
+md-choh-huckleberry-hill | ADD
+md-choh-killiansburg-cave | ADD
+md-choh-horseshoe-bend | ADD
+md-choh-big-woods | ADD
+md-choh-opequon-junction | ADD
+md-choh-cumberland-valley | ADD
+md-choh-jordan-junction | ADD
+md-choh-north-mountain | ADD
+md-choh-licking-creek | ADD
+md-choh-little-pool | ADD
+md-choh-white-rock | ADD
+md-choh-leopards-mill | ADD
+md-choh-cacapon-junction | ADD
+md-choh-indigo-neck | ADD
+md-choh-devils-alley | ADD
+md-choh-stickpile-hill | ADD
+md-choh-sorrel-ridge | ADD
+md-choh-purslane-run | ADD
+md-choh-town-creek | ADD
+md-choh-potomac-forks | ADD
+md-choh-pigmans-ferry | ADD
+md-choh-irons-mountain | ADD
+md-choh-evitts-creek | ADD
+md-choh-antietam-creek-reservable | ADD
+md-choh-mccoys-ferry-reservable | ADD
+md-choh-fifteenmile-creek-reservable | ADD
+md-choh-paw-paw-tunnel-reservable | ADD
+md-choh-spring-gap-reservable | ADD
+md-choh-marsden-tract-group | ADD
+md-at-ed-garvey-shelter | ADD
+md-at-crampton-gap-shelter | ADD
+md-at-rocky-run-shelters | ADD
+md-at-pine-knob-shelter | ADD
+md-at-ensign-cowall-shelter | ADD
+md-at-raven-rock-shelter | ADD
+md-at-pogo-memorial-campground | ADD
+md-at-annapolis-rock-campground | ADD
+md-at-dahlgren-backpack-campground | ADD
+md-assateague-tingles-island | ADD
+md-assateague-little-levels | ADD
+md-assateague-pine-tree | ADD
+md-assateague-green-run | ADD
+md-assateague-pope-bay | ADD
+md-assateague-state-line | ADD
+
+Next batch MD-R003. No other batch imported.
