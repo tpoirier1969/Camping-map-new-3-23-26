@@ -1,0 +1,92 @@
+# v23.1.1218 — Maryland research-ledger import MD-R001
+
+Date: 2027-01-02. Base main: fdd7a84460d17cfc3300b5b0c3a0cd4318f30d89. Source: Camping Map Research Ledger.json, batch MD-R001. Zigfreid supplied verified research; no redundant external research performed.
+
+ADD 71 individually numbered Green Ridge State Forest primitive campsite records in new owning data/states/MD.js; Maryland was absent from the live manifest. All 71 Paid / Rustic, DNR designated camping with permit, nonrouting GIS campsite points; closure warning and agency map/source URLs preserved. Distinct numbered sites close together retain separate GIS IDs; four consolidated GIS duplicate labels (11, 56, 82, 83) remain one record each. No lead/reject/pending aliases in current repo. Sites #15 and #84 and other unresolved named leads remain outstanding in research ledger; no invented records.
+
+QA: executed state and manifest JavaScript, 71 unique IDs, names and positions, all existing manifest entries unchanged, full leads/rejected/pending files executed; source URL and layer checks passed. Unified version and cache shell verified; no startup code change; browser deployment not yet verified.
+
+Operation dispositions (all ADD):
+md-green-ridge-sf-001 | ADD
+md-green-ridge-sf-002 | ADD
+md-green-ridge-sf-003 | ADD
+md-green-ridge-sf-004 | ADD
+md-green-ridge-sf-005 | ADD
+md-green-ridge-sf-006 | ADD
+md-green-ridge-sf-007 | ADD
+md-green-ridge-sf-008 | ADD
+md-green-ridge-sf-009 | ADD
+md-green-ridge-sf-010 | ADD
+md-green-ridge-sf-011 | ADD
+md-green-ridge-sf-012 | ADD
+md-green-ridge-sf-013 | ADD
+md-green-ridge-sf-014 | ADD
+md-green-ridge-sf-016 | ADD
+md-green-ridge-sf-017 | ADD
+md-green-ridge-sf-018 | ADD
+md-green-ridge-sf-019 | ADD
+md-green-ridge-sf-020 | ADD
+md-green-ridge-sf-021 | ADD
+md-green-ridge-sf-022 | ADD
+md-green-ridge-sf-023 | ADD
+md-green-ridge-sf-024 | ADD
+md-green-ridge-sf-025 | ADD
+md-green-ridge-sf-026 | ADD
+md-green-ridge-sf-027 | ADD
+md-green-ridge-sf-053 | ADD
+md-green-ridge-sf-054 | ADD
+md-green-ridge-sf-055 | ADD
+md-green-ridge-sf-056 | ADD
+md-green-ridge-sf-057 | ADD
+md-green-ridge-sf-058 | ADD
+md-green-ridge-sf-059 | ADD
+md-green-ridge-sf-060 | ADD
+md-green-ridge-sf-061 | ADD
+md-green-ridge-sf-062 | ADD
+md-green-ridge-sf-063 | ADD
+md-green-ridge-sf-064 | ADD
+md-green-ridge-sf-065 | ADD
+md-green-ridge-sf-066 | ADD
+md-green-ridge-sf-068 | ADD
+md-green-ridge-sf-069 | ADD
+md-green-ridge-sf-070 | ADD
+md-green-ridge-sf-071 | ADD
+md-green-ridge-sf-072 | ADD
+md-green-ridge-sf-073 | ADD
+md-green-ridge-sf-074 | ADD
+md-green-ridge-sf-075 | ADD
+md-green-ridge-sf-076 | ADD
+md-green-ridge-sf-077 | ADD
+md-green-ridge-sf-078 | ADD
+md-green-ridge-sf-079 | ADD
+md-green-ridge-sf-080 | ADD
+md-green-ridge-sf-081 | ADD
+md-green-ridge-sf-082 | ADD
+md-green-ridge-sf-083 | ADD
+md-green-ridge-sf-086 | ADD
+md-green-ridge-sf-087 | ADD
+md-green-ridge-sf-088 | ADD
+md-green-ridge-sf-089 | ADD
+md-green-ridge-sf-090 | ADD
+md-green-ridge-sf-091 | ADD
+md-green-ridge-sf-092 | ADD
+md-green-ridge-sf-093 | ADD
+md-green-ridge-sf-094 | ADD
+md-green-ridge-sf-095 | ADD
+md-green-ridge-sf-096 | ADD
+md-green-ridge-sf-097 | ADD
+md-green-ridge-sf-098 | ADD
+md-green-ridge-sf-099 | ADD
+md-green-ridge-sf-100 | ADD
+
+Near-position pairs under 50m (different named agency GIS campsites):
+md-green-ridge-sf-013 | md-green-ridge-sf-014 | 7.4
+md-green-ridge-sf-091 | md-green-ridge-sf-092 | 23.4
+md-green-ridge-sf-092 | md-green-ridge-sf-093 | 39.3
+md-green-ridge-sf-093 | md-green-ridge-sf-094 | 32.7
+md-green-ridge-sf-094 | md-green-ridge-sf-095 | 27.2
+md-green-ridge-sf-095 | md-green-ridge-sf-096 | 34.1
+md-green-ridge-sf-096 | md-green-ridge-sf-097 | 29
+md-green-ridge-sf-097 | md-green-ridge-sf-098 | 43.8
+
+Next pending: MD-R002. No other batch imported by this release. MMAT unchanged (Maryland only).

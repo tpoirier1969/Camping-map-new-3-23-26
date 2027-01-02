@@ -1,15 +1,15 @@
-window.CAMPING_APP_VERSION = "v23.1.1217";
-window.CAMPING_APP_BUILD = "wv-ledger-r001";
-window.CAMPING_DATA_VERSION = "v23.1.1217";
-window.CAMPING_DATA_BUILD = "wv-ledger-r001";
-window.CAMPING_VERSION = "v23.1.1217";
+window.CAMPING_APP_VERSION = "v23.1.1218";
+window.CAMPING_APP_BUILD = "md-green-ridge-ledger-r001";
+window.CAMPING_DATA_VERSION = "v23.1.1218";
+window.CAMPING_DATA_BUILD = "md-green-ridge-ledger-r001";
+window.CAMPING_VERSION = "v23.1.1218";
 window.CAMPING_BUILD = {
-  version: "v23.1.1217",
-  build: "wv-ledger-r001",
-  dataVersion: "v23.1.1217",
-  dataBuild: "wv-ledger-r001",
-  released: "2027-01-01",
-  label: "West Virginia research ledger WV-R001: Mountwood and Glade Creek"
+  version: "v23.1.1218",
+  build: "md-green-ridge-ledger-r001",
+  dataVersion: "v23.1.1218",
+  dataBuild: "md-green-ridge-ledger-r001",
+  released: "2027-01-02",
+  label: "Maryland Green Ridge State Forest numbered primitive campsites"
 };
 window.APP_VERSION = window.CAMPING_APP_VERSION;
 window.DATA_BUILD = window.CAMPING_DATA_BUILD;

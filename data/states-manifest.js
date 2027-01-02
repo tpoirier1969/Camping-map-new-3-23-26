@@ -362,6 +362,15 @@ window.CAMPING_STATES_MANIFEST = {
       "v23.1.21: Modern criteria audit cleanup supplement applied; moves proven non-Modern rows out of Modern and sends unproven rows to Needs Verification."
     ]
   },
+  "MD": {
+    "code": "MD",
+    "name": "Maryland",
+    "file": "data/states/MD.js",
+    "count": 71,
+    "notes": [
+      "v23.1.1218: Research ledger MD-R001; 71 DNR-mapped numbered Green Ridge State Forest designated primitive sites, nonrouting, closure warnings retained."
+    ]
+  },
   "ME": {
     "code": "ME",
     "name": "Maine",
