@@ -1,0 +1,13 @@
+# v23.1.1219 — viewport and marker performance
+
+2027-01-02. Base main 7c4b7c1b53da45906a59a00728d9c13d65f4ee3d. Authorized UI performance work; no data records or icons changed. Manifest unchanged (35 states, 13,368 records).
+
+- Padded rendering window reduced from 0.85 to 0.25 per side; shrink after 0.75 zoom steps. All modes draw only the viewport. Complete text/nearby/route search matches remain separate from rendered markers.
+- Spatial grid indexes loaded snapshots once. Data-generation keys replace full joined ID strings. Explicit search matches cached by data/filter/layer/route/visibility signature.
+- Stable-ID Leaflet reconciliation, group retention and delta additions/removals. Disabled layers do not construct markers. Popup content is generated on opening. Existing icon and popup design preserved; reference panel rebuilds only on data change. Legacy ID collisions remain distinct marker objects.
+- Mandatory clustering below zoom 4.5; additional clustering above 700 candidates below zoom 12. Individual markers restored at zoom 12 or above. Cluster click zooms inward.
+- Up to six state data scripts fetch concurrently with ordered execution. In-flight manifest loads reused. True generated state bundles deferred until all files can be tested and safely regenerated. Canvas/WebGL deferred pending device measurements.
+
+QA: complete app syntax, 39 named startup/control/render dependencies, full manifest, unified version and shell checked. Actual render code executed using simulated Leaflet groups and 13368 synthetic records. {"initial":{"loaded":13368,"queried":3,"window":2,"objects":2,"popupsBeforeClick":0},"pan":{"retained":1,"added":1,"removed":1,"clears":0},"dense":{"sites":1000,"markers":1},"tests":"viewport, grid, zoom shrink, layer toggle, lazy popup, distant search, nearby, route, density and low-zoom clustering, admin visibility, render integrity"}. No real browser/iPhone profile, network timing or public Pages smoke test performed at preparation. No sites imported; ledger unchanged.
+
+Final hardening: cache invalidation explicitly covers zoom 12 threshold and records the bucket actually rendered, even if zoom changes during a render. Ordered state loads have a longer wait budget for slow networks. PROJECT_RULES.md updated with the authorized viewport/density regression guard. Additional simulated loader/cache checks: {"densityThresholdCache":true,"spatialIndexReused":true,"orderedScriptRequests":14,"maxConcurrent":6,"duplicateLoadsPrevented":true}.
